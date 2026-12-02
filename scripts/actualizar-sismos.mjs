@@ -18,24 +18,28 @@ try {
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const html = await r.text();
   const lista = [];
-  // cada fila: <td>[fecha local (enlace al informe)]<br>lugar</td><td>profundidad</td><td>magnitud</td>
-  for (const fila of html.split(/<tr[\s>]/i).slice(1)) {
-    const celdas = fila.split(/<td[\s>]/i).slice(1).map((c) => c.replace(/<\/td>[\s\S]*$/i, ""));
-    if (celdas.length < 3) continue;
-    const enlace = celdas[0].match(/href="([^"]*informes\/[^"]+\.html)"/i);
-    const fecha = limpio(celdas[0]).match(/(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2})/);
-    if (!fecha) continue;
-    const partes = celdas[0].split(/<br\s*\/?>/i);
-    const lugar = limpio(partes.slice(1).join(" "));
-    const mag = parseFloat(limpio(celdas[2]).replace(",", "."));
-    if (!lugar || !Number.isFinite(mag)) continue;
+  // Se corta el HTML en cada enlace a un informe de sismo; cada trozo tiene fecha, lugar, profundidad y magnitud.
+  // Así no depende de si la tabla usa <tr>/<td> u otras etiquetas.
+  const trozos = html.split(/(?=<a[^>]+href="[^"]*informes\/\d{4}\/\d{2}\/[^"]+\.html")/i).slice(1);
+  trozos.forEach((t, i) => {
+    const antes = i ? trozos[i - 1].slice(-80) : ""; // la negrita puede abrir justo antes del enlace
+    const enlace = t.match(/href="([^"]*informes\/[^"]+\.html)"/i);
+    const corte = t.search(/<\/tr>/i);
+    const raw = corte > 0 ? t.slice(0, corte) : t.slice(0, 1500);
+    const txt = limpio(raw);
+    const m = txt.match(/(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2}(?::\d{2})?)\s+(.+?)\s+(\d+(?:[.,]\d+)?)\s*km\s+(\d+(?:[.,]\d)?)\b/);
+    if (!m) return;
     lista.push({
-      fecha: fecha[1], hora: fecha[2], lugar: lugar.slice(0, 70),
-      profundidad: limpio(celdas[1]).slice(0, 12), magnitud: mag,
-      percibido: /<(b|strong)[\s>]/i.test(fila), // el CSN marca en negrita los sismos percibidos
+      fecha: m[1], hora: m[2].length === 5 ? m[2] + ":00" : m[2], lugar: m[3].slice(0, 70),
+      profundidad: m[4].replace(",", ".") + " km", magnitud: parseFloat(m[5].replace(",", ".")),
+      percibido: /<(b|strong)[\s>][^<]*$/i.test(antes) || /<(b|strong)[\s>]/i.test(raw) || /percibid/i.test(raw), // el CSN destaca los sismos percibidos
       url: enlace ? new URL(enlace[1], "https://www.sismologia.cl/").href : "",
     });
-  }
+  });
+  // sin repetidos (un mismo sismo puede tener más de un enlace)
+  const vistos = new Set();
+  for (let i = lista.length - 1; i >= 0; i--) { const k = lista[i].fecha + lista[i].hora; if (vistos.has(k)) lista.splice(i, 1); else vistos.add(k); }
+  lista.sort((x, y) => (y.fecha + y.hora).localeCompare(x.fecha + x.hora));
   if (!lista.length) throw new Error("no se encontraron sismos en la página");
   const hoy = hoySantiago();
   const delDia = lista.filter((s) => s.fecha === hoy);
