@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-02T04:40:00.808Z",
+ "actualizado": "2026-12-02T06:47:34.571Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-02",
  "sismos": [
   {
    "fecha": "2026-12-02",
-   "hora": "01:20:59",
-   "lugar": "20 km al E de Calama",
-   "profundidad": "101 km",
+   "hora": "03:05:03",
+   "lugar": "48 km al N de Camiña",
+   "profundidad": "102 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395618.html",
+   "lat": -18.9,
+   "lon": -69.28
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "03:01:35",
+   "lugar": "48 km al SO de Mina Collahuasi",
+   "profundidad": "97 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395601.html",
-   "lat": -22.47,
-   "lon": -68.74
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395617.html",
+   "lat": -21.06,
+   "lon": -69.05
   },
   {
    "fecha": "2026-12-02",
-   "hora": "01:06:10",
-   "lugar": "53 km al SO de Mina Collahuasi",
-   "profundidad": "104 km",
-   "magnitud": 2.5,
+   "hora": "02:51:26",
+   "lugar": "88 km al NE de Los Andes",
+   "profundidad": "149 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395600.html",
-   "lat": -21.08,
-   "lon": -69.09
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395615.html",
+   "lat": -32.43,
+   "lon": -69.79
   },
   {
    "fecha": "2026-12-02",
-   "hora": "00:32:55",
-   "lugar": "21 km al O de Ovalle",
-   "profundidad": "40 km",
-   "magnitud": 2.5,
+   "hora": "02:10:44",
+   "lugar": "82 km al SE de Socaire",
+   "profundidad": "224 km",
+   "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395599.html",
-   "lat": -30.61,
-   "lon": -71.42
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "00:19:30",
-   "lugar": "118 km al O de Valparaíso",
-   "profundidad": "20 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395595.html",
-   "lat": -32.77,
-   "lon": -72.83
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395612.html",
+   "lat": -23.95,
+   "lon": -67.19
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-02",
-   "hora": "01:20:59",
-   "lugar": "20 km al E de Calama",
-   "profundidad": "101 km",
+   "hora": "03:05:03",
+   "lugar": "48 km al N de Camiña",
+   "profundidad": "102 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395618.html",
+   "lat": -18.9,
+   "lon": -69.28
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "03:01:35",
+   "lugar": "48 km al SO de Mina Collahuasi",
+   "profundidad": "97 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395601.html",
-   "lat": -22.47,
-   "lon": -68.74
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395617.html",
+   "lat": -21.06,
+   "lon": -69.05
   },
   {
    "fecha": "2026-12-02",
-   "hora": "01:06:10",
-   "lugar": "53 km al SO de Mina Collahuasi",
-   "profundidad": "104 km",
-   "magnitud": 2.5,
+   "hora": "02:51:26",
+   "lugar": "88 km al NE de Los Andes",
+   "profundidad": "149 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395600.html",
-   "lat": -21.08,
-   "lon": -69.09
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395615.html",
+   "lat": -32.43,
+   "lon": -69.79
   },
   {
    "fecha": "2026-12-02",
-   "hora": "00:32:55",
-   "lugar": "21 km al O de Ovalle",
-   "profundidad": "40 km",
-   "magnitud": 2.5,
+   "hora": "02:10:44",
+   "lugar": "82 km al SE de Socaire",
+   "profundidad": "224 km",
+   "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395599.html",
-   "lat": -30.61,
-   "lon": -71.42
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "00:19:30",
-   "lugar": "118 km al O de Valparaíso",
-   "profundidad": "20 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395595.html",
-   "lat": -32.77,
-   "lon": -72.83
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395612.html",
+   "lat": -23.95,
+   "lon": -67.19
   }
  ]
 }
