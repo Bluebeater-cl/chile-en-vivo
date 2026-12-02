@@ -50,7 +50,7 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .sl{display:grid;gap:.15cqw}.sl div{display:grid;grid-template-columns:3.2cqw 1fr;align-items:center;gap:.6cqw;font-size:.88cqw;line-height:1.1;border-top:1px solid #ffffff1a;padding-top:.15cqw}
 .sl time{display:block;color:#b9c7ea;font-size:.75cqw;font-variant-numeric:tabular-nums}.sl b{display:block;font:700 1.3cqw/1 "Barlow Condensed";color:#ffd166}.sl b.m4{color:#ff8a80}.sl span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .al h5{margin:0;display:flex;justify-content:space-between;align-items:center;font:700 1.5cqw/1 "Barlow Condensed";letter-spacing:.06em;color:#fff}.al h5 i{font-style:normal;background:#e2312a;padding:.25cqw .5cqw;border-radius:.3cqw;animation:pulse 1.2s infinite}
-.al{gap:.3cqw}.al .mg{display:flex;align-items:center;gap:.8cqw}.al .mg b{font:700 3.6cqw/1 "Barlow Condensed";white-space:nowrap;margin-right:.3cqw}.al .mg span{font:600 1.25cqw/1.15 Inter}
+.al{gap:.3cqw}.al .mg{display:flex;align-items:center;gap:1cqw}.al .mg b{font:700 4.2cqw/1 "Barlow Condensed";white-space:nowrap;flex:none}.al .mg span{min-width:0}.al .mg span{font:600 1.25cqw/1.15 Inter}
 .al .dt{font-size:1cqw;color:#ffd9d6}.al .ts{font-size:.85cqw;color:#fff;background:#ffffff1c;border-radius:.35cqw;padding:.3cqw .5cqw;line-height:1.3}
 .clh{display:flex;justify-content:space-between;align-items:center;font-size:.95cqw;color:#b9c7ea}
 .cl .lab{font:600 1.6cqw/1.1 "Barlow Condensed";color:#ffd166;margin-top:.4cqw}
@@ -174,7 +174,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
   <div class="panel hide" id="sim">
     <div class="card">
       <h3>Probar alerta de sismo</h3>
-      <p class="small">Simula un sismo de magnitud 4 o más: la tarjeta de cifras gira, y en el mapa salen ondas con un sonido corto cada 30 segundos mientras dure la alerta (15 minutos).</p>
+      <p class="small">Simula un sismo de magnitud 4 o más: la tarjeta de cifras gira, y en el mapa salen ondas con un sonido corto cada 30 segundos mientras dure la alerta: 15 minutos si es de magnitud 6 o más, 2 minutos si es entre 4 y 5,9.</p>
       <div class="row"><select id="sMag" aria-label="Magnitud"><option>4,3</option><option selected>5,8</option><option>7,1</option></select><select id="sLug" aria-label="Lugar"><option value="-31.9,-71.9,38 km al O de Los Vilos,32">Costa de Los Vilos</option><option value="-23.6,-70.6,25 km al SO de Antofagasta,45">Antofagasta</option><option value="-36.8,-73.4,30 km al NO de Concepción,28">Concepción</option><option value="-33.4,-70.2,22 km al E de Santiago,110">Santiago cordillera</option></select><button type="button" class="r" id="bSismo">Simular sismo</button><button type="button" class="g" id="bSismoX">Terminar alerta</button></div>
     </div>
     <div class="card">
@@ -429,7 +429,9 @@ loadData();setInterval(loadData,10*60000);
 
 /* ---------- sismos: lista del CSN (robot, sismos.json) + USGS en vivo para alertas ---------- */
 let SIS=[{hora:'21:10:00',magnitud:2.9,lugar:'43 km al SO de Mina Collahuasi',profundidad:'110 km'},{hora:'18:02:41',magnitud:3.4,lugar:'31 km al O de Valparaíso',profundidad:'35 km'},{hora:'12:47:19',magnitud:2.7,lugar:'18 km al NE de Calama',profundidad:'98 km'},{hora:'06:15:02',magnitud:3.1,lugar:'55 km al S de Tocopilla',profundidad:'44 km'}],SIS_LIVE=false,SIS_ULT=[];
-const ALERTA_MIN=4, ALERTA_DUR=15*60000, ONDAS_CADA=30000; // magnitud mínima y minutos que se mantiene la alerta
+const ALERTA_MIN=4, ALERTA_DUR=15*60000, ONDAS_CADA=30000;
+// cuánto dura la alerta: magnitud 6 o más, 15 minutos; entre 4 y 5,9, 2 minutos
+const durDe=m=>m>=6?ALERTA_DUR:2*60000; // magnitud mínima y minutos que se mantiene la alerta
 let alerta=null;
 const mag=n=>Number(n).toFixed(1).replace('.',',');
 function sismosCl(){
@@ -444,7 +446,7 @@ function drawAlerta(){
  if(!alerta){f.classList.remove('on');return}
  const a=alerta,hora=new Date(a.t).toLocaleTimeString('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit',hour12:false});
  $('clb').innerHTML=`<h5><span>ALERTA DE SISMO</span><i>${a.percibido?'PERCIBIDO':'EN VIVO'}</i></h5>
- <div class="mg"><b>M ${esc(mag(a.m))}</b><span>${esc(a.lugar)}</span></div>
+ <div class="mg"><b>${esc(mag(a.m))}</b><span>${esc(a.lugar)}</span></div>
  <div class="dt">${esc(hora)} h · profundidad ${esc(a.prof)} · ${esc(a.fuente)}</div>
  <div class="ts">${a.m>=6.5?'Si estás en la costa y el sismo te impidió mantenerte en pie, evacúa a zona segura. ':''}Alertas de tsunami y emergencia: sigue a SHOA y Senapred.</div>`;
  f.classList.add('on');
@@ -452,7 +454,7 @@ function drawAlerta(){
 let demoC=[];
 function revisarAlerta(cands){
  const ahora=Date.now();
- const vivos=cands.concat(demoC).filter(c=>c.m>=ALERTA_MIN&&ahora-c.t<ALERTA_DUR).sort((a,b)=>b.t-a.t);
+ const vivos=cands.concat(demoC).filter(c=>c.m>=ALERTA_MIN&&ahora-c.t<durDe(c.m)).sort((a,b)=>b.t-a.t);
  if(!vivos.length)alerta=null;
  else{const n=vivos[0],par=vivos.filter(c=>Math.abs(c.t-n.t)<120000);alerta=Object.assign({},par.find(c=>c.fuente==='CSN')||n);if(!Number.isFinite(alerta.lat)){const g=par.find(c=>Number.isFinite(c.lat));if(g){alerta.lat=g.lat;alerta.lon=g.lon}}} // el texto del CSN (en español, con "percibido") tiene prioridad
  drawAlerta();
