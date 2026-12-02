@@ -35,6 +35,8 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .pan{background:#071430d9;border:1px solid #ffffff1f;border-radius:.8cqw}
 .map{position:relative;min-height:0}.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .map path{stroke:#071430;stroke-width:5;transition:fill .6s}
+.onda{fill:none;stroke:#ff3b30;stroke-width:14;transform-box:fill-box;transform-origin:center;animation:onda 2.4s ease-out forwards}.onda.c{fill:#ff3b30;stroke:#fff;stroke-width:8;animation:pulso 2.4s ease-out forwards}
+@keyframes onda{from{transform:scale(.1);opacity:1}to{transform:scale(1);opacity:0}}@keyframes pulso{0%,70%{opacity:1}100%{opacity:.85}}
 #condor{transition:transform 2.6s cubic-bezier(.45,0,.35,1)}
 .wing{animation:flap 1.1s ease-in-out infinite}.wing.r{animation-name:flapr}
 @keyframes flap{50%{transform:scaleX(.72) skewY(4deg)}}@keyframes flapr{50%{transform:scale(-.72,1) skewY(-4deg)}}
@@ -171,6 +173,11 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
 
   <div class="panel hide" id="sim">
     <div class="card">
+      <h3>Probar alerta de sismo</h3>
+      <p class="small">Simula un sismo de magnitud 4 o más: la tarjeta de cifras gira, y en el mapa salen ondas con un sonido corto cada 30 segundos mientras dure la alerta (15 minutos).</p>
+      <div class="row"><select id="sMag" aria-label="Magnitud"><option>4,3</option><option selected>5,8</option><option>7,1</option></select><select id="sLug" aria-label="Lugar"><option value="-31.9,-71.9,38 km al O de Los Vilos,32">Costa de Los Vilos</option><option value="-23.6,-70.6,25 km al SO de Antofagasta,45">Antofagasta</option><option value="-36.8,-73.4,30 km al NO de Concepción,28">Concepción</option><option value="-33.4,-70.2,22 km al E de Santiago,110">Santiago cordillera</option></select><button type="button" class="r" id="bSismo">Simular sismo</button><button type="button" class="g" id="bSismoX">Terminar alerta</button></div>
+    </div>
+    <div class="card">
       <h3>Escribir en el chat</h3>
       <form id="fChat">
         <label for="cName">Nombre</label><input id="cName" value="Camila_Stgo" maxlength="20">
@@ -200,7 +207,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
       <p class="small">En YouTube se vota escribiendo <code>!1</code>, <code>!2</code>… en el chat (un voto por persona).</p>
       <label>Cola de preguntas pagadas</label>
       <div id="queue" class="small"></div>
-      <div class="row"><button type="button" class="g" id="bSismo">Simular sismo 5,8</button><button type="button" class="g" id="bNextR">Siguiente región</button><button type="button" class="g" id="bNextQ">Cerrar encuesta</button></div>
+      <div class="row"><button type="button" class="g" id="bNextR">Siguiente región</button><button type="button" class="g" id="bNextQ">Cerrar encuesta</button></div>
     </div>
   </div>
 
@@ -325,6 +332,7 @@ function dia(n){if(typeof n==='string')return fdate(n);const now=new Date(new Da
 const wing='M-10,-16 C-50,-40 -110,-42 -150,-26 L-166,-20 L-150,-14 L-164,-8 L-148,-4 L-160,3 L-142,5 L-150,12 L-128,10 C-90,16 -45,18 -10,14 Z';
 $('map').innerHTML=`<svg viewBox="-40 -60 860 3970" preserveAspectRatio="xMidYMid meet">
  ${Object.entries(PATHS).map(([k,d])=>`<path id="p${k}" d="${d}" fill="#2f5fc9"/>`).join('')}
+ <g id="ondas"></g>
  <g id="condor" style="transform:translate(522px,110px) scale(1.9)">
   <ellipse cx="30" cy="40" rx="120" ry="22" fill="#000" opacity=".3"/>
   <g class="wing"><path d="${wing}" fill="#111" stroke="#fff" stroke-width="4" stroke-opacity=".7"/><path d="M-18,6 C-55,9 -95,8 -126,6" stroke="#f2f2f2" stroke-width="9" fill="none" stroke-linecap="round"/></g>
@@ -421,7 +429,7 @@ loadData();setInterval(loadData,10*60000);
 
 /* ---------- sismos: lista del CSN (robot, sismos.json) + USGS en vivo para alertas ---------- */
 let SIS=[{hora:'21:10:00',magnitud:2.9,lugar:'43 km al SO de Mina Collahuasi',profundidad:'110 km'},{hora:'18:02:41',magnitud:3.4,lugar:'31 km al O de Valparaíso',profundidad:'35 km'},{hora:'12:47:19',magnitud:2.7,lugar:'18 km al NE de Calama',profundidad:'98 km'},{hora:'06:15:02',magnitud:3.1,lugar:'55 km al S de Tocopilla',profundidad:'44 km'}],SIS_LIVE=false,SIS_ULT=[];
-const ALERTA_MIN=4, ALERTA_DUR=30*60000; // magnitud mínima y minutos que se mantiene la alerta
+const ALERTA_MIN=4, ALERTA_DUR=15*60000, ONDAS_CADA=30000; // magnitud mínima y minutos que se mantiene la alerta
 let alerta=null;
 const mag=n=>Number(n).toFixed(1).replace('.',',');
 function sismosCl(){
@@ -446,10 +454,10 @@ function revisarAlerta(cands){
  const ahora=Date.now();
  const vivos=cands.concat(demoC).filter(c=>c.m>=ALERTA_MIN&&ahora-c.t<ALERTA_DUR).sort((a,b)=>b.t-a.t);
  if(!vivos.length)alerta=null;
- else{const n=vivos[0];alerta=vivos.find(c=>c.fuente==='CSN'&&Math.abs(c.t-n.t)<120000)||n} // el texto del CSN (en español, con "percibido") tiene prioridad
+ else{const n=vivos[0],par=vivos.filter(c=>Math.abs(c.t-n.t)<120000);alerta=Object.assign({},par.find(c=>c.fuente==='CSN')||n);if(!Number.isFinite(alerta.lat)){const g=par.find(c=>Number.isFinite(c.lat));if(g){alerta.lat=g.lat;alerta.lon=g.lon}}} // el texto del CSN (en español, con "percibido") tiene prioridad
  drawAlerta();
 }
-const csnCands=()=>SIS_ULT.map(x=>({t:Date.parse(`${x.fecha}T${x.hora}`+tzOff(x.fecha)),m:Number(x.magnitud),lugar:String(x.lugar),prof:String(x.profundidad||''),percibido:!!x.percibido,fuente:'CSN'})).filter(c=>Number.isFinite(c.t));
+const csnCands=()=>SIS_ULT.map(x=>({t:Date.parse(`${x.fecha}T${x.hora}`+tzOff(x.fecha)),m:Number(x.magnitud),lugar:String(x.lugar),prof:String(x.profundidad||''),percibido:!!x.percibido,fuente:'CSN',lat:Number(x.lat),lon:Number(x.lon)})).filter(c=>Number.isFinite(c.t));
 // diferencia horaria de Chile para una fecha (por el horario de verano)
 function tzOff(f){const d=new Date(f+'T12:00:00Z');const h=+d.toLocaleString('en-US',{timeZone:'America/Santiago',hour:'2-digit',hour12:false});const o=h-12;return(o<0?'-':'+')+String(Math.abs(o)).padStart(2,'0')+':00'}
 let usgs=[];
@@ -465,14 +473,41 @@ function loadUSGS(){
  const desde=new Date(Date.now()-ALERTA_DUR).toISOString().slice(0,19);
  fetch(`https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=${desde}&minmagnitude=${ALERTA_MIN}&minlatitude=-57&maxlatitude=-17&minlongitude=-80&maxlongitude=-66`)
  .then(r=>r.json()).then(j=>{
-  usgs=(j.features||[]).map(f=>({t:f.properties.time,m:f.properties.mag,lugar:lugarES(f.properties.place),prof:Math.round(f.geometry.coordinates[2])+' km',percibido:false,fuente:'USGS'}));
+  usgs=(j.features||[]).map(f=>({t:f.properties.time,m:f.properties.mag,lugar:lugarES(f.properties.place),prof:Math.round(f.geometry.coordinates[2])+' km',percibido:false,fuente:'USGS',lon:f.geometry.coordinates[0],lat:f.geometry.coordinates[1]}));
   revisarAlerta(csnCands().concat(usgs));
  }).catch(()=>{});
 }
+
+/* ---------- ondas en el mapa y sonido corto mientras dure la alerta ---------- */
+const KPROJ=Math.cos(35*Math.PI/180);
+const proj=(lat,lon)=>[Math.max(-30,Math.min(810,(lon+76)*KPROJ*100)),Math.max(-50,Math.min(3900,(-lat-17.4)*100))];
+let actx=null,ultimaOnda=0,ondaDe=null;
+function sonido(){
+ try{
+  actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+  if(actx.state==='suspended')actx.resume();
+  const t=actx.currentTime,g=actx.createGain();g.connect(actx.destination);
+  g.gain.setValueAtTime(0,t);
+  [[880,0],[660,.22],[880,.44]].forEach(([f,d])=>{const o=actx.createOscillator();o.type='sine';o.frequency.value=f;o.connect(g);o.start(t+d);o.stop(t+d+.18);
+   g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.25,t+d+.02);g.gain.linearRampToValueAtTime(0,t+d+.18)});
+ }catch(e){}
+}
+function onda(){
+ const a=alerta;if(!a||!Number.isFinite(a.lat)||!Number.isFinite(a.lon))return;
+ const [x,y]=proj(a.lat,a.lon),R=a.m>=6?260:a.m>=5?190:140;
+ $('ondas').innerHTML=[0,.6,1.2].map(d=>`<circle class="onda" cx="${x}" cy="${y}" r="${R}" style="animation-delay:${d}s"/>`).join('')+`<circle class="onda c" cx="${x}" cy="${y}" r="22"/>`;
+ sonido();
+}
+setInterval(()=>{
+ if(!alerta){if(ondaDe){ondaDe=null;$('ondas').innerHTML=''}return}
+ const k=alerta.t+'|'+alerta.m;
+ if(k!==ondaDe||Date.now()-ultimaOnda>=ONDAS_CADA){ondaDe=k;ultimaOnda=Date.now();onda()}
+},1000);
 loadSismos();setInterval(loadSismos,2*60000);
 loadUSGS();setInterval(loadUSGS,60000);
 setInterval(()=>revisarAlerta(csnCands().concat(usgs)),30000);
-$('bSismo').onclick=()=>{demoC=demoC.length?[]:[{t:Date.now(),m:5.8,lugar:'38 km al O de Los Vilos',prof:'32 km',percibido:true,fuente:'CSN'}];$('bSismo').textContent=demoC.length?'Quitar sismo de prueba':'Simular sismo 5,8';revisarAlerta(csnCands().concat(usgs))};
+$('bSismo').onclick=()=>{const [la,lo,lu,pr]=$('sLug').value.split(',');demoC=[{t:Date.now(),m:parseFloat($('sMag').value.replace(',','.')),lugar:lu,prof:pr+' km',percibido:true,fuente:'CSN',lat:+la,lon:+lo}];revisarAlerta(csnCands().concat(usgs))};
+$('bSismoX').onclick=()=>{demoC=[];revisarAlerta(csnCands().concat(usgs))};
 
 
 /* ---------- moderación ---------- */

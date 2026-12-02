@@ -42,6 +42,19 @@ try {
   for (let i = lista.length - 1; i >= 0; i--) { const k = lista[i].fecha + lista[i].hora; if (vistos.has(k)) lista.splice(i, 1); else vistos.add(k); }
   lista.sort((x, y) => (y.fecha + y.hora).localeCompare(x.fecha + x.hora));
   if (!lista.length) throw new Error("no se encontraron sismos en la página");
+  // coordenadas del epicentro (para las ondas del mapa), desde el informe de cada sismo; se reutilizan las ya conocidas
+  const conocidas = new Map([...(previo.ultimos || []), ...(previo.sismos || [])].filter((x) => x.lat).map((x) => [x.url, x]));
+  for (const x of lista.slice(0, 4)) {
+    const c = conocidas.get(x.url);
+    if (c) { x.lat = c.lat; x.lon = c.lon; continue; }
+    if (!x.url) continue;
+    try {
+      const t = limpio(await (await fetch(x.url, { signal: AbortSignal.timeout(15000) })).text());
+      const la = t.match(/Latitud[^-\d]{0,20}(-?\d{1,2}[.,]\d+)/i), lo = t.match(/Longitud[^-\d]{0,20}(-?\d{2}[.,]\d+)/i);
+      const lat = la && parseFloat(la[1].replace(",", ".")), lon = lo && parseFloat(lo[1].replace(",", "."));
+      if (lat && lon) { x.lat = lat > 0 ? -lat : lat; x.lon = lon > 0 ? -lon : lon; }
+    } catch {}
+  }
   const hoy = hoySantiago();
   const delDia = lista.filter((s) => s.fecha === hoy);
   const salida = { actualizado: new Date().toISOString(), fuente: "Centro Sismológico Nacional", hoy, sismos: delDia.slice(0, 4), ultimos: lista.slice(0, 4) };
