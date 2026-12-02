@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T12:14:34.160Z",
+  "actualizado": "2026-12-02T14:33:49.840Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,11 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Rosanna Costa renuncia al Banco Central y gobierno sondea como primera opción a Juan Andrés Fontaine para su reemplazo",
+      "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Carabinero muere tras violenta colisión entre furgón policial y camión robado en la Ruta 5 Norte",
+      "titulo": "“¡¿De nuevo vamos a tener metáforas?!“: la confesión de Andrés Longton (RN) tras directas preguntas de Mónica Rincón",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "La renuncia anticipada de Rosanna Costa abre la carrera por la sucesión a la presidencia del Banco Central",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Economía sigue en retroceso bajo el Gobierno de Kast: Imacec de octubre cae 1,7%",
       "fuente": "El Mostrador"
     },
     {
@@ -65,40 +73,32 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "El Imacec cae con fuerza en octubre en la cuarta contracción mensual consecutiva de la actividad económica",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Encuesta CEP revela fuerte deterioro de la percepción económica y ministro Quiroz es el personaje político con la peor evaluación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American atribuye emergencia en Los Bronces a deshielos y descarta riesgo ambiental",
-      "fuente": "BioBioChile"
+      "titulo": "Aguas Andinas paralizó producción en seis plantas por anomalías en calidad de agua del Río Mapocho",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
-      "fuente": "La Tercera"
+      "titulo": "Quién es el hombre que intentó quemarse a lo bonzo frente a La Moneda",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Confirman hallazgo de nuevos restos óseos en caso de Hernán Carrasco, desaparecido hace 1 año en Tomé",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"Jauría\" de delincuentes apuñala a 3 jóvenes que regresaban de fiesta en cercanías de Plaza Baquedano",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hijo de Pamela Díaz protagonizó volcamiento en la Ruta 68: esto se sabe del accidente",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Secretario de Estado de EE.UU. advierte que la guerra en Ucrania puede \"metastatizarse\" a otros países",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "María Fernanda Espinosa retira su candidatura a la Secretaría General de la ONU para “facilitar el consenso”",
-      "fuente": "La Tercera"
+      "titulo": "El Pentágono aseguró que el régimen chino probó un arma espacial con capacidad para atacar satélites",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-02T12:14:34.160Z"
+  "completo_actualizado": "2026-12-02T14:33:49.840Z"
 }
