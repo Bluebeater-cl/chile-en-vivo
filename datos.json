@@ -1,15 +1,94 @@
 {
-  "actualizado": null,
+  "actualizado": "2026-12-02T00:05:35.871Z",
   "semanal_actualizado": null,
   "cifras": [
-    {"id":"poblacion","lab":"Población","val":"18.480.432","sub":"Censo 2024 · INE"},
-    {"id":"desempleo","lab":"Desempleo nacional","val":"8,5%","sub":"INE, trimestre móvil · aprox."},
-    {"id":"turistas","lab":"Turistas extranjeros","val":"≈5,2 millones","sub":"llegadas en 2024 · Sernatur · aprox."},
-    {"id":"homicidios","lab":"Tasa de homicidios","val":"6,0","sub":"por cada 100 mil habitantes · 2024 · aprox."},
-    {"id":"idh","lab":"Calidad de vida","val":"0,878","sub":"Índice de Desarrollo Humano ONU · aprox."},
-    {"id":"bencina","lab":"Bencina 93, promedio país","val":"$1.302/L","sub":"ENAP · ejemplo"}
+    {
+      "id": "poblacion",
+      "lab": "Población",
+      "val": "18.480.432",
+      "sub": "Censo 2024 · INE"
+    },
+    {
+      "id": "desempleo",
+      "lab": "Desempleo nacional",
+      "val": "10,0%",
+      "sub": "INE · trimestre móvil a octubre de 2026"
+    },
+    {
+      "id": "turistas",
+      "lab": "Turistas extranjeros",
+      "val": "≈5,2 millones",
+      "sub": "llegadas en 2024 · Sernatur · aprox."
+    },
+    {
+      "id": "homicidios",
+      "lab": "Tasa de homicidios",
+      "val": "6,0",
+      "sub": "por cada 100 mil habitantes · 2024 · aprox."
+    },
+    {
+      "id": "idh",
+      "lab": "Calidad de vida",
+      "val": "0,878",
+      "sub": "Índice de Desarrollo Humano ONU · aprox."
+    },
+    {
+      "id": "bencina",
+      "lab": "Bencina 93, promedio país",
+      "val": "$1.302/L",
+      "sub": "ENAP · ejemplo"
+    }
   ],
   "bencina_historial": [],
-  "noticias": [],
+  "noticias": [
+    {
+      "titulo": "Rosanna Costa renuncia sorpresivamente al Banco Central y dejará el Consejo en febrero de 2027",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Gobierno revocará 232 pensiones de gracia del estallido social por no cumplir con los requisitos",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "El “cerco” de la Segpres a los diputados y el monitoreo de Kast: lo que no se vio de la acusación a Rabat",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Vodanovic, Bachelet y Boric encabezan la lista de los mejores políticos evaluados en encuesta CEP",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Gobierno de Milei recula y dice: vuelo de Punta Arenas a Malvinas denunciado no es atribuible a Chile",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Fiscalía confirma hallazgo de cadáver de jinete desaparecido hace casi tres semanas en Buin",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Suizo y neerlandés deberán pagar $20 millones a bomberos tras usar fuego en Torres del Paine",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Catorce deportistas franceses fueron detenidos en Chile por dañar el “Gigante de Tarapacá”",
+      "fuente": "Infobae"
+    },
+    {
+      "titulo": "Eisenkot y Bennett anuncian un pacto de coalición para formar un nuevo Gobierno en Israel",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Detienen en Paraguay a la esposa del expresidente Santiago Peña por el caso de Ueno Bank",
+      "fuente": "BioBioChile"
+    }
+  ],
   "regiones": {}
 }
