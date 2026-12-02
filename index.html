@@ -174,7 +174,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
   <div class="panel hide" id="sim">
     <div class="card">
       <h3>Probar alerta de sismo</h3>
-      <p class="small">Simula un sismo de magnitud 4 o más: la tarjeta de cifras gira, y en el mapa salen ondas con un sonido corto cada 30 segundos mientras dure la alerta: 15 minutos si es de magnitud 6 o más, 2 minutos si es entre 4 y 5,9.</p>
+      <p class="small">Simula un sismo de magnitud 4 o más: la tarjeta de cifras gira, y en el mapa salen ondas con un sonido corto cada 30 segundos mientras dure la alerta: 15 minutos si es de magnitud 6 o más, 2 minutos si es entre 4 y 5,9. Cada clic agrega otro sismo (hasta 4 a la vez); la tarjeta cambia entre ellos cada 20 segundos.</p>
       <div class="row"><select id="sMag" aria-label="Magnitud"><option>4,3</option><option selected>5,8</option><option>7,1</option></select><select id="sLug" aria-label="Lugar"><option value="-31.9,-71.9,38 km al O de Los Vilos,32">Costa de Los Vilos</option><option value="-23.6,-70.6,25 km al SO de Antofagasta,45">Antofagasta</option><option value="-36.8,-73.4,30 km al NO de Concepción,28">Concepción</option><option value="-33.4,-70.2,22 km al E de Santiago,110">Santiago cordillera</option></select><button type="button" class="r" id="bSismo">Simular sismo</button><button type="button" class="g" id="bSismoX">Terminar alerta</button></div>
     </div>
     <div class="card">
@@ -432,7 +432,9 @@ let SIS=[{hora:'21:10:00',magnitud:2.9,lugar:'43 km al SO de Mina Collahuasi',pr
 const ALERTA_MIN=4, ALERTA_DUR=15*60000, ONDAS_CADA=30000;
 // cuánto dura la alerta: magnitud 6 o más, 15 minutos; entre 4 y 5,9, 2 minutos
 const durDe=m=>m>=6?ALERTA_DUR:2*60000; // magnitud mínima y minutos que se mantiene la alerta
-let alerta=null;
+let alerta=null,alertas=[],ai=0; // hasta 4 alertas a la vez; la tarjeta rota entre ellas cada 20 s
+const ALERTA_MAX=4, ROTA_ALERTA=20000;
+const claveA=a=>a.t+'|'+a.m;
 const mag=n=>Number(n).toFixed(1).replace('.',',');
 function sismosCl(){
  const L=SIS.slice(0,4);
@@ -445,20 +447,39 @@ function drawAlerta(){
  const f=$('flip');
  if(!alerta){f.classList.remove('on');return}
  const a=alerta,hora=new Date(a.t).toLocaleTimeString('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit',hour12:false});
- $('clb').innerHTML=`<h5><span>ALERTA DE SISMO</span><i>${a.percibido?'PERCIBIDO':'EN VIVO'}</i></h5>
+ $('clb').innerHTML=`<h5><span style="white-space:nowrap">ALERTA DE SISMO</span><i>${a.percibido?'PERCIBIDO':'EN VIVO'}</i></h5>
  <div class="mg"><b>${esc(mag(a.m))}</b><span>${esc(a.lugar)}</span></div>
- <div class="dt">${esc(hora)} h · profundidad ${esc(a.prof)} · ${esc(a.fuente)}</div>
- <div class="ts">${a.m>=6.5?'Si estás en la costa y el sismo te impidió mantenerte en pie, evacúa a zona segura. ':''}Alertas de tsunami y emergencia: sigue a SHOA y Senapred.</div>`;
+ <div class="dt">${alertas.length>1?`<b style="color:#fff">${ai+1}/${alertas.length}</b> · `:''}${esc(hora)} h · prof. ${esc(a.prof)} · ${esc(a.fuente)}</div>
+ <div class="ts">${a.m>=6.5?'En la costa: si no pudiste mantenerte en pie, evacúa a zona segura. Alertas oficiales: SHOA y Senapred.':'Alertas de tsunami y emergencia: sigue a SHOA y Senapred.'}</div>`;
  f.classList.add('on');
 }
 let demoC=[];
 function revisarAlerta(cands){
  const ahora=Date.now();
  const vivos=cands.concat(demoC).filter(c=>c.m>=ALERTA_MIN&&ahora-c.t<durDe(c.m)).sort((a,b)=>b.t-a.t);
- if(!vivos.length)alerta=null;
- else{const n=vivos[0],par=vivos.filter(c=>Math.abs(c.t-n.t)<120000);alerta=Object.assign({},par.find(c=>c.fuente==='CSN')||n);if(!Number.isFinite(alerta.lat)){const g=par.find(c=>Number.isFinite(c.lat));if(g){alerta.lat=g.lat;alerta.lon=g.lon}}} // el texto del CSN (en español, con "percibido") tiene prioridad
+ // agrupar el mismo sismo informado por el CSN y el USGS (menos de 2 minutos de diferencia y cerca uno del otro)
+ const grupos=[];
+ const mismo=(a,b)=>Math.abs(a.t-b.t)<120000&&Math.abs(a.m-b.m)<1&&(!Number.isFinite(a.lat)||!Number.isFinite(b.lat)||Math.hypot(a.lat-b.lat,a.lon-b.lon)<1.5);
+ for(const c of vivos){const g=grupos.find(g=>mismo(g[0],c));g?g.push(c):grupos.push([c])}
+ const nuevas=grupos.slice(0,ALERTA_MAX).map(par=>{
+  const a=Object.assign({},par.find(c=>c.fuente==='CSN')||par[0]); // el texto del CSN (en español, con "percibido") tiene prioridad
+  if(!Number.isFinite(a.lat)){const g=par.find(c=>Number.isFinite(c.lat));if(g){a.lat=g.lat;a.lon=g.lon}}
+  return a;
+ });
+ const actual=alerta&&claveA(alerta),antes=new Set(alertas.map(claveA));
+ alertas=nuevas;
+ // si llega un sismo nuevo se muestra de inmediato; si no, se sigue con el que estaba en pantalla
+ const nuevo=alertas.findIndex(a=>!antes.has(claveA(a)));
+ const k=nuevo>=0?nuevo:alertas.findIndex(a=>claveA(a)===actual);
+ ai=k>=0?k:0;
+ alerta=alertas[ai]||null;
  drawAlerta();
 }
+setInterval(()=>{
+ if(alertas.length<2)return;
+ const b=$('clb');b.classList.add('fx','fade');
+ setTimeout(()=>{ai=(ai+1)%alertas.length;alerta=alertas[ai];drawAlerta();b.classList.remove('fade')},450);
+},ROTA_ALERTA);
 const csnCands=()=>SIS_ULT.map(x=>({t:Date.parse(`${x.fecha}T${x.hora}`+tzOff(x.fecha)),m:Number(x.magnitud),lugar:String(x.lugar),prof:String(x.profundidad||''),percibido:!!x.percibido,fuente:'CSN',lat:Number(x.lat),lon:Number(x.lon)})).filter(c=>Number.isFinite(c.t));
 // diferencia horaria de Chile para una fecha (por el horario de verano)
 function tzOff(f){const d=new Date(f+'T12:00:00Z');const h=+d.toLocaleString('en-US',{timeZone:'America/Santiago',hour:'2-digit',hour12:false});const o=h-12;return(o<0?'-':'+')+String(Math.abs(o)).padStart(2,'0')+':00'}
@@ -483,7 +504,7 @@ function loadUSGS(){
 /* ---------- ondas en el mapa y sonido corto mientras dure la alerta ---------- */
 const KPROJ=Math.cos(35*Math.PI/180);
 const proj=(lat,lon)=>[Math.max(-30,Math.min(810,(lon+76)*KPROJ*100)),Math.max(-50,Math.min(3900,(-lat-17.4)*100))];
-let actx=null,ultimaOnda=0,ondaDe=null;
+let actx=null,ultimaOnda=0;
 function sonido(){
  try{
   actx=actx||new (window.AudioContext||window.webkitAudioContext)();
@@ -495,20 +516,22 @@ function sonido(){
  }catch(e){}
 }
 function onda(){
- const a=alerta;if(!a||!Number.isFinite(a.lat)||!Number.isFinite(a.lon))return;
- const [x,y]=proj(a.lat,a.lon),R=a.m>=6?260:a.m>=5?190:140;
- $('ondas').innerHTML=[0,.6,1.2].map(d=>`<circle class="onda" cx="${x}" cy="${y}" r="${R}" style="animation-delay:${d}s"/>`).join('')+`<circle class="onda c" cx="${x}" cy="${y}" r="22"/>`;
- sonido();
+ const L=alertas.filter(a=>Number.isFinite(a.lat)&&Number.isFinite(a.lon));
+ $('ondas').innerHTML=L.map(a=>{const [x,y]=proj(a.lat,a.lon),R=a.m>=6?260:a.m>=5?190:140;
+  return[0,.6,1.2].map(d=>`<circle class="onda" cx="${x}" cy="${y}" r="${R}" style="animation-delay:${d}s"/>`).join('')+`<circle class="onda c" cx="${x}" cy="${y}" r="22"/>`}).join('');
+ if(L.length)sonido();
 }
+let ondaSet='';
 setInterval(()=>{
- if(!alerta){if(ondaDe){ondaDe=null;$('ondas').innerHTML=''}return}
- const k=alerta.t+'|'+alerta.m;
- if(k!==ondaDe||Date.now()-ultimaOnda>=ONDAS_CADA){ondaDe=k;ultimaOnda=Date.now();onda()}
+ if(!alertas.length){if(ondaSet){ondaSet='';$('ondas').innerHTML=''}return}
+ const k=alertas.map(claveA).join(',');
+ // de inmediato si llega un sismo nuevo; si no, cada 30 segundos
+ if(k!==ondaSet||Date.now()-ultimaOnda>=ONDAS_CADA){ondaSet=k;ultimaOnda=Date.now();onda()}
 },1000);
 loadSismos();setInterval(loadSismos,2*60000);
 loadUSGS();setInterval(loadUSGS,60000);
 setInterval(()=>revisarAlerta(csnCands().concat(usgs)),30000);
-$('bSismo').onclick=()=>{const [la,lo,lu,pr]=$('sLug').value.split(',');demoC=[{t:Date.now(),m:parseFloat($('sMag').value.replace(',','.')),lugar:lu,prof:pr+' km',percibido:true,fuente:'CSN',lat:+la,lon:+lo}];revisarAlerta(csnCands().concat(usgs))};
+$('bSismo').onclick=()=>{const [la,lo,lu,pr]=$('sLug').value.split(',');demoC=[{t:Date.now(),m:parseFloat($('sMag').value.replace(',','.')),lugar:lu,prof:pr+' km',percibido:true,fuente:'CSN',lat:+la,lon:+lo}].concat(demoC).slice(0,ALERTA_MAX);revisarAlerta(csnCands().concat(usgs))};
 $('bSismoX').onclick=()=>{demoC=[];revisarAlerta(csnCands().concat(usgs))};
 
 
