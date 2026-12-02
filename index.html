@@ -70,7 +70,7 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .flyer.go{visibility:visible;transition:transform 7.5s linear;transform:translateX(104cqw)}
 .flyer svg{width:100%;height:auto;display:block;animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(1.4cqw) rotate(-2.5deg)}}
-.fw{transform-origin:200px 82px;animation:fw 1.6s ease-in-out infinite}
+.fw{transform-origin:176px 76px;animation:fw 1.6s ease-in-out infinite}
 @keyframes fw{50%{transform:scaleY(.8)}}
 .who{display:inline-block;background:#071430eb;border:.2cqw solid #ffd166;border-radius:.9cqw;padding:.7cqw 1.8cqw;margin-top:-.5cqw}
 .who b{display:block;font:700 2.8cqw/1.05 "Barlow Condensed"}.who span{font:700 2.4cqw/1.1 "Barlow Condensed";color:#ffd166}
@@ -329,18 +329,22 @@ loadWx();setInterval(loadWx,30*60000);
 const fdate=iso=>{const d=new Date(iso+'T12:00:00');return isNaN(d)?iso:d.toLocaleDateString('es-CL',{weekday:'short',day:'numeric',month:'short'})};
 function dia(n){if(typeof n==='string')return fdate(n);const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Santiago'}));const d=new Date(now);d.setDate(now.getDate()-((now.getDay()+6)%7)+n-1);return d.toLocaleDateString('es-CL',{weekday:'short',day:'numeric',month:'short'})}
 
-const wing='M-10,-16 C-50,-40 -110,-42 -150,-26 L-166,-20 L-150,-14 L-164,-8 L-148,-4 L-160,3 L-142,5 L-150,12 L-128,10 C-90,16 -45,18 -10,14 Z';
+const wing='M-12,-16 C-55,-42 -128,-44 -158,-22 C-172,-10 -164,4 -150,4 C-156,16 -140,24 -128,16 C-128,28 -108,30 -100,20 C-94,30 -74,30 -70,20 C-48,24 -28,20 -12,14 Z';
 $('map').innerHTML=`<svg viewBox="-40 -60 860 3970" preserveAspectRatio="xMidYMid meet">
  ${Object.entries(PATHS).map(([k,d])=>`<path id="p${k}" d="${d}" fill="#2f5fc9"/>`).join('')}
  <g id="ondas"></g>
  <g id="condor" style="transform:translate(522px,110px) scale(1.9)">
-  <ellipse cx="30" cy="40" rx="120" ry="22" fill="#000" opacity=".3"/>
-  <g class="wing"><path d="${wing}" fill="#111" stroke="#fff" stroke-width="4" stroke-opacity=".7"/><path d="M-18,6 C-55,9 -95,8 -126,6" stroke="#f2f2f2" stroke-width="9" fill="none" stroke-linecap="round"/></g>
-  <g class="wing r"><path d="${wing}" fill="#111" stroke="#fff" stroke-width="4" stroke-opacity=".7"/><path d="M-18,6 C-55,9 -95,8 -126,6" stroke="#f2f2f2" stroke-width="9" fill="none" stroke-linecap="round"/></g>
-  <path d="M-13,-12 L13,-12 L9,-50 L-9,-50 Z" fill="#111"/>
-  <ellipse rx="17" ry="34" fill="#1a1a1a"/>
-  <ellipse cy="28" rx="15" ry="9" fill="#fff"/>
-  <circle cy="41" r="9" fill="#c98f7a"/><path d="M-3,48 L0,57 L3,48 Z" fill="#e9d6a6"/>
+  <ellipse cx="30" cy="40" rx="120" ry="22" fill="#000" opacity=".22"/>
+  <g class="wing"><path d="${wing}" fill="#2f2724"/><path d="M-22,4 C-60,8 -100,8 -136,2" stroke="#fff6e6" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-30,-20 C-70,-34 -112,-34 -142,-22" stroke="#7a4a1c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+  <g class="wing r"><path d="${wing}" fill="#2f2724"/><path d="M-22,4 C-60,8 -100,8 -136,2" stroke="#fff6e6" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-30,-20 C-70,-34 -112,-34 -142,-22" stroke="#7a4a1c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+  <path d="M-15,-12 C-20,-38 -14,-58 0,-60 C14,-58 20,-38 15,-12 Z" fill="#2f2724"/>
+  <path d="M-6,-24 L-7,-50 M6,-24 L7,-50" stroke="#7a4a1c" stroke-width="5" stroke-linecap="round"/>
+  <ellipse rx="22" ry="36" fill="#2f2724"/>
+  <path d="M-21,20 C-14,32 14,32 21,20 C18,14 -18,14 -21,20 Z" fill="#fff6e6"/>
+  <path d="M-19,22 C-10,30 10,30 19,22" stroke="#7a4a1c" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cy="44" r="17" fill="#f3a48c"/>
+  <ellipse cx="-7" cy="48" rx="3" ry="4.2" fill="#111"/><ellipse cx="7" cy="48" rx="3" ry="4.2" fill="#111"/>
+  <path d="M-6,56 C-5,68 5,68 6,56 Z" fill="#e8692c"/><path d="M-5,60 L5,60" stroke="#a5361b" stroke-width="2.6" stroke-linecap="round"/>
  </g></svg>`;
 const condor=$('condor');
 const TABS=['Clima','Bencina','Eventos','Comida'];
@@ -382,14 +386,20 @@ $('bNextR').onclick=nextReg;
 
 /* ---------- cóndor de donaciones ---------- */
 const BIG=`<svg viewBox="0 0 400 170" aria-hidden="true">
- <g class="fw"><path d="M185,72 C150,52 105,30 52,18 L30,8 L40,18 L18,12 L34,24 L12,22 L32,32 L14,36 L42,40 C90,52 140,72 175,88 Z" fill="#141414"/>
-  <path d="M60,26 C100,38 140,56 172,76" stroke="#8a8a8a" stroke-width="2" fill="none" opacity=".6"/></g>
- <path d="M150,84 L104,96 L110,104 L156,94 Z" fill="#111"/>
- <ellipse cx="200" cy="86" rx="58" ry="17" fill="#1a1a1a" transform="rotate(-6 200 86)"/>
- <g class="fw"><path d="M200,88 C245,100 290,116 338,128 L362,140 L346,140 L368,150 L344,150 L360,160 L336,156 L346,166 L318,156 C275,142 235,122 196,100 Z" fill="#0d0d0d"/>
-  <path d="M210,98 C250,112 290,128 330,144" stroke="#9a9a9a" stroke-width="2" fill="none" opacity=".5"/></g>
- <ellipse cx="255" cy="76" rx="15" ry="12" fill="#f4f4f4"/>
- <circle cx="270" cy="70" r="9" fill="#c98f7a"/><path d="M277,68 L290,72 L277,76 Z" fill="#e9d6a6"/><circle cx="272" cy="67" r="1.6" fill="#111"/>
+ <g class="fw"><path d="M176,64 C150,34 112,12 72,8 C56,7 52,20 62,26 C48,28 48,42 62,44 C52,50 56,62 70,60 C68,70 80,76 92,68 C120,72 150,80 172,90 Z" fill="#2f2724"/>
+  <path d="M84,22 C118,28 148,44 168,64" stroke="#7a4a1c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+ <path d="M140,96 C118,90 96,92 86,100 C88,112 116,114 140,108 Z" fill="#2f2724"/>
+ <path d="M98,102 C110,104 122,104 132,102" stroke="#7a4a1c" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <ellipse cx="200" cy="96" rx="74" ry="46" fill="#2f2724"/>
+ <path d="M176,82 C196,80 226,90 236,110 C226,128 196,132 172,122 C160,112 162,90 176,82 Z" fill="#3e3430"/>
+ <path d="M176,84 C164,96 164,114 174,122 C194,132 224,128 236,110" stroke="#7a4a1c" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <path d="M186,96 C200,98 212,102 220,108" stroke="#fff6e6" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <path d="M244,58 C236,64 236,78 244,86 C238,94 248,100 256,96 C260,104 272,102 274,94 C282,96 290,88 286,80 Z" fill="#fff6e6"/>
+ <path d="M246,88 C252,94 262,96 272,92" stroke="#7a4a1c" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <circle cx="284" cy="58" r="32" fill="#f3a48c"/>
+ <ellipse cx="294" cy="50" rx="5.5" ry="8" fill="#111"/>
+ <path d="M310,56 C326,54 340,58 342,66 C340,74 324,76 310,72 C306,66 306,60 310,56 Z" fill="#e8692c"/>
+ <path d="M304,65 C318,66 332,66 344,64" stroke="#a5361b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
 </svg>`;
 const flyer=$('flyer');const dq=[];let flying=false;
 function donation(name,label){dq.push([name,label]);if(!flying)nextDonation()}
