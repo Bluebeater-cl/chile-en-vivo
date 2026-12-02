@@ -41,7 +41,7 @@ await paso("Desempleo", async () => {
 
 // ---------- Bencina: API "Bencina en Línea" de la CNE ----------
 // Requiere registrarse gratis en https://api.cne.cl y guardar el token como secreto CNE_TOKEN.
-// (Alternativa: CNE_EMAIL y CNE_PASSWORD para la API v4 con inicio de sesión.)
+// Se usa como "Authorization: Bearer <token>" (API v4). Alternativa: CNE_EMAIL y CNE_PASSWORD.
 // La forma de la respuesta se valida con cuidado: si cambia, el paso falla sin romper lo demás.
 const sinTilde = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
@@ -74,16 +74,25 @@ function precio93(est) {
 
 await paso("Bencina", async () => {
   let j;
-  if (process.env.CNE_TOKEN) {
-    // API v3: token fijo en la URL (forma usada por otros proyectos chilenos que consumen la CNE)
-    const url = new URL(process.env.CNE_URL || "https://api.cne.cl/v3/combustibles/vehicular/estaciones");
-    url.searchParams.set("token", process.env.CNE_TOKEN);
-    url.searchParams.set("formato", "json");
-    j = await getJSON(url);
-  } else {
-    const token = await tokenCNE();
-    j = await getJSON(process.env.CNE_URL || "https://api.cne.cl/api/v4/estaciones",
-      { headers: { Authorization: `Bearer ${token}`, Accept: "application/json" } });
+  const tok = process.env.CNE_TOKEN || (await tokenCNE());
+  // API v4 (documentación de api.cne.cl): token en el encabezado "Authorization: Bearer"
+  const v4 = process.env.CNE_URL ? [process.env.CNE_URL] : [
+    "https://api.cne.cl/api/v4/combustible/vehicular/estaciones",
+    "https://api.cne.cl/api/v4/estaciones",
+  ];
+  const errores = [];
+  for (const u of v4) {
+    try { j = await getJSON(u, { headers: { Authorization: `Bearer ${tok}`, Accept: "application/json" } }); break; }
+    catch (e) { errores.push(`${u}: ${e.message}`); }
+  }
+  if (!j) {
+    // respaldo: API v3 con el token en la URL
+    try {
+      const url = new URL("https://api.cne.cl/v3/combustibles/vehicular/estaciones");
+      url.searchParams.set("token", tok);
+      url.searchParams.set("formato", "json");
+      j = await getJSON(url);
+    } catch (e) { errores.push(`v3: ${e.message.split(tok).join("***")}`); throw new Error(errores.join(" | ")); }
   }
   const lista = Array.isArray(j) ? j : j.data || j.estaciones || j.results || [];
   if (lista.length < 100) throw new Error(`respuesta inesperada (${lista.length} estaciones)`);
