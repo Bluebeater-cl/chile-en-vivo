@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T07:25:22.672Z",
+  "actualizado": "2026-12-02T10:01:01.700Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Encuesta CEP: desaprobación de la gestión del Presidente Kast alcanza 69% y aprobación cae a 21%",
+      "titulo": "Rosanna Costa renuncia al Banco Central y gobierno sondea como primera opción a Juan Andrés Fontaine para su reemplazo",
       "fuente": "La Tercera"
     },
     {
@@ -61,15 +61,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Revocación de 232 pensiones de gracia enfrenta al Gobierno con la oposición",
+      "titulo": "CEP: aprobación de Kast se desploma al 21% y desaprobación alcanza un histórico 69%",
       "fuente": "El Mostrador"
     },
     {
@@ -77,28 +69,36 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
+      "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno de Milei da marcha atrás y desliga a Chile de denuncia por vuelo a las Malvinas",
-      "fuente": "El Mostrador"
+      "titulo": "Fallece Warren Buffett, \"el Oráculo de Omaha\", a los 96 años poniendo fin a una era en Wall Street",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Metro vuelve a operar en toda la Línea 1 tras corte por emergencia médica",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno de Milei da marcha atrás y desliga a Chile de denuncia por vuelo a las Malvinas",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Formalizado por fraude fiscal y juez: alcalde Chamorro designa a su coimputado para impartir justicia",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "La ecuatoriana María Fernanda Espinosa retira su candidatura a la Secretaría General de la ONU",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kim Jong-un en China: visita de Estado histórica y lazos militares en el centro",
-      "fuente": "DW.com"
+      "titulo": "Con 186 escaños y la llave en manos de Vox: qué falta para que Feijóo y la derecha gobiernen en España",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-02T07:25:22.672Z"
+  "completo_actualizado": "2026-12-02T10:01:01.700Z"
 }
