@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T00:05:35.871Z",
-  "semanal_actualizado": null,
+  "actualizado": "2026-12-02T00:37:33.237Z",
+  "semanal_actualizado": "2026-12-02T00:38:14.777Z",
   "cifras": [
     {
       "id": "poblacion",
@@ -50,24 +50,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno revocará 232 pensiones de gracia del estallido social por no cumplir con los requisitos",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "El “cerco” de la Segpres a los diputados y el monitoreo de Kast: lo que no se vio de la acusación a Rabat",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Vodanovic, Bachelet y Boric encabezan la lista de los mejores políticos evaluados en encuesta CEP",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Gobierno de Milei recula y dice: vuelo de Punta Arenas a Malvinas denunciado no es atribuible a Chile",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Gobierno revocará 232 pensiones de gracia del estallido social por no cumplir con los requisitos",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El “cerco” de la Segpres a los diputados y el monitoreo de Kast: lo que no se vio de la acusación a Rabat",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Fiscalía confirma hallazgo de cadáver de jinete desaparecido hace casi tres semanas en Buin",
@@ -82,6 +78,10 @@
       "fuente": "Infobae"
     },
     {
+      "titulo": "Caso Torrealba: CDE cerró en septiembre acuerdo con la defensa para no ir a juicio y Fiscalía asegura que no han “avanzado en esa posibilidad”",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Eisenkot y Bennett anuncian un pacto de coalición para formar un nuevo Gobierno en Israel",
       "fuente": "DW.com"
     },
@@ -90,5 +90,262 @@
       "fuente": "BioBioChile"
     }
   ],
-  "regiones": {}
+  "regiones": {
+    "1": {
+      "comida": [
+        {
+          "nombre": "Frente Mar",
+          "detalle": "asian, sushi · Bartolomé Vivar"
+        },
+        {
+          "nombre": "Habibi",
+          "detalle": "lebanese · Libertad"
+        },
+        {
+          "nombre": "Irish Barrel",
+          "detalle": "sándwiches, sushi · Bolívar"
+        }
+      ]
+    },
+    "2": {
+      "comida": [
+        {
+          "nombre": "Donde Mauro",
+          "detalle": "cocina peruana · Galleguillos Lorca"
+        },
+        {
+          "nombre": "El Horno de Barro",
+          "detalle": "cocina regional · Orella"
+        },
+        {
+          "nombre": "El Nuevo Arriero",
+          "detalle": "cocina peruana · Avenida Bernardo O'Higgins"
+        }
+      ]
+    },
+    "3": {
+      "comida": [
+        {
+          "nombre": "Sabor peruano",
+          "detalle": "cocina peruana"
+        },
+        {
+          "nombre": "Silvy George",
+          "detalle": "café, cocina regional · Maipú"
+        },
+        {
+          "nombre": "Sujay",
+          "detalle": "internacional · Los Carrera"
+        }
+      ]
+    },
+    "4": {
+      "comida": [
+        {
+          "nombre": "Mai Lan Fan",
+          "detalle": "china · Gregorio Cordovez"
+        },
+        {
+          "nombre": "McCafé",
+          "detalle": "café · Alberto Solari Magnasco"
+        },
+        {
+          "nombre": "Niu Sushi",
+          "detalle": "sushi · Huanhualí"
+        }
+      ]
+    },
+    "5": {
+      "comida": [
+        {
+          "nombre": "Trigal Artillería",
+          "detalle": "árabe, cake · Subida Artillería"
+        },
+        {
+          "nombre": "Urban Monster",
+          "detalle": "hamburguesas"
+        },
+        {
+          "nombre": "Valpo Ramen",
+          "detalle": "japonesa · Lautaro Rosas"
+        }
+      ]
+    },
+    "6": {
+      "comida": [
+        {
+          "nombre": "Reina Victoria",
+          "detalle": "café, sándwiches · Paseo Peatonal Independenc"
+        },
+        {
+          "nombre": "Rincon Jumbo",
+          "detalle": "sándwiches, chicken"
+        },
+        {
+          "nombre": "Rincon Sureño",
+          "detalle": "cocina regional · Avenida Capitán Ramón Freir"
+        }
+      ]
+    },
+    "7": {
+      "comida": [
+        {
+          "nombre": "Estrella Oriental",
+          "detalle": "china · Calle 2 Norte"
+        },
+        {
+          "nombre": "Goloso",
+          "detalle": "ice cream · Calle 9 Oriente"
+        },
+        {
+          "nombre": "Holy Cafe",
+          "detalle": "cafe · Avenida Colín"
+        }
+      ]
+    },
+    "8": {
+      "comida": [
+        {
+          "nombre": "Wofoo",
+          "detalle": "sushi · Tucapel"
+        },
+        {
+          "nombre": "Wow! Sushi",
+          "detalle": "sushi · Barros Arana"
+        },
+        {
+          "nombre": "Yang Yang Bubble Tea",
+          "detalle": "bubble tea · Diagonal Pedro Aguirre Cerda"
+        }
+      ]
+    },
+    "9": {
+      "comida": [
+        {
+          "nombre": "Manga Ramen",
+          "detalle": "ramen"
+        },
+        {
+          "nombre": "Mercato",
+          "detalle": "pizzas, pasta · Hochstetter"
+        },
+        {
+          "nombre": "Mistura Limeña",
+          "detalle": "cocina peruana"
+        }
+      ]
+    },
+    "10": {
+      "comida": [
+        {
+          "nombre": "Cocinería Celestita",
+          "detalle": "cocina regional"
+        },
+        {
+          "nombre": "Cocinería Rossy",
+          "detalle": "pescados, cocina regional"
+        },
+        {
+          "nombre": "Da Alessandros",
+          "detalle": "italiana · Rengifo"
+        }
+      ]
+    },
+    "11": {
+      "comida": [
+        {
+          "nombre": "Restaurante ViveSabor",
+          "detalle": "diner, hamburguesas · Avenida Ogana"
+        },
+        {
+          "nombre": "Tierra Indómita Café",
+          "detalle": "café, sándwiches · General Parra"
+        },
+        {
+          "nombre": "Trattoria",
+          "detalle": "italiana, cocina regional · Francisco Bilbao"
+        }
+      ]
+    },
+    "12": {
+      "comida": [
+        {
+          "nombre": "Tante Mozza",
+          "detalle": "pizzas"
+        },
+        {
+          "nombre": "Too Much",
+          "detalle": "sushi"
+        },
+        {
+          "nombre": "Wake Up Cafe",
+          "detalle": "café · Presidente Federico Errázuriz"
+        }
+      ]
+    },
+    "13": {
+      "comida": [
+        {
+          "nombre": "Yokom",
+          "detalle": "sushi"
+        },
+        {
+          "nombre": "Yong Xing",
+          "detalle": "china · Bascuñán Guerrero"
+        },
+        {
+          "nombre": "Zarita",
+          "detalle": "cocina peruana · Compañía de Jesús"
+        }
+      ]
+    },
+    "14": {
+      "comida": [
+        {
+          "nombre": "Tilo Bar",
+          "detalle": "cocina regional · General Lagos"
+        },
+        {
+          "nombre": "Yang Cheng",
+          "detalle": "china · General Lagos"
+        },
+        {
+          "nombre": "Zuhause",
+          "detalle": "cocina regional · Santiago Bueras"
+        }
+      ]
+    },
+    "15": {
+      "comida": [
+        {
+          "nombre": "Shanghai",
+          "detalle": "china"
+        },
+        {
+          "nombre": "The Little Wok",
+          "detalle": "china"
+        },
+        {
+          "nombre": "Vikingo's",
+          "detalle": "sándwiches, sushi"
+        }
+      ]
+    },
+    "16": {
+      "comida": [
+        {
+          "nombre": "Restaurant Valdés",
+          "detalle": "cocina regional"
+        },
+        {
+          "nombre": "Starbucks",
+          "detalle": "café · El Roble"
+        },
+        {
+          "nombre": "Sushi Crispy Chillan",
+          "detalle": "sushi · Barros Arana"
+        }
+      ]
+    }
+  }
 }
