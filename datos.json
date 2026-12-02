@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T20:45:28.449Z",
+  "actualizado": "2026-12-02T22:28:42.963Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,44 +57,44 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Zoom a los números de Kast, Bachelet, Boric y otras figuras políticas en la última encuesta CEP",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Mirosevic acusa a Kast de faltar a la verdad: rechaza críticas por tramitación de leyes de seguridad",
+      "titulo": "Sebastián Izquierdo y resultados de la CEP: “La ciudadanía espera los resultados hoy, no mañana”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "La operación de Núñez y Alessandri para eliminar el Consejo de Asignaciones Parlamentarias",
+      "titulo": "La renuncia anticipada de Rosanna Costa abre la carrera por la sucesión a la presidencia del Banco Central",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "La rebelión de diputados UDI y el rol de Núñez y Alessandri para eliminar el Consejo de Asignaciones Parlamentarias",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Advierten eventual riesgo de continuidad del suministro tras paralización de plantas de Aguas Andinas",
-      "fuente": "BioBioChile"
+      "titulo": "Vocero apunta a Mirosevic tras cruce con Kast: “Me sorprende su ignorancia sobre los resultados en materia de seguridad”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Se acaba la era del “Cachorro” Díaz como el todopoderoso dirigente sindical de Enap",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Corte revoca prisión preventiva de papá de subsecretario Pavez y ordena su libertad",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cae adolescente de 17 años por homicidio frustrado de su hijo: niñera del bebé ya había sido detenida",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Reintegro de dinero, salud del imputado y abono a pena de cárcel: las variables detrás del acuerdo de Torrealba para no ir a juicio",
+      "titulo": "¿Un protocolo por buques a Malvinas? Anuncio de Milei sobre nuevo acuerdo con Chile levanta cuestionamientos jurídicos y geopolíticos",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quién es el hombre que intentó quemarse a lo bonzo frente a La Moneda",
-      "fuente": "Teletrece"
+      "titulo": "Hasta $364 mil de multa: avanza proyecto que endurece sanciones por trasladar a menores sin protección",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ataques en el centro de Kiev dejan 8 muertos, daños a la embajada de Alemania y hasta 20 horas sin luz",
-      "fuente": "BioBioChile"
+      "titulo": "Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Pentágono afirma que China probó un arma espacial",
@@ -578,13 +578,13 @@
     }
   ],
   "enap": {
-    "url": "https://www.enap.cl/files/get/3341",
-    "jueves": "2026-11-26",
+    "url": "https://www.enap.cl/files/get/3360",
+    "jueves": "2026-12-03",
     "variacion": {
-      "93": 0,
-      "97": 0,
+      "93": -33.5,
+      "97": -33.5,
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-02T20:45:28.449Z"
+  "completo_actualizado": "2026-12-02T22:28:42.963Z"
 }
