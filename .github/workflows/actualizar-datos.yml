@@ -1,0 +1,51 @@
+name: Actualizar datos del stream
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # cada 30 minutos (hora UTC)
+  workflow_dispatch:
+    inputs:
+      forzar_semanal:
+        description: "Actualizar ahora eventos, comida y cifras (usa IA)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+
+      - name: Noticias, desempleo y bencina
+        run: node scripts/actualizar-datos.mjs
+        env:
+          CNE_EMAIL: ${{ secrets.CNE_EMAIL }}
+          CNE_PASSWORD: ${{ secrets.CNE_PASSWORD }}
+          CNE_TOKEN: ${{ secrets.CNE_TOKEN }}
+
+      - name: Eventos, comida y cifras (una vez por semana)
+        run: node scripts/actualizar-semanal.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORZAR: ${{ github.event.inputs.forzar_semanal == 'true' && '1' || '' }}
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "robot-chile-en-vivo"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Actualizar datos $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

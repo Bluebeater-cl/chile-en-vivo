@@ -1,0 +1,516 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chile en Vivo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday broadcast: a live TV channel overlay, loud but legible
+   IDEA a Chilean TV news "zócalo": the flag's blue, red and white on a night-studio ground
+   PICTURE a tall blue map of Chile with a condor flying region to region, the region it reaches lit red
+   COLOUR ground #071430 navy, ink white, flag blue #2f5fc9, flag red #e2312a for live/paid, warm #ffd166 for data, white for members
+   TYPE Barlow Condensed (display, figures) + Inter (text)
+   LAYOUT 16:9 stage: indicators on top; map column, vertical region card, camera hole, poll+chat; ticker below. Simulator and setup guide under the stage */
+:root{color-scheme:light dark;--bg:light-dark(#eef1f7,#050b1a);--ink:light-dark(#0b1530,#e9eefa);--mut:light-dark(#4a5778,#9fb0d4);--card:light-dark(#fff,#0c1730);--line:light-dark(#d3d9e8,#22315a);--blue:#1f5bd8;--red:#e2312a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1400px;margin:0 auto;padding-block:20px 48px;padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
+h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4px}
+.lede{color:var(--mut);margin:0 0 16px;max-width:75ch}
+/* ---------- stage ---------- */
+.stagebox{container-type:inline-size;width:100%;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.stage{position:relative;aspect-ratio:16/9;background:radial-gradient(120% 90% at 30% 10%,#0f2558,#071430 60%,#040a1c);color:#fff;font-size:1.05cqw;display:grid;grid-template-rows:7.5cqw 1fr 4.2cqw;color-scheme:dark}
+.top{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1.4cqw;padding:0 1.6cqw;background:linear-gradient(#0b1d47,#081736);border-bottom:.25cqw solid var(--red)}
+.brand{display:flex;align-items:center;gap:.8cqw;font:700 2.4cqw/1 "Barlow Condensed";letter-spacing:.02em;white-space:nowrap}
+.flag{width:3.4cqw;height:2.3cqw;display:grid;grid-template:1fr 1fr/1fr 2fr;border-radius:.2cqw;overflow:hidden}
+.flag i:nth-child(1){background:var(--blue);display:grid;place-items:center;color:#fff;font-size:1.1cqw;font-style:normal}.flag i:nth-child(2){background:#fff}.flag i:nth-child(3){grid-column:1/3;background:var(--red)}
+.live{background:var(--red);font:700 1.1cqw/1 Inter;padding:.35cqw .6cqw;border-radius:.3cqw;letter-spacing:.04em;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.55}}
+.ind{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:.6cqw}
+.ind div{background:#ffffff10;border-radius:.4cqw;padding:.45cqw .7cqw;line-height:1.1}
+.ind b{display:block;font:700 1.9cqw/1 "Barlow Condensed";font-variant-numeric:tabular-nums;white-space:nowrap}
+.ind span{font-size:.85cqw;color:#b9c7ea}
+.clock{font:600 2.2cqw/1 "Barlow Condensed";text-align:right;white-space:nowrap}.clock small{display:block;font:500 .85cqw Inter;color:#b9c7ea}
+.mid{display:grid;grid-template-columns:10cqw 21cqw 1fr 29cqw;gap:1.2cqw;padding:1.2cqw 1.6cqw;min-height:0}
+.pan{background:#071430d9;border:1px solid #ffffff1f;border-radius:.8cqw}
+.map{position:relative;min-height:0}.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.map path{stroke:#071430;stroke-width:5;transition:fill .6s}
+#condor{transition:transform 2.6s cubic-bezier(.45,0,.35,1)}
+.wing{animation:flap 1.1s ease-in-out infinite}.wing.r{animation-name:flapr}
+@keyframes flap{50%{transform:scaleX(.72) skewY(4deg)}}@keyframes flapr{50%{transform:scale(-.72,1) skewY(-4deg)}}
+.wing.r{transform:scaleX(-1)}
+.info{display:grid;grid-template-rows:14cqw 1fr;gap:1cqw;min-height:0}
+.cl{padding:1cqw 1.3cqw;display:flex;flex-direction:column;gap:.35cqw;overflow:hidden}
+.clh{display:flex;justify-content:space-between;align-items:center;font-size:.95cqw;color:#b9c7ea}
+.cl .lab{font:600 1.6cqw/1.1 "Barlow Condensed";color:#ffd166;margin-top:.4cqw}
+.cl .val{font:700 4cqw/1 "Barlow Condensed";white-space:nowrap}
+.cl .sub{font-size:1cqw;color:#b9c7ea}
+.mini{display:flex;gap:.25cqw;width:7cqw}.mini i{flex:1;height:.3cqw;border-radius:1cqw;background:#ffffff26}.mini i.on{background:#ffd166}
+.fx{transition:opacity .45s}.fx.fade{opacity:0}
+.reg{padding:1.1cqw 1.3cqw;display:flex;flex-direction:column;gap:.75cqw;min-height:0;overflow:hidden}
+.tabs{display:flex;gap:.3cqw;font-size:.85cqw}.tabs span{flex:1;text-align:center;padding:.3cqw 0;border-radius:.3cqw;background:#ffffff14;color:#b9c7ea}.tabs span.on{background:#ffd166;color:#1b1100;font-weight:700}
+.pg{display:flex;flex-direction:column;gap:.7cqw}
+.pg h4{margin:0;font:600 1.6cqw/1 "Barlow Condensed";color:#ffd166}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6cqw}.trio b{font:700 3cqw/1 "Barlow Condensed";display:block;white-space:nowrap}.trio span{font-size:.9cqw;color:#b9c7ea}
+.li{border-top:1px solid #ffffff1f;padding-top:.55cqw;font-size:1.15cqw;line-height:1.3}.li small{display:block;color:#ffd166;font-size:.9cqw;font-weight:600}
+.price{font:700 3.6cqw/1 "Barlow Condensed"}
+.flyer{position:absolute;left:0;top:8.5cqw;width:36cqw;transform:translateX(-42cqw);pointer-events:none;z-index:5;text-align:center;visibility:hidden}
+.flyer.go{visibility:visible;transition:transform 7.5s linear;transform:translateX(104cqw)}
+.flyer svg{width:100%;height:auto;display:block;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(1.4cqw) rotate(-2.5deg)}}
+.fw{transform-origin:200px 82px;animation:fw 1.6s ease-in-out infinite}
+@keyframes fw{50%{transform:scaleY(.8)}}
+.who{display:inline-block;background:#071430eb;border:.2cqw solid #ffd166;border-radius:.9cqw;padding:.7cqw 1.8cqw;margin-top:-.5cqw}
+.who b{display:block;font:700 2.8cqw/1.05 "Barlow Condensed"}.who span{font:700 2.4cqw/1.1 "Barlow Condensed";color:#ffd166}
+.dots{display:flex;gap:.3cqw}.dots i{flex:1;height:.35cqw;border-radius:1cqw;background:#ffffff26}.dots i.on{background:var(--red)}.dots i.past{background:#2f5fc9}
+.rnum{font-size:.95cqw;color:#b9c7ea;display:flex;justify-content:space-between}
+.rname{font:700 2.7cqw/1 "Barlow Condensed";margin:0}.rcap{color:#b9c7ea;font-size:1.05cqw;margin:.3cqw 0 0}
+.kv{border-top:1px solid #ffffff1f;padding-top:.9cqw}
+.kv b{font:700 4.2cqw/1 "Barlow Condensed";display:block}.kv span{font-size:1cqw;color:#b9c7ea}
+.bar{height:.7cqw;background:#ffffff1a;border-radius:1cqw;margin-top:.5cqw;overflow:hidden}.bar i{display:block;height:100%;background:#ffd166;border-radius:1cqw;transition:width .8s}
+.co h4{margin:0 0 .4cqw;font:600 1.6cqw/1 "Barlow Condensed";color:#ffd166}
+.co ol{margin:0;padding-left:1.6cqw;font-size:1.2cqw;line-height:1.55}
+.co p{font-size:1cqw;color:#b9c7ea;margin:.6cqw 0 0}
+.cam{border:.15cqw dashed #ffffff40;border-radius:.8cqw;display:grid;place-items:center;color:#ffffff70;font-size:1.2cqw;text-align:center;padding:1cqw}
+.right{display:grid;grid-template-rows:auto 1fr;gap:1cqw;min-height:0}
+.poll{background:#fff;color:#0b1530;border-radius:.8cqw;padding:1cqw 1.2cqw}
+.ph{display:flex;justify-content:space-between;font:700 1.05cqw Inter;color:var(--red);letter-spacing:.03em}
+.pq{font:700 1.9cqw/1.05 "Barlow Condensed";margin:.4cqw 0 .7cqw}
+.opt{position:relative;margin:.35cqw 0;border-radius:.35cqw;background:#e9eefa;overflow:hidden;font-size:1.05cqw;padding:.35cqw .6cqw;display:flex;justify-content:space-between}
+.opt i{position:absolute;inset:0 auto 0 0;background:#bcd0ff;transition:width .6s}.opt span,.opt b{position:relative}
+.pby{font-size:.85cqw;color:#4a5778;margin-top:.4cqw}
+.chat{padding:.8cqw;display:flex;flex-direction:column;min-height:0;overflow:hidden;background:#000a1fcc}
+.chead{display:flex;justify-content:space-between;font-size:.9cqw;color:#b9c7ea;margin-bottom:.4cqw}
+.pins{display:grid;gap:.4cqw}
+.msgs{flex:1;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;gap:.3cqw;margin-top:.4cqw}
+.m{font-size:1.08cqw;line-height:1.35;animation:in .3s}.m b{color:#8fb3ff;margin-right:.4cqw}
+.m.mem{background:#fff;color:#0b1530;border-radius:.4cqw;padding:.35cqw .6cqw;border-left:.35cqw solid var(--blue)}.m.mem b{color:var(--blue)}
+.badge{display:inline-block;font:700 .75cqw/1 Inter;background:var(--blue);color:#fff;padding:.2cqw .35cqw;border-radius:.2cqw;margin-right:.4cqw;vertical-align:.1cqw}
+.paid{background:linear-gradient(90deg,var(--red),#b81d2a);border-radius:.45cqw;padding:.45cqw .7cqw;font-size:1.15cqw;animation:in .4s}
+.paid .amt{float:right;font:700 1.25cqw "Barlow Condensed";background:#ffd166;color:#3a1d00;padding:0 .4cqw;border-radius:.25cqw}
+.paid b{display:block;font-size:.95cqw}
+.paid.t2{background:linear-gradient(90deg,#c48a00,#e0a400);color:#1b1100}.paid.t2 .amt{background:#fff}
+.paid.memnew{background:linear-gradient(90deg,#1f5bd8,#2f7af0)}.paid.memnew .amt{background:#fff;color:#1f5bd8}
+@keyframes in{from{transform:translateY(.6cqw);opacity:0}}
+.tick{display:grid;grid-template-columns:auto 1fr;background:#fff;color:#0b1530;align-items:center;overflow:hidden}
+.tick>b{background:var(--red);color:#fff;height:100%;display:grid;place-items:center;padding:0 1.4cqw;font:700 1.6cqw "Barlow Condensed";letter-spacing:.04em}
+.tt{white-space:nowrap;overflow:hidden}.tt div{display:inline-block;padding-left:100%;animation:run 70s linear infinite;font:600 1.5cqw "Barlow Condensed"}
+.tt span{margin-right:3cqw}.tt span::before{content:"■ ";color:var(--blue)}
+@keyframes run{to{transform:translateX(-100%)}}
+.note{position:absolute;left:1.6cqw;bottom:4.5cqw;font-size:.75cqw;color:#ffffff80}
+@media(prefers-reduced-motion:reduce){.tt div{animation-duration:200s}.live,.wing{animation:none}}
+/* OBS: transparent background so the camera shows through the hole */
+body.obs{background:transparent}body.obs .wrap{padding:0;max-width:none}body.obs .stagebox{border-radius:0;box-shadow:none}body.obs .stage{background:transparent}body.obs .cam{visibility:hidden}body.obs .hide{display:none}
+/* ---------- simulator + guide ---------- */
+.panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card h3{margin:0 0 10px;font:700 22px/1.1 "Barlow Condensed"}
+label{display:block;font-size:13px;color:var(--mut);margin:8px 0 3px}
+label.ck{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--ink)}label.ck input{width:auto}
+input,select{width:100%;font:16px Inter,sans-serif;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button{font:600 15px Inter,sans-serif;padding:10px 14px;border-radius:8px;border:0;background:var(--blue);color:#fff;cursor:pointer;margin-top:10px;min-height:44px}
+button.r{background:var(--red)}button.g{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:hover{filter:brightness(1.1)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.log{font-size:13px;color:var(--mut);margin-top:10px;max-height:150px;overflow:auto}
+.log div{padding:4px 0;border-top:1px solid var(--line)}
+.ok{color:#1d9a55}.bad{color:var(--red)}
+.q{font-size:14px;padding:6px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.guide{margin-top:32px}
+.guide h2{font:700 34px/1.05 "Barlow Condensed";margin:0 0 6px}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.steps ol,.steps ul{margin:0;padding-left:20px}.steps li{margin:5px 0}
+code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--blue) 12%,transparent);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.flow div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:8px;padding:12px;font-size:14px}
+.flow div:nth-child(3){border-top-color:var(--red)}
+.flow b{display:block;font:700 19px/1.1 "Barlow Condensed";margin-bottom:4px}
+.small{font-size:13px;color:var(--mut)}
+@media(max-width:900px){.panel,.steps{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<div class="wrap">
+  <div class="hide">
+    <h1>Chile en Vivo: prototipo del stream</h1>
+    <p class="lede">La pantalla de abajo es el overlay tal como lo vería la audiencia. El cuadro punteado es el hueco para tu cámara. Debajo puedes simular espectadores y, al final, está la guía para conectarlo a Streamlabs y YouTube.</p>
+  </div>
+
+  <div class="stagebox"><div class="stage" id="stage">
+    <div class="top">
+      <div class="brand"><div class="flag"><i>★</i><i></i><i></i></div>CHILE EN VIVO <span class="live">EN VIVO</span></div>
+      <div class="ind" id="ind"></div>
+      <div class="clock" id="clock">--:--<small>Santiago</small></div>
+    </div>
+    <div class="mid">
+      <div class="map pan" id="map"></div>
+      <div class="info"><div class="cl pan" id="cl"></div><div class="reg pan" id="reg"></div></div>
+      <div class="cam">Tu cámara o contenido principal<br>(en OBS/Streamlabs queda transparente)</div>
+      <div class="right">
+        <div class="poll" id="poll"></div>
+        <div class="chat pan">
+          <div class="chead"><span id="csrc">Chat moderado</span><span id="modc">0 filtrados</span></div>
+          <div class="pins" id="pins"></div>
+          <div class="msgs" id="msgs"></div>
+        </div>
+      </div>
+    </div>
+    <div class="tick"><b>NOTICIAS</b><div class="tt"><div id="news"></div></div></div>
+    <div class="note" id="srcnote"></div>
+    <div class="flyer" id="flyer"></div>
+  </div></div>
+
+  <div class="panel hide" id="sim">
+    <div class="card">
+      <h3>Escribir en el chat</h3>
+      <form id="fChat">
+        <label for="cName">Nombre</label><input id="cName" value="Camila_Stgo" maxlength="20">
+        <label for="cMsg">Mensaje</label><input id="cMsg" maxlength="140" placeholder="Saludos desde Temuco">
+        <label for="cAmt">Super Chat (destacado pagado)</label>
+        <select id="cAmt"><option value="0">Gratis (chat normal)</option><option value="1000">$1.000 · destacado 30 s</option><option value="3000">$3.000 · destacado 60 s</option><option value="5000">$5.000 · dorado 120 s</option></select>
+        <label class="ck"><input type="checkbox" id="cMem"> Soy miembro del canal ($1.990/mes)</label>
+        <div class="row"><button type="submit">Enviar</button><button type="button" class="g" id="bBad">Probar ofensivo</button><button type="button" class="g" id="bJoin">Hacerme miembro</button><button type="button" class="r" id="bDon">Probar donación</button></div>
+      </form>
+      <div class="log" id="logChat"></div>
+    </div>
+    <div class="card">
+      <h3>Proponer la próxima pregunta</h3>
+      <form id="fQ">
+        <label for="qText">Pregunta</label><input id="qText" maxlength="90" value="¿Cuál es el mejor completo de Chile?">
+        <label for="qOpts">Opciones (separadas por coma, 2 a 4)</label><input id="qOpts" value="Italiano, Dinámico, As, Chacarero">
+        <label for="qAmt">Monto (mayor monto, antes sale)</label>
+        <select id="qAmt"><option value="2000">$2.000</option><option value="5000" selected>$5.000</option><option value="10000">$10.000</option></select>
+        <button type="submit" class="r">Pagar y proponer</button>
+      </form>
+      <p class="small">En YouTube esto se hace con un Super Chat que empiece con <code>!pregunta</code>, por ejemplo: <code>!pregunta ¿Mejor completo? / Italiano / As</code></p>
+      <div class="log" id="logQ"></div>
+    </div>
+    <div class="card">
+      <h3>Votar y controlar</h3>
+      <div class="row" id="voteBtns"></div>
+      <p class="small">En YouTube se vota escribiendo <code>!1</code>, <code>!2</code>… en el chat (un voto por persona).</p>
+      <label>Cola de preguntas pagadas</label>
+      <div id="queue" class="small"></div>
+      <div class="row"><button type="button" class="g" id="bNextR">Siguiente región</button><button type="button" class="g" id="bNextQ">Cerrar encuesta</button></div>
+    </div>
+  </div>
+
+  <section class="guide hide">
+    <h2>Cómo hacerlo funcionar en Streamlabs con YouTube</h2>
+    <p class="lede">Los pagos y el chat los maneja YouTube. Streamlabs Desktop transmite y te deja moderar. Este overlay lee el chat de YouTube, aplica su propio filtro y dibuja todo encima de tu cámara.</p>
+    <div class="flow">
+      <div><b>1. Audiencia en YouTube</b>Escribe, vota con !1, paga Super Chat o se hace miembro.</div>
+      <div><b>2. YouTube</b>Cobra, aplica tus palabras bloqueadas y entrega el chat por su API.</div>
+      <div><b>3. Este overlay</b>Lee el chat, filtra de nuevo, destaca pagos y miembros y cuenta votos.</div>
+      <div><b>4. Streamlabs</b>Lo muestra como fuente de navegador sobre tu cámara y transmite.</div>
+    </div>
+    <div class="steps">
+      <div class="card"><h3>Paso a paso</h3><ol>
+        <li>En YouTube Studio activa <b>Super Chat</b> y <b>Membresías</b> (Monetización). Requiere estar en el Programa de Socios: hoy el nivel inicial pide 500 suscriptores y 3.000 horas de visualización en 12 meses, o 3 millones de vistas de Shorts en 90 días.</li>
+        <li>Crea una clave de la <b>YouTube Data API v3</b> en Google Cloud Console (gratis).</li>
+        <li>Sube el proyecto a GitHub y activa GitHub Pages (gratis). Desde ahí se publica la página y los robots actualizan sus datos.</li>
+        <li>En Streamlabs Desktop: conecta tu cuenta de YouTube, agrega una fuente <b>Navegador</b> de 1920×1080 con la URL<br><code>https://TU_USUARIO.github.io/chile-en-vivo/?yt=ID_DEL_VIDEO&amp;key=TU_CLAVE</code><br>y ponla por encima de tu cámara.</li>
+        <li>Cada transmisión tiene su propio ID de video: cámbialo en la URL antes de salir al aire.</li></ol></div>
+      <div class="card"><h3>Moderar desde Streamlabs</h3><ul>
+        <li>En YouTube Studio, Configuración, Comunidad: agrega palabras bloqueadas, bloquea enlaces y activa “retener mensajes potencialmente inapropiados”.</li>
+        <li>Activa <b>Cloudbot</b> de Streamlabs con filtros de palabras, enlaces y mayúsculas.</li>
+        <li>Si tú o un moderador borra un mensaje desde el chat de Streamlabs, el overlay también lo quita.</li>
+        <li>Los Super Chats que no pasan el filtro <b>no se muestran</b>, pero YouTube no devuelve ese dinero. Avísalo en la descripción del canal.</li>
+        <li>Las alertas con sonido de Super Chat y nuevos miembros pueden venir del Alert Box de Streamlabs. El overlay ya muestra los mensajes, así que no actives también el widget de chat.</li></ul></div>
+      <div class="card"><h3>Qué hace cada pago</h3><ul>
+        <li><b>Super Chat o Super Sticker</b>: el cóndor sale del mapa por la izquierda, cruza la pantalla en grande con el nombre y el monto, y vuelve a su región. El mensaje queda destacado en rojo (dorado desde $5.000) de 30 a 120 segundos.</li>
+        <li><b>Miembro</b> (suscripción mensual pagada): anuncio azul al unirse y todos sus mensajes salen destacados en blanco con insignia.</li>
+        <li><b>Super Chat con !pregunta</b>: entra a la cola de encuestas, ordenada por monto.</li>
+        <li>Encuestas de 10 minutos. Al cerrar sale la siguiente pregunta pagada o una del canal.</li></ul></div>
+      <div class="card"><h3>Límites a tener en cuenta</h3><ul>
+        <li>La API de YouTube da 10.000 unidades diarias. Leer el chat cada 8 segundos alcanza para unas 4 horas al día. Para más horas hay que pedir cuota o mover la lectura a un servidor pequeño.</li>
+        <li>La conexión a YouTube está escrita pero no la pude probar con un en vivo real. Hagamos una prueba con una transmisión privada antes de lanzarlo.</li>
+        <li>Todo se actualiza solo: divisas y clima cada 30 minutos desde la página; noticias, desempleo y bencina cada 30 minutos con un robot de GitHub; eventos, comida y cifras de Chile una vez por semana con IA y búsqueda web.</li><li>La bencina necesita una cuenta gratis en la API de la CNE, y la parte semanal una clave de la API de Claude (unos pocos dólares al mes).</li></ul></div>
+    </div>
+  </section>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clp=n=>'$'+Math.round(n).toLocaleString('es-CL');
+const setObs=()=>document.body.classList.toggle('obs',location.hash!=='#demo');
+setObs();window.addEventListener('hashchange',setObs);
+const P=new URLSearchParams(location.search),YT=P.get('yt'),KEY=P.get('key');
+
+/* ---------- indicadores ---------- */
+let IND=[{k:'dolar',n:'Dólar',v:935.4},{k:'euro',n:'Euro',v:1088.2},{k:'uf',n:'UF',v:40110.52},{k:'utm',n:'UTM',v:70003},{k:'libra_cobre',n:'Cobre US$/lb',v:4.85,usd:1},{k:'ipc',n:'IPC mensual',v:0.3,pct:1}];
+let live=false;
+const fmt=d=>d.pct?d.v.toLocaleString('es-CL',{maximumFractionDigits:1})+'%':d.usd?'US$ '+d.v.toLocaleString('es-CL',{minimumFractionDigits:2,maximumFractionDigits:2}):'$'+d.v.toLocaleString('es-CL',{minimumFractionDigits:d.v<5000?2:0,maximumFractionDigits:d.v<5000?2:0});
+function drawInd(){$('ind').innerHTML=IND.map(d=>`<div><span>${esc(d.n)}</span><b>${esc(fmt(d))}</b></div>`).join('');$('srcnote').textContent=(live?'Indicadores: mindicador.cl':'Indicadores, clima y titulares de ejemplo')+(YT?'':' · Pagos simulados')}
+const loadInd=()=>fetch('https://mindicador.cl/api').then(r=>r.json()).then(j=>{IND.forEach(d=>{if(j[d.k]&&typeof j[d.k].valor==='number')d.v=j[d.k].valor});live=true;drawInd()}).catch(()=>{});
+loadInd();setInterval(loadInd,30*60000);
+drawInd();
+function clock(){const t=new Date();$('clock').innerHTML=esc(t.toLocaleTimeString('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit'}))+'<small>'+esc(t.toLocaleDateString('es-CL',{timeZone:'America/Santiago',weekday:'long',day:'numeric',month:'long'}))+'</small>'}
+clock();setInterval(clock,15000);
+
+/* ---------- mapa (contornos oficiales simplificados) ---------- */
+const PATHS={"15": "M539,26L550,57L569,66L561,76L568,83L570,122L581,149L560,170L547,174L539,162L501,163L468,183L462,139L467,105L460,95L493,87L503,77L512,59L508,25L519,26L535,10L539,26Z", "1": "M480,279L479,232L472,220L475,210L468,183L495,165L539,162L547,174L561,170L577,154L622,202L598,234L612,245L609,265L593,268L597,285L601,292L595,306L619,324L610,333L616,355L611,366L585,388L548,400L528,423L519,406L487,403L484,398L477,362L481,354L475,341L480,279Z", "2": "M622,353L641,390L641,420L650,437L649,458L660,471L660,498L669,518L665,543L691,550L722,541L738,560L711,663L623,709L609,740L620,751L627,771L617,773L612,789L601,790L596,799L574,798L565,840L537,846L531,855L503,855L499,849L485,857L467,850L442,860L441,866L431,842L439,813L455,798L444,715L448,646L459,621L453,607L447,614L440,612L442,585L444,568L449,562L452,570L458,568L468,551L472,477L485,408L488,403L511,402L528,423L548,400L585,388L622,353Z", "12": "M707,3817L711,3824L706,3831L717,3836L709,3840L698,3834L690,3833L696,3831L691,3828L696,3825L703,3832L702,3824L696,3822L707,3817ZM745,3782L749,3794L734,3793L733,3787L745,3782ZM613,3753L630,3763L628,3768L619,3762L619,3771L603,3770L610,3771L607,3776L573,3763L568,3768L595,3779L635,3783L628,3783L641,3789L596,3788L612,3794L608,3798L624,3794L634,3797L630,3801L644,3799L641,3808L652,3807L646,3813L657,3819L650,3832L645,3819L633,3822L638,3813L628,3806L619,3809L607,3800L609,3807L594,3803L592,3811L580,3806L586,3799L599,3799L594,3794L579,3800L592,3779L577,3783L577,3788L569,3788L566,3776L566,3786L550,3779L555,3785L541,3786L536,3791L550,3792L559,3803L552,3807L567,3808L561,3808L566,3814L550,3812L546,3802L545,3816L541,3803L534,3804L545,3800L509,3795L530,3790L519,3788L535,3780L504,3791L500,3789L505,3787L494,3786L504,3784L494,3780L508,3780L492,3781L489,3775L516,3767L523,3772L518,3769L527,3765L529,3779L529,3765L547,3767L543,3763L550,3761L560,3764L560,3760L613,3753ZM455,3755L440,3760L450,3762L430,3761L450,3763L449,3767L467,3764L459,3768L467,3773L453,3770L459,3778L452,3781L444,3776L449,3779L443,3778L447,3773L443,3766L433,3773L429,3765L423,3770L407,3766L411,3763L408,3756L421,3752L420,3758L427,3753L444,3758L441,3754L460,3749L466,3750L455,3755ZM657,3749L711,3753L733,3768L734,3776L719,3792L702,3792L704,3780L696,3778L688,3780L687,3788L668,3788L667,3783L677,3783L665,3778L646,3782L651,3778L643,3774L641,3759L624,3755L657,3749ZM519,3748L534,3751L529,3757L536,3751L563,3757L517,3766L507,3763L497,3767L496,3757L507,3757L497,3752L508,3748L512,3759L520,3754L511,3749L519,3748ZM384,3741L411,3746L415,3751L409,3752L416,3753L395,3752L402,3750L385,3745L382,3755L379,3747L373,3754L374,3742L384,3741ZM361,3654L368,3661L368,3655L374,3655L370,3660L376,3660L377,3669L378,3657L387,3660L390,3669L385,3671L392,3672L393,3681L394,3671L400,3676L403,3666L410,3669L403,3680L412,3676L412,3684L407,3684L412,3688L407,3694L398,3690L405,3695L402,3699L380,3692L385,3689L396,3684L389,3681L379,3686L372,3681L377,3672L366,3673L372,3676L367,3679L377,3686L376,3694L367,3692L369,3682L362,3686L367,3679L355,3683L352,3675L363,3668L356,3661L361,3654ZM334,3645L342,3650L340,3658L345,3649L356,3653L347,3658L353,3666L347,3665L352,3666L349,3670L359,3669L348,3677L335,3661L332,3664L350,3684L336,3689L345,3694L330,3693L338,3684L316,3680L328,3674L314,3672L324,3670L317,3664L315,3668L306,3669L310,3674L300,3680L302,3687L293,3685L300,3688L295,3691L304,3694L301,3697L292,3696L290,3704L284,3699L294,3695L296,3687L288,3688L289,3693L278,3687L281,3683L303,3672L293,3669L310,3667L313,3658L307,3661L304,3652L328,3662L318,3654L330,3658L322,3655L334,3645ZM452,3617L458,3641L454,3648L464,3662L455,3666L436,3653L446,3664L448,3681L452,3683L450,3674L470,3681L467,3684L474,3684L470,3689L451,3685L419,3666L418,3653L422,3654L417,3648L427,3642L441,3647L433,3630L452,3617ZM199,3598L215,3602L204,3610L211,3608L219,3618L205,3621L203,3615L192,3615L179,3604L208,3616L191,3606L206,3605L195,3603L199,3598ZM242,3598L245,3609L247,3600L254,3604L251,3614L258,3611L252,3625L261,3621L257,3605L268,3611L272,3625L273,3612L296,3624L277,3627L277,3632L290,3628L290,3635L296,3628L308,3633L299,3636L315,3639L304,3640L309,3646L289,3643L299,3645L301,3652L289,3649L298,3656L289,3656L298,3658L297,3666L282,3660L283,3671L276,3670L278,3663L273,3669L276,3662L266,3670L269,3671L249,3672L256,3669L243,3667L259,3668L248,3662L266,3666L256,3658L271,3658L262,3654L274,3647L263,3652L266,3643L258,3648L268,3636L262,3640L259,3636L253,3650L242,3651L253,3644L241,3642L261,3631L228,3633L252,3622L238,3625L245,3617L237,3624L226,3623L228,3616L220,3616L210,3607L243,3614L232,3600L242,3598ZM108,3531L129,3543L122,3546L134,3548L130,3553L137,3558L137,3553L156,3561L154,3554L169,3560L165,3563L171,3567L173,3562L179,3569L178,3564L186,3567L194,3578L192,3569L197,3568L202,3588L210,3585L204,3582L207,3574L220,3584L216,3588L238,3597L196,3594L195,3590L208,3591L196,3588L199,3584L187,3575L184,3580L181,3570L181,3577L173,3567L155,3566L165,3571L158,3574L144,3564L145,3574L142,3569L138,3573L137,3562L134,3568L121,3557L125,3551L119,3556L113,3551L117,3550L112,3544L119,3547L105,3540L108,3531ZM371,3526L377,3532L376,3543L335,3560L326,3573L317,3575L299,3564L308,3573L295,3564L278,3567L296,3569L311,3579L298,3578L298,3584L277,3580L293,3586L288,3591L282,3587L283,3598L272,3595L296,3613L282,3614L284,3610L274,3609L278,3606L233,3587L221,3576L236,3581L251,3577L269,3590L272,3586L258,3579L269,3581L262,3576L273,3575L248,3571L258,3564L252,3565L249,3554L254,3552L245,3546L262,3543L272,3532L278,3537L271,3551L280,3540L285,3541L275,3548L288,3543L293,3548L292,3542L314,3525L346,3530L371,3526ZM186,3502L193,3509L186,3511L189,3518L180,3515L188,3519L184,3529L172,3535L169,3531L179,3520L167,3527L177,3517L158,3524L167,3516L164,3513L172,3509L170,3513L177,3513L177,3505L186,3502ZM434,3695L444,3696L434,3703L429,3722L433,3715L441,3721L434,3714L446,3700L472,3719L467,3710L483,3716L450,3699L448,3690L420,3686L417,3677L421,3677L415,3672L481,3704L479,3699L489,3698L475,3692L493,3687L494,3698L507,3705L499,3712L508,3707L512,3712L503,3718L510,3714L511,3720L515,3710L504,3689L523,3697L525,3710L524,3700L533,3704L528,3694L536,3695L557,3705L531,3728L542,3725L545,3732L543,3724L556,3712L563,3717L563,3705L577,3708L485,3667L478,3637L544,3612L547,3604L543,3596L526,3595L474,3608L455,3597L462,3590L453,3590L457,3561L465,3557L464,3567L471,3566L484,3553L467,3551L469,3540L456,3538L480,3533L498,3544L516,3535L525,3525L524,3514L538,3505L563,3530L591,3521L593,3515L606,3526L605,3749L587,3743L596,3752L567,3757L520,3745L526,3737L523,3733L519,3740L516,3730L517,3744L511,3743L514,3737L509,3733L510,3743L504,3745L498,3745L497,3728L496,3745L484,3746L486,3739L479,3739L483,3744L472,3744L478,3747L465,3746L478,3730L473,3729L463,3744L441,3739L439,3743L461,3747L437,3751L433,3744L422,3743L432,3733L414,3735L429,3729L416,3727L410,3740L412,3728L408,3729L416,3722L392,3730L385,3724L398,3722L389,3722L382,3712L383,3718L375,3717L382,3722L376,3721L369,3729L371,3718L366,3726L358,3723L364,3718L358,3717L355,3726L357,3718L345,3717L351,3721L339,3719L345,3724L335,3725L330,3720L339,3721L336,3715L326,3712L334,3711L332,3704L349,3716L355,3717L347,3711L352,3708L367,3715L338,3702L350,3700L367,3712L375,3709L359,3700L380,3706L384,3702L375,3700L381,3697L410,3706L419,3694L434,3695ZM150,3483L167,3494L155,3502L151,3497L152,3493L144,3497L153,3491L147,3489L150,3483ZM141,3469L172,3494L149,3479L129,3475L141,3469ZM147,3468L158,3470L158,3477L163,3474L185,3493L187,3502L174,3499L184,3496L166,3487L147,3468ZM160,3450L164,3460L167,3454L180,3463L193,3482L176,3469L178,3463L172,3462L178,3467L174,3471L156,3463L172,3467L158,3460L160,3450ZM105,3443L109,3449L117,3445L107,3462L103,3472L91,3474L103,3464L96,3466L105,3443ZM88,3441L91,3447L87,3453L93,3447L93,3454L100,3446L97,3459L92,3458L95,3462L89,3461L93,3469L86,3473L89,3464L82,3474L87,3465L81,3469L86,3464L80,3467L77,3462L87,3455L81,3455L88,3441ZM254,3447L246,3465L237,3469L235,3463L254,3447ZM83,3432L82,3450L76,3450L72,3442L83,3432ZM123,3431L154,3450L159,3448L155,3458L135,3450L123,3431ZM94,3423L102,3428L100,3446L94,3445L92,3437L98,3438L87,3426L94,3423ZM159,3413L166,3430L159,3433L169,3433L167,3440L181,3448L168,3450L168,3441L143,3432L150,3425L157,3428L152,3419L159,3421L154,3415L159,3413ZM72,3385L70,3399L75,3389L84,3396L81,3401L76,3396L75,3408L70,3401L68,3420L63,3416L67,3421L56,3424L53,3419L66,3409L64,3400L70,3399L64,3393L72,3385ZM160,3382L168,3383L170,3393L166,3391L161,3399L155,3389L160,3382ZM114,3379L122,3390L118,3384L121,3392L109,3384L119,3399L114,3401L110,3390L104,3389L107,3392L97,3405L79,3408L79,3403L100,3393L85,3398L89,3397L83,3394L99,3389L94,3386L98,3381L114,3379ZM127,3362L129,3366L123,3364L122,3368L133,3371L134,3379L128,3378L132,3382L118,3377L116,3370L127,3362ZM112,3331L129,3337L122,3346L131,3342L133,3349L128,3354L133,3351L135,3363L131,3361L132,3369L126,3359L102,3370L107,3367L103,3363L111,3363L115,3356L101,3359L99,3368L91,3365L101,3358L92,3354L87,3359L87,3352L94,3352L87,3348L109,3350L112,3356L120,3352L113,3350L115,3345L112,3350L113,3343L117,3346L121,3341L108,3334L112,3331ZM96,3325L105,3329L104,3336L99,3334L107,3340L99,3341L107,3343L105,3349L112,3342L108,3350L88,3343L95,3341L86,3339L92,3339L87,3332L98,3333L88,3327L97,3331L96,3325ZM52,3306L60,3309L57,3313L77,3310L62,3315L65,3322L56,3315L63,3324L56,3324L62,3327L56,3331L63,3334L60,3340L45,3334L54,3329L40,3327L49,3324L47,3319L54,3323L43,3310L52,3306ZM145,3345L144,3335L140,3341L136,3336L140,3345L136,3345L129,3336L133,3334L122,3333L125,3327L114,3325L126,3313L133,3317L125,3308L108,3309L119,3301L135,3306L139,3323L147,3328L131,3325L150,3335L152,3345L145,3345ZM107,3295L120,3301L102,3312L102,3305L104,3301L99,3303L107,3295ZM58,3259L57,3266L70,3262L71,3270L76,3267L79,3274L86,3267L78,3279L87,3271L86,3278L97,3275L92,3270L101,3275L92,3279L96,3284L80,3282L77,3287L88,3285L76,3294L69,3294L65,3305L76,3300L69,3308L54,3304L67,3289L43,3296L52,3274L62,3278L55,3283L71,3286L74,3273L68,3278L49,3267L58,3259ZM38,3230L33,3222L46,3217L53,3222L53,3217L69,3244L69,3250L59,3241L62,3248L53,3245L53,3229L32,3245L30,3236L38,3230ZM133,3201L145,3215L133,3224L130,3218L133,3201ZM78,3160L87,3170L87,3160L96,3168L91,3175L96,3172L93,3189L79,3175L67,3174L74,3168L65,3173L78,3160ZM34,3175L41,3167L37,3175L46,3171L42,3168L59,3153L54,3162L59,3160L63,3167L51,3175L54,3167L50,3176L45,3174L43,3185L33,3183L34,3175ZM63,3137L79,3145L81,3150L72,3151L82,3153L71,3160L66,3151L70,3160L63,3166L61,3150L45,3164L37,3157L46,3152L30,3153L30,3145L41,3138L50,3140L43,3148L54,3139L50,3147L54,3143L52,3149L59,3151L55,3140L65,3150L63,3137ZM414,3460L492,3460L534,3475L558,3475L587,3488L621,3493L621,3499L556,3480L536,3486L534,3499L518,3514L503,3509L448,3533L450,3526L433,3536L430,3531L424,3536L418,3533L431,3538L418,3552L427,3554L411,3599L417,3623L412,3639L385,3650L340,3635L334,3630L338,3628L319,3628L289,3600L302,3585L318,3585L320,3596L304,3603L310,3605L326,3598L326,3583L338,3583L347,3604L318,3616L343,3612L348,3605L349,3581L380,3572L400,3551L396,3541L379,3540L364,3516L301,3513L292,3528L282,3520L296,3516L295,3511L281,3519L274,3516L278,3512L265,3518L257,3514L260,3520L252,3519L256,3521L246,3536L258,3522L273,3528L256,3542L240,3545L250,3550L247,3568L242,3564L235,3572L235,3563L229,3562L228,3571L215,3567L209,3562L222,3561L214,3558L234,3552L224,3554L199,3542L227,3541L221,3539L226,3530L221,3531L215,3517L214,3531L219,3529L215,3533L210,3532L216,3526L210,3525L193,3533L197,3538L192,3532L187,3536L201,3526L191,3524L200,3519L195,3515L203,3519L198,3512L209,3511L201,3508L205,3503L200,3508L192,3503L201,3499L197,3490L201,3481L186,3464L191,3464L202,3479L209,3473L216,3482L225,3480L227,3471L233,3474L245,3466L245,3475L234,3475L241,3476L235,3483L246,3478L251,3483L246,3490L254,3490L261,3469L267,3468L259,3469L253,3482L249,3465L253,3468L254,3458L265,3455L269,3469L285,3482L277,3498L269,3495L246,3509L268,3503L282,3509L285,3505L271,3502L283,3498L289,3482L273,3465L273,3458L277,3451L281,3457L281,3452L290,3452L286,3444L291,3438L275,3426L271,3416L273,3425L270,3417L240,3407L237,3393L239,3401L224,3408L241,3409L236,3420L246,3411L285,3434L268,3444L261,3436L248,3437L240,3428L230,3428L229,3420L222,3417L228,3425L222,3429L238,3430L246,3438L232,3437L240,3436L243,3442L229,3449L247,3440L253,3445L236,3454L235,3468L227,3470L213,3424L224,3470L223,3476L215,3473L203,3466L193,3447L197,3440L211,3460L206,3450L212,3451L197,3435L209,3428L196,3432L195,3424L188,3439L178,3427L185,3425L170,3422L183,3414L166,3411L173,3407L167,3402L173,3397L198,3422L190,3408L198,3414L194,3406L200,3405L190,3403L191,3390L182,3383L187,3379L191,3388L191,3374L178,3366L183,3379L172,3386L164,3370L164,3381L158,3381L153,3371L158,3366L152,3367L161,3355L148,3366L144,3355L150,3348L172,3347L174,3354L188,3356L174,3344L177,3340L187,3343L181,3340L184,3326L208,3327L185,3314L199,3307L200,3298L194,3309L183,3312L178,3337L161,3345L153,3337L160,3329L154,3329L153,3336L145,3319L157,3318L145,3316L139,3307L164,3313L165,3320L166,3313L175,3315L151,3303L167,3297L144,3305L137,3300L144,3292L140,3284L135,3301L125,3295L129,3291L119,3291L126,3287L112,3283L117,3277L106,3280L117,3270L123,3274L121,3268L131,3271L114,3270L128,3262L135,3273L135,3268L143,3273L136,3279L144,3275L150,3288L156,3282L166,3288L162,3281L150,3281L151,3273L147,3275L135,3257L146,3254L166,3267L175,3264L163,3260L168,3252L180,3252L172,3251L179,3243L162,3258L150,3249L141,3251L138,3238L161,3237L162,3232L141,3237L139,3225L158,3214L166,3218L161,3225L172,3215L181,3231L181,3226L186,3226L172,3211L158,3211L163,3186L184,3201L162,3181L158,3185L151,3180L156,3187L151,3214L141,3201L132,3199L137,3177L129,3159L135,3158L133,3152L140,3154L131,3148L136,3146L131,3140L137,3131L142,3137L151,3130L166,3132L235,3187L242,3187L241,3207L201,3251L210,3261L203,3275L216,3290L210,3296L215,3297L219,3317L234,3325L229,3342L268,3321L279,3328L287,3320L304,3326L299,3335L307,3348L306,3363L297,3362L294,3371L306,3385L297,3394L302,3397L301,3407L292,3419L301,3419L303,3430L332,3447L327,3458L414,3460ZM61,3222L70,3210L57,3213L67,3208L56,3212L59,3202L50,3208L57,3198L49,3204L45,3187L55,3185L48,3193L56,3188L64,3203L74,3208L66,3201L86,3199L65,3201L70,3199L62,3198L59,3192L66,3193L57,3185L65,3183L73,3197L80,3195L68,3185L82,3193L75,3185L85,3189L80,3184L84,3184L77,3177L94,3197L94,3181L101,3184L95,3178L103,3179L98,3170L105,3169L90,3159L99,3154L106,3162L101,3151L87,3158L92,3153L86,3153L96,3148L83,3148L99,3140L84,3147L82,3137L94,3142L87,3138L91,3135L84,3136L101,3127L103,3139L102,3128L108,3125L117,3133L113,3147L125,3130L126,3147L117,3155L126,3148L131,3155L122,3162L127,3162L131,3177L127,3208L119,3211L125,3211L127,3221L118,3224L120,3229L122,3222L132,3228L131,3237L119,3234L131,3238L131,3250L125,3244L128,3252L123,3258L112,3248L122,3258L112,3266L107,3264L112,3259L102,3265L99,3259L99,3265L92,3259L105,3251L113,3255L110,3250L93,3257L89,3254L93,3245L101,3247L114,3239L97,3245L106,3232L95,3242L91,3234L96,3232L89,3227L98,3228L92,3220L108,3223L101,3222L105,3215L99,3221L92,3213L102,3206L106,3212L103,3206L114,3203L106,3201L116,3191L106,3200L98,3193L105,3201L93,3210L94,3199L87,3214L87,3203L85,3214L80,3211L84,3219L75,3213L84,3221L81,3230L88,3222L81,3232L82,3239L85,3231L89,3235L82,3250L77,3250L79,3243L71,3245L67,3237L72,3235L63,3229L70,3227L61,3226L70,3225L63,3224L70,3217L61,3222ZM82,3120L78,3143L64,3135L69,3131L82,3120Z", "11": "M61,3119L53,3131L34,3135L33,3125L45,3130L61,3119ZM57,3109L61,3102L56,3112L62,3112L63,3119L44,3128L36,3124L48,3123L55,3116L42,3121L56,3112L38,3121L33,3105L39,3102L43,3107L53,3101L54,3105L58,3101L57,3109ZM141,3087L152,3103L144,3105L127,3095L146,3102L134,3093L141,3087ZM107,3072L109,3086L112,3082L119,3094L119,3101L111,3101L118,3106L118,3118L125,3123L124,3117L128,3119L127,3127L119,3129L108,3123L91,3122L91,3115L90,3121L84,3108L101,3098L106,3115L109,3102L101,3090L107,3072ZM119,3070L139,3086L126,3094L122,3088L130,3078L120,3087L120,3076L125,3074L119,3070ZM68,3067L95,3076L92,3082L88,3080L96,3080L90,3086L104,3077L95,3089L100,3087L100,3097L84,3104L81,3092L73,3086L79,3080L70,3082L76,3075L70,3078L68,3067ZM56,3060L55,3075L61,3067L57,3077L65,3073L62,3084L65,3080L65,3090L75,3097L69,3103L76,3098L80,3107L74,3112L78,3107L81,3113L81,3119L68,3129L65,3123L73,3119L64,3122L69,3116L63,3118L67,3109L61,3107L68,3100L59,3099L65,3091L47,3101L41,3098L56,3093L57,3086L52,3092L56,3081L46,3093L54,3078L45,3084L38,3069L48,3063L48,3072L56,3060ZM83,3047L88,3058L102,3064L96,3068L79,3063L94,3073L99,3070L96,3076L74,3067L84,3058L64,3063L75,3058L65,3058L68,3055L83,3052L83,3047ZM95,3039L101,3041L95,3054L100,3053L101,3060L86,3055L94,3053L88,3051L90,3044L97,3045L95,3039ZM161,3047L166,3043L163,3041L180,3044L185,3046L179,3054L173,3054L175,3049L143,3056L136,3050L125,3049L135,3049L129,3045L137,3041L151,3049L138,3040L144,3038L165,3043L152,3048L158,3046L160,3053L161,3047ZM75,3026L79,3035L71,3038L83,3038L68,3044L69,3039L65,3038L68,3043L58,3036L53,3038L53,3033L67,3034L75,3026ZM175,2860L183,2868L185,2863L193,2867L186,2881L179,2876L184,2874L170,2869L175,2860ZM202,2846L219,2850L191,2893L196,2882L194,2858L202,2846ZM189,2841L192,2863L180,2860L190,2849L179,2848L184,2849L180,2854L172,2859L175,2846L189,2841ZM165,2813L175,2825L174,2831L161,2832L156,2820L165,2813ZM132,2805L142,2809L135,2812L143,2810L147,2816L135,2817L147,2817L149,2823L147,2829L137,2828L129,2829L140,2832L134,2837L124,2833L132,2805ZM161,2803L175,2809L181,2805L177,2817L169,2811L155,2819L159,2806L167,2806L161,2803ZM191,2804L201,2808L200,2825L191,2821L198,2828L195,2837L179,2825L191,2804ZM131,2788L142,2801L136,2803L122,2794L131,2788ZM183,2796L165,2797L156,2791L157,2797L152,2782L162,2780L165,2786L180,2785L183,2796ZM135,2776L148,2783L149,2792L146,2796L142,2791L143,2781L142,2789L138,2785L140,2793L131,2785L135,2776ZM180,2758L190,2771L189,2789L166,2786L165,2779L178,2781L167,2779L158,2778L161,2773L153,2776L152,2765L152,2776L146,2777L145,2768L180,2758ZM152,2746L168,2749L173,2757L157,2756L162,2760L133,2762L152,2746ZM155,2719L170,2721L177,2730L166,2731L168,2726L165,2732L145,2741L135,2731L152,2734L132,2730L131,2722L155,2719ZM190,2713L197,2722L187,2733L195,2727L196,2731L185,2735L174,2719L181,2726L180,2716L190,2713ZM139,2699L147,2707L127,2708L131,2714L118,2708L139,2699ZM248,2696L254,2705L247,2718L257,2703L271,2714L262,2725L248,2718L263,2727L242,2748L224,2753L214,2742L233,2741L224,2734L216,2740L209,2726L214,2717L217,2724L229,2723L223,2714L236,2717L225,2710L226,2704L232,2700L238,2706L240,2701L245,2710L238,2699L248,2696ZM162,2674L176,2682L165,2686L168,2692L159,2689L155,2680L159,2677L165,2683L158,2677L162,2674ZM177,2637L181,2644L169,2645L175,2651L169,2655L158,2651L153,2642L172,2644L177,2637ZM128,3032L121,3037L112,3034L118,3028L108,3031L113,3022L121,3023L114,3019L121,3012L126,3012L127,3021L132,3013L135,3020L125,3028L117,3024L119,3028L140,3023L151,3035L159,3032L146,3032L143,3024L162,3023L144,3021L167,3021L156,3017L172,3009L143,3019L141,3011L159,3003L135,3009L137,3013L130,3005L147,2999L138,3004L129,2999L126,3006L124,3001L142,2979L149,2981L152,2996L149,2988L155,2988L148,2979L155,2980L154,2990L161,2998L156,2979L162,2976L163,2982L166,2974L170,2984L175,2979L170,2982L163,2975L171,2963L156,2977L148,2970L153,2960L160,2965L163,2958L170,2961L176,2954L170,2961L164,2955L159,2958L149,2946L159,2942L149,2946L134,2938L146,2939L161,2928L145,2936L141,2932L145,2936L139,2937L118,2932L129,2937L116,2938L112,2944L100,2939L105,2934L99,2941L85,2934L78,2923L91,2903L69,2924L67,2917L66,2924L56,2927L53,2922L41,2932L34,2930L40,2934L35,2941L43,2931L54,2932L48,2940L53,2936L58,2941L50,2948L61,2945L61,2950L46,2957L29,2941L32,2920L45,2922L41,2912L49,2915L56,2910L53,2904L59,2908L54,2903L64,2897L70,2905L68,2890L92,2897L74,2893L82,2889L76,2888L79,2882L94,2890L89,2883L92,2876L103,2882L112,2877L100,2873L103,2865L119,2865L106,2863L109,2850L92,2871L81,2871L77,2864L98,2860L79,2859L89,2857L77,2857L76,2848L81,2846L100,2855L87,2847L95,2850L105,2842L106,2850L112,2843L122,2845L120,2851L130,2854L125,2862L129,2865L132,2855L137,2858L127,2846L133,2847L128,2840L141,2841L142,2848L158,2841L159,2846L143,2850L161,2851L163,2857L139,2861L159,2862L159,2871L137,2872L160,2872L163,2859L168,2863L165,2875L140,2885L128,2875L127,2879L140,2886L164,2878L160,2884L164,2887L169,2883L166,2888L178,2895L165,2883L168,2874L186,2883L177,2913L171,2911L167,2921L171,2914L180,2918L183,2909L192,2914L197,2910L189,2913L184,2900L199,2890L219,2895L226,2903L200,2887L206,2875L214,2865L230,2860L214,2861L220,2850L233,2843L245,2848L233,2842L226,2848L203,2845L215,2830L235,2825L223,2825L223,2819L200,2838L209,2802L214,2801L214,2809L214,2799L219,2795L221,2801L219,2795L230,2789L246,2805L259,2808L264,2801L245,2800L229,2784L219,2789L205,2784L204,2780L210,2786L211,2779L220,2780L223,2775L219,2770L224,2767L216,2767L217,2755L238,2755L267,2735L272,2739L295,2726L272,2738L269,2726L274,2714L280,2710L290,2716L278,2707L282,2693L273,2711L261,2700L266,2698L253,2697L259,2689L231,2685L243,2678L237,2678L238,2672L230,2680L224,2679L225,2671L231,2675L229,2667L239,2669L234,2662L237,2657L240,2663L237,2656L246,2648L242,2645L247,2637L252,2646L250,2641L256,2639L270,2644L261,2641L261,2625L259,2637L251,2639L244,2632L258,2634L262,2624L265,2637L287,2640L300,2627L305,2643L321,2650L321,2656L343,2655L349,2667L340,2671L346,2682L343,2702L378,2699L402,2713L402,2719L393,2719L393,2735L386,2741L371,2734L339,2740L322,2736L324,2750L364,2758L366,2770L383,2789L374,2800L366,2799L371,2810L354,2811L344,2827L347,2845L359,2858L351,2869L335,2874L350,2887L357,2928L331,2942L331,2957L337,2961L331,2968L339,2973L339,2983L326,2980L328,2989L300,3006L302,3020L291,3035L285,3034L289,3041L284,3054L293,3057L291,3066L303,3074L309,3092L297,3095L291,3111L279,3109L284,3140L262,3157L250,3155L234,3181L165,3130L144,3132L149,3124L144,3127L143,3122L137,3127L134,3119L150,3114L145,3111L152,3107L172,3121L164,3111L165,3103L182,3100L147,3095L171,3091L145,3093L149,3088L143,3079L134,3079L125,3069L134,3060L120,3069L114,3060L124,3053L140,3060L146,3086L148,3078L153,3083L159,3079L152,3082L143,3060L152,3058L154,3068L152,3058L158,3057L178,3062L177,3071L187,3062L185,3075L190,3068L201,3074L197,3085L202,3079L209,3085L210,3077L232,3083L239,3077L237,3070L231,3083L219,3082L227,3075L227,3061L220,3078L209,3072L200,3063L207,3058L197,3060L196,3046L212,3057L231,3056L246,3064L206,3052L209,3044L190,3036L190,3026L197,3021L190,3022L193,3014L187,3013L194,3015L187,3037L174,3043L163,3035L138,3038L134,3035L143,3035L138,3033L125,3038L128,3032Z", "3": "M610,790L612,798L607,805L624,878L610,889L607,909L634,952L631,964L618,969L616,966L608,978L600,970L586,976L584,986L589,990L575,1003L578,1012L569,1022L563,1050L554,1057L541,1083L536,1078L530,1093L520,1100L509,1173L495,1179L490,1193L495,1210L477,1213L467,1198L454,1198L446,1164L417,1173L405,1196L395,1188L393,1179L386,1179L381,1174L369,1178L367,1152L385,1128L384,1117L396,1096L395,1070L405,1029L418,1022L412,977L415,971L421,973L427,960L423,948L436,917L434,899L440,895L438,866L467,850L485,857L499,849L503,855L531,855L537,846L553,846L566,840L574,798L591,800L610,790Z", "4": "M356,1368L354,1295L358,1284L365,1290L373,1277L377,1278L375,1260L387,1251L381,1236L386,1222L383,1195L369,1178L381,1174L393,1179L395,1188L405,1196L417,1173L446,1164L454,1198L467,1198L477,1213L495,1210L502,1246L494,1269L507,1275L505,1282L500,1295L490,1300L479,1295L482,1303L476,1309L465,1353L469,1364L459,1377L454,1368L449,1379L445,1420L453,1430L454,1444L474,1456L468,1465L460,1464L467,1474L465,1487L456,1487L454,1477L439,1474L431,1462L415,1468L406,1463L399,1475L391,1473L382,1480L365,1478L368,1437L356,1368Z", "5": "M362,1563L376,1500L365,1478L382,1480L391,1473L396,1477L406,1463L415,1468L431,1462L439,1474L454,1477L456,1487L473,1492L472,1503L479,1507L479,1533L492,1550L489,1562L475,1571L471,1579L457,1562L450,1569L442,1554L408,1558L410,1580L392,1583L391,1597L381,1602L382,1621L374,1628L380,1636L365,1637L364,1647L350,1656L341,1652L342,1646L355,1631L360,1614L351,1603L356,1590L348,1570L362,1563Z", "13": "M432,1553L443,1555L450,1569L459,1563L470,1578L484,1565L491,1592L498,1584L508,1589L499,1656L506,1661L502,1673L507,1685L487,1688L478,1664L472,1663L464,1666L456,1645L426,1653L417,1674L404,1678L385,1663L378,1668L351,1657L364,1647L365,1637L380,1636L374,1628L382,1621L381,1602L391,1597L392,1583L410,1580L408,1558L432,1553Z", "10": "M103,2612L119,2623L101,2628L95,2616L103,2617L103,2612ZM174,2438L174,2446L164,2445L176,2448L191,2440L207,2443L202,2448L207,2451L200,2455L212,2467L206,2476L218,2487L217,2494L210,2491L191,2499L190,2508L199,2513L182,2513L184,2503L181,2521L206,2539L208,2548L199,2549L196,2540L192,2545L198,2549L192,2545L184,2545L201,2557L204,2567L195,2565L207,2573L188,2575L186,2569L184,2581L192,2592L174,2588L181,2601L162,2595L155,2599L130,2586L151,2546L154,2525L147,2511L150,2487L159,2475L159,2454L164,2450L159,2440L174,2438ZM258,2410L242,2412L238,2419L243,2430L235,2435L233,2430L233,2439L183,2434L192,2420L201,2424L206,2413L219,2410L207,2411L196,2421L188,2409L190,2420L181,2419L176,2406L168,2358L176,2352L177,2327L187,2315L182,2306L189,2284L197,2290L209,2287L213,2294L239,2295L278,2328L319,2326L342,2318L331,2335L343,2366L335,2396L341,2403L343,2418L337,2421L348,2439L345,2456L350,2471L335,2479L323,2471L313,2474L317,2498L325,2501L327,2509L313,2530L318,2554L350,2580L349,2591L336,2592L333,2599L340,2608L338,2615L346,2614L362,2625L348,2639L356,2655L349,2667L339,2653L321,2656L321,2650L305,2644L300,2627L287,2640L265,2637L262,2624L258,2634L251,2630L242,2634L256,2621L242,2613L241,2592L256,2583L253,2573L257,2563L271,2571L261,2555L268,2557L269,2551L258,2537L261,2511L288,2518L259,2489L280,2479L291,2510L296,2509L289,2490L297,2485L291,2486L290,2480L299,2477L290,2474L293,2457L277,2464L256,2451L275,2433L302,2426L305,2411L302,2397L296,2426L281,2432L258,2410Z", "14": "M257,2189L254,2203L284,2203L300,2211L310,2207L306,2211L310,2213L334,2202L352,2210L353,2244L361,2251L354,2270L342,2269L342,2282L356,2296L349,2304L342,2302L339,2315L330,2323L278,2328L239,2295L213,2294L209,2287L197,2290L187,2284L192,2273L190,2256L207,2245L221,2257L225,2251L228,2254L225,2247L235,2253L224,2244L232,2240L225,2240L227,2233L239,2231L231,2229L236,2224L232,2226L232,2219L221,2235L222,2246L217,2241L213,2247L213,2229L225,2214L226,2199L233,2202L244,2190L257,2189Z", "9": "M264,2019L276,2027L287,2025L295,2044L319,2060L330,2059L338,2068L349,2064L356,2091L379,2069L403,2069L410,2077L411,2103L424,2120L419,2130L416,2136L390,2140L374,2153L379,2188L366,2213L371,2216L368,2224L341,2207L334,2202L310,2213L306,2211L310,2207L300,2211L284,2203L254,2203L257,2189L244,2190L233,2202L226,2199L227,2185L203,2108L214,2100L223,2109L219,2094L239,2078L239,2070L229,2064L244,2041L244,2032L236,2029L240,2022L264,2019Z", "8": "M223,2090L218,2097L223,2109L214,2100L203,2108L209,2068L191,2032L197,2006L190,1994L198,1975L213,1984L230,1977L233,1945L228,1937L235,1935L236,1921L237,1932L246,1933L248,1913L254,1905L261,1906L262,1921L274,1927L284,1945L274,1952L296,1951L312,1963L305,1979L336,1978L344,1971L363,1973L368,1960L376,1969L402,1971L391,1987L400,2009L392,2029L399,2042L395,2046L410,2071L379,2069L356,2091L349,2064L338,2068L330,2059L319,2060L295,2044L287,2025L274,2026L264,2018L240,2022L236,2029L244,2032L244,2041L229,2065L239,2070L239,2078L223,2090Z", "16": "M299,1955L274,1952L284,1945L279,1933L262,1921L261,1906L255,1904L265,1861L298,1876L297,1886L308,1881L316,1885L319,1872L330,1886L343,1885L352,1895L371,1901L382,1914L387,1904L405,1899L409,1929L400,1928L395,1944L401,1957L391,1958L402,1971L376,1969L368,1960L363,1973L344,1971L336,1978L305,1980L313,1965L299,1955Z", "7": "M325,1729L351,1754L355,1746L380,1751L379,1743L399,1739L413,1747L428,1746L441,1759L447,1753L462,1761L461,1777L448,1779L444,1787L456,1792L455,1806L461,1812L457,1824L466,1841L457,1848L462,1852L457,1876L444,1874L440,1884L434,1887L433,1903L419,1900L412,1910L400,1896L382,1914L371,1901L352,1895L343,1885L330,1886L321,1873L316,1885L308,1881L297,1886L294,1881L300,1877L287,1874L287,1867L264,1861L281,1839L277,1816L288,1806L296,1782L311,1771L313,1749L325,1729Z", "6": "M325,1707L327,1673L341,1650L361,1663L363,1659L378,1668L385,1663L404,1678L417,1674L426,1653L455,1645L464,1666L478,1664L491,1699L466,1735L471,1740L462,1761L447,1753L441,1759L428,1746L413,1747L399,1739L379,1743L380,1751L355,1746L351,1754L323,1729L325,1707Z", "0": "M193,3177L256,3177L256,3241L193,3239L193,3177Z"};
+/* Datos de referencia/ejemplo: reemplazar por fuentes en vivo (ver guía) */
+let CL=[
+ {lab:'Población',val:'18.480.432',sub:'Censo 2024 · INE'},
+ {lab:'Desempleo nacional',val:'8,5%',sub:'INE, trimestre móvil · aprox.'},
+ {lab:'Turistas extranjeros',val:'≈5,2 millones',sub:'llegadas en 2024 · Sernatur · aprox.'},
+ {lab:'Tasa de homicidios',val:'6,0',sub:'por cada 100 mil habitantes · 2024 · aprox.'},
+ {lab:'Calidad de vida',val:'0,878',sub:'Índice de Desarrollo Humano ONU · puesto 45 · aprox.'},
+ {lab:'Bencina 93, promedio país',val:'$1.302/L',sub:'+$4,2 esta semana · ENAP · ejemplo'}];
+let ci=0;
+function drawCl(){const d=CL[ci];$('cl').innerHTML=`<div class="clh"><span>Chile en cifras</span><span class="mini">${CL.map((_,i)=>`<i class="${i===ci?'on':''}"></i>`).join('')}</span></div><div class="fx" id="clx"><div class="lab">${esc(d.lab)}</div><div class="val">${esc(d.val)}</div><div class="sub">${esc(d.sub)}</div></div>`}
+drawCl();
+setInterval(()=>{const x=$('clx');x.classList.add('fade');setTimeout(()=>{ci=(ci+1)%CL.length;drawCl()},450)},20000);
+function drawCl0(){ci=ci%CL.length;drawCl()}
+
+/* regiones: [código, nombre, capital, lat, lon, temp, clima, humedad, UV, [bencinera, comuna, $/L], [[evento, día]], [comida x3], punto del cóndor] */
+const R=[
+[15,'Arica y Parinacota','Arica',-18.48,-70.31,24,'Despejado',68,11,['Copec','Arica',1259],[['Ensayo abierto de comparsas del carnaval andino',4],['Cine al aire libre en playa Chinchorro',5]],['Picante de guatita en picantería del centro','Ceviche en el terminal pesquero','Aceitunas de Azapa en el Agro'],[522,110]],
+[1,'Tarapacá','Iquique',-20.21,-70.15,23,'Nubosidad parcial',70,11,['Shell','Alto Hospicio',1249],[['Feria costumbrista en Plaza Prat',5],['Obra en el Teatro Municipal de Iquique',3]],['Mariscos del Mercado Centenario','Cocinería del terminal pesquero','Alfajores de La Tirana'],[541,282]],
+[2,'Antofagasta','Antofagasta',-23.65,-70.40,21,'Despejado',66,11,['Copec','Antofagasta',1275],[['Muestra en el Museo Regional',4],['Concierto en el Teatro Municipal',6]],['Pescado frito en caleta Coloso','Picada del Mercado Central','Cocina andina en San Pedro de Atacama'],[564,614]],
+[3,'Atacama','Copiapó',-27.37,-70.33,27,'Despejado',40,12,['Aramco','Copiapó',1289],[['Feria de la uva y el vino',5],['Observación astronómica guiada',6]],['Pajarete y dulces del valle','Cocinería del Mercado de Copiapó','Pescado frito en Caldera'],[499,999]],
+[4,'Coquimbo','La Serena',-29.90,-71.25,19,'Nublado matinal',75,10,['Copec','La Serena',1295],[['Feria del pisco y la papaya en Vicuña',5],['Concierto en el Centro Cultural Santa Inés',4]],['Mariscal en el terminal de Coquimbo','Empanadas de mariscos en La Herradura','Papayas al jugo en el Elqui'],[421,1322]],
+[5,'Valparaíso','Valparaíso',-33.05,-71.62,20,'Nubosidad parcial',72,9,['Shell','Viña del Mar',1312],[['Recorrido patrimonial por los cerros',6],['Festival de teatro en el Parque Cultural',4]],['Chorrillana en un clásico porteño','Empanadas de mariscos en Concón','Picadas del Mercado Cardonal'],[413,1539]],
+[13,'Metropolitana','Santiago',-33.45,-70.67,29,'Despejado',30,11,['Copec','Maipú',1305],[['Feria del libro en el GAM',4],['Concierto gratuito en el Parque O’Higgins',6]],['Caldillo de congrio en el Mercado Central','Cafés y bistrós del barrio Lastarria','Sánguches en fuentes de soda del centro'],[440,1620]],
+[6,'O’Higgins','Rancagua',-34.17,-70.74,28,'Despejado',35,11,['Aramco','Rancagua',1301],[['Fiesta de la vendimia en Santa Cruz',5],['Rodeo y ramada en Rancagua',6]],['Viñas con restaurante en Colchagua','Pastel de choclo en picada rancagüina','Mote con huesillo en el centro'],[406,1703]],
+[7,'Maule','Talca',-35.43,-71.67,27,'Despejado',38,11,['Copec','Talca',1298],[['Muestra campesina en Talca',5],['Concierto en el Teatro Regional del Maule',4]],['Cocinerías del Mercado de Talca','Almuerzo en viña del valle del Maule','Tortillas de rescoldo en Curicó'],[373,1822]],
+[16,'Ñuble','Chillán',-36.61,-72.10,26,'Despejado',42,10,['Shell','Chillán',1296],[['Artesanía en greda de Quinchamalí',4],['Festival de folclor',6]],['Longanizas en el mercado de Chillán','Cocinerías de la Feria de Chillán','Pan amasado en San Carlos'],[330,1925]],
+[8,'Biobío','Concepción',-36.83,-73.05,19,'Chubascos',70,9,['Copec','Talcahuano',1302],[['Recital en el Teatro Biobío',5],['Feria del libro de Concepción',4]],['Mariscos en caleta Tumbes','Completos en un clásico penquista','Cocinerías del Mercado de Concepción'],[295,2010]],
+[9,'La Araucanía','Temuco',-38.74,-72.60,18,'Lluvia débil',75,8,['Shell','Temuco',1308],[['Feria mapuche en el Mercado de Temuco',5],['Música en vivo en Pucón',6]],['Catutos y muday de cocina mapuche','Cocinería del Mercado Municipal','Kuchen en Villarrica'],[305,2125]],
+[14,'Los Ríos','Valdivia',-39.81,-73.25,16,'Lluvia',82,7,['Copec','Valdivia',1314],[['Cine en el Centro Cultural de Valdivia',4],['Feria fluvial de artesanos y productores',5]],['Pescados del día en el mercado fluvial','Cervecerías artesanales de Valdivia','Kuchen y chocolates en la costanera'],[281,2261]],
+[10,'Los Lagos','Puerto Montt',-41.47,-72.94,15,'Lluvia',85,6,['Copec','Puerto Montt',1318],[['Feria de artesanía chilota en Angelmó',5],['Fiesta costumbrista en Chiloé',6]],['Curanto en Angelmó','Milcao y chapalele en Castro','Salmón ahumado en Puerto Varas'],[273,2450]],
+[11,'Aysén','Coyhaique',-45.57,-72.07,13,'Nubosidad parcial',74,5,['Copec','Coyhaique',1365],[['Muestra de cine patagónico',4],['Fiesta costumbrista patagona',6]],['Cordero al palo en quincho local','Trucha a la mantequilla','Calafate en pastelería de Coyhaique'],[244,2908]],
+[12,'Magallanes','Punta Arenas',-53.16,-70.92,9,'Viento fuerte',62,4,['Copec','Punta Arenas',1095],[['Muestra en el Museo Regional de Magallanes',4],['Fiesta del cordero',6]],['Cordero magallánico al asador','Centolla en la costanera','Chocolates artesanales del centro'],[285,3416]]
+].map(a=>({code:a[0],n:a[1],cap:a[2],lat:a[3],lon:a[4],t:a[5],c:a[6],h:a[7],uv:a[8],fuel:a[9],ev:a[10],food:a[11],pt:a[12],live:false}));
+const WC=c=>c===0?'Despejado':c<=3?'Nubosidad parcial':c<=48?'Niebla':c<=67?'Lluvia':c<=77?'Nieve':c<=82?'Chubascos':'Tormenta';
+const UVL=u=>u<3?'bajo':u<6?'moderado':u<8?'alto':u<11?'muy alto':'extremo';
+const loadWx=()=>fetch('https://api.open-meteo.com/v1/forecast?latitude='+R.map(r=>r.lat).join(',')+'&longitude='+R.map(r=>r.lon).join(',')+'&current=temperature_2m,relative_humidity_2m,uv_index,weather_code&timezone=America%2FSantiago')
+ .then(r=>r.json()).then(j=>{(Array.isArray(j)?j:[j]).forEach((x,i)=>{const c=x&&x.current;if(R[i]&&c){R[i].t=Math.round(c.temperature_2m);R[i].h=Math.round(c.relative_humidity_2m);if(typeof c.uv_index==='number')R[i].uv=Math.round(c.uv_index);R[i].c=WC(c.weather_code);R[i].live=true}});drawReg()}).catch(()=>{});
+loadWx();setInterval(loadWx,30*60000);
+/* fecha de cada evento: día de la semana actual (1=lunes … 7=domingo) */
+const fdate=iso=>{const d=new Date(iso+'T12:00:00');return isNaN(d)?iso:d.toLocaleDateString('es-CL',{weekday:'short',day:'numeric',month:'short'})};
+function dia(n){if(typeof n==='string')return fdate(n);const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Santiago'}));const d=new Date(now);d.setDate(now.getDate()-((now.getDay()+6)%7)+n-1);return d.toLocaleDateString('es-CL',{weekday:'short',day:'numeric',month:'short'})}
+
+const wing='M-10,-16 C-50,-40 -110,-42 -150,-26 L-166,-20 L-150,-14 L-164,-8 L-148,-4 L-160,3 L-142,5 L-150,12 L-128,10 C-90,16 -45,18 -10,14 Z';
+$('map').innerHTML=`<svg viewBox="-40 -60 860 3970" preserveAspectRatio="xMidYMid meet">
+ ${Object.entries(PATHS).map(([k,d])=>`<path id="p${k}" d="${d}" fill="#2f5fc9"/>`).join('')}
+ <g id="condor" style="transform:translate(522px,110px) scale(1.9)">
+  <ellipse cx="30" cy="40" rx="120" ry="22" fill="#000" opacity=".3"/>
+  <g class="wing"><path d="${wing}" fill="#111" stroke="#fff" stroke-width="4" stroke-opacity=".7"/><path d="M-18,6 C-55,9 -95,8 -126,6" stroke="#f2f2f2" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+  <g class="wing r"><path d="${wing}" fill="#111" stroke="#fff" stroke-width="4" stroke-opacity=".7"/><path d="M-18,6 C-55,9 -95,8 -126,6" stroke="#f2f2f2" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+  <path d="M-13,-12 L13,-12 L9,-50 L-9,-50 Z" fill="#111"/>
+  <ellipse rx="17" ry="34" fill="#1a1a1a"/>
+  <ellipse cy="28" rx="15" ry="9" fill="#fff"/>
+  <circle cy="41" r="9" fill="#c98f7a"/><path d="M-3,48 L0,57 L3,48 Z" fill="#e9d6a6"/>
+ </g></svg>`;
+const condor=$('condor');
+const TABS=['Clima','Bencina','Cultura','Comida'];
+let cur=0,page=0,ang=0,away=false;
+function pageHtml(r){
+ if(page===0)return`<h4>Clima ahora en ${esc(r.cap)}</h4><div class="trio"><div><b>${esc(r.t)}°</b><span>${esc(r.c)}</span></div><div><b>${esc(r.h)}%</b><span>Humedad</span></div><div><b>${esc(r.uv)}</b><span>UV ${esc(UVL(r.uv))}</span></div></div><div class="li">${r.uv>=8?'Usa bloqueador y evita el sol entre 11 y 17 h.':'Índice UV '+esc(UVL(r.uv))+' durante la tarde.'}${r.live?'':' <small>Datos de ejemplo</small>'}</div>`;
+ if(page===1)return`<h4>Bencina 93 más barata</h4><div class="price">$${esc(r.fuel[2].toLocaleString('es-CL'))}/L</div><div class="li"><small>${esc(r.fuel[0])}</small>${esc(r.fuel[1])}</div><div class="li"><small>Fuente</small>Bencina en Línea (CNE)${r.fuelLive?'':' · ejemplo'}</div>`;
+ if(page===2)return`<h4>Cultura esta semana</h4>${r.ev.length?r.ev.map(e=>`<div class="li"><small>${esc(dia(e[1]))}</small>${esc(e[0])}</div>`).join(''):'<div class="li">Sin eventos confirmados esta semana</div>'}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
+ return`<h4>Dónde comer</h4>${r.food.map(f=>`<div class="li">${esc(f)}</div>`).join('')}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
+}
+function drawReg(){
+ const r=R[cur];
+ $('reg').innerHTML=`<div class="rnum"><span>Región ${cur+1} de 16</span><span>norte → sur</span></div>
+ <div class="dots">${R.map((_,i)=>`<i class="${i===cur?'on':i<cur?'past':''}"></i>`).join('')}</div>
+ <div class="fx" id="rx"><p class="rname">${esc(r.n)}</p><p class="rcap">Capital: ${esc(r.cap)}</p></div>
+ <div class="tabs">${TABS.map((t,i)=>`<span class="${i===page?'on':''}">${t}</span>`).join('')}</div>
+ <div class="pg fx" id="pg">${pageHtml(r)}</div>`;
+}
+function setPage(p){const el=$('pg');if(el)el.classList.add('fade');setTimeout(()=>{page=p;drawReg()},450)}
+function moveCondor(to,from,dur){
+ if(from){const t=Math.atan2(to[1]-from[1],to[0]-from[0])*180/Math.PI-90;ang+=((t-ang)%360+540)%360-180}
+ condor.style.transitionDuration=dur+'ms';
+ condor.style.transform=`translate(${to[0]}px,${to[1]}px) rotate(${ang}deg) scale(1.9)`;
+}
+let arriveT,pageT;
+function flyTo(i){
+ clearTimeout(arriveT);clearInterval(pageT);
+ $('p'+R[cur].code).setAttribute('fill','#2f5fc9');
+ const from=R[cur].pt,long=Math.abs(i-cur)>3,dur=away?0:(long?4500:2600);
+ if(!away)moveCondor(R[i].pt,from,dur);
+ const x=$('rx'),pg=$('pg');if(x)x.classList.add('fade');if(pg)pg.classList.add('fade');
+ arriveT=setTimeout(()=>{cur=i;page=0;$('p'+R[i].code).setAttribute('fill','#e2312a');drawReg();pageT=setInterval(()=>setPage((page+1)%4),10000)},Math.max(dur,450));
+}
+$('p'+R[0].code).setAttribute('fill','#e2312a');drawReg();
+pageT=setInterval(()=>setPage((page+1)%4),10000);
+let regT=setInterval(()=>flyTo((cur+1)%R.length),40000);
+function nextReg(){flyTo((cur+1)%R.length);clearInterval(regT);regT=setInterval(()=>flyTo((cur+1)%R.length),40000)}
+$('bNextR').onclick=nextReg;
+
+/* ---------- cóndor de donaciones ---------- */
+const BIG=`<svg viewBox="0 0 400 170" aria-hidden="true">
+ <g class="fw"><path d="M185,72 C150,52 105,30 52,18 L30,8 L40,18 L18,12 L34,24 L12,22 L32,32 L14,36 L42,40 C90,52 140,72 175,88 Z" fill="#141414"/>
+  <path d="M60,26 C100,38 140,56 172,76" stroke="#8a8a8a" stroke-width="2" fill="none" opacity=".6"/></g>
+ <path d="M150,84 L104,96 L110,104 L156,94 Z" fill="#111"/>
+ <ellipse cx="200" cy="86" rx="58" ry="17" fill="#1a1a1a" transform="rotate(-6 200 86)"/>
+ <g class="fw"><path d="M200,88 C245,100 290,116 338,128 L362,140 L346,140 L368,150 L344,150 L360,160 L336,156 L346,166 L318,156 C275,142 235,122 196,100 Z" fill="#0d0d0d"/>
+  <path d="M210,98 C250,112 290,128 330,144" stroke="#9a9a9a" stroke-width="2" fill="none" opacity=".5"/></g>
+ <ellipse cx="255" cy="76" rx="15" ry="12" fill="#f4f4f4"/>
+ <circle cx="270" cy="70" r="9" fill="#c98f7a"/><path d="M277,68 L290,72 L277,76 Z" fill="#e9d6a6"/><circle cx="272" cy="67" r="1.6" fill="#111"/>
+</svg>`;
+const flyer=$('flyer');const dq=[];let flying=false;
+function donation(name,label){dq.push([name,label]);if(!flying)nextDonation()}
+function nextDonation(){
+ const d=dq.shift();if(!d){flying=false;return}flying=true;
+ const nm=moderate(d[0]).ok?d[0]:'Un espectador';
+ away=true;
+ const p=R[cur].pt;moveCondor([-900,p[1]],p,1600);
+ setTimeout(()=>{condor.style.visibility='hidden';flyer.innerHTML=BIG+`<div class="who"><b>${esc(nm)}</b><span>${esc(d[1])}</span></div>`;flyer.classList.remove('go');void flyer.offsetWidth;flyer.classList.add('go')},1300);
+ setTimeout(()=>{flyer.classList.remove('go');const q=R[cur].pt;condor.style.transitionDuration='0ms';condor.style.transform=`translate(-900px,${q[1]}px) rotate(${ang}deg) scale(1.9)`;void condor.getBoundingClientRect();condor.style.visibility='visible';away=false;moveCondor(q,[-900,q[1]],2600);setTimeout(()=>{if(!away){ang+=((0-ang)%360+540)%360-180;moveCondor(R[cur].pt,null,700)}},2700)},9200);
+ setTimeout(nextDonation,12000);
+}
+
+
+/* ---------- noticias de ejemplo ---------- */
+let NEWS=['Titulares de ejemplo: conecta aquí tu fuente de noticias','Meteorología anuncia altas temperaturas en la zona central','Banco Central publica su informe de política monetaria','Temporada de cerezas: exportaciones parten hacia Asia','Torres del Paine abre su temporada alta de visitas','Metro de Santiago informa horario extendido por fin de semana largo'];
+const drawNews=()=>{$('news').innerHTML=NEWS.map(n=>`<span>${esc(n)}</span>`).join('')};drawNews();
+
+/* ---------- datos automáticos: datos.json (lo actualiza el robot de GitHub) ---------- */
+let dataLive=false;
+function loadData(){
+ fetch('datos.json?t='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  if(Array.isArray(d.cifras)&&d.cifras.length){CL=d.cifras.filter(c=>c&&c.lab&&c.val).map(c=>({lab:String(c.lab),val:String(c.val),sub:String(c.sub||'')}));drawCl0()}
+  if(Array.isArray(d.noticias)&&d.noticias.length){NEWS=d.noticias.slice(0,12).map(n=>String(n.titulo)+(n.fuente?' · '+n.fuente:''));drawNews()}
+  const rg=d.regiones||{};
+  R.forEach(r=>{const x=rg[r.code];if(!x)return;
+   if(x.bencina&&x.bencina.precio){r.fuel=[String(x.bencina.marca||''),[x.bencina.direccion,x.bencina.comuna].filter(Boolean).join(', '),Number(x.bencina.precio)];r.fuelLive=true}
+   if(Array.isArray(x.eventos)){r.ev=x.eventos.slice(0,3).map(e=>[String(e.nombre)+(e.lugar?' · '+e.lugar:''),String(e.fecha||'')]);r.agLive=true}
+   if(Array.isArray(x.comida)&&x.comida.length){r.food=x.comida.slice(0,3).map(c=>String(c.nombre)+(c.detalle?' · '+c.detalle:''));r.agLive=true}
+  });
+  dataLive=true;drawReg();
+ }).catch(()=>{});
+}
+loadData();setInterval(loadData,10*60000);
+
+/* ---------- moderación ---------- */
+const HARD=['conchetumare','ctm','maricon','culiao','culiado','qlo','hijo de puta','hdp','puta','mierda','idiota','imbecil','tonto','muere','matar'];
+const SOFT=['weon','weón','hueón','huevón','wn'];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[0@]/g,'o').replace(/[1!]/g,'i').replace(/3/g,'e').replace(/4/g,'a').replace(/(.)\1{2,}/g,'$1$1');
+function moderate(txt){
+ txt=String(txt||'');const t=' '+norm(txt)+' ';
+ if(!txt.trim())return{ok:false,why:'Mensaje vacío'};
+ if(/(https?:\/\/|www\.|\.(cl|com|net|ly)\b)/i.test(txt))return{ok:false,why:'Contiene un enlace'};
+ if(/(\+?56)?\s?9[\s.-]?\d{4}[\s.-]?\d{4}/.test(txt))return{ok:false,why:'Contiene un teléfono'};
+ if(/[\w.]+@[\w.]+\.\w+/.test(txt))return{ok:false,why:'Contiene un correo'};
+ if(HARD.some(w=>new RegExp('[^a-z]'+w.replace(/ /g,'\\s+')+'[^a-z]').test(t)))return{ok:false,why:'Lenguaje ofensivo'};
+ const letters=txt.replace(/[^a-zA-ZáéíóúñÁÉÍÓÚÑ]/g,'').length;
+ if(letters>10&&txt.replace(/[^A-ZÁÉÍÓÚÑ]/g,'').length/letters>.7)return{ok:false,why:'Todo en mayúsculas (spam)'};
+ let out=txt;SOFT.forEach(w=>{out=out.replace(new RegExp('(^|[^\\wáéíóúñ])('+w+')(?![\\wáéíóúñ])','gi'),(m,a,b)=>a+b[0]+'*'.repeat(b.length-1))});
+ return{ok:true,text:out};
+}
+let filtered=0;
+function bumpMod(){filtered++;$('modc').textContent=filtered+' filtrados'}
+function addMsg(name,text,mem,id){const d=document.createElement('div');d.className='m'+(mem?' mem':'');if(id)d.dataset.id=id;d.innerHTML=`${mem?'<span class="badge">MIEMBRO</span>':''}<b>${esc(name)}</b>${esc(text)}`;const box=$('msgs');box.appendChild(d);while(box.children.length>14)box.firstChild.remove()}
+function addPaid(name,text,amt,label,cls,id){
+ const d=document.createElement('div');d.className='paid '+(cls||(amt>=5000?'t2':''));if(id)d.dataset.id=id;
+ d.innerHTML=`<span class="amt">${esc(label||clp(amt))}</span><b>${esc(name)}</b>${esc(text)}`;
+ const p=$('pins');p.prepend(d);while(p.children.length>2)p.lastChild.remove();
+ setTimeout(()=>d.remove(),(amt>=5000?120:amt>=3000?60:30)*1000);
+}
+function removeId(id){document.querySelectorAll('[data-id]').forEach(e=>{if(e.dataset.id===id)e.remove()})}
+function log(el,html){const d=document.createElement('div');d.innerHTML=html;$(el).prepend(d)}
+
+/* ---------- encuestas (10 minutos) ---------- */
+const DUR=600;
+const DEFQ=[{q:'¿Qué región te gustaría visitar este verano?',o:['Atacama','Los Lagos','Aysén','Magallanes'],by:''},{q:'¿Cómo te mueves al trabajo?',o:['Metro o bus','Auto','Bicicleta','Teletrabajo'],by:''},{q:'¿Te alcanza el sueldo a fin de mes?',o:['Sí','A veces','No'],by:''}];
+let queue=YT?[]:[{q:'¿Mejor cazuela: de vacuno o de ave?',o:['Vacuno','Ave'],by:'Pancho_Chillán',amt:2000,label:'$2.000'}];
+let poll,di=0,endAt=0,voters=new Set();
+function startPoll(){
+ queue.sort((a,b)=>b.amt-a.amt);
+ const src=queue.length?queue.shift():DEFQ[di++%DEFQ.length];
+ poll={...src,v:src.o.map(()=>YT?0:Math.floor(Math.random()*40))};voters=new Set();endAt=Date.now()+DUR*1000;drawPoll();drawQueue();
+}
+function drawPoll(){
+ const tot=poll.v.reduce((a,b)=>a+b,0),left=Math.max(0,Math.round((endAt-Date.now())/1000));
+ $('poll').innerHTML=`<div class="ph"><span>ENCUESTA EN VIVO</span><span>${Math.floor(left/60)}:${String(left%60).padStart(2,'0')} · ${esc(tot)} votos</span></div><div class="pq">${esc(poll.q)}</div>`+
+ poll.o.map((o,i)=>{const p=tot?Math.round(poll.v[i]/tot*100):0;return`<div class="opt"><i style="width:${p}%"></i><span>!${i+1} ${esc(o)}</span><b>${p}%</b></div>`}).join('')+
+ `<div class="pby">${poll.by?'Propuesta por '+esc(poll.by)+' ('+esc(poll.label||clp(poll.amt))+')':'Pregunta del canal · Super Chat con !pregunta para proponer la próxima'}</div>`;
+}
+function drawVoteBtns(){$('voteBtns').innerHTML=poll.o.map((o,i)=>`<button type="button" data-i="${i}">Votar ${esc(o)}</button>`).join('')}
+function vote(who,i){if(i<0||i>=poll.o.length||voters.has(who))return false;voters.add(who);poll.v[i]++;drawPoll();return true}
+$('voteBtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b){poll.v[+b.dataset.i]++;drawPoll()}});
+function drawQueue(){drawVoteBtns();$('queue').innerHTML=queue.length?queue.slice().sort((a,b)=>b.amt-a.amt).map(q=>`<div class="q"><span>${esc(q.q)} · ${esc(q.by)}</span><b>${esc(q.label||clp(q.amt))}</b></div>`).join(''):'Vacía: saldrá una pregunta del canal.'}
+setInterval(()=>{if(!YT&&Math.random()<.35)poll.v[Math.floor(Math.random()*poll.o.length)]++;if(Date.now()>=endAt)startPoll();else drawPoll()},1000);
+$('bNextQ').onclick=()=>startPoll();
+function proposeQ(text,by,amt,label){
+ const parts=text.replace(/^!pregunta\s*/i,'').split(/[\/|]/).map(s=>s.trim()).filter(Boolean);
+ let q=parts[0]||'',opts=parts.slice(1);if(opts.length===0)opts=['Sí','No'];
+ if(opts.length>4)return{ok:false,why:'Más de 4 opciones'};
+ const bad=[q,...opts].map(moderate).find(r=>!r.ok);if(bad)return bad;
+ queue.push({q,o:opts,by,amt,label});drawQueue();return{ok:true};
+}
+startPoll();
+
+/* ---------- simulador ---------- */
+function submitChat(name,msg,amt,mem){
+ const r=moderate(msg);
+ if(!r.ok){bumpMod();log('logChat',`<span class="bad">Rechazado</span> (${esc(r.why)}): “${esc(msg)}”${amt?` · no se muestra el Super Chat de ${esc(clp(amt))}`:''}`);return}
+ if(amt){addPaid(name,r.text,amt);donation(name,clp(amt));log('logChat',`<span class="ok">Super Chat</span> ${esc(clp(amt))} aprobado por el filtro`)}
+ else{addMsg(name,r.text,mem);log('logChat',`<span class="ok">Publicado</span>${mem?' como miembro':''}${r.text!==msg?' con palabras censuradas':''}`)}
+}
+$('fChat').addEventListener('submit',e=>{e.preventDefault();submitChat($('cName').value||'Anónimo',$('cMsg').value,+$('cAmt').value,$('cMem').checked);$('cMsg').value=''});
+$('bBad').onclick=()=>submitChat($('cName').value||'Anónimo','Este stream es pa puro imbécil, sígueme en www.spam.cl',+$('cAmt').value,$('cMem').checked);
+$('bDon').onclick=()=>{const n=$('cName').value||'Anónimo';addPaid(n,'¡Vamos Chile!',5000);donation(n,'$5.000')};
+$('bJoin').onclick=()=>{const n=$('cName').value||'Anónimo';$('cMem').checked=true;addPaid(n,'¡Se hizo miembro del canal!',3000,'MIEMBRO','memnew');log('logChat','<span class="ok">Nuevo miembro</span>: desde ahora sus mensajes salen destacados')};
+$('fQ').addEventListener('submit',e=>{e.preventDefault();
+ const amt=+$('qAmt').value,r=proposeQ($('qText').value+' / '+$('qOpts').value.split(',').join(' / '),$('cName').value||'Anónimo',amt,clp(amt));
+ if(!r.ok){bumpMod();log('logQ',`<span class="bad">Rechazada</span> (${esc(r.why)})`);return}
+ log('logQ',`<span class="ok">Aprobada</span> y en cola por ${esc(clp(amt))}`);
+});
+
+/* ---------- audiencia simulada (solo sin YouTube) ---------- */
+if(!YT){
+ const BOT=[['Pato_Valpo','Saludos desde el puerto!'],['Feña','La UF no para de subir',1],['Joaco','Ese weon del frente me quitó el estacionamiento'],['Seba_CL','compren cripto en www.estafa.cl'],['Vale','Que lindo Aysén, quiero ir'],['Nico','El cobre manda en Antofagasta',1],['Maca','!2'],['Rodri','idiota el que no vota'],['Cata','Hola desde Punta Arenas, aquí corre viento'],['Tomás','LLAMEN AL 9 8765 4321 YA'],['Javi','¿Cuándo muestran Los Ríos?'],['Dani','Buena idea el cóndor',1]];
+ let bi=0;setInterval(()=>{const[n,m,mem]=BOT[bi++%BOT.length];const r=moderate(m);if(!r.ok)bumpMod();else if(/^!\d$/.test(m))vote(n+bi,+m[1]-1);else addMsg(n,r.text,mem)},2600);
+ setTimeout(()=>{addPaid('Ignacia_Talca','Que viva el Maule y su vino!',3000);donation('Ignacia_Talca','$3.000')},4000);
+ setTimeout(()=>addPaid('Benja_Iquique','¡Se hizo miembro del canal!',3000,'MIEMBRO','memnew'),9000);
+}
+
+/* ---------- conexión real a YouTube: ?yt=ID_VIDEO&key=CLAVE_API ---------- */
+if(YT&&KEY){
+ $('csrc').textContent='Chat de YouTube · moderado';
+ const API='https://www.googleapis.com/youtube/v3/';
+ let chatId,page='',first=true;
+ const status=t=>$('srcnote').textContent=t;
+ fetch(`${API}videos?part=liveStreamingDetails&id=${encodeURIComponent(YT)}&key=${encodeURIComponent(KEY)}`).then(r=>r.json()).then(j=>{
+  chatId=j.items&&j.items[0]&&j.items[0].liveStreamingDetails&&j.items[0].liveStreamingDetails.activeLiveChatId;
+  if(!chatId){status('YouTube: ese video no tiene un chat en vivo activo');return}
+  status('Conectado al chat de YouTube');readChat();
+ }).catch(()=>status('YouTube: no se pudo conectar (revisa la clave)'));
+ function readChat(){
+  fetch(`${API}liveChat/messages?liveChatId=${encodeURIComponent(chatId)}&part=snippet,authorDetails&maxResults=200&key=${encodeURIComponent(KEY)}${page?'&pageToken='+encodeURIComponent(page):''}`).then(r=>r.json()).then(j=>{
+   if(j.error){status('YouTube: '+j.error.message);setTimeout(readChat,30000);return}
+   page=j.nextPageToken||page;
+   if(!first)(j.items||[]).forEach(handle);first=false;
+   setTimeout(readChat,Math.max(8000,j.pollingIntervalMillis||0));
+  }).catch(()=>setTimeout(readChat,15000));
+ }
+ function handle(it){
+  const s=it.snippet||{},a=it.authorDetails||{},name=a.displayName||'Anónimo',mem=!!a.isChatSponsor;
+  if(s.type==='messageDeletedEvent'){removeId(s.messageDeletedDetails&&s.messageDeletedDetails.deletedMessageId);return}
+  if(s.type==='newSponsorEvent'||s.type==='memberMilestoneChatEvent'){addPaid(name,s.type==='newSponsorEvent'?'¡Se hizo miembro del canal!':'¡Sigue siendo miembro!',3000,'MIEMBRO','memnew',it.id);return}
+  if(s.type==='membershipGiftingEvent'){addPaid(name,'¡Regaló membresías!',3000,'MIEMBRO','memnew',it.id);return}
+  if(s.type==='superStickerEvent'){donation(name,(s.superStickerDetails&&s.superStickerDetails.amountDisplayString)||'Super Sticker');return}
+  if(s.type==='superChatEvent'){
+   const sc=s.superChatDetails||{},txt=sc.userComment||'',amt=(sc.amountMicros||0)/1e6*(sc.currency==='CLP'?1:(sc.currency==='USD'?IND[0].v:IND[1].v)),label=sc.amountDisplayString||'';
+   if(/^!pregunta/i.test(txt)){const r=proposeQ(txt,name,amt,label);if(!r.ok)bumpMod();return}
+   const r=moderate(txt||'Gracias');if(!r.ok){bumpMod();return}
+   addPaid(name,r.text,amt,label,'',it.id);donation(name,label);return;
+  }
+  if(s.type==='textMessageEvent'){
+   const txt=(s.textMessageDetails&&s.textMessageDetails.messageText)||s.displayMessage||'';
+   const v=txt.trim().match(/^!([1-4])$/);if(v){vote(a.channelId||name,+v[1]-1);return}
+   const r=moderate(txt);if(!r.ok){bumpMod();return}
+   addMsg(name,r.text,mem,it.id);
+  }
+ }
+}
+}
+</script>
+</html>
