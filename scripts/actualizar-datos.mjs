@@ -32,7 +32,7 @@ await paso("Noticias", async () => {
 
 // ---------- Desempleo nacional (INE vía mindicador.cl) ----------
 // Noticias: en cada corrida (cada 10 minutos). El resto (desempleo, bencina, ENAP) cada 30 minutos.
-const completo = !d.completo_actualizado || Date.now() - Date.parse(d.completo_actualizado) > 25 * 60000;
+const completo = !!process.env.COMPLETO || !d.completo_actualizado || Date.now() - Date.parse(d.completo_actualizado) > 25 * 60000;
 if (completo) {
 await paso("Desempleo", async () => {
   const j = await getJSON("https://mindicador.cl/api/tasa_desempleo");

@@ -32,6 +32,7 @@ jobs:
         run: node scripts/actualizar-datos.mjs
         env:
           CNE_TOKEN: ${{ secrets.CNE_TOKEN }}
+          COMPLETO: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}   # al ejecutar a mano se actualiza todo
 
       - name: Eventos y comida (una vez por semana)
         run: node scripts/actualizar-semanal.mjs
