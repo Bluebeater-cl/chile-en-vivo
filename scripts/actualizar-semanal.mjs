@@ -47,7 +47,7 @@ await paso("Eventos (Ticketmaster)", async () => {
 });
 
 // ---------- Comida: OpenStreetMap (Overpass). Pocas consultas por semana, con reintentos ----------
-const SERVIDORES = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+const SERVIDORES = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
 const COCINA = {
   chilean: "cocina chilena", regional: "cocina regional", seafood: "pescados y mariscos", fish: "pescados",
   peruvian: "cocina peruana", italian: "italiana", pizza: "pizzas", sushi: "sushi", japanese: "japonesa",
@@ -64,34 +64,43 @@ async function overpass(q) {
     try {
       const r = await fetch(srv, {
         method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", "User-Agent": UA },
-        body: "data=" + encodeURIComponent(q), signal: AbortSignal.timeout(60000),
+        body: "data=" + encodeURIComponent(q), signal: AbortSignal.timeout(180000),
       });
       if (r.ok) return await r.json();
       console.warn(`  Overpass ${srv} HTTP ${r.status}, reintento`);
     } catch (e) { console.warn(`  Overpass ${srv}: ${e.message}`); }
-    await espera(15000 * (intento + 1));
+    await espera(30000 * (intento + 1));
   }
   throw new Error("Overpass no respondió");
 }
 
 // número de semana: los locales van rotando cada semana
 const semana = Math.floor(Date.now() / (7 * 86400000));
-for (const r of REGIONES) {
-  await paso(`Comida ${r.capital}`, async () => {
-    const j = await overpass(`[out:json][timeout:40];nwr(around:2500,${r.lat},${r.lon})["amenity"~"^(restaurant|cafe)$"]["name"]["cuisine"];out tags 80;`);
-    const locales = (j.elements || []).map((e) => e.tags).filter((t) => t && t.name && t.cuisine)
-      .sort((a, b) => a.name.localeCompare(b.name));
-    if (locales.length < 3) throw new Error(`solo ${locales.length} locales con datos`);
+// Una sola consulta para las 16 capitales: menos carga para el servidor gratuito
+await paso("Comida (OpenStreetMap)", async () => {
+  const zonas = REGIONES.map((r) => `nwr(around:2500,${r.lat},${r.lon})["amenity"~"^(restaurant|cafe)$"]["name"]["cuisine"];`).join("");
+  const j = await overpass(`[out:json][timeout:150];(${zonas});out center tags;`);
+  const porRegion = {};
+  for (const e of j.elements || []) {
+    const t = e.tags, lat = e.lat ?? e.center?.lat, lon = e.lon ?? e.center?.lon;
+    const reg = t && t.name && t.cuisine && regionPorPunto(lat, lon);
+    if (reg) (porRegion[reg.codigo] ||= []).push(t);
+  }
+  let n = 0;
+  for (const r of REGIONES) {
+    const locales = (porRegion[r.codigo] || []).sort((a, b) => a.name.localeCompare(b.name));
+    if (locales.length < 3) continue; // se mantiene lo anterior
     const ini = (semana * 3) % locales.length;
-    const elegidos = [0, 1, 2].map((k) => locales[(ini + k) % locales.length]);
-    (d.regiones[r.codigo] ||= {}).comida = elegidos.map((t) => ({
+    (d.regiones[r.codigo] ||= {}).comida = [0, 1, 2].map((k) => locales[(ini + k) % locales.length]).map((t) => ({
       nombre: corto(t.name, 40),
       detalle: corto([cocina(t.cuisine), t["addr:street"]].filter(Boolean).join(" · "), 45),
     }));
-    exitos++;
-  });
-  await espera(3000); // respetar el servidor gratuito
-}
+    n++;
+  }
+  console.log(`  ${(j.elements || []).length} locales, ${n} capitales actualizadas`);
+  if (!n) throw new Error("sin locales");
+  exitos++;
+});
 
 // si todo falló, se reintenta en la próxima corrida en vez de esperar una semana
 if (exitos > 0) d.semanal_actualizado = new Date().toISOString();
