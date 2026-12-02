@@ -39,15 +39,24 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .wing{animation:flap 1.1s ease-in-out infinite}.wing.r{animation-name:flapr}
 @keyframes flap{50%{transform:scaleX(.72) skewY(4deg)}}@keyframes flapr{50%{transform:scale(-.72,1) skewY(-4deg)}}
 .wing.r{transform:scaleX(-1)}
-.info{display:grid;grid-template-rows:14cqw 1fr;gap:1cqw;min-height:0}
+.info{display:grid;grid-template-rows:14.8cqw 1fr;gap:1cqw;min-height:0}
+.clwrap{perspective:120cqw;min-height:0}
+.flip{position:relative;height:100%;transform-style:preserve-3d;transition:transform 1.1s cubic-bezier(.5,0,.3,1)}.flip.on{transform:rotateY(180deg)}
+.flip>.cl{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip>.cl.back{transform:rotateY(180deg);background:linear-gradient(160deg,#5a0d12f2,#2a0609f2);border-color:#e2312a;box-shadow:0 0 0 .2cqw #e2312a66}
 .cl{padding:1cqw 1.3cqw;display:flex;flex-direction:column;gap:.35cqw;overflow:hidden}
+.sl{display:grid;gap:.15cqw}.sl div{display:grid;grid-template-columns:3.2cqw 1fr;align-items:center;gap:.6cqw;font-size:.88cqw;line-height:1.1;border-top:1px solid #ffffff1a;padding-top:.15cqw}
+.sl time{display:block;color:#b9c7ea;font-size:.75cqw;font-variant-numeric:tabular-nums}.sl b{display:block;font:700 1.3cqw/1 "Barlow Condensed";color:#ffd166}.sl b.m4{color:#ff8a80}.sl span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.al h5{margin:0;display:flex;justify-content:space-between;align-items:center;font:700 1.5cqw/1 "Barlow Condensed";letter-spacing:.06em;color:#fff}.al h5 i{font-style:normal;background:#e2312a;padding:.25cqw .5cqw;border-radius:.3cqw;animation:pulse 1.2s infinite}
+.al{gap:.3cqw}.al .mg{display:flex;align-items:center;gap:.8cqw}.al .mg b{font:700 3.6cqw/1 "Barlow Condensed";white-space:nowrap;margin-right:.3cqw}.al .mg span{font:600 1.25cqw/1.15 Inter}
+.al .dt{font-size:1cqw;color:#ffd9d6}.al .ts{font-size:.85cqw;color:#fff;background:#ffffff1c;border-radius:.35cqw;padding:.3cqw .5cqw;line-height:1.3}
 .clh{display:flex;justify-content:space-between;align-items:center;font-size:.95cqw;color:#b9c7ea}
 .cl .lab{font:600 1.6cqw/1.1 "Barlow Condensed";color:#ffd166;margin-top:.4cqw}
 .cl .val{font:700 4cqw/1 "Barlow Condensed";white-space:nowrap}
 .cl .sub{font-size:1cqw;color:#b9c7ea}
 .mini{display:flex;gap:.25cqw;width:7cqw}.mini i{flex:1;height:.3cqw;border-radius:1cqw;background:#ffffff26}.mini i.on{background:#ffd166}
 .fx{transition:opacity .45s}.fx.fade{opacity:0}
-.reg{padding:1.1cqw 1.3cqw;display:flex;flex-direction:column;gap:.75cqw;min-height:0;overflow:hidden}
+.reg{padding:1cqw 1.3cqw;display:flex;flex-direction:column;gap:.6cqw;min-height:0;overflow:hidden}
 .tabs{display:flex;gap:.3cqw;font-size:.85cqw}.tabs span{flex:1;text-align:center;padding:.3cqw 0;border-radius:.3cqw;background:#ffffff14;color:#b9c7ea}.tabs span.on{background:#ffd166;color:#1b1100;font-weight:700}
 .pg{display:flex;flex-direction:column;gap:.7cqw}
 .pg h4{margin:0;font:600 1.6cqw/1 "Barlow Condensed";color:#ffd166}
@@ -144,7 +153,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
     </div>
     <div class="mid">
       <div class="map pan" id="map"></div>
-      <div class="info"><div class="cl pan" id="cl"></div><div class="reg pan" id="reg"></div></div>
+      <div class="info"><div class="clwrap"><div class="flip" id="flip"><div class="cl pan" id="cl"></div><div class="cl pan back al" id="clb" aria-live="assertive"></div></div></div><div class="reg pan" id="reg"></div></div>
       <div class="cam">Tu cámara o contenido principal<br>(en OBS/Streamlabs queda transparente)</div>
       <div class="right">
         <div class="poll" id="poll"></div>
@@ -191,7 +200,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
       <p class="small">En YouTube se vota escribiendo <code>!1</code>, <code>!2</code>… en el chat (un voto por persona).</p>
       <label>Cola de preguntas pagadas</label>
       <div id="queue" class="small"></div>
-      <div class="row"><button type="button" class="g" id="bNextR">Siguiente región</button><button type="button" class="g" id="bNextQ">Cerrar encuesta</button></div>
+      <div class="row"><button type="button" class="g" id="bSismo">Simular sismo 5,8</button><button type="button" class="g" id="bNextR">Siguiente región</button><button type="button" class="g" id="bNextQ">Cerrar encuesta</button></div>
     </div>
   </div>
 
@@ -279,10 +288,11 @@ function fuelCl(){
  return`<div class="lab">Combustibles, promedio país</div><div class="fg">${FUEL.map(f=>`<div><span>${esc(f.nombre)}</span><b>$${esc(Math.round(f.promedio).toLocaleString('es-CL'))}</b><em class="${f.var7>0?'up':f.var7<0?'dn':''}">${typeof f.var7==='number'?esc(sgn(f.var7))+' sem.':'por litro'}</em></div>`).join('')}</div><div class="sub">${esc(e||('Precio por litro · Bencina en Línea (CNE)'+(FUEL_LIVE?'':' · ejemplo')))}</div>`;
 }
 let ci=0;
-function drawCl(){const d=CL[ci];$('cl').innerHTML=`<div class="clh"><span>Chile en cifras</span><span class="mini">${CL.map((_,i)=>`<i class="${i===ci?'on':''}"></i>`).join('')}</span></div><div class="fx" id="clx">${d.id==='bencina'?fuelCl():`<div class="lab">${esc(d.lab)}</div><div class="val">${esc(d.val)}</div><div class="sub">${esc(d.sub)}</div>`}</div>`}
+const CLS=()=>CL.concat([{id:'sismos'}]);
+function drawCl(){const L=CLS(),d=L[ci%L.length];$('cl').innerHTML=`<div class="clh"><span>Chile en cifras</span><span class="mini">${L.map((_,i)=>`<i class="${i===ci?'on':''}"></i>`).join('')}</span></div><div class="fx" id="clx">${d.id==='bencina'?fuelCl():d.id==='sismos'?sismosCl():`<div class="lab">${esc(d.lab)}</div><div class="val">${esc(d.val)}</div><div class="sub">${esc(d.sub)}</div>`}</div>`}
 drawCl();
-setInterval(()=>{const x=$('clx');x.classList.add('fade');setTimeout(()=>{ci=(ci+1)%CL.length;drawCl()},450)},20000);
-function drawCl0(){ci=ci%CL.length;drawCl()}
+setInterval(()=>{const x=$('clx');x.classList.add('fade');setTimeout(()=>{ci=(ci+1)%CLS().length;drawCl()},450)},20000);
+function drawCl0(){ci=ci%CLS().length;drawCl()}
 
 /* regiones: [código, nombre, capital, lat, lon, temp, clima, humedad, UV, [bencinera, comuna, $/L], [[evento, día]], [comida x3], punto del cóndor] */
 const R=[
@@ -408,6 +418,62 @@ function loadData(){
  }).catch(()=>{});
 }
 loadData();setInterval(loadData,10*60000);
+
+/* ---------- sismos: lista del CSN (robot, sismos.json) + USGS en vivo para alertas ---------- */
+let SIS=[{hora:'21:10:00',magnitud:2.9,lugar:'43 km al SO de Mina Collahuasi',profundidad:'110 km'},{hora:'18:02:41',magnitud:3.4,lugar:'31 km al O de Valparaíso',profundidad:'35 km'},{hora:'12:47:19',magnitud:2.7,lugar:'18 km al NE de Calama',profundidad:'98 km'},{hora:'06:15:02',magnitud:3.1,lugar:'55 km al S de Tocopilla',profundidad:'44 km'}],SIS_LIVE=false,SIS_ULT=[];
+const ALERTA_MIN=4, ALERTA_DUR=30*60000; // magnitud mínima y minutos que se mantiene la alerta
+let alerta=null;
+const mag=n=>Number(n).toFixed(1).replace('.',',');
+function sismosCl(){
+ const L=SIS.slice(0,4);
+ return`<div class="lab" style="margin-top:0">Últimos sismos de hoy <small style="font:500 .85cqw Inter;color:#b9c7ea">· CSN${SIS_LIVE?'':' · ejemplo'}</small></div>${L.length?`<div class="sl">${L.map(x=>`<div><p style="margin:0"><b class="${x.magnitud>=ALERTA_MIN?'m4':''}">M ${esc(mag(x.magnitud))}</b><time>${esc(String(x.hora).slice(0,5))} h</time></p><span>${esc(x.lugar)}</span></div>`).join('')}</div>`:'<div class="sub">Sin sismos registrados hoy</div>'}`;
+}
+const DIRS={N:'N',S:'S',E:'E',W:'O',NE:'NE',NW:'NO',SE:'SE',SW:'SO',NNE:'NNE',ENE:'ENE',ESE:'ESE',SSE:'SSE',SSW:'SSO',WSW:'OSO',WNW:'ONO',NNW:'NNO'};
+// "45 km WSW of Ovalle, Chile" -> "45 km al OSO de Ovalle"
+const lugarES=p=>{const m=String(p||'').match(/^(\d+) km ([NSEW]+) of (.+?)(, Chile)?$/);return m?`${m[1]} km al ${DIRS[m[2]]||m[2]} de ${m[3]}`:String(p||'').replace(/, Chile$/,'')};
+function drawAlerta(){
+ const f=$('flip');
+ if(!alerta){f.classList.remove('on');return}
+ const a=alerta,hora=new Date(a.t).toLocaleTimeString('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit',hour12:false});
+ $('clb').innerHTML=`<h5><span>ALERTA DE SISMO</span><i>${a.percibido?'PERCIBIDO':'EN VIVO'}</i></h5>
+ <div class="mg"><b>M ${esc(mag(a.m))}</b><span>${esc(a.lugar)}</span></div>
+ <div class="dt">${esc(hora)} h · profundidad ${esc(a.prof)} · ${esc(a.fuente)}</div>
+ <div class="ts">${a.m>=6.5?'Si estás en la costa y el sismo te impidió mantenerte en pie, evacúa a zona segura. ':''}Alertas de tsunami y emergencia: sigue a SHOA y Senapred.</div>`;
+ f.classList.add('on');
+}
+let demoC=[];
+function revisarAlerta(cands){
+ const ahora=Date.now();
+ const vivos=cands.concat(demoC).filter(c=>c.m>=ALERTA_MIN&&ahora-c.t<ALERTA_DUR).sort((a,b)=>b.t-a.t);
+ if(!vivos.length)alerta=null;
+ else{const n=vivos[0];alerta=vivos.find(c=>c.fuente==='CSN'&&Math.abs(c.t-n.t)<120000)||n} // el texto del CSN (en español, con "percibido") tiene prioridad
+ drawAlerta();
+}
+const csnCands=()=>SIS_ULT.map(x=>({t:Date.parse(`${x.fecha}T${x.hora}`+tzOff(x.fecha)),m:Number(x.magnitud),lugar:String(x.lugar),prof:String(x.profundidad||''),percibido:!!x.percibido,fuente:'CSN'})).filter(c=>Number.isFinite(c.t));
+// diferencia horaria de Chile para una fecha (por el horario de verano)
+function tzOff(f){const d=new Date(f+'T12:00:00Z');const h=+d.toLocaleString('en-US',{timeZone:'America/Santiago',hour:'2-digit',hour12:false});const o=h-12;return(o<0?'-':'+')+String(Math.abs(o)).padStart(2,'0')+':00'}
+let usgs=[];
+function loadSismos(){
+ fetch('sismos.json?t='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  if(Array.isArray(j.sismos)){SIS=j.sismos.filter(x=>x&&x.lugar);SIS_LIVE=true}
+  if(Array.isArray(j.ultimos))SIS_ULT=j.ultimos;
+  if(CLS()[ci%CLS().length].id==='sismos')drawCl();
+  revisarAlerta(csnCands().concat(usgs));
+ }).catch(()=>{});
+}
+function loadUSGS(){
+ const desde=new Date(Date.now()-ALERTA_DUR).toISOString().slice(0,19);
+ fetch(`https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=${desde}&minmagnitude=${ALERTA_MIN}&minlatitude=-57&maxlatitude=-17&minlongitude=-80&maxlongitude=-66`)
+ .then(r=>r.json()).then(j=>{
+  usgs=(j.features||[]).map(f=>({t:f.properties.time,m:f.properties.mag,lugar:lugarES(f.properties.place),prof:Math.round(f.geometry.coordinates[2])+' km',percibido:false,fuente:'USGS'}));
+  revisarAlerta(csnCands().concat(usgs));
+ }).catch(()=>{});
+}
+loadSismos();setInterval(loadSismos,2*60000);
+loadUSGS();setInterval(loadUSGS,60000);
+setInterval(()=>revisarAlerta(csnCands().concat(usgs)),30000);
+$('bSismo').onclick=()=>{demoC=demoC.length?[]:[{t:Date.now(),m:5.8,lugar:'38 km al O de Los Vilos',prof:'32 km',percibido:true,fuente:'CSN'}];$('bSismo').textContent=demoC.length?'Quitar sismo de prueba':'Simular sismo 5,8';revisarAlerta(csnCands().concat(usgs))};
+
 
 /* ---------- moderación ---------- */
 const HARD=['conchetumare','ctm','maricon','culiao','culiado','qlo','hijo de puta','hdp','puta','mierda','idiota','imbecil','tonto','muere','matar'];

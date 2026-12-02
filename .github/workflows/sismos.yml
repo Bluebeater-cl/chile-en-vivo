@@ -1,0 +1,34 @@
+name: Sismos
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # cada 10 minutos
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sismos
+  cancel-in-progress: false
+
+jobs:
+  sismos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Últimos sismos (CSN)
+        run: node scripts/actualizar-sismos.mjs
+      - name: Guardar cambios
+        run: |
+          git config user.name "robot-chile-en-vivo"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sismos.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Sismos $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
