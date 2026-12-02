@@ -55,6 +55,8 @@ const COCINA = {
   sandwich: "sándwiches", coffee_shop: "café", vegetarian: "vegetariana", vegan: "vegana", international: "internacional",
   german: "alemana", spanish: "española", arab: "árabe", indian: "india", thai: "tailandesa", korean: "coreana",
   venezuelan: "venezolana", colombian: "colombiana", argentinian: "argentina", empanada: "empanadas", barbecue: "parrilla",
+  cafe: "café", cake: "pasteles", chicken: "pollo", ice_cream: "helados", "ice cream": "helados", bubble_tea: "bubble tea",
+  diner: "picada", lebanese: "libanesa", asian: "asiática", ramen: "ramen", pasta: "pastas", local: "cocina local", fast_food: "comida rápida",
 };
 const cocina = (c) => String(c || "").split(";").map((x) => COCINA[x.trim()] || x.trim().replace(/_/g, " ")).filter(Boolean).slice(0, 2).join(", ");
 
@@ -83,12 +85,16 @@ await paso("Comida (OpenStreetMap)", async () => {
   const porRegion = {};
   for (const e of j.elements || []) {
     const t = e.tags, lat = e.lat ?? e.center?.lat, lon = e.lon ?? e.center?.lon;
-    const reg = t && t.name && t.cuisine && regionPorPunto(lat, lon);
+    // sin cadenas ni franquicias (OpenStreetMap las marca con "brand")
+    const reg = t && t.name && t.cuisine && !t.brand && !t["brand:wikidata"] && regionPorPunto(lat, lon);
     if (reg) (porRegion[reg.codigo] ||= []).push(t);
   }
   let n = 0;
   for (const r of REGIONES) {
-    const locales = (porRegion[r.codigo] || []).sort((a, b) => a.name.localeCompare(b.name));
+    const todos = (porRegion[r.codigo] || []).sort((a, b) => a.name.localeCompare(b.name));
+    // preferir cocina chilena, regional, de mar o peruana si hay suficientes
+    const locales_ = todos.filter((t) => /chilean|regional|seafood|fish|peruvian|local|empanada|steak|grill|barbecue/.test(t.cuisine));
+    const locales = locales_.length >= 6 ? locales_ : todos;
     if (locales.length < 3) continue; // se mantiene lo anterior
     const ini = (semana * 3) % locales.length;
     (d.regiones[r.codigo] ||= {}).comida = [0, 1, 2].map((k) => locales[(ini + k) % locales.length]).map((t) => ({
