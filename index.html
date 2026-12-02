@@ -174,7 +174,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
   <div class="panel hide" id="sim">
     <div class="card">
       <h3>Probar alerta de sismo</h3>
-      <p class="small">Simula un sismo de magnitud 4 o más: la tarjeta de cifras gira, y en el mapa salen ondas con un sonido corto cada 30 segundos mientras dure la alerta: 15 minutos si es de magnitud 6 o más, 2 minutos si es entre 4 y 5,9. Cada clic agrega otro sismo (hasta 4 a la vez); la tarjeta cambia entre ellos cada 20 segundos.</p>
+      <p class="small">Simula un sismo de magnitud 4 o más: la tarjeta de cifras gira, y en el mapa salen ondas con un sonido corto cada 30 segundos mientras dure la alerta: 15 minutos si es de magnitud 6 o más, 2 minutos si es entre 4 y 5,9. Cada clic agrega otro sismo (hasta 4 a la vez); la tarjeta cambia entre ellos cada 10 segundos.</p>
       <div class="row"><select id="sMag" aria-label="Magnitud"><option>4,3</option><option selected>5,8</option><option>7,1</option></select><select id="sLug" aria-label="Lugar"><option value="-31.9,-71.9,38 km al O de Los Vilos,32">Costa de Los Vilos</option><option value="-23.6,-70.6,25 km al SO de Antofagasta,45">Antofagasta</option><option value="-36.8,-73.4,30 km al NO de Concepción,28">Concepción</option><option value="-33.4,-70.2,22 km al E de Santiago,110">Santiago cordillera</option></select><button type="button" class="r" id="bSismo">Simular sismo</button><button type="button" class="g" id="bSismoX">Terminar alerta</button></div>
     </div>
     <div class="card">
@@ -433,7 +433,7 @@ const ALERTA_MIN=4, ALERTA_DUR=15*60000, ONDAS_CADA=30000;
 // cuánto dura la alerta: magnitud 6 o más, 15 minutos; entre 4 y 5,9, 2 minutos
 const durDe=m=>m>=6?ALERTA_DUR:2*60000; // magnitud mínima y minutos que se mantiene la alerta
 let alerta=null,alertas=[],ai=0; // hasta 4 alertas a la vez; la tarjeta rota entre ellas cada 20 s
-const ALERTA_MAX=4, ROTA_ALERTA=20000;
+const ALERTA_MAX=4, ROTA_ALERTA=10000;
 const claveA=a=>a.t+'|'+a.m;
 const mag=n=>Number(n).toFixed(1).replace('.',',');
 function sismosCl(){
