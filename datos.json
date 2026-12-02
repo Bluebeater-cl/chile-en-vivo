@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T02:52:04.030Z",
+  "actualizado": "2026-12-02T03:04:35.810Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -73,16 +73,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2",
-      "fuente": "Diario Financiero"
+      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Suizo y neerlandés deberán pagar $20 millones a bomberos tras usar fuego en Torres del Paine",
@@ -93,12 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Detienen en Paraguay a la esposa del expresidente Santiago Peña por el caso de Ueno Bank",
-      "fuente": "BioBioChile"
+      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Kim Jong-un en China: visita de Estado histórica y lazos militares en el centro",
+      "titulo": "Eisenkot y Bennett anuncian un pacto de coalición para formar un nuevo Gobierno en Israel",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Detienen en Paraguay a la esposa del expresidente Santiago Peña por el caso de Ueno Bank",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -585,5 +585,6 @@
       "97": 0,
       "diesel": 0
     }
-  }
+  },
+  "completo_actualizado": "2026-12-02T03:04:35.810Z"
 }
