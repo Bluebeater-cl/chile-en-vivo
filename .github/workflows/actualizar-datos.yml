@@ -2,7 +2,7 @@ name: Actualizar datos del stream
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # cada 30 minutos (hora UTC)
+    - cron: "*/10 * * * *"   # cada 10 minutos: noticias; el resto se actualiza cada 30
   workflow_dispatch:
     inputs:
       forzar_semanal:

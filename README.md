@@ -9,7 +9,7 @@ Overlay para transmitir en YouTube con Streamlabs u OBS, con datos de Chile que 
 | Dólar, euro, UF, UTM, cobre, IPC | mindicador.cl | cada 30 min | la página |
 | Clima, humedad y UV por región | Open-Meteo | cada 30 min | la página |
 | Chat, Super Chat, miembros, votos | YouTube Data API | cada 8 s | la página |
-| Titulares de noticias | Google Noticias Chile (RSS) | cada 30 min | robot `actualizar-datos.mjs` |
+| Titulares de noticias | Google Noticias Chile (RSS) | cada 10 min | robot `actualizar-datos.mjs` |
 | Desempleo nacional | INE vía mindicador.cl | cada 30 min | robot `actualizar-datos.mjs` |
 | Bencina 93 más barata por región y promedio país | API Bencina en Línea (CNE) | cada 30 min | robot `actualizar-datos.mjs` |
 | Eventos de la semana por región | API Discovery de Ticketmaster | una vez por semana | robot `actualizar-semanal.mjs` |

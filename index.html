@@ -406,9 +406,9 @@ function nextDonation(){
 
 /* ---------- noticias de ejemplo ---------- */
 let NEWS=['Titulares de ejemplo: conecta aquí tu fuente de noticias','Meteorología anuncia altas temperaturas en la zona central','Banco Central publica su informe de política monetaria','Temporada de cerezas: exportaciones parten hacia Asia','Torres del Paine abre su temporada alta de visitas','Metro de Santiago informa horario extendido por fin de semana largo'];
-// velocidad fija de lectura: el cintillo avanza un 5,5% del ancho de la pantalla por segundo, sin importar cuántos titulares haya
-const NEWS_VEL=0.055;
-function velNews(){const d=$('news'),w=$('stage').clientWidth;if(d&&w)d.style.animationDuration=Math.max(40,d.scrollWidth/(w*NEWS_VEL)).toFixed(0)+'s'}
+// velocidad fija de lectura: el cintillo avanza un 2,2% del ancho de la pantalla por segundo, sin importar cuántos titulares haya
+const NEWS_VEL=0.022;
+function velNews(){const d=$('news'),w=$('stage').clientWidth;if(d&&w)d.style.animationDuration=Math.max(60,d.scrollWidth/(w*NEWS_VEL)).toFixed(0)+'s'}
 const drawNews=()=>{$('news').innerHTML=NEWS.map(n=>`<span>${esc(n)}</span>`).join('');velNews()};drawNews();
 window.addEventListener('resize',velNews);document.fonts&&document.fonts.ready.then(velNews);
 
@@ -429,7 +429,7 @@ function loadData(){
   dataLive=true;drawReg();
  }).catch(()=>{});
 }
-loadData();setInterval(loadData,10*60000);
+loadData();setInterval(loadData,5*60000);
 
 /* ---------- sismos: lista del CSN (robot, sismos.json) + USGS en vivo para alertas ---------- */
 let SIS=[{hora:'21:10:00',magnitud:2.9,lugar:'43 km al SO de Mina Collahuasi',profundidad:'110 km'},{hora:'18:02:41',magnitud:3.4,lugar:'31 km al O de Valparaíso',profundidad:'35 km'},{hora:'12:47:19',magnitud:2.7,lugar:'18 km al NE de Calama',profundidad:'98 km'},{hora:'06:15:02',magnitud:3.1,lugar:'55 km al S de Tocopilla',profundidad:'44 km'}],SIS_LIVE=false,SIS_ULT=[];
