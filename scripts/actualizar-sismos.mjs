@@ -20,9 +20,10 @@ try {
   const lista = [];
   // Se corta el HTML en cada enlace a un informe de sismo; cada trozo tiene fecha, lugar, profundidad y magnitud.
   // Así no depende de si la tabla usa <tr>/<td> u otras etiquetas.
-  const trozos = html.split(/(?=<a[^>]+href="[^"]*informes\/\d{4}\/\d{2}\/[^"]+\.html")/i).slice(1);
+  const partes = html.split(/(?=<a[^>]+href="[^"]*informes\/\d{4}\/\d{2}\/[^"]+\.html")/i);
+  const trozos = partes.slice(1);
   trozos.forEach((t, i) => {
-    const antes = i ? trozos[i - 1].slice(-80) : ""; // la negrita puede abrir justo antes del enlace
+    const antes = partes[i].slice(-80); // la negrita puede abrir justo antes del enlace
     const enlace = t.match(/href="([^"]*informes\/[^"]+\.html)"/i);
     const corte = t.search(/<\/tr>/i);
     const raw = corte > 0 ? t.slice(0, corte) : t.slice(0, 1500);
