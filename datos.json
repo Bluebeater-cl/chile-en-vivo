@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T00:39:01.642Z",
+  "actualizado": "2026-12-02T01:55:12.969Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -35,34 +35,47 @@
     {
       "id": "bencina",
       "lab": "Bencina 93, promedio país",
-      "val": "$1.302/L",
-      "sub": "ENAP · ejemplo"
+      "val": "$1.589/L",
+      "sub": "Bencina en Línea · CNE"
     }
   ],
-  "bencina_historial": [],
+  "bencina_historial": [
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1589
+    }
+  ],
   "noticias": [
     {
-      "titulo": "Rosanna Costa renuncia sorpresivamente al Banco Central y dejará el Consejo en febrero de 2027",
+      "titulo": "Encuesta CEP revela fuerte deterioro de la percepción económica y ministro Quiroz es el personaje político con la peor evaluación",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno de Milei recula y dice: vuelo de Punta Arenas a Malvinas denunciado no es atribuible a Chile",
-      "fuente": "BioBioChile"
+      "titulo": "Canciller Pérez descarta responsabilidad de Chile por vuelo a las Malvinas denunciado por Argentina",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Fabián Ossandón (PDG) reconoce que “hay molestia” al interior de la bancada por votación dividida en AC contra Rabat",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El “cerco” de la Segpres a los diputados y el monitoreo de Kast: lo que no se vio de la acusación a Rabat",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Abogado de Karen Rojo: “Ella tiene algunas ofertas de trabajo que las va a tener que evaluar a partir de ahora”",
+      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
       "fuente": "La Tercera"
     },
     {
@@ -70,15 +83,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Catorce deportistas franceses fueron detenidos en Chile por dañar el “Gigante de Tarapacá”",
-      "fuente": "Infobae"
-    },
-    {
-      "titulo": "Caso Torrealba: CDE cerró en septiembre acuerdo con la defensa para no ir a juicio y Fiscalía asegura que no han “avanzado en esa posibilidad”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
+      "titulo": "Abogado de Karen Rojo: “Ella tiene algunas ofertas de trabajo que las va a tener que evaluar a partir de ahora”",
       "fuente": "La Tercera"
     },
     {
@@ -105,7 +110,13 @@
           "nombre": "Irish Barrel",
           "detalle": "sándwiches, sushi · Bolívar"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": " Avda. Salvador Allende 2345",
+        "comuna": "Iquique",
+        "precio": 1633
+      }
     },
     "2": {
       "comida": [
@@ -121,7 +132,13 @@
           "nombre": "Señor Rocoto",
           "detalle": "cocina peruana · Avenida Bernardo O'Higgins"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "AV. ANGAMOS 0633",
+        "comuna": "Antofagasta",
+        "precio": 1657
+      }
     },
     "3": {
       "comida": [
@@ -137,7 +154,13 @@
           "nombre": "Sabor peruano",
           "detalle": "cocina peruana"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "AV. HENRIQUEZ 504",
+        "comuna": "Copiapó",
+        "precio": 1642
+      }
     },
     "4": {
       "comida": [
@@ -153,7 +176,13 @@
           "nombre": "Solo Brasas",
           "detalle": "parrilla"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Panamericana Norte km. 225. camino central el espino 225",
+        "comuna": "Los Vilos",
+        "precio": 1582
+      }
     },
     "5": {
       "comida": [
@@ -169,7 +198,13 @@
           "nombre": "Yawar Fiesta Restobar",
           "detalle": "cocina peruana, bar and grill · Esmeralda"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Los Carrera 1204",
+        "comuna": "Calera",
+        "precio": 1507
+      }
     },
     "6": {
       "comida": [
@@ -185,7 +220,13 @@
           "nombre": "Feroz",
           "detalle": "parrilla, salad · Calle del Estado"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Avda. Bernardo Ohiggins 0413",
+        "comuna": "San Fernando",
+        "precio": 1461
+      }
     },
     "7": {
       "comida": [
@@ -201,7 +242,13 @@
           "nombre": "Holy Cafe",
           "detalle": "café · Avenida Colín"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "AVENIDA HUAMACHUCO 210",
+        "comuna": "San Clemente",
+        "precio": 1513
+      }
     },
     "8": {
       "comida": [
@@ -217,7 +264,13 @@
           "nombre": "Pizzería Gass",
           "detalle": "pizzas, breakfast · Orompello"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Ruta Q 180, Km. 10.2 0",
+        "comuna": "Los Ángeles",
+        "precio": 1209
+      }
     },
     "9": {
       "comida": [
@@ -233,7 +286,13 @@
           "nombre": "Sabor a Perú",
           "detalle": "cocina peruana"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Avda O'higgins 0867",
+        "comuna": "Victoria",
+        "precio": 1554
+      }
     },
     "10": {
       "comida": [
@@ -249,7 +308,13 @@
           "nombre": "Recomiendo Cortes",
           "detalle": "parrilla · Guillermo Gallardo"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "San MartÍn, Esq. Benavente 0",
+        "comuna": "Puerto Montt",
+        "precio": 1602
+      }
     },
     "11": {
       "comida": [
@@ -265,7 +330,13 @@
           "nombre": "Trattoria",
           "detalle": "italiana, cocina regional · Francisco Bilbao"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Carretera Austral km 2",
+        "comuna": "Cochrane",
+        "precio": 935
+      }
     },
     "12": {
       "comida": [
@@ -281,7 +352,13 @@
           "nombre": "Restaurant Sabores de Mamá",
           "detalle": "cocina local"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "21 de mayo 1314",
+        "comuna": "Punta Arenas",
+        "precio": 1621
+      }
     },
     "13": {
       "comida": [
@@ -297,7 +374,13 @@
           "nombre": "Zarita",
           "detalle": "cocina peruana · Compañía de Jesús"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Avenida Américo Vespucio 2901",
+        "comuna": "Cerrillos",
+        "precio": 1402
+      }
     },
     "14": {
       "comida": [
@@ -313,7 +396,13 @@
           "nombre": "DCosta",
           "detalle": "cocina peruana · Arauco"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Panamericana Sur s/n Km 771 771",
+        "comuna": "Lanco",
+        "precio": 1608
+      }
     },
     "15": {
       "comida": [
@@ -329,7 +418,13 @@
           "nombre": "Restaurante Perú",
           "detalle": "cocina peruana · Thompson"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": " LUIS VALENTE ROSSI 1990",
+        "comuna": "Arica",
+        "precio": 1644
+      }
     },
     "16": {
       "comida": [
@@ -345,7 +440,13 @@
           "nombre": "Sushi Yan",
           "detalle": "japonesa · Gamero"
         }
-      ]
+      ],
+      "bencina": {
+        "marca": "[object Object]",
+        "direccion": "Rio Viejo 1320",
+        "comuna": "Chillán",
+        "precio": 1552
+      }
     }
   }
 }
