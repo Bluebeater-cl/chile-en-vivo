@@ -406,8 +406,8 @@ function nextDonation(){
 
 /* ---------- noticias de ejemplo ---------- */
 let NEWS=['Titulares de ejemplo: conecta aquí tu fuente de noticias','Meteorología anuncia altas temperaturas en la zona central','Banco Central publica su informe de política monetaria','Temporada de cerezas: exportaciones parten hacia Asia','Torres del Paine abre su temporada alta de visitas','Metro de Santiago informa horario extendido por fin de semana largo'];
-// velocidad fija de lectura: el cintillo avanza un 3,3% del ancho de la pantalla por segundo, sin importar cuántos titulares haya
-const NEWS_VEL=0.033;
+// velocidad fija de lectura: el cintillo avanza un 5% del ancho de la pantalla por segundo, sin importar cuántos titulares haya
+const NEWS_VEL=0.05;
 function velNews(){const d=$('news'),w=$('stage').clientWidth;if(d&&w)d.style.animationDuration=Math.max(60,d.scrollWidth/(w*NEWS_VEL)).toFixed(0)+'s'}
 const drawNews=()=>{$('news').innerHTML=NEWS.map(n=>`<span>${esc(n)}</span>`).join('');velNews()};drawNews();
 window.addEventListener('resize',velNews);document.fonts&&document.fonts.ready.then(velNews);
