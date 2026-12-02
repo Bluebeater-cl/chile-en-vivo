@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       forzar_semanal:
-        description: "Actualizar ahora eventos, comida y cifras (usa IA)"
+        description: "Actualizar ahora eventos y comida"
         type: boolean
         default: false
 
@@ -26,19 +26,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-audit --no-fund
-
       - name: Noticias, desempleo y bencina
         run: node scripts/actualizar-datos.mjs
         env:
-          CNE_EMAIL: ${{ secrets.CNE_EMAIL }}
-          CNE_PASSWORD: ${{ secrets.CNE_PASSWORD }}
           CNE_TOKEN: ${{ secrets.CNE_TOKEN }}
 
-      - name: Eventos, comida y cifras (una vez por semana)
+      - name: Eventos y comida (una vez por semana)
         run: node scripts/actualizar-semanal.mjs
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
           FORZAR: ${{ github.event.inputs.forzar_semanal == 'true' && '1' || '' }}
 
       - name: Guardar cambios

@@ -224,7 +224,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
       <div class="card"><h3>Límites a tener en cuenta</h3><ul>
         <li>La API de YouTube da 10.000 unidades diarias. Leer el chat cada 8 segundos alcanza para unas 4 horas al día. Para más horas hay que pedir cuota o mover la lectura a un servidor pequeño.</li>
         <li>La conexión a YouTube está escrita pero no la pude probar con un en vivo real. Hagamos una prueba con una transmisión privada antes de lanzarlo.</li>
-        <li>Todo se actualiza solo: divisas y clima cada 30 minutos desde la página; noticias, desempleo y bencina cada 30 minutos con un robot de GitHub; eventos, comida y cifras de Chile una vez por semana con IA y búsqueda web.</li><li>La bencina necesita una cuenta gratis en la API de la CNE, y la parte semanal una clave de la API de Claude (unos pocos dólares al mes).</li></ul></div>
+        <li>Todo se actualiza solo: divisas y clima cada 30 minutos desde la página; noticias, desempleo y bencina cada 30 minutos con un robot de GitHub; eventos (Ticketmaster) y locales para probar (OpenStreetMap) una vez por semana. Las cifras de Chile cambian una vez al año y quedan con su fuente oficial.</li><li>Todo es gratis: solo necesitas un token de la API de la CNE (bencina) y una clave de Ticketmaster (eventos), ambos sin costo.</li></ul></div>
     </div>
   </section>
 </div>
@@ -306,13 +306,13 @@ $('map').innerHTML=`<svg viewBox="-40 -60 860 3970" preserveAspectRatio="xMidYMi
   <circle cy="41" r="9" fill="#c98f7a"/><path d="M-3,48 L0,57 L3,48 Z" fill="#e9d6a6"/>
  </g></svg>`;
 const condor=$('condor');
-const TABS=['Clima','Bencina','Cultura','Comida'];
+const TABS=['Clima','Bencina','Eventos','Comida'];
 let cur=0,page=0,ang=0,away=false;
 function pageHtml(r){
  if(page===0)return`<h4>Clima ahora en ${esc(r.cap)}</h4><div class="trio"><div><b>${esc(r.t)}°</b><span>${esc(r.c)}</span></div><div><b>${esc(r.h)}%</b><span>Humedad</span></div><div><b>${esc(r.uv)}</b><span>UV ${esc(UVL(r.uv))}</span></div></div><div class="li">${r.uv>=8?'Usa bloqueador y evita el sol entre 11 y 17 h.':'Índice UV '+esc(UVL(r.uv))+' durante la tarde.'}${r.live?'':' <small>Datos de ejemplo</small>'}</div>`;
  if(page===1)return`<h4>Bencina 93 más barata</h4><div class="price">$${esc(r.fuel[2].toLocaleString('es-CL'))}/L</div><div class="li"><small>${esc(r.fuel[0])}</small>${esc(r.fuel[1])}</div><div class="li"><small>Fuente</small>Bencina en Línea (CNE)${r.fuelLive?'':' · ejemplo'}</div>`;
- if(page===2)return`<h4>Cultura esta semana</h4>${r.ev.length?r.ev.map(e=>`<div class="li"><small>${esc(dia(e[1]))}</small>${esc(e[0])}</div>`).join(''):'<div class="li">Sin eventos confirmados esta semana</div>'}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
- return`<h4>Dónde comer</h4>${r.food.map(f=>`<div class="li">${esc(f)}</div>`).join('')}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
+ if(page===2)return`<h4>Eventos esta semana</h4>${r.ev.length?r.ev.map(e=>`<div class="li"><small>${esc(dia(e[1]))}</small>${esc(e[0])}</div>`).join(''):'<div class="li">Sin eventos confirmados esta semana</div>'}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
+ return`<h4>Para probar en ${esc(r.cap)}</h4>${r.food.map(f=>`<div class="li">${esc(f)}</div>`).join('')}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
 }
 function drawReg(){
  const r=R[cur];

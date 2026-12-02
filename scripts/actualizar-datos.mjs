@@ -1,6 +1,6 @@
 // Robot frecuente (cada 30 min): noticias, desempleo nacional y bencina por región.
 // No necesita IA. Si una fuente falla, se mantiene el dato anterior.
-import { leerDatos, guardarDatos, cifra, numCL, hoySantiago, getJSON, paso, REGIONES } from "./comun.mjs";
+import { leerDatos, guardarDatos, cifra, numCL, hoySantiago, getJSON, paso, REGIONES, regionPorPunto } from "./comun.mjs";
 
 const d = await leerDatos();
 
@@ -40,13 +40,12 @@ await paso("Desempleo", async () => {
 });
 
 // ---------- Bencina: API "Bencina en Línea" de la CNE ----------
-// Requiere registrarse gratis en https://api.cne.cl y guardar CNE_EMAIL y CNE_PASSWORD
-// (o CNE_TOKEN) como secretos del repositorio. La forma de la respuesta se valida con cuidado:
-// si cambia, el paso falla sin romper lo demás.
+// Requiere registrarse gratis en https://api.cne.cl y guardar el token como secreto CNE_TOKEN.
+// (Alternativa: CNE_EMAIL y CNE_PASSWORD para la API v4 con inicio de sesión.)
+// La forma de la respuesta se valida con cuidado: si cambia, el paso falla sin romper lo demás.
 const sinTilde = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 async function tokenCNE() {
-  if (process.env.CNE_TOKEN) return process.env.CNE_TOKEN;
   if (!process.env.CNE_EMAIL || !process.env.CNE_PASSWORD) throw new Error("faltan CNE_EMAIL/CNE_PASSWORD");
   const r = await fetch("https://api.cne.cl/api/login", {
     method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -65,18 +64,27 @@ function precio93(est) {
   const p = est.precios || est.combustibles || est.prices || {};
   if (Array.isArray(p)) {
     const x = p.find((c) => /93/.test(c.nombre || c.tipo || c.combustible || c.name || ""));
-    return x ? Number(x.precio || x.valor || x.price) : NaN;
+    return x ? Number(String(x.precio || x.valor || x.price).replace(/[^\d.]/g, "")) : NaN;
   }
   for (const [k, v] of Object.entries(p)) {
-    if (/93/.test(k)) return Number(typeof v === "object" ? v.precio || v.valor || v.price : v);
+    if (/93/.test(k)) return Number(String(typeof v === "object" && v ? v.precio || v.valor || v.price : v).replace(/[^\d.]/g, ""));
   }
   return NaN;
 }
 
 await paso("Bencina", async () => {
-  const token = await tokenCNE();
-  const url = process.env.CNE_URL || "https://api.cne.cl/api/v4/estaciones";
-  const j = await getJSON(url, { headers: { Authorization: `Bearer ${token}`, Accept: "application/json" } });
+  let j;
+  if (process.env.CNE_TOKEN) {
+    // API v3: token fijo en la URL (forma usada por otros proyectos chilenos que consumen la CNE)
+    const url = new URL(process.env.CNE_URL || "https://api.cne.cl/v3/combustibles/vehicular/estaciones");
+    url.searchParams.set("token", process.env.CNE_TOKEN);
+    url.searchParams.set("formato", "json");
+    j = await getJSON(url);
+  } else {
+    const token = await tokenCNE();
+    j = await getJSON(process.env.CNE_URL || "https://api.cne.cl/api/v4/estaciones",
+      { headers: { Authorization: `Bearer ${token}`, Accept: "application/json" } });
+  }
   const lista = Array.isArray(j) ? j : j.data || j.estaciones || j.results || [];
   if (lista.length < 100) throw new Error(`respuesta inesperada (${lista.length} estaciones)`);
   const porRegion = {};
@@ -86,16 +94,19 @@ await paso("Bencina", async () => {
     if (!(pr > 500 && pr < 3000)) continue;
     todos.push(pr);
     const ub = e.ubicacion || e.location || e;
-    const regTxt = sinTilde(ub.nombre_region || ub.region || e.region).replace(/[^a-z]/g, "");
-    const codReg = Number(ub.codigo_region || ub.id_region || e.codigo_region);
-    const reg = REGIONES.find((r) => r.codigo === codReg) ||
-      REGIONES.find((r) => regTxt && regTxt.includes(r.clave));
+    const regTxt = sinTilde(ub.nombre_region || ub.region || e.nombre_region || e.region).replace(/[^a-z]/g, "");
+    const codReg = Number(ub.codigo_region || ub.id_region || e.codigo_region || e.id_region);
+    // orden de confianza: nombre de la región, coordenadas, código
+    const lat = parseFloat(ub.latitud ?? e.latitud ?? ub.lat), lon = parseFloat(ub.longitud ?? e.longitud ?? ub.lng);
+    const reg = (regTxt && REGIONES.find((r) => regTxt.includes(r.clave))) ||
+      (Number.isFinite(lat) && Number.isFinite(lon) && regionPorPunto(lat, lon)) ||
+      REGIONES.find((r) => r.codigo === codReg);
     if (!reg) continue;
     const actual = porRegion[reg.codigo];
     if (!actual || pr < actual.precio) {
       porRegion[reg.codigo] = {
         marca: String(e.distribuidor?.nombre || e.distribuidor || e.marca || e.razon_social || "").slice(0, 40),
-        direccion: String(ub.direccion || ub.direccion_calle || "").slice(0, 60),
+        direccion: String(ub.direccion || [ub.direccion_calle, ub.direccion_numero].filter(Boolean).join(" ")).slice(0, 60),
         comuna: String(ub.nombre_comuna || ub.comuna || "").slice(0, 40),
         precio: Math.round(pr),
       };

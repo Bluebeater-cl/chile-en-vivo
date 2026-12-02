@@ -5,16 +5,34 @@ export const ARCHIVO = "datos.json";
 
 // Regiones de norte a sur: código oficial, nombre y capital
 export const REGIONES = [
-  [15, "Arica y Parinacota", "Arica"], [1, "Tarapacá", "Iquique"], [2, "Antofagasta", "Antofagasta"],
-  [3, "Atacama", "Copiapó"], [4, "Coquimbo", "La Serena"], [5, "Valparaíso", "Valparaíso"],
-  [13, "Metropolitana de Santiago", "Santiago"], [6, "O'Higgins", "Rancagua"], [7, "Maule", "Talca"],
-  [16, "Ñuble", "Chillán"], [8, "Biobío", "Concepción"], [9, "La Araucanía", "Temuco"],
-  [14, "Los Ríos", "Valdivia"], [10, "Los Lagos", "Puerto Montt"], [11, "Aysén", "Coyhaique"],
-  [12, "Magallanes", "Punta Arenas"],
-].map(([codigo, nombre, capital], i) => ({ codigo, nombre, capital,
-  // palabra clave para reconocer la región en textos (sin tildes ni espacios)
-  clave: ["arica", "tarapaca", "antofagasta", "atacama", "coquimbo", "valparaiso", "metropolitana", "higgins",
-    "maule", "nuble", "biobio", "araucania", "rios", "lagos", "aysen", "magallanes"][i] }));
+  [15, "Arica y Parinacota", "Arica", -18.48, -70.31, "arica"],
+  [1, "Tarapacá", "Iquique", -20.21, -70.15, "tarapaca"],
+  [2, "Antofagasta", "Antofagasta", -23.65, -70.40, "antofagasta"],
+  [3, "Atacama", "Copiapó", -27.37, -70.33, "atacama"],
+  [4, "Coquimbo", "La Serena", -29.90, -71.25, "coquimbo"],
+  [5, "Valparaíso", "Valparaíso", -33.05, -71.62, "valparaiso"],
+  [13, "Metropolitana de Santiago", "Santiago", -33.45, -70.67, "metropolitana"],
+  [6, "O'Higgins", "Rancagua", -34.17, -70.74, "higgins"],
+  [7, "Maule", "Talca", -35.43, -71.67, "maule"],
+  [16, "Ñuble", "Chillán", -36.61, -72.10, "nuble"],
+  [8, "Biobío", "Concepción", -36.83, -73.05, "biobio"],
+  [9, "La Araucanía", "Temuco", -38.74, -72.60, "araucania"],
+  [14, "Los Ríos", "Valdivia", -39.81, -73.25, "rios"],
+  [10, "Los Lagos", "Puerto Montt", -41.47, -72.94, "lagos"],
+  [11, "Aysén", "Coyhaique", -45.57, -72.07, "aysen"],
+  [12, "Magallanes", "Punta Arenas", -53.16, -70.92, "magallanes"],
+  // clave: palabra para reconocer la región en textos (sin tildes ni espacios)
+].map(([codigo, nombre, capital, lat, lon, clave]) => ({ codigo, nombre, capital, lat, lon, clave }));
+
+// Región más cercana a un punto (por distancia a su capital)
+export function regionPorPunto(lat, lon) {
+  let mejor = null, dmin = Infinity;
+  for (const r of REGIONES) {
+    const d = (r.lat - lat) ** 2 + ((r.lon - lon) * 0.8) ** 2;
+    if (d < dmin) { dmin = d; mejor = r; }
+  }
+  return dmin < 9 ? mejor : null; // más de ~3° de distancia: fuera de Chile continental
+}
 
 export async function leerDatos() {
   return JSON.parse(await readFile(ARCHIVO, "utf8"));

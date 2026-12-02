@@ -3,8 +3,5 @@
   "private": true,
   "type": "module",
   "description": "Overlay de stream Chile en Vivo y robots que actualizan datos.json",
-  "engines": { "node": ">=22" },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.16.0"
-  }
+  "engines": { "node": ">=22" }
 }
