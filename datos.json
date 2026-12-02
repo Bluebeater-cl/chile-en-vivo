@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T03:48:44.633Z",
+  "actualizado": "2026-12-02T05:08:06.636Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "Fabián Ossandón (PDG) reconoce que “hay molestia” al interior de la bancada por votación dividida en AC contra Rabat",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
       "fuente": "La Tercera"
     },
@@ -61,11 +65,11 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "ClicAM: Rabat sobrevive por dos votos, nueva tensión con Argentina y expectación por el Imacec",
+      "titulo": "CEP: aprobación de Kast se desploma al 21% y desaprobación alcanza un histórico 69%",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Encuesta CEP: desaprobación de la gestión del Presidente Kast alcanza 69% y aprobación cae a 21%",
+      "titulo": "Oposición cuestiona revocación de pensiones de gracia y oficialismo defiende decisión",
       "fuente": "La Tercera"
     },
     {
@@ -73,27 +77,23 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Oposición cuestiona revocación de pensiones de gracia y oficialismo defiende decisión",
+      "titulo": "Caso Torrealba: CDE cerró en septiembre acuerdo con la defensa para no ir a juicio y Fiscalía asegura que no han “avanzado en esa posibilidad”",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Suizo y neerlandés deberán pagar $20 millones a bomberos tras usar fuego en Torres del Paine",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caso Torrealba: CDE cerró en septiembre acuerdo con la defensa para no ir a juicio y Fiscalía asegura que no han “avanzado en esa posibilidad”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Detienen en Paraguay a la esposa del expresidente Santiago Peña por el caso de Ueno Bank",
+      "titulo": "Anglo American atribuye emergencia en Los Bronces a deshielos y descarta riesgo ambiental",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "La ecuatoriana María Fernanda Espinosa retira su candidatura a la Secretaría General de la ONU",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-02T03:48:44.633Z"
+  "completo_actualizado": "2026-12-02T05:08:06.636Z"
 }
