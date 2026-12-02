@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T01:56:09.192Z",
+  "actualizado": "2026-12-02T02:08:27.034Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "id": "bencina",
-      "lab": "Bencina 93, promedio país",
+      "lab": "Combustibles, promedio país",
       "val": "$1.590/L",
       "sub": "Bencina en Línea · CNE"
     }
@@ -42,12 +42,18 @@
   "bencina_historial": [
     {
       "fecha": "2026-12-01",
-      "promedio": 1590
+      "promedio": 1590,
+      "promedios": {
+        "93": 1590,
+        "95": 1627,
+        "97": 1667,
+        "diesel": 1501
+      }
     }
   ],
   "noticias": [
     {
-      "titulo": "Encuesta CEP revela fuerte deterioro de la percepción económica y ministro Quiroz es el personaje político con la peor evaluación",
+      "titulo": "Fabián Ossandón (PDG) reconoce que “hay molestia” al interior de la bancada por votación dividida en AC contra Rabat",
       "fuente": "La Tercera"
     },
     {
@@ -59,31 +65,31 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Canciller Pérez descarta responsabilidad de Chile por vuelo a las Malvinas denunciado por Argentina",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Encuesta CEP revela fuerte deterioro de la percepción económica y ministro Quiroz es el personaje político con la peor evaluación",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Fabián Ossandón (PDG) reconoce que “hay molestia” al interior de la bancada por votación dividida en AC contra Rabat",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Suizo y neerlandés deberán pagar $20 millones a bomberos tras usar fuego en Torres del Paine",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Abogado de Karen Rojo: “Ella tiene algunas ofertas de trabajo que las va a tener que evaluar a partir de ahora”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
+      "titulo": "Caso Torrealba: CDE cerró en septiembre acuerdo con la defensa para no ir a juicio y Fiscalía asegura que no han “avanzado en esa posibilidad”",
       "fuente": "La Tercera"
     },
     {
@@ -113,9 +119,15 @@
       ],
       "bencina": {
         "marca": "COPEC",
-        "direccion": " Avda. Salvador Allende 2345",
+        "direccion": "MANUEL RODRIGUEZ 1404",
         "comuna": "Iquique",
-        "precio": 1633
+        "precios": {
+          "93": 1635,
+          "95": 1659,
+          "97": 1690,
+          "diesel": 1487
+        },
+        "precio": 1635
       }
     },
     "2": {
@@ -135,9 +147,15 @@
       ],
       "bencina": {
         "marca": "COPEC",
-        "direccion": "AV. ANGAMOS 0633",
-        "comuna": "Antofagasta",
-        "precio": 1657
+        "direccion": "PANAMERICANA NORTE KM 1144",
+        "comuna": "Taltal",
+        "precios": {
+          "93": 1658,
+          "95": 1692,
+          "97": 1722,
+          "diesel": 1564
+        },
+        "precio": 1658
       }
     },
     "3": {
@@ -159,6 +177,12 @@
         "marca": "COPEC",
         "direccion": "AV. HENRIQUEZ 504",
         "comuna": "Copiapó",
+        "precios": {
+          "93": 1642,
+          "95": 1675,
+          "97": 1707,
+          "diesel": 1543
+        },
         "precio": 1642
       }
     },
@@ -181,6 +205,12 @@
         "marca": "COPEC",
         "direccion": "salvador allende 01150",
         "comuna": "Illapel",
+        "precios": {
+          "93": 1589,
+          "95": 1631,
+          "97": 1671,
+          "diesel": 1499
+        },
         "precio": 1589
       }
     },
@@ -200,10 +230,16 @@
         }
       ],
       "bencina": {
-        "marca": "Sin Bandera",
-        "direccion": "Los Carrera 1204",
+        "marca": "COPEC",
+        "direccion": "José Joaquín Pérez 401",
         "comuna": "Calera",
-        "precio": 1507
+        "precios": {
+          "93": 1520,
+          "95": 1565,
+          "97": 1607,
+          "diesel": 1472
+        },
+        "precio": 1520
       }
     },
     "6": {
@@ -222,10 +258,16 @@
         }
       ],
       "bencina": {
-        "marca": "FACAZ",
-        "direccion": "Av. Libertad 620",
+        "marca": "COPEC",
+        "direccion": "Ruta 90 km 24",
         "comuna": "Nancagua",
-        "precio": 1557
+        "precios": {
+          "93": 1562,
+          "95": 1594,
+          "97": 1673,
+          "diesel": 1469
+        },
+        "precio": 1562
       }
     },
     "7": {
@@ -244,10 +286,16 @@
         }
       ],
       "bencina": {
-        "marca": "HN",
-        "direccion": "AVENIDA HUAMACHUCO 210",
-        "comuna": "San Clemente",
-        "precio": 1513
+        "marca": "Aire",
+        "direccion": "Peuï¿½o S/N 0",
+        "comuna": "Pelluhue",
+        "precios": {
+          "93": 1549,
+          "95": 1589,
+          "97": 1643,
+          "diesel": 1464
+        },
+        "precio": 1549
       }
     },
     "8": {
@@ -266,10 +314,16 @@
         }
       ],
       "bencina": {
-        "marca": "SHELL",
-        "direccion": "Colon /Orompello 1098",
+        "marca": "COPEC",
+        "direccion": "AV. VICUÑA MACKENNA 1241",
         "comuna": "Los Ángeles",
-        "precio": 1535
+        "precios": {
+          "93": 1550,
+          "95": 1581,
+          "97": 1615,
+          "diesel": 1466
+        },
+        "precio": 1550
       }
     },
     "9": {
@@ -288,10 +342,16 @@
         }
       ],
       "bencina": {
-        "marca": "FLORES",
-        "direccion": "Avda O'higgins 0867",
+        "marca": "COPEC",
+        "direccion": "AVDA. ARTURO PRAT 1090",
         "comuna": "Victoria",
-        "precio": 1554
+        "precios": {
+          "93": 1559,
+          "95": 1591,
+          "97": 1654,
+          "diesel": 1462
+        },
+        "precio": 1559
       }
     },
     "10": {
@@ -310,10 +370,16 @@
         }
       ],
       "bencina": {
-        "marca": "COPEC",
-        "direccion": "San MartÍn, Esq. Benavente 0",
+        "marca": "ARAMCO",
+        "direccion": "Serena 90",
         "comuna": "Puerto Montt",
-        "precio": 1602
+        "precios": {
+          "93": 1617,
+          "95": 1643,
+          "97": 1673,
+          "diesel": 1531
+        },
+        "precio": 1617
       }
     },
     "11": {
@@ -335,6 +401,12 @@
         "marca": "COPEC",
         "direccion": "Bernardo O'Higgins 000",
         "comuna": "Aysén",
+        "precios": {
+          "93": 1649,
+          "95": 1682,
+          "97": 1717,
+          "diesel": 1577
+        },
         "precio": 1649
       }
     },
@@ -354,10 +426,16 @@
         }
       ],
       "bencina": {
-        "marca": "SHELL",
-        "direccion": "21 de mayo 1314",
+        "marca": "COPEC",
+        "direccion": "AV. SALVADOR ALLENDE # 0396 (Esquina Av. Frei). 0396",
         "comuna": "Punta Arenas",
-        "precio": 1621
+        "precios": {
+          "93": 1636,
+          "95": 1676,
+          "97": 1718,
+          "diesel": 1607
+        },
+        "precio": 1636
       }
     },
     "13": {
@@ -376,10 +454,16 @@
         }
       ],
       "bencina": {
-        "marca": "ARAMCO",
-        "direccion": "Americo Vespucio 1880",
-        "comuna": "Conchalí",
-        "precio": 1452
+        "marca": "JLC",
+        "direccion": "VARGAS FONTECILLA 4193",
+        "comuna": "Quinta Normal",
+        "precios": {
+          "93": 1470,
+          "95": 1511,
+          "97": 1552,
+          "diesel": 1425
+        },
+        "precio": 1470
       }
     },
     "14": {
@@ -401,6 +485,12 @@
         "marca": "COPEC",
         "direccion": "Panamericana Sur s/n Km 771 771",
         "comuna": "Lanco",
+        "precios": {
+          "93": 1608,
+          "95": 1638,
+          "97": 1703,
+          "diesel": 1490
+        },
         "precio": 1608
       }
     },
@@ -421,8 +511,14 @@
       ],
       "bencina": {
         "marca": "COPEC",
-        "direccion": " LUIS VALENTE ROSSI 1990",
+        "direccion": "LUIS VALENTE ROSSI 1990",
         "comuna": "Arica",
+        "precios": {
+          "93": 1644,
+          "95": 1674,
+          "97": 1700,
+          "diesel": 1542
+        },
         "precio": 1644
       }
     },
@@ -442,11 +538,52 @@
         }
       ],
       "bencina": {
-        "marca": "SOCORRO",
-        "direccion": "Rio Viejo 1320",
-        "comuna": "Chillán",
-        "precio": 1552
+        "marca": "COPEC",
+        "direccion": "Ernesto Riquelme 302",
+        "comuna": "San Carlos",
+        "precios": {
+          "93": 1557,
+          "95": 1597,
+          "97": 1627,
+          "diesel": 1454
+        },
+        "precio": 1557
       }
+    }
+  },
+  "combustibles": [
+    {
+      "id": "93",
+      "nombre": "93",
+      "promedio": 1590,
+      "var7": null
+    },
+    {
+      "id": "95",
+      "nombre": "95",
+      "promedio": 1627,
+      "var7": null
+    },
+    {
+      "id": "97",
+      "nombre": "97",
+      "promedio": 1667,
+      "var7": null
+    },
+    {
+      "id": "diesel",
+      "nombre": "Diésel",
+      "promedio": 1501,
+      "var7": null
+    }
+  ],
+  "enap": {
+    "url": "https://www.enap.cl/files/get/3341",
+    "jueves": "2026-11-26",
+    "variacion": {
+      "93": 0,
+      "97": 0,
+      "diesel": 0
     }
   }
 }
