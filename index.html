@@ -38,8 +38,8 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .onda{fill:none;stroke:#ff3b30;stroke-width:14;transform-box:fill-box;transform-origin:center;animation:onda 2.4s ease-out forwards}.onda.c{fill:#ff3b30;stroke:#fff;stroke-width:8;animation:pulso 2.4s ease-out forwards}
 @keyframes onda{from{transform:scale(.1);opacity:1}to{transform:scale(1);opacity:0}}@keyframes pulso{0%,70%{opacity:1}100%{opacity:.85}}
 #condor{transition:transform 2.6s cubic-bezier(.45,0,.35,1)}
-.wing{animation:flap 2.8s ease-in-out infinite}.wing.r{animation-name:flapr}
-@keyframes flap{50%{transform:scaleX(.9) skewY(3deg)}}@keyframes flapr{50%{transform:scale(-.9,1) skewY(-3deg)}}
+.wing{animation:flap 1.1s ease-in-out infinite}.wing.r{animation-name:flapr}
+@keyframes flap{50%{transform:scaleX(.72) skewY(4deg)}}@keyframes flapr{50%{transform:scale(-.72,1) skewY(-4deg)}}
 .wing.r{transform:scaleX(-1)}
 .info{display:grid;grid-template-rows:14.8cqw 1fr;gap:1cqw;min-height:0}
 .clwrap{perspective:120cqw;min-height:0}
@@ -68,12 +68,11 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4cqw}.fg div{background:#ffffff10;border-radius:.4cqw;padding:.35cqw .2cqw;text-align:center;min-width:0}.fg span{display:block;font-size:.85cqw;color:#b9c7ea}.fg b{display:block;font:700 1.5cqw/1.05 "Barlow Condensed";white-space:nowrap;font-variant-numeric:tabular-nums}.fg em{display:block;font:600 .78cqw Inter;font-style:normal;color:#b9c7ea;white-space:nowrap}.fg em.up{color:#ff8a80}.fg em.dn{color:#7ee2a8}.fg.big{grid-template-columns:1fr 1fr}.fg.big div{display:flex;justify-content:space-between;align-items:baseline;gap:.4cqw;padding:.25cqw .6cqw}.fg.big span{font-size:.9cqw}.fg.big b{font-size:1.75cqw}
 .flyer{position:absolute;left:0;top:8.5cqw;width:36cqw;transform:translateX(-42cqw);pointer-events:none;z-index:5;text-align:center;visibility:hidden}
 .flyer.go{visibility:visible;transition:transform 7.5s linear;transform:translateX(104cqw)}
-.flyer svg{width:100%;height:auto;display:block;animation:bob 2.6s ease-in-out infinite;filter:drop-shadow(0 0 .18cqw #fff8) drop-shadow(0 .4cqw .6cqw #0006)}
+.flyer svg{width:100%;height:auto;display:block;animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(1.4cqw) rotate(-2.5deg)}}
-.fw2{transform-origin:240px 118px;animation:fw 2.6s ease-in-out infinite reverse}
-.fw{transform-origin:206px 110px;animation:fw 1.6s ease-in-out infinite}
+.fw{transform-origin:200px 82px;animation:fw 1.6s ease-in-out infinite}
 @keyframes fw{50%{transform:scaleY(.8)}}
-.who{display:inline-block;background:#071430eb;border:.2cqw solid #ffd166;border-radius:.9cqw;padding:.7cqw 1.8cqw;margin-top:1.2cqw}
+.who{display:inline-block;background:#071430eb;border:.2cqw solid #ffd166;border-radius:.9cqw;padding:.7cqw 1.8cqw;margin-top:-.5cqw}
 .who b{display:block;font:700 2.8cqw/1.05 "Barlow Condensed"}.who span{font:700 2.4cqw/1.1 "Barlow Condensed";color:#ffd166}
 .dots{display:flex;gap:.3cqw}.dots i{flex:1;height:.35cqw;border-radius:1cqw;background:#ffffff26}.dots i.on{background:var(--red)}.dots i.past{background:#2f5fc9}
 .rnum{font-size:.95cqw;color:#b9c7ea;display:flex;justify-content:space-between}
@@ -330,21 +329,18 @@ loadWx();setInterval(loadWx,30*60000);
 const fdate=iso=>{const d=new Date(iso+'T12:00:00');return isNaN(d)?iso:d.toLocaleDateString('es-CL',{weekday:'short',day:'numeric',month:'short'})};
 function dia(n){if(typeof n==='string')return fdate(n);const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Santiago'}));const d=new Date(now);d.setDate(now.getDate()-((now.getDay()+6)%7)+n-1);return d.toLocaleDateString('es-CL',{weekday:'short',day:'numeric',month:'short'})}
 
-const wing='M-14,-18 C-50,-30 -100,-34 -138,-30 L-150,-24 L-146,-16 L-150,-8 L-140,-4 L-140,6 L-128,6 L-120,14 L-104,10 L-92,18 L-76,12 L-58,18 L-40,12 C-30,14 -20,14 -12,12 Z';
+const wing='M-10,-16 C-50,-40 -110,-42 -150,-26 L-166,-20 L-150,-14 L-164,-8 L-148,-4 L-160,3 L-142,5 L-150,12 L-128,10 C-90,16 -45,18 -10,14 Z';
 $('map').innerHTML=`<svg viewBox="-40 -60 860 3970" preserveAspectRatio="xMidYMid meet">
  ${Object.entries(PATHS).map(([k,d])=>`<path id="p${k}" d="${d}" fill="#2f5fc9"/>`).join('')}
  <g id="ondas"></g>
  <g id="condor" style="transform:translate(522px,110px) scale(1.9)">
-  <ellipse cx="30" cy="40" rx="150" ry="22" fill="#000" opacity=".2"/>
-  <g class="wing"><path d="${wing}" fill="#231a1d"/><path d="M-141,-28 Q-157,-24 -174,-19 Q-156,-19 -139,-20 Z" fill="#231a1d"/><path d="M-140,-23 Q-157,-22 -174,-20 Q-157,-17 -140,-15 Z" fill="#231a1d"/><path d="M-139,-18 Q-156,-20 -173,-20 Q-157,-14 -141,-10 Z" fill="#231a1d"/><path d="M-139,-13 Q-155,-17 -172,-20 Q-157,-12 -141,-5 Z" fill="#231a1d"/><path d="M-138,-8 Q-154,-14 -170,-20 Q-156,-10 -142,-0 Z" fill="#231a1d"/><path d="M-24,-8 C-60,-14 -100,-16 -134,-14 M-30,2 C-62,0 -96,0 -124,0" stroke="#5a4a4e" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-  <g class="wing r"><path d="${wing}" fill="#231a1d"/><path d="M-141,-28 Q-157,-24 -174,-19 Q-156,-19 -139,-20 Z" fill="#231a1d"/><path d="M-140,-23 Q-157,-22 -174,-20 Q-157,-17 -140,-15 Z" fill="#231a1d"/><path d="M-139,-18 Q-156,-20 -173,-20 Q-157,-14 -141,-10 Z" fill="#231a1d"/><path d="M-139,-13 Q-155,-17 -172,-20 Q-157,-12 -141,-5 Z" fill="#231a1d"/><path d="M-138,-8 Q-154,-14 -170,-20 Q-156,-10 -142,-0 Z" fill="#231a1d"/><path d="M-24,-8 C-60,-14 -100,-16 -134,-14 M-30,2 C-62,0 -96,0 -124,0" stroke="#5a4a4e" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-  <path d="M-14,-14 L-22,-50 L-10,-46 L-6,-58 L0,-48 L6,-58 L10,-46 L22,-50 L14,-14 Z" fill="#231a1d"/>
-  <path d="M-6,-22 L-10,-46 M6,-22 L10,-46 M0,-20 L0,-48" stroke="#5a4a4e" stroke-width="2.5" stroke-linecap="round"/>
-  <ellipse rx="19" ry="34" fill="#231a1d"/>
-  <ellipse cy="22" rx="17" ry="10" fill="#f1ece4"/>
-  <circle cy="38" r="12" fill="#6e5550"/>
-  <ellipse cy="33" rx="5" ry="7" fill="#4e3b38"/>
-  <path d="M-4,48 C-4,56 0,60 0,60 C0,60 4,56 4,48 Z" fill="#e9dcc0"/>
+  <ellipse cx="30" cy="40" rx="120" ry="22" fill="#000" opacity=".3"/>
+  <g class="wing"><path d="${wing}" fill="#111" stroke="#fff" stroke-width="4" stroke-opacity=".7"/><path d="M-18,6 C-55,9 -95,8 -126,6" stroke="#f2f2f2" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+  <g class="wing r"><path d="${wing}" fill="#111" stroke="#fff" stroke-width="4" stroke-opacity=".7"/><path d="M-18,6 C-55,9 -95,8 -126,6" stroke="#f2f2f2" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+  <path d="M-13,-12 L13,-12 L9,-50 L-9,-50 Z" fill="#111"/>
+  <ellipse rx="17" ry="34" fill="#1a1a1a"/>
+  <ellipse cy="28" rx="15" ry="9" fill="#fff"/>
+  <circle cy="41" r="9" fill="#c98f7a"/><path d="M-3,48 L0,57 L3,48 Z" fill="#e9d6a6"/>
  </g></svg>`;
 const condor=$('condor');
 const TABS=['Clima','Bencina','Eventos','Comida'];
@@ -385,23 +381,15 @@ function nextReg(){flyTo((cur+1)%R.length);clearInterval(regT);regT=setInterval(
 $('bNextR').onclick=nextReg;
 
 /* ---------- cóndor de donaciones ---------- */
-const BIG=`<svg viewBox="0 0 400 205" aria-hidden="true">
- <g class="fw"><path d="M214,112 C182,90 140,66 104,48 C88,40 72,36 56,40 L44,60 L58,66 L52,80 L68,84 L66,98 L84,98 L86,112 L104,110 L110,122 L128,116 L138,128 L154,120 L166,132 L182,124 L196,134 Z" fill="#231a1d"/>
-  <path d="M73,40 Q46,22 18,6 Q42,28 67,48 Z" fill="#231a1d"/><path d="M66,52 Q37,38 8,26 Q35,44 62,60 Z" fill="#231a1d"/><path d="M62,64 Q33,55 4,48 Q31,61 58,72 Z" fill="#231a1d"/><path d="M63,76 Q35,72 6,70 Q33,78 61,84 Z" fill="#231a1d"/><path d="M68,88 Q41,89 14,92 Q41,95 68,96 Z" fill="#231a1d"/><path d="M77,98 Q53,103 28,110 Q53,109 79,106 Z" fill="#231a1d"/>
-  <path d="M200,112 C170,94 130,74 92,60 M190,120 C160,104 122,88 84,78 M176,126 C146,114 112,102 80,94" stroke="#5a4a4e" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-  <path d="M86,112 L80,96 M104,110 L96,92 M128,116 L118,98 M154,120 L142,104 M182,124 L170,110" stroke="#3a2d31" stroke-width="2" fill="none"/></g>
- <path d="M190,140 L150,180 L160,182 L156,194 L172,190 L174,202 L188,194 L196,204 L204,192 L216,196 L214,172 Z" fill="#231a1d"/><path d="M186,156 L166,186 M194,160 L184,194 M202,162 L202,196" stroke="#5a4a4e" stroke-width="2" fill="none"/>
- <path d="M196,104 C214,96 244,96 262,104 C268,124 250,150 222,158 C196,164 176,156 172,146 C170,128 180,112 196,104 Z" fill="#231a1d"/>
- <path d="M190,150 C206,154 224,150 238,142" stroke="#5a4a4e" stroke-width="2.2" fill="none" stroke-linecap="round"/>
- <path d="M204,150 L196,166 L206,164 M214,150 L210,168 L218,164" stroke="#5b4636" stroke-width="4" fill="none" stroke-linecap="round"/>
- <g class="fw2"><path d="M238,112 C270,110 306,114 340,124 L356,132 L352,142 L340,140 L336,150 L322,146 L316,156 L302,150 L294,158 L280,150 L268,156 L256,146 Z" fill="#231a1d"/>
-  <path d="M357,137 Q376,132 395,125 Q375,126 355,127 Z" fill="#231a1d"/><path d="M351,140 Q371,137 391,133 Q371,131 351,130 Z" fill="#231a1d"/><path d="M346,143 Q366,143 386,141 Q366,137 346,133 Z" fill="#231a1d"/><path d="M340,146 Q360,148 380,149 Q361,142 342,136 Z" fill="#231a1d"/><path d="M334,149 Q354,153 374,157 Q356,148 338,139 Z" fill="#231a1d"/><path d="M329,152 Q348,158 367,164 Q350,153 333,142 Z" fill="#231a1d"/>
-  <path d="M250,122 C282,120 314,124 342,132 M256,132 C284,132 310,136 334,142" stroke="#5a4a4e" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
- <path d="M250,96 C244,84 254,74 266,76 C276,72 286,80 282,92 C284,102 270,108 260,106 C252,108 246,102 250,96 Z" fill="#f1ece4"/>
- <path d="M262,82 C260,70 268,60 280,60 C292,60 298,70 296,80 C294,90 284,94 274,92 C268,90 264,88 262,82 Z" fill="#6e5550"/>
- <path d="M268,64 C270,56 282,52 290,58 C286,62 276,62 268,64 Z" fill="#4e3b38"/>
- <circle cx="285" cy="70" r="2.6" fill="#140e0e"/>
- <path d="M294,70 C304,70 310,76 308,84 C304,80 298,80 294,80 Z" fill="#e9dcc0"/>
+const BIG=`<svg viewBox="0 0 400 170" aria-hidden="true">
+ <g class="fw"><path d="M185,72 C150,52 105,30 52,18 L30,8 L40,18 L18,12 L34,24 L12,22 L32,32 L14,36 L42,40 C90,52 140,72 175,88 Z" fill="#141414"/>
+  <path d="M60,26 C100,38 140,56 172,76" stroke="#8a8a8a" stroke-width="2" fill="none" opacity=".6"/></g>
+ <path d="M150,84 L104,96 L110,104 L156,94 Z" fill="#111"/>
+ <ellipse cx="200" cy="86" rx="58" ry="17" fill="#1a1a1a" transform="rotate(-6 200 86)"/>
+ <g class="fw"><path d="M200,88 C245,100 290,116 338,128 L362,140 L346,140 L368,150 L344,150 L360,160 L336,156 L346,166 L318,156 C275,142 235,122 196,100 Z" fill="#0d0d0d"/>
+  <path d="M210,98 C250,112 290,128 330,144" stroke="#9a9a9a" stroke-width="2" fill="none" opacity=".5"/></g>
+ <ellipse cx="255" cy="76" rx="15" ry="12" fill="#f4f4f4"/>
+ <circle cx="270" cy="70" r="9" fill="#c98f7a"/><path d="M277,68 L290,72 L277,76 Z" fill="#e9d6a6"/><circle cx="272" cy="67" r="1.6" fill="#111"/>
 </svg>`;
 const flyer=$('flyer');const dq=[];let flying=false;
 function donation(name,label){dq.push([name,label]);if(!flying)nextDonation()}
