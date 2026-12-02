@@ -119,7 +119,7 @@ await paso("Bencina", async () => {
     } catch (e) { errores.push(`v3: ${e.message.split(tok).join("***")}`); throw new Error(errores.join(" | ")); }
   }
   const lista = Array.isArray(j) ? j : j.data || j.estaciones || j.results || [];
-  if (lista.length < 100) throw new Error(`respuesta inesperada (${lista.length} estaciones)`);
+  if (lista.length < 100) throw new Error(`respuesta inesperada (${lista.length} estaciones; campos: ${Object.keys(j || {}).slice(0, 6).join(", ")}${j && j.message ? "; mensaje: " + String(j.message).slice(0, 80) : ""})`);
 
   // precios de cada estación y mediana país por combustible
   const est = lista.map((e) => ({ e, p: preciosEst(e) }));
