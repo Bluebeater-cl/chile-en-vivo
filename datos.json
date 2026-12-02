@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T02:08:27.034Z",
+  "actualizado": "2026-12-02T02:52:04.030Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -65,12 +65,12 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Canciller Pérez descarta responsabilidad de Chile por vuelo a las Malvinas denunciado por Argentina",
+      "titulo": "CEP: aprobación de Kast se desploma al 21% y desaprobación alcanza un histórico 69%",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Encuesta CEP revela fuerte deterioro de la percepción económica y ministro Quiroz es el personaje político con la peor evaluación",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno de Milei recula y dice: vuelo de Punta Arenas a Malvinas denunciado no es atribuible a Chile",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2",
@@ -93,12 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Eisenkot y Bennett anuncian un pacto de coalición para formar un nuevo Gobierno en Israel",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "Detienen en Paraguay a la esposa del expresidente Santiago Peña por el caso de Ueno Bank",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Kim Jong-un en China: visita de Estado histórica y lazos militares en el centro",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
