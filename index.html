@@ -271,7 +271,8 @@ function enapTxt(){
  const fin=new Date(ENAP.jueves+'T12:00:00');fin.setDate(fin.getDate()+6);
  if(fin.toISOString().slice(0,10)<hoy)return'';
  const v=ENAP.variacion,p=['93','97','diesel'].filter(k=>typeof v[k]==='number').map(k=>FN[k]+' '+sgn(v[k]));
- return(ENAP.jueves>hoy?'Cambio el ':'Cambió el ')+diaCorto(ENAP.jueves)+': '+p.join(' · ')+' (ENAP)';
+ const fut=ENAP.jueves>hoy;if(['93','97','diesel'].every(k=>!v[k]))return(fut?'Sin cambios el ':'Sin cambios desde el ')+diaCorto(ENAP.jueves)+' en 93, 97 y diésel (ENAP)';
+ return(fut?'Cambio el ':'Cambió el ')+diaCorto(ENAP.jueves)+': '+p.join(' · ')+' (ENAP)';
 }
 function fuelCl(){
  const e=enapTxt();
