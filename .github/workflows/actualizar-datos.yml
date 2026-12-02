@@ -26,7 +26,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Noticias, desempleo y bencina
+      - name: Lector de PDF (para el informe semanal de ENAP)
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - name: Noticias, desempleo, combustibles y ENAP
         run: node scripts/actualizar-datos.mjs
         env:
           CNE_TOKEN: ${{ secrets.CNE_TOKEN }}

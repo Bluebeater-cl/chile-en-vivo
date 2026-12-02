@@ -62,24 +62,35 @@ async function tokenCNE() {
   return t;
 }
 
-// Busca el precio de gasolina 93 dentro de un objeto de estación, sea cual sea su forma
-function precio93(est) {
+// Combustibles que se muestran, y cómo reconocerlos en los nombres que usa la CNE
+const COMB = [
+  { id: "93", nom: "93", re: /93/ },
+  { id: "95", nom: "95", re: /95/ },
+  { id: "97", nom: "97", re: /97/ },
+  { id: "diesel", nom: "Diésel", re: /di[eé]sel|petr[oó]leo|^di$/i },
+];
+const aNum = (x) => Number(String(x ?? "").replace(/[^\d.]/g, ""));
+
+// Precios de una estación: { "93": 1590, "95": ..., "97": ..., diesel: ... } (solo los que tenga)
+function preciosEst(est) {
   const p = est.precios || est.combustibles || est.prices || {};
-  if (Array.isArray(p)) {
-    const x = p.find((c) => /93/.test(c.nombre || c.tipo || c.combustible || c.name || ""));
-    return x ? Number(String(x.precio || x.valor || x.price).replace(/[^\d.]/g, "")) : NaN;
-  }
-  for (const [k, v] of Object.entries(p)) {
-    if (!/93/.test(k)) continue;
+  const pares = Array.isArray(p)
+    ? p.map((c) => [String(c.nombre || c.tipo || c.combustible || c.name || ""), c])
+    : Object.entries(p);
+  const out = {};
+  for (const [k, v] of pares) {
+    const c = COMB.find((x) => x.re.test(k));
+    if (!c || out[c.id]) continue;
+    let pr;
     if (v && typeof v === "object") {
       // precio sin actualizar hace más de 30 días: no se usa
       const f = Date.parse(v.fecha_actualizacion || v.fecha || v.actualizado || "");
-      if (Number.isFinite(f) && Date.now() - f > 30 * 86400000) return NaN;
-      return Number(String(v.precio || v.valor || v.price).replace(/[^\d.]/g, ""));
-    }
-    return Number(String(v).replace(/[^\d.]/g, ""));
+      if (Number.isFinite(f) && Date.now() - f > 30 * 86400000) continue;
+      pr = aNum(v.precio ?? v.valor ?? v.price);
+    } else pr = aNum(v);
+    if (pr > 500 && pr < 3000) out[c.id] = pr;
   }
-  return NaN;
+  return out;
 }
 
 await paso("Bencina", async () => {
@@ -106,15 +117,25 @@ await paso("Bencina", async () => {
   }
   const lista = Array.isArray(j) ? j : j.data || j.estaciones || j.results || [];
   if (lista.length < 100) throw new Error(`respuesta inesperada (${lista.length} estaciones)`);
+
+  // precios de cada estación y mediana país por combustible
+  const est = lista.map((e) => ({ e, p: preciosEst(e) }));
+  const mediana = {};
+  for (const c of COMB) {
+    const v = est.map((x) => x.p[c.id]).filter(Boolean).sort((a, b) => a - b);
+    if (v.length) mediana[c.id] = v[Math.floor(v.length / 2)];
+  }
+  // precios muy bajos suelen ser errores de carga: menos del 85% de la mediana se descartan
+  for (const x of est) for (const id of Object.keys(x.p)) if (x.p[id] < mediana[id] * 0.85) delete x.p[id];
+
+  // Estación más barata de cada región considerando los 4 combustibles:
+  // primero las que venden más de ellos; entre esas, la de menor precio relativo promedio
   const porRegion = {};
-  const validos = lista.map((e) => [e, precio93(e)]).filter(([, pr]) => pr > 500 && pr < 3000);
-  const orden = validos.map(([, pr]) => pr).sort((a, b) => a - b);
-  const mediana = orden[Math.floor(orden.length / 2)];
-  // precios muy bajos suelen ser errores de carga: menos del 85% de la mediana no se muestran
-  const todos = [];
-  for (const [e, pr] of validos) {
-    if (pr < mediana * 0.85) continue;
-    todos.push(pr);
+  const sumas = Object.fromEntries(COMB.map((c) => [c.id, []]));
+  for (const { e, p } of est) {
+    const ids = Object.keys(p);
+    if (!ids.length) continue;
+    for (const id of ids) sumas[id].push(p[id]);
     const ub = e.ubicacion || e.location || e;
     const regTxt = sinTilde(ub.nombre_region || ub.region || e.nombre_region || e.region).replace(/[^a-z]/g, "");
     const codReg = Number(ub.codigo_region || ub.id_region || e.codigo_region || e.id_region);
@@ -124,32 +145,73 @@ await paso("Bencina", async () => {
       (Number.isFinite(lat) && Number.isFinite(lon) && regionPorPunto(lat, lon)) ||
       REGIONES.find((r) => r.codigo === codReg);
     if (!reg) continue;
+    const puntaje = ids.reduce((a, id) => a + p[id] / mediana[id], 0) / ids.length;
     const actual = porRegion[reg.codigo];
-    if (!actual || pr < actual.precio) {
+    if (!actual || ids.length > actual.n || (ids.length === actual.n && puntaje < actual.puntaje)) {
       porRegion[reg.codigo] = {
+        n: ids.length, puntaje,
         marca: texto(e.distribuidor?.marca, e.distribuidor?.nombre, e.distribuidor?.razon_social, e.marca, e.razon_social?.razon_social, e.razon_social, e.distribuidor).slice(0, 40),
         direccion: String(ub.direccion || [ub.direccion_calle, ub.direccion_numero].filter(Boolean).join(" ")).replace(/\s+/g, " ").trim().slice(0, 60),
         comuna: String(ub.nombre_comuna || ub.comuna || "").slice(0, 40),
-        precio: Math.round(pr),
+        precios: Object.fromEntries(COMB.filter((c) => p[c.id]).map((c) => [c.id, Math.round(p[c.id])])),
       };
     }
   }
   if (Object.keys(porRegion).length < 10) throw new Error("no se pudieron ubicar las regiones");
   d.regiones ||= {};
-  for (const [cod, b] of Object.entries(porRegion)) (d.regiones[cod] ||= {}).bencina = b;
+  for (const [cod, { n, puntaje, ...b }] of Object.entries(porRegion)) {
+    b.precio = b.precios["93"] || Object.values(b.precios)[0]; // compatibilidad
+    (d.regiones[cod] ||= {}).bencina = b;
+  }
 
-  // Promedio país y variación contra hace 7 días
-  const prom = todos.reduce((a, b) => a + b, 0) / todos.length;
+  // Promedio país por combustible y variación contra hace 7 días
+  const prom = {};
+  for (const c of COMB) if (sumas[c.id].length) prom[c.id] = Math.round(sumas[c.id].reduce((a, b) => a + b, 0) / sumas[c.id].length);
   const hoy = hoySantiago();
   d.bencina_historial = (d.bencina_historial || []).filter((h) => h.fecha !== hoy && h.fecha >= hoySantiago(-30));
-  d.bencina_historial.push({ fecha: hoy, promedio: Math.round(prom) });
+  d.bencina_historial.push({ fecha: hoy, promedio: prom["93"], promedios: prom });
   const antes = d.bencina_historial.find((h) => h.fecha <= hoySantiago(-7));
-  const dif = antes ? prom - antes.promedio : null;
-  cifra(d, "bencina", {
-    lab: "Bencina 93, promedio país",
-    val: "$" + numCL(prom) + "/L",
-    sub: dif === null ? "Bencina en Línea · CNE" : `${dif >= 0 ? "+" : "−"}$${numCL(Math.abs(dif), 1)} en 7 días · CNE`,
+  d.combustibles = COMB.filter((c) => prom[c.id]).map((c) => {
+    const previo = antes && (antes.promedios ? antes.promedios[c.id] : c.id === "93" ? antes.promedio : null);
+    return { id: c.id, nombre: c.nom, promedio: prom[c.id], var7: previo ? prom[c.id] - previo : null };
   });
+  console.log("  promedios:", JSON.stringify(prom));
+  cifra(d, "bencina", {
+    lab: "Combustibles, promedio país",
+    val: "$" + numCL(prom["93"]) + "/L",
+    sub: "Bencina en Línea · CNE",
+  });
+});
+
+// ---------- Variación anunciada por ENAP para el próximo jueves ----------
+// ENAP publica cada miércoles un PDF con la variación estimada (93, 97, diésel; no informa 95).
+await paso("Variación semanal (ENAP)", async () => {
+  const html = await (await fetch("https://www.enap.cl/informe-semanal-de-precios", { signal: AbortSignal.timeout(30000) })).text();
+  const m = html.match(/href="([^"]*\/files\/get\/\d+)"/);
+  if (!m) throw new Error("no se encontró el último informe");
+  const url = new URL(m[1], "https://www.enap.cl/").href;
+  if (d.enap && d.enap.url === url) { console.log("  mismo informe que antes"); return; }
+  const pdf = Buffer.from(await (await fetch(url, { signal: AbortSignal.timeout(30000) })).arrayBuffer());
+  const { execFileSync } = await import("node:child_process");
+  const txt = execFileSync("pdftotext", ["-layout", "-", "-"], { input: pdf }).toString().replace(/\s+/g, " ");
+  const num = (re) => { const x = txt.match(re); return x ? Number(x[1].replace("−", "-").replace(",", ".")) : null; };
+  const v = {
+    "93": num(/([−+-]?\d+,\d)\s*(?:pesos por litro|\$\/lt)[^.]{0,40}?gasolina de 93/i),
+    "97": num(/([−+-]?\d+,\d)\s*(?:pesos por litro|\$\/lt)[^.]{0,40}?gasolina de 97/i),
+    diesel: num(/([−+-]?\d+,\d)\s*(?:pesos por litro|\$\/lt)[^.]{0,40}?di[eé]sel/i),
+  };
+  if (v["93"] === null && v.diesel === null) throw new Error("no se pudo leer el informe");
+  // fecha de publicación (miércoles) → los precios cambian el jueves siguiente
+  const MES = { enero: 1, febrero: 2, marzo: 3, abril: 4, mayo: 5, junio: 6, julio: 7, agosto: 8, septiembre: 9, octubre: 10, noviembre: 11, diciembre: 12 };
+  const f = txt.match(/Santiago,\s*(\d{1,2}) de (\w+) de (\d{4})/i);
+  let jueves = null;
+  if (f && MES[f[2].toLowerCase()]) {
+    const pub = new Date(Date.UTC(+f[3], MES[f[2].toLowerCase()] - 1, +f[1]));
+    pub.setUTCDate(pub.getUTCDate() + ((4 - pub.getUTCDay() + 7) % 7 || 7));
+    jueves = pub.toISOString().slice(0, 10);
+  }
+  d.enap = { url, jueves, variacion: v };
+  console.log("  ENAP:", JSON.stringify(d.enap));
 });
 
 d.actualizado = new Date().toISOString();

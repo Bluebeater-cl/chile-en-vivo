@@ -21,16 +21,16 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .stagebox{container-type:inline-size;width:100%;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
 .stage{position:relative;aspect-ratio:16/9;background:radial-gradient(120% 90% at 30% 10%,#0f2558,#071430 60%,#040a1c);color:#fff;font-size:1.05cqw;display:grid;grid-template-rows:7.5cqw 1fr 4.2cqw;color-scheme:dark}
 .top{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1.4cqw;padding:0 1.6cqw;background:linear-gradient(#0b1d47,#081736);border-bottom:.25cqw solid var(--red)}
-.brand{display:flex;align-items:center;gap:.8cqw;font:700 2.4cqw/1 "Barlow Condensed";letter-spacing:.02em;white-space:nowrap}
+.brand{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:.8cqw;row-gap:.45cqw;font:700 2.8cqw/1 "Barlow Condensed";letter-spacing:.06em;white-space:nowrap}.brand .live{grid-column:1/3;justify-self:start;display:flex;align-items:center;gap:.45cqw}.brand .live::before{content:"";width:.6cqw;height:.6cqw;border-radius:50%;background:#fff}
 .flag{width:3.4cqw;height:2.3cqw;display:grid;grid-template:1fr 1fr/1fr 2fr;border-radius:.2cqw;overflow:hidden}
 .flag i:nth-child(1){background:var(--blue);display:grid;place-items:center;color:#fff;font-size:1.1cqw;font-style:normal}.flag i:nth-child(2){background:#fff}.flag i:nth-child(3){grid-column:1/3;background:var(--red)}
 .live{background:var(--red);font:700 1.1cqw/1 Inter;padding:.35cqw .6cqw;border-radius:.3cqw;letter-spacing:.04em;animation:pulse 1.6s infinite}
 @keyframes pulse{50%{opacity:.55}}
 .ind{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:.6cqw}
-.ind div{background:#ffffff10;border-radius:.4cqw;padding:.45cqw .7cqw;line-height:1.1}
+.ind div{background:#ffffff10;border-radius:.4cqw;padding:.55cqw .8cqw;line-height:1.1;text-align:center}
 .ind b{display:block;font:700 1.9cqw/1 "Barlow Condensed";font-variant-numeric:tabular-nums;white-space:nowrap}
 .ind span{font-size:.85cqw;color:#b9c7ea}
-.clock{font:600 2.2cqw/1 "Barlow Condensed";text-align:right;white-space:nowrap}.clock small{display:block;font:500 .85cqw Inter;color:#b9c7ea}
+.clock{font:700 3.6cqw/1 "Barlow Condensed";text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.clock small{display:block;font:600 1.25cqw/1.2 Inter;color:#dce4f7;margin-top:.25cqw}
 .mid{display:grid;grid-template-columns:10cqw 21cqw 1fr 29cqw;gap:1.2cqw;padding:1.2cqw 1.6cqw;min-height:0}
 .pan{background:#071430d9;border:1px solid #ffffff1f;border-radius:.8cqw}
 .map{position:relative;min-height:0}.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -54,6 +54,7 @@ h1{font:700 clamp(30px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6cqw}.trio b{font:700 3cqw/1 "Barlow Condensed";display:block;white-space:nowrap}.trio span{font-size:.9cqw;color:#b9c7ea}
 .li{border-top:1px solid #ffffff1f;padding-top:.55cqw;font-size:1.15cqw;line-height:1.3}.li small{display:block;color:#ffd166;font-size:.9cqw;font-weight:600}
 .price{font:700 3.6cqw/1 "Barlow Condensed"}
+.fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4cqw}.fg div{background:#ffffff10;border-radius:.4cqw;padding:.35cqw .2cqw;text-align:center;min-width:0}.fg span{display:block;font-size:.85cqw;color:#b9c7ea}.fg b{display:block;font:700 1.5cqw/1.05 "Barlow Condensed";white-space:nowrap;font-variant-numeric:tabular-nums}.fg em{display:block;font:600 .78cqw Inter;font-style:normal;color:#b9c7ea;white-space:nowrap}.fg em.up{color:#ff8a80}.fg em.dn{color:#7ee2a8}.fg.big{grid-template-columns:1fr 1fr}.fg.big div{display:flex;justify-content:space-between;align-items:baseline;padding:.25cqw .7cqw}.fg.big span{font-size:1cqw}.fg.big b{font-size:1.85cqw}
 .flyer{position:absolute;left:0;top:8.5cqw;width:36cqw;transform:translateX(-42cqw);pointer-events:none;z-index:5;text-align:center;visibility:hidden}
 .flyer.go{visibility:visible;transition:transform 7.5s linear;transform:translateX(104cqw)}
 .flyer svg{width:100%;height:auto;display:block;animation:bob 2.6s ease-in-out infinite}
@@ -137,7 +138,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:color-mix(in srgb,var(--b
 
   <div class="stagebox"><div class="stage" id="stage">
     <div class="top">
-      <div class="brand"><div class="flag"><i>★</i><i></i><i></i></div>CHILE EN VIVO <span class="live">EN VIVO</span></div>
+      <div class="brand"><div class="flag"><i>★</i><i></i><i></i></div>CHILE<span class="live">EN VIVO</span></div>
       <div class="ind" id="ind"></div>
       <div class="clock" id="clock">--:--<small>Santiago</small></div>
     </div>
@@ -258,9 +259,26 @@ let CL=[
  {lab:'Turistas extranjeros',val:'≈5,2 millones',sub:'llegadas en 2024 · Sernatur · aprox.'},
  {lab:'Tasa de homicidios',val:'6,0',sub:'por cada 100 mil habitantes · 2024 · aprox.'},
  {lab:'Calidad de vida',val:'0,878',sub:'Índice de Desarrollo Humano ONU · puesto 45 · aprox.'},
- {lab:'Bencina 93, promedio país',val:'$1.302/L',sub:'+$4,2 esta semana · ENAP · ejemplo'}];
+ {id:'bencina',lab:'Combustibles, promedio país',val:'$1.302/L',sub:'Ejemplo'}];
+let FUEL=[{id:'93',nombre:'93',promedio:1302,var7:4},{id:'95',nombre:'95',promedio:1331,var7:4},{id:'97',nombre:'97',promedio:1365,var7:5},{id:'diesel',nombre:'Diésel',promedio:1045,var7:-3}],ENAP=null,FUEL_LIVE=false;
+const FN={'93':'93','95':'95','97':'97',diesel:'Diésel'};
+const sgn=n=>(n>0?'+':n<0?'−':'±')+'$'+Math.abs(n).toLocaleString('es-CL',{maximumFractionDigits:1});
+const diaCorto=f=>{const t=new Date(f+'T12:00:00');return isNaN(t)?f:t.toLocaleDateString('es-CL',{weekday:'long',day:'numeric',month:'short'})};
+// variación anunciada por ENAP: se muestra desde que se publica hasta 6 días después del jueves en que aplica
+function enapTxt(){
+ if(!ENAP||!ENAP.jueves||!ENAP.variacion)return'';
+ const hoy=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Santiago'});
+ const fin=new Date(ENAP.jueves+'T12:00:00');fin.setDate(fin.getDate()+6);
+ if(fin.toISOString().slice(0,10)<hoy)return'';
+ const v=ENAP.variacion,p=['93','97','diesel'].filter(k=>typeof v[k]==='number').map(k=>FN[k]+' '+sgn(v[k]));
+ return(ENAP.jueves>hoy?'Cambio el ':'Cambió el ')+diaCorto(ENAP.jueves)+': '+p.join(' · ')+' (ENAP)';
+}
+function fuelCl(){
+ const e=enapTxt();
+ return`<div class="lab">Combustibles, promedio país</div><div class="fg">${FUEL.map(f=>`<div><span>${esc(f.nombre)}</span><b>$${esc(Math.round(f.promedio).toLocaleString('es-CL'))}</b><em class="${f.var7>0?'up':f.var7<0?'dn':''}">${typeof f.var7==='number'?esc(sgn(f.var7))+' sem.':'por litro'}</em></div>`).join('')}</div><div class="sub">${esc(e||('Precio por litro · Bencina en Línea (CNE)'+(FUEL_LIVE?'':' · ejemplo')))}</div>`;
+}
 let ci=0;
-function drawCl(){const d=CL[ci];$('cl').innerHTML=`<div class="clh"><span>Chile en cifras</span><span class="mini">${CL.map((_,i)=>`<i class="${i===ci?'on':''}"></i>`).join('')}</span></div><div class="fx" id="clx"><div class="lab">${esc(d.lab)}</div><div class="val">${esc(d.val)}</div><div class="sub">${esc(d.sub)}</div></div>`}
+function drawCl(){const d=CL[ci];$('cl').innerHTML=`<div class="clh"><span>Chile en cifras</span><span class="mini">${CL.map((_,i)=>`<i class="${i===ci?'on':''}"></i>`).join('')}</span></div><div class="fx" id="clx">${d.id==='bencina'?fuelCl():`<div class="lab">${esc(d.lab)}</div><div class="val">${esc(d.val)}</div><div class="sub">${esc(d.sub)}</div>`}</div>`}
 drawCl();
 setInterval(()=>{const x=$('clx');x.classList.add('fade');setTimeout(()=>{ci=(ci+1)%CL.length;drawCl()},450)},20000);
 function drawCl0(){ci=ci%CL.length;drawCl()}
@@ -283,7 +301,7 @@ const R=[
 [10,'Los Lagos','Puerto Montt',-41.47,-72.94,15,'Lluvia',85,6,['Copec','Puerto Montt',1318],[['Feria de artesanía chilota en Angelmó',5],['Fiesta costumbrista en Chiloé',6]],['Curanto en Angelmó','Milcao y chapalele en Castro','Salmón ahumado en Puerto Varas'],[273,2450]],
 [11,'Aysén','Coyhaique',-45.57,-72.07,13,'Nubosidad parcial',74,5,['Copec','Coyhaique',1365],[['Muestra de cine patagónico',4],['Fiesta costumbrista patagona',6]],['Cordero al palo en quincho local','Trucha a la mantequilla','Calafate en pastelería de Coyhaique'],[244,2908]],
 [12,'Magallanes','Punta Arenas',-53.16,-70.92,9,'Viento fuerte',62,4,['Copec','Punta Arenas',1095],[['Muestra en el Museo Regional de Magallanes',4],['Fiesta del cordero',6]],['Cordero magallánico al asador','Centolla en la costanera','Chocolates artesanales del centro'],[285,3416]]
-].map(a=>({code:a[0],n:a[1],cap:a[2],lat:a[3],lon:a[4],t:a[5],c:a[6],h:a[7],uv:a[8],fuel:a[9],ev:a[10],food:a[11],pt:a[12],live:false}));
+].map(a=>({code:a[0],n:a[1],cap:a[2],lat:a[3],lon:a[4],t:a[5],c:a[6],h:a[7],uv:a[8],fuel:{marca:a[9][0],dir:a[9][1],precios:{'93':a[9][2],'95':a[9][2]+29,'97':a[9][2]+63,diesel:a[9][2]-257}},ev:a[10],food:a[11],pt:a[12],live:false}));
 const WC=c=>c===0?'Despejado':c<=3?'Nubosidad parcial':c<=48?'Niebla':c<=67?'Lluvia':c<=77?'Nieve':c<=82?'Chubascos':'Tormenta';
 const UVL=u=>u<3?'bajo':u<6?'moderado':u<8?'alto':u<11?'muy alto':'extremo';
 const loadWx=()=>fetch('https://api.open-meteo.com/v1/forecast?latitude='+R.map(r=>r.lat).join(',')+'&longitude='+R.map(r=>r.lon).join(',')+'&current=temperature_2m,relative_humidity_2m,uv_index,weather_code&timezone=America%2FSantiago')
@@ -310,7 +328,7 @@ const TABS=['Clima','Bencina','Eventos','Comida'];
 let cur=0,page=0,ang=0,away=false;
 function pageHtml(r){
  if(page===0)return`<h4>Clima ahora en ${esc(r.cap)}</h4><div class="trio"><div><b>${esc(r.t)}°</b><span>${esc(r.c)}</span></div><div><b>${esc(r.h)}%</b><span>Humedad</span></div><div><b>${esc(r.uv)}</b><span>UV ${esc(UVL(r.uv))}</span></div></div><div class="li">${r.uv>=8?'Usa bloqueador y evita el sol entre 11 y 17 h.':'Índice UV '+esc(UVL(r.uv))+' durante la tarde.'}${r.live?'':' <small>Datos de ejemplo</small>'}</div>`;
- if(page===1)return`<h4>Bencina 93 más barata</h4><div class="price">$${esc(r.fuel[2].toLocaleString('es-CL'))}/L</div><div class="li"><small>${esc(r.fuel[0])}</small>${esc(r.fuel[1])}</div><div class="li"><small>Fuente</small>Bencina en Línea (CNE)${r.fuelLive?'':' · ejemplo'}</div>`;
+ if(page===1){const f=r.fuel;return`<h4>Bencinera más barata</h4><div class="li" style="border:0;padding:0"><small>${esc(f.marca||'Estación')}</small>${esc(f.dir)}</div><div class="fg big">${['93','95','97','diesel'].map(k=>`<div><span>${esc(FN[k])}</span><b>${f.precios[k]?'$'+esc(f.precios[k].toLocaleString('es-CL')):'—'}</b></div>`).join('')}</div><div class="li"><small>Precio por litro · Bencina en Línea (CNE)${r.fuelLive?'':' · ejemplo'}</small></div>`}
  if(page===2)return`<h4>Eventos esta semana</h4>${r.ev.length?r.ev.map(e=>`<div class="li"><small>${esc(dia(e[1]))}</small>${esc(e[0])}</div>`).join(''):'<div class="li">Sin eventos confirmados esta semana</div>'}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
  return`<h4>Para probar en ${esc(r.cap)}</h4>${r.food.map(f=>`<div class="li">${esc(f)}</div>`).join('')}${r.agLive?'':'<div class="li"><small>Ejemplo</small></div>'}`;
 }
@@ -375,11 +393,13 @@ const drawNews=()=>{$('news').innerHTML=NEWS.map(n=>`<span>${esc(n)}</span>`).jo
 let dataLive=false;
 function loadData(){
  fetch('datos.json?t='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  if(Array.isArray(d.cifras)&&d.cifras.length){CL=d.cifras.filter(c=>c&&c.lab&&c.val).map(c=>({lab:String(c.lab),val:String(c.val),sub:String(c.sub||'')}));drawCl0()}
+  if(Array.isArray(d.cifras)&&d.cifras.length){CL=d.cifras.filter(c=>c&&c.lab&&c.val).map(c=>({id:String(c.id||''),lab:String(c.lab),val:String(c.val),sub:String(c.sub||'')}));drawCl0()}
+  if(Array.isArray(d.combustibles)&&d.combustibles.length){FUEL=d.combustibles.filter(f=>f&&f.promedio).map(f=>({id:String(f.id),nombre:String(f.nombre||f.id),promedio:Number(f.promedio),var7:typeof f.var7==='number'?f.var7:null}));FUEL_LIVE=true;drawCl()}
+  if(d.enap&&d.enap.variacion){ENAP=d.enap;drawCl()}
   if(Array.isArray(d.noticias)&&d.noticias.length){NEWS=d.noticias.slice(0,12).map(n=>String(n.titulo)+(n.fuente?' · '+n.fuente:''));drawNews()}
   const rg=d.regiones||{};
   R.forEach(r=>{const x=rg[r.code];if(!x)return;
-   if(x.bencina&&x.bencina.precio){r.fuel=[String(x.bencina.marca||''),[x.bencina.direccion,x.bencina.comuna].filter(Boolean).join(', '),Number(x.bencina.precio)];r.fuelLive=true}
+   if(x.bencina&&(x.bencina.precios||x.bencina.precio)){const b=x.bencina,pr={};if(b.precios){for(const k of ['93','95','97','diesel'])if(Number(b.precios[k]))pr[k]=Number(b.precios[k])}else pr['93']=Number(b.precio);r.fuel={marca:String(b.marca||''),dir:[b.direccion,b.comuna].filter(Boolean).join(', '),precios:pr};r.fuelLive=true}
    if(Array.isArray(x.eventos)){r.ev=x.eventos.slice(0,3).map(e=>[String(e.nombre)+(e.lugar?' · '+e.lugar:''),String(e.fecha||'')]);r.agLive=true}
    if(Array.isArray(x.comida)&&x.comida.length){r.food=x.comida.slice(0,3).map(c=>String(c.nombre)+(c.detalle?' · '+c.detalle:''));r.agLive=true}
   });
@@ -513,4 +533,5 @@ if(YT&&KEY){
 }
 }
 </script>
+
 </html>
