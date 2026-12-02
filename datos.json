@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T00:37:33.237Z",
-  "semanal_actualizado": "2026-12-02T00:38:14.777Z",
+  "actualizado": "2026-12-02T00:39:01.642Z",
+  "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
       "id": "poblacion",
@@ -54,10 +54,6 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno revocará 232 pensiones de gracia del estallido social por no cumplir con los requisitos",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
       "fuente": "BioBioChile"
     },
@@ -66,8 +62,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Fiscalía confirma hallazgo de cadáver de jinete desaparecido hace casi tres semanas en Buin",
-      "fuente": "BioBioChile"
+      "titulo": "Abogado de Karen Rojo: “Ella tiene algunas ofertas de trabajo que las va a tener que evaluar a partir de ahora”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Suizo y neerlandés deberán pagar $20 millones a bomberos tras usar fuego en Torres del Paine",
@@ -79,6 +75,10 @@
     },
     {
       "titulo": "Caso Torrealba: CDE cerró en septiembre acuerdo con la defensa para no ir a juicio y Fiscalía asegura que no han “avanzado en esa posibilidad”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
       "fuente": "La Tercera"
     },
     {
@@ -95,11 +95,11 @@
       "comida": [
         {
           "nombre": "Frente Mar",
-          "detalle": "asian, sushi · Bartolomé Vivar"
+          "detalle": "asiática, sushi · Bartolomé Vivar"
         },
         {
           "nombre": "Habibi",
-          "detalle": "lebanese · Libertad"
+          "detalle": "libanesa · Libertad"
         },
         {
           "nombre": "Irish Barrel",
@@ -110,15 +110,15 @@
     "2": {
       "comida": [
         {
-          "nombre": "Donde Mauro",
-          "detalle": "cocina peruana · Galleguillos Lorca"
+          "nombre": "Restaurante Submarino",
+          "detalle": "pescados y mariscos · Avenida José Miguel Car"
         },
         {
-          "nombre": "El Horno de Barro",
-          "detalle": "cocina regional · Orella"
+          "nombre": "Rincón Marino",
+          "detalle": "pescados · 14 de Febrero"
         },
         {
-          "nombre": "El Nuevo Arriero",
+          "nombre": "Señor Rocoto",
           "detalle": "cocina peruana · Avenida Bernardo O'Higgins"
         }
       ]
@@ -126,64 +126,64 @@
     "3": {
       "comida": [
         {
+          "nombre": "Luz",
+          "detalle": "internacional · Los Carrera"
+        },
+        {
+          "nombre": "Okasama",
+          "detalle": "japonesa · Bernardo O'Higgins"
+        },
+        {
           "nombre": "Sabor peruano",
           "detalle": "cocina peruana"
-        },
-        {
-          "nombre": "Silvy George",
-          "detalle": "café, cocina regional · Maipú"
-        },
-        {
-          "nombre": "Sujay",
-          "detalle": "internacional · Los Carrera"
         }
       ]
     },
     "4": {
       "comida": [
         {
-          "nombre": "Mai Lan Fan",
-          "detalle": "china · Gregorio Cordovez"
+          "nombre": "La Parrilla de Don Humberto",
+          "detalle": "parrilla · Libertador Bernardo O'Higgins"
         },
         {
-          "nombre": "McCafé",
-          "detalle": "café · Alberto Solari Magnasco"
+          "nombre": "Los Balcones de Ruth",
+          "detalle": "cocina regional · José Ignacio Cienfuegos"
         },
         {
-          "nombre": "Niu Sushi",
-          "detalle": "sushi · Huanhualí"
+          "nombre": "Solo Brasas",
+          "detalle": "parrilla"
         }
       ]
     },
     "5": {
       "comida": [
         {
+          "nombre": "Traditional Bar Inglés",
+          "detalle": "argentina, cocina local · Blanco"
+        },
+        {
           "nombre": "Trigal Artillería",
-          "detalle": "árabe, cake · Subida Artillería"
+          "detalle": "árabe, pasteles · Subida Artillería"
         },
         {
-          "nombre": "Urban Monster",
-          "detalle": "hamburguesas"
-        },
-        {
-          "nombre": "Valpo Ramen",
-          "detalle": "japonesa · Lautaro Rosas"
+          "nombre": "Yawar Fiesta Restobar",
+          "detalle": "cocina peruana, bar and grill · Esmeralda"
         }
       ]
     },
     "6": {
       "comida": [
         {
-          "nombre": "Reina Victoria",
-          "detalle": "café, sándwiches · Paseo Peatonal Independenc"
+          "nombre": "Comedor popular",
+          "detalle": "noodles, cocina regional · Oficiales Gamero"
         },
         {
-          "nombre": "Rincon Jumbo",
-          "detalle": "sándwiches, chicken"
+          "nombre": "El Viejo Rancagua",
+          "detalle": "cocina local · Paseo Peatonal del Estado"
         },
         {
-          "nombre": "Rincon Sureño",
-          "detalle": "cocina regional · Avenida Capitán Ramón Freir"
+          "nombre": "Feroz",
+          "detalle": "parrilla, salad · Calle del Estado"
         }
       ]
     },
@@ -195,42 +195,42 @@
         },
         {
           "nombre": "Goloso",
-          "detalle": "ice cream · Calle 9 Oriente"
+          "detalle": "helados · Calle 9 Oriente"
         },
         {
           "nombre": "Holy Cafe",
-          "detalle": "cafe · Avenida Colín"
+          "detalle": "café · Avenida Colín"
         }
       ]
     },
     "8": {
       "comida": [
         {
-          "nombre": "Wofoo",
-          "detalle": "sushi · Tucapel"
+          "nombre": "La Parrilla.com",
+          "detalle": "cocina regional · Bandera"
         },
         {
-          "nombre": "Wow! Sushi",
-          "detalle": "sushi · Barros Arana"
+          "nombre": "La picá de Pedro",
+          "detalle": "cocina regional, parrilla · Rengo"
         },
         {
-          "nombre": "Yang Yang Bubble Tea",
-          "detalle": "bubble tea · Diagonal Pedro Aguirre Cerda"
+          "nombre": "Pizzería Gass",
+          "detalle": "pizzas, breakfast · Orompello"
         }
       ]
     },
     "9": {
       "comida": [
         {
-          "nombre": "Manga Ramen",
-          "detalle": "ramen"
-        },
-        {
-          "nombre": "Mercato",
-          "detalle": "pizzas, pasta · Hochstetter"
-        },
-        {
           "nombre": "Mistura Limeña",
+          "detalle": "cocina peruana"
+        },
+        {
+          "nombre": "Nigiry",
+          "detalle": "china, sushi · Enrique Mac Iver"
+        },
+        {
+          "nombre": "Sabor a Perú",
           "detalle": "cocina peruana"
         }
       ]
@@ -238,28 +238,28 @@
     "10": {
       "comida": [
         {
-          "nombre": "Cocinería Celestita",
-          "detalle": "cocina regional"
+          "nombre": "El Fogón de Pepe",
+          "detalle": "parrilla · Rengifo"
         },
         {
-          "nombre": "Cocinería Rossy",
-          "detalle": "pescados, cocina regional"
+          "nombre": "La Picá del Capitán",
+          "detalle": "cocina local · Constitución"
         },
         {
-          "nombre": "Da Alessandros",
-          "detalle": "italiana · Rengifo"
+          "nombre": "Recomiendo Cortes",
+          "detalle": "parrilla · Guillermo Gallardo"
         }
       ]
     },
     "11": {
       "comida": [
         {
-          "nombre": "Restaurante ViveSabor",
-          "detalle": "diner, hamburguesas · Avenida Ogana"
+          "nombre": "Pachamamate Casa de Eventos",
+          "detalle": "cocina regional · Almendros"
         },
         {
-          "nombre": "Tierra Indómita Café",
-          "detalle": "café, sándwiches · General Parra"
+          "nombre": "Restaurante ViveSabor",
+          "detalle": "picada, hamburguesas · Avenida Ogana"
         },
         {
           "nombre": "Trattoria",
@@ -270,28 +270,28 @@
     "12": {
       "comida": [
         {
-          "nombre": "Tante Mozza",
-          "detalle": "pizzas"
+          "nombre": "Restaurant Los Cisnes",
+          "detalle": "cocina local, cocina regional · Presidente Jo"
         },
         {
-          "nombre": "Too Much",
-          "detalle": "sushi"
+          "nombre": "Restaurant Sabores",
+          "detalle": "pescados, cocina local · Mejicana"
         },
         {
-          "nombre": "Wake Up Cafe",
-          "detalle": "café · Presidente Federico Errázuriz"
+          "nombre": "Restaurant Sabores de Mamá",
+          "detalle": "cocina local"
         }
       ]
     },
     "13": {
       "comida": [
         {
-          "nombre": "Yokom",
-          "detalle": "sushi"
+          "nombre": "Suella",
+          "detalle": "pescados y mariscos · Avenida Ricardo Cumming"
         },
         {
-          "nombre": "Yong Xing",
-          "detalle": "china · Bascuñán Guerrero"
+          "nombre": "Vivavaca",
+          "detalle": "parrilla · Avenida Ricardo Cumming"
         },
         {
           "nombre": "Zarita",
@@ -302,32 +302,32 @@
     "14": {
       "comida": [
         {
-          "nombre": "Tilo Bar",
-          "detalle": "cocina regional · General Lagos"
-        },
-        {
-          "nombre": "Yang Cheng",
-          "detalle": "china · General Lagos"
-        },
-        {
           "nombre": "Zuhause",
           "detalle": "cocina regional · Santiago Bueras"
+        },
+        {
+          "nombre": "Caupolicán (Los Mellados)",
+          "detalle": "cocina regional · Santiago Bueras"
+        },
+        {
+          "nombre": "DCosta",
+          "detalle": "cocina peruana · Arauco"
         }
       ]
     },
     "15": {
       "comida": [
         {
-          "nombre": "Shanghai",
-          "detalle": "china"
+          "nombre": "Rayú",
+          "detalle": "cocina regional"
         },
         {
-          "nombre": "The Little Wok",
-          "detalle": "china"
+          "nombre": "Restaurante",
+          "detalle": "cocina peruana · Cristóbal Colón"
         },
         {
-          "nombre": "Vikingo's",
-          "detalle": "sándwiches, sushi"
+          "nombre": "Restaurante Perú",
+          "detalle": "cocina peruana · Thompson"
         }
       ]
     },
@@ -338,12 +338,12 @@
           "detalle": "cocina regional"
         },
         {
-          "nombre": "Starbucks",
-          "detalle": "café · El Roble"
-        },
-        {
           "nombre": "Sushi Crispy Chillan",
           "detalle": "sushi · Barros Arana"
+        },
+        {
+          "nombre": "Sushi Yan",
+          "detalle": "japonesa · Gamero"
         }
       ]
     }
