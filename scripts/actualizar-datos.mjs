@@ -45,6 +45,9 @@ await paso("Desempleo", async () => {
 // La forma de la respuesta se valida con cuidado: si cambia, el paso falla sin romper lo demás.
 const sinTilde = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
+// primer valor que sea texto (la API a veces trae objetos donde se espera un nombre)
+const texto = (...xs) => { for (const x of xs) if (typeof x === "string" && x.trim()) return x.trim(); return ""; };
+
 async function tokenCNE() {
   if (!process.env.CNE_EMAIL || !process.env.CNE_PASSWORD) throw new Error("faltan CNE_EMAIL/CNE_PASSWORD");
   const r = await fetch("https://api.cne.cl/api/login", {
@@ -67,7 +70,14 @@ function precio93(est) {
     return x ? Number(String(x.precio || x.valor || x.price).replace(/[^\d.]/g, "")) : NaN;
   }
   for (const [k, v] of Object.entries(p)) {
-    if (/93/.test(k)) return Number(String(typeof v === "object" && v ? v.precio || v.valor || v.price : v).replace(/[^\d.]/g, ""));
+    if (!/93/.test(k)) continue;
+    if (v && typeof v === "object") {
+      // precio sin actualizar hace más de 30 días: no se usa
+      const f = Date.parse(v.fecha_actualizacion || v.fecha || v.actualizado || "");
+      if (Number.isFinite(f) && Date.now() - f > 30 * 86400000) return NaN;
+      return Number(String(v.precio || v.valor || v.price).replace(/[^\d.]/g, ""));
+    }
+    return Number(String(v).replace(/[^\d.]/g, ""));
   }
   return NaN;
 }
@@ -97,10 +107,13 @@ await paso("Bencina", async () => {
   const lista = Array.isArray(j) ? j : j.data || j.estaciones || j.results || [];
   if (lista.length < 100) throw new Error(`respuesta inesperada (${lista.length} estaciones)`);
   const porRegion = {};
+  const validos = lista.map((e) => [e, precio93(e)]).filter(([, pr]) => pr > 500 && pr < 3000);
+  const orden = validos.map(([, pr]) => pr).sort((a, b) => a - b);
+  const mediana = orden[Math.floor(orden.length / 2)];
+  // precios muy bajos suelen ser errores de carga: menos del 85% de la mediana no se muestran
   const todos = [];
-  for (const e of lista) {
-    const pr = precio93(e);
-    if (!(pr > 500 && pr < 3000)) continue;
+  for (const [e, pr] of validos) {
+    if (pr < mediana * 0.85) continue;
     todos.push(pr);
     const ub = e.ubicacion || e.location || e;
     const regTxt = sinTilde(ub.nombre_region || ub.region || e.nombre_region || e.region).replace(/[^a-z]/g, "");
@@ -114,7 +127,7 @@ await paso("Bencina", async () => {
     const actual = porRegion[reg.codigo];
     if (!actual || pr < actual.precio) {
       porRegion[reg.codigo] = {
-        marca: String(e.distribuidor?.nombre || e.distribuidor || e.marca || e.razon_social || "").slice(0, 40),
+        marca: texto(e.distribuidor?.marca, e.distribuidor?.nombre, e.distribuidor?.razon_social, e.marca, e.razon_social?.razon_social, e.razon_social, e.distribuidor).slice(0, 40),
         direccion: String(ub.direccion || [ub.direccion_calle, ub.direccion_numero].filter(Boolean).join(" ")).slice(0, 60),
         comuna: String(ub.nombre_comuna || ub.comuna || "").slice(0, 40),
         precio: Math.round(pr),
