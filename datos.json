@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T05:08:06.636Z",
+  "actualizado": "2026-12-02T07:25:22.672Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,11 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Fabián Ossandón (PDG) reconoce que “hay molestia” al interior de la bancada por votación dividida en AC contra Rabat",
+      "titulo": "Encuesta CEP: desaprobación de la gestión del Presidente Kast alcanza 69% y aprobación cae a 21%",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
+      "titulo": "“No tienen ninguna altura moral”: jefe de bancada del PDG arremete contra la oposición tras críticas por rechazo a acusación contra Rabat",
       "fuente": "La Tercera"
     },
     {
@@ -65,23 +65,15 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "CEP: aprobación de Kast se desploma al 21% y desaprobación alcanza un histórico 69%",
+      "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Revocación de 232 pensiones de gracia enfrenta al Gobierno con la oposición",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Oposición cuestiona revocación de pensiones de gracia y oficialismo defiende decisión",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Caso Torrealba: CDE cerró en septiembre acuerdo con la defensa para no ir a juicio y Fiscalía asegura que no han “avanzado en esa posibilidad”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Suizo y neerlandés deberán pagar $20 millones a bomberos tras usar fuego en Torres del Paine",
+      "titulo": "Anglo American atribuye emergencia en Los Bronces a deshielos y descarta riesgo ambiental",
       "fuente": "BioBioChile"
     },
     {
@@ -89,8 +81,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American atribuye emergencia en Los Bronces a deshielos y descarta riesgo ambiental",
-      "fuente": "BioBioChile"
+      "titulo": "Gobierno de Milei da marcha atrás y desliga a Chile de denuncia por vuelo a las Malvinas",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Metro vuelve a operar en toda la Línea 1 tras corte por emergencia médica",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La ecuatoriana María Fernanda Espinosa retira su candidatura a la Secretaría General de la ONU",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-02T05:08:06.636Z"
+  "completo_actualizado": "2026-12-02T07:25:22.672Z"
 }
