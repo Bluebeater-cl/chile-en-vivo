@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T01:55:12.969Z",
+  "actualizado": "2026-12-02T01:56:09.192Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -35,14 +35,14 @@
     {
       "id": "bencina",
       "lab": "Bencina 93, promedio país",
-      "val": "$1.589/L",
+      "val": "$1.590/L",
       "sub": "Bencina en Línea · CNE"
     }
   ],
   "bencina_historial": [
     {
       "fecha": "2026-12-01",
-      "promedio": 1589
+      "promedio": 1590
     }
   ],
   "noticias": [
@@ -51,16 +51,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Canciller Pérez descarta responsabilidad de Chile por vuelo a las Malvinas denunciado por Argentina",
-      "fuente": "El Mostrador"
+      "titulo": "Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2",
@@ -71,12 +67,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Suizo y neerlandés deberán pagar $20 millones a bomberos tras usar fuego en Torres del Paine",
@@ -84,6 +80,10 @@
     },
     {
       "titulo": "Abogado de Karen Rojo: “Ella tiene algunas ofertas de trabajo que las va a tener que evaluar a partir de ahora”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Con récord de inscritos y dos universidades que abren Medicina arranca una nueva rendición de la PAES regular",
       "fuente": "La Tercera"
     },
     {
@@ -112,7 +112,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "COPEC",
         "direccion": " Avda. Salvador Allende 2345",
         "comuna": "Iquique",
         "precio": 1633
@@ -134,7 +134,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "COPEC",
         "direccion": "AV. ANGAMOS 0633",
         "comuna": "Antofagasta",
         "precio": 1657
@@ -156,7 +156,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "COPEC",
         "direccion": "AV. HENRIQUEZ 504",
         "comuna": "Copiapó",
         "precio": 1642
@@ -178,10 +178,10 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
-        "direccion": "Panamericana Norte km. 225. camino central el espino 225",
-        "comuna": "Los Vilos",
-        "precio": 1582
+        "marca": "COPEC",
+        "direccion": "salvador allende 01150",
+        "comuna": "Illapel",
+        "precio": 1589
       }
     },
     "5": {
@@ -200,7 +200,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "Sin Bandera",
         "direccion": "Los Carrera 1204",
         "comuna": "Calera",
         "precio": 1507
@@ -222,10 +222,10 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
-        "direccion": "Avda. Bernardo Ohiggins 0413",
-        "comuna": "San Fernando",
-        "precio": 1461
+        "marca": "FACAZ",
+        "direccion": "Av. Libertad 620",
+        "comuna": "Nancagua",
+        "precio": 1557
       }
     },
     "7": {
@@ -244,7 +244,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "HN",
         "direccion": "AVENIDA HUAMACHUCO 210",
         "comuna": "San Clemente",
         "precio": 1513
@@ -266,10 +266,10 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
-        "direccion": "Ruta Q 180, Km. 10.2 0",
+        "marca": "SHELL",
+        "direccion": "Colon /Orompello 1098",
         "comuna": "Los Ángeles",
-        "precio": 1209
+        "precio": 1535
       }
     },
     "9": {
@@ -288,7 +288,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "FLORES",
         "direccion": "Avda O'higgins 0867",
         "comuna": "Victoria",
         "precio": 1554
@@ -310,7 +310,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "COPEC",
         "direccion": "San MartÍn, Esq. Benavente 0",
         "comuna": "Puerto Montt",
         "precio": 1602
@@ -332,10 +332,10 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
-        "direccion": "Carretera Austral km 2",
-        "comuna": "Cochrane",
-        "precio": 935
+        "marca": "COPEC",
+        "direccion": "Bernardo O'Higgins 000",
+        "comuna": "Aysén",
+        "precio": 1649
       }
     },
     "12": {
@@ -354,7 +354,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "SHELL",
         "direccion": "21 de mayo 1314",
         "comuna": "Punta Arenas",
         "precio": 1621
@@ -376,10 +376,10 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
-        "direccion": "Avenida Américo Vespucio 2901",
-        "comuna": "Cerrillos",
-        "precio": 1402
+        "marca": "ARAMCO",
+        "direccion": "Americo Vespucio 1880",
+        "comuna": "Conchalí",
+        "precio": 1452
       }
     },
     "14": {
@@ -398,7 +398,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "COPEC",
         "direccion": "Panamericana Sur s/n Km 771 771",
         "comuna": "Lanco",
         "precio": 1608
@@ -420,7 +420,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "COPEC",
         "direccion": " LUIS VALENTE ROSSI 1990",
         "comuna": "Arica",
         "precio": 1644
@@ -442,7 +442,7 @@
         }
       ],
       "bencina": {
-        "marca": "[object Object]",
+        "marca": "SOCORRO",
         "direccion": "Rio Viejo 1320",
         "comuna": "Chillán",
         "precio": 1552
