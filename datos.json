@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T14:33:49.840Z",
+  "actualizado": "2026-12-02T16:43:59.447Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,32 +53,36 @@
   ],
   "noticias": [
     {
-      "titulo": "Carabineros confirma fallecimiento de funcionario tras choque de vehículo policial durante persecución en Lampa",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "“¡¿De nuevo vamos a tener metáforas?!“: la confesión de Andrés Longton (RN) tras directas preguntas de Mónica Rincón",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "La renuncia anticipada de Rosanna Costa abre la carrera por la sucesión a la presidencia del Banco Central",
+      "titulo": "Pamela Hites arremete de nuevo en tribunales contra su hermano Marcos y pide que lo remuevan de albacea de la herencia",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Economía sigue en retroceso bajo el Gobierno de Kast: Imacec de octubre cae 1,7%",
+      "titulo": "Insistencia a reforma migratoria y Naín-Retamal 2.0: La Moneda pone discusión inmediata a siete iniciativas de seguridad",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "VIDEO | Trataron de bloquearle el paso: el registro clave del accidente que provocó muerte de carabinero en Lampa",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "CEP: aprobación de Kast se desploma al 21% y desaprobación alcanza un histórico 69%",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "¿Valió la pena la AC contra Rabat? Presidente Kast y oposición mantienen disputa tras rechazo del libelo",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Encuesta CEP revela fuerte deterioro de la percepción económica y ministro Quiroz es el personaje político con la peor evaluación",
+      "titulo": "Aguas Andinas informa paralización de seis plantas de agua potable en la cuenca del Mapocho por “anomalías” que atribuye a faena de mina Los Bronces",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Aguas Andinas paralizó producción en seis plantas por anomalías en calidad de agua del Río Mapocho",
-      "fuente": "Cooperativa"
+      "titulo": "Cae adolescente de 17 años por homicidio frustrado de su hijo: niñera del bebé ya había sido detenida",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Quién es el hombre que intentó quemarse a lo bonzo frente a La Moneda",
@@ -89,16 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Jauría\" de delincuentes apuñala a 3 jóvenes que regresaban de fiesta en cercanías de Plaza Baquedano",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Secretario de Estado de EE.UU. advierte que la guerra en Ucrania puede \"metastatizarse\" a otros países",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "El Pentágono aseguró que el régimen chino probó un arma espacial con capacidad para atacar satélites",
       "fuente": "Infobae"
+    },
+    {
+      "titulo": "Golpe del clima a la cereza chilena: Industria baja estimación de exportaciones en temporada 2026-2027",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-02T14:33:49.840Z"
+  "completo_actualizado": "2026-12-02T16:43:59.446Z"
 }
