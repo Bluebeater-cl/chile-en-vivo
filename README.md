@@ -25,7 +25,7 @@ Si una fuente falla, se mantiene el último dato bueno.
 2. En **Settings → Pages**, elige "Deploy from a branch", rama `main`, carpeta `/ (root)`.
    La página queda en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPO/`.
 3. En **Settings → Secrets and variables → Actions**, agrega:
-   - `CNE_TOKEN`: token gratis de api.cne.cl (Bencina en Línea). Para la bencina.
+   - `CNE_EMAIL` y `CNE_PASSWORD`: correo y clave de tu cuenta gratis en api.cne.cl (Bencina en Línea). El robot pide un token nuevo en cada corrida, porque el token vence a las pocas horas.
    - `TICKETMASTER_KEY`: "Consumer Key" gratis de developer.ticketmaster.com. Para los eventos.
 4. En **Actions**, abre "Actualizar datos del stream" y pulsa **Run workflow** con
    "Actualizar ahora eventos y comida" marcado, para llenar todo la primera vez.

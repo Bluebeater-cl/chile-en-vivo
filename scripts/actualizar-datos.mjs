@@ -43,26 +43,33 @@ await paso("Desempleo", async () => {
 });
 
 // ---------- Bencina: API "Bencina en Línea" de la CNE ----------
-// Requiere registrarse gratis en https://api.cne.cl y guardar el token como secreto CNE_TOKEN.
-// Se usa como "Authorization: Bearer <token>" (API v4). Alternativa: CNE_EMAIL y CNE_PASSWORD.
+// Requiere una cuenta gratis en https://api.cne.cl: secretos CNE_EMAIL y CNE_PASSWORD (recomendado, el token se renueva solo)
+// o CNE_TOKEN (vence a las pocas horas). Se usa como "Authorization: Bearer <token>" (API v4).
 // La forma de la respuesta se valida con cuidado: si cambia, el paso falla sin romper lo demás.
 const sinTilde = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 // primer valor que sea texto (la API a veces trae objetos donde se espera un nombre)
 const texto = (...xs) => { for (const x of xs) if (typeof x === "string" && x.trim()) return x.trim(); return ""; };
 
+// El token de la API v4 vence a las pocas horas: si hay correo y clave, se pide uno nuevo en cada corrida.
 async function tokenCNE() {
   if (!process.env.CNE_EMAIL || !process.env.CNE_PASSWORD) throw new Error("faltan CNE_EMAIL/CNE_PASSWORD");
-  const r = await fetch("https://api.cne.cl/api/login", {
-    method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify({ email: process.env.CNE_EMAIL, password: process.env.CNE_PASSWORD }),
-    signal: AbortSignal.timeout(30000),
-  });
-  if (!r.ok) throw new Error(`login CNE HTTP ${r.status}`);
-  const j = await r.json();
-  const t = j.token || j.access_token || (j.data && j.data.token);
-  if (!t) throw new Error("login CNE sin token");
-  return t;
+  const errores = [];
+  for (const u of ["https://api.cne.cl/api/login", "https://api.cne.cl/api/v4/login", "https://api.cne.cl/api/auth/login"]) {
+    try {
+      const r = await fetch(u, {
+        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ email: process.env.CNE_EMAIL, password: process.env.CNE_PASSWORD }),
+        signal: AbortSignal.timeout(30000),
+      });
+      if (!r.ok) { errores.push(`${u} HTTP ${r.status}`); continue; }
+      const j = await r.json();
+      const t = j.token || j.access_token || (j.data && (j.data.token || j.data.access_token));
+      if (t) return t;
+      errores.push(`${u} sin token (campos: ${Object.keys(j).join(", ")})`);
+    } catch (e) { errores.push(`${u}: ${e.message}`); }
+  }
+  throw new Error("login CNE: " + errores.join(" | "));
 }
 
 // Combustibles que se muestran, y cómo reconocerlos en los nombres que usa la CNE
@@ -98,7 +105,8 @@ function preciosEst(est) {
 
 await paso("Bencina", async () => {
   let j;
-  const tok = process.env.CNE_TOKEN || (await tokenCNE());
+  const tok = process.env.CNE_EMAIL && process.env.CNE_PASSWORD ? await tokenCNE() : process.env.CNE_TOKEN;
+  if (!tok) throw new Error("faltan CNE_EMAIL y CNE_PASSWORD (o CNE_TOKEN)");
   // API v4 (documentación de api.cne.cl): token en el encabezado "Authorization: Bearer"
   const v4 = process.env.CNE_URL ? [process.env.CNE_URL] : [
     "https://api.cne.cl/api/v4/combustible/vehicular/estaciones",
