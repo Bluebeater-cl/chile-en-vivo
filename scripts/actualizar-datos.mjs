@@ -128,7 +128,7 @@ await paso("Bencina", async () => {
     if (!actual || pr < actual.precio) {
       porRegion[reg.codigo] = {
         marca: texto(e.distribuidor?.marca, e.distribuidor?.nombre, e.distribuidor?.razon_social, e.marca, e.razon_social?.razon_social, e.razon_social, e.distribuidor).slice(0, 40),
-        direccion: String(ub.direccion || [ub.direccion_calle, ub.direccion_numero].filter(Boolean).join(" ")).slice(0, 60),
+        direccion: String(ub.direccion || [ub.direccion_calle, ub.direccion_numero].filter(Boolean).join(" ")).replace(/\s+/g, " ").trim().slice(0, 60),
         comuna: String(ub.nombre_comuna || ub.comuna || "").slice(0, 40),
         precio: Math.round(pr),
       };
