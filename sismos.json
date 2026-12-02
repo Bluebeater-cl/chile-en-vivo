@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-02T15:40:36.581Z",
+ "actualizado": "2026-12-02T17:36:39.036Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-02",
  "sismos": [
   {
    "fecha": "2026-12-02",
-   "hora": "11:44:16",
-   "lugar": "65 km al N de Pica",
-   "profundidad": "104 km",
-   "magnitud": 3.5,
+   "hora": "14:07:32",
+   "lugar": "91 km al NE de Socaire",
+   "profundidad": "229 km",
+   "magnitud": 3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395669.html",
-   "lat": -19.92,
-   "lon": -69.2
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395681.html",
+   "lat": -23.18,
+   "lon": -67.12
   },
   {
    "fecha": "2026-12-02",
-   "hora": "11:12:31",
-   "lugar": "44 km al S de Sierra Gorda",
-   "profundidad": "71 km",
-   "magnitud": 2.9,
+   "hora": "13:52:54",
+   "lugar": "52 km al S de Camiña",
+   "profundidad": "96 km",
+   "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395664.html",
-   "lat": -23.29,
-   "lon": -69.29
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395677.html",
+   "lat": -19.76,
+   "lon": -69.26
   },
   {
    "fecha": "2026-12-02",
-   "hora": "09:39:38",
-   "lugar": "18 km al S de Camiña",
-   "profundidad": "118 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395660.html",
-   "lat": -19.47,
-   "lon": -69.45
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "08:41:58",
-   "lugar": "41 km al SO de Mina Collahuasi",
-   "profundidad": "105 km",
+   "hora": "13:35:22",
+   "lugar": "7 km al NO de Colchane",
+   "profundidad": "144 km",
    "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395655.html",
-   "lat": -21.13,
-   "lon": -68.89
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395675.html",
+   "lat": -19.24,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "13:00:10",
+   "lugar": "88 km al S de Socaire",
+   "profundidad": "175 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395674.html",
+   "lat": -24.38,
+   "lon": -67.96
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-02",
-   "hora": "11:44:16",
-   "lugar": "65 km al N de Pica",
-   "profundidad": "104 km",
-   "magnitud": 3.5,
+   "hora": "14:07:32",
+   "lugar": "91 km al NE de Socaire",
+   "profundidad": "229 km",
+   "magnitud": 3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395669.html",
-   "lat": -19.92,
-   "lon": -69.2
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395681.html",
+   "lat": -23.18,
+   "lon": -67.12
   },
   {
    "fecha": "2026-12-02",
-   "hora": "11:12:31",
-   "lugar": "44 km al S de Sierra Gorda",
-   "profundidad": "71 km",
-   "magnitud": 2.9,
+   "hora": "13:52:54",
+   "lugar": "52 km al S de Camiña",
+   "profundidad": "96 km",
+   "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395664.html",
-   "lat": -23.29,
-   "lon": -69.29
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395677.html",
+   "lat": -19.76,
+   "lon": -69.26
   },
   {
    "fecha": "2026-12-02",
-   "hora": "09:39:38",
-   "lugar": "18 km al S de Camiña",
-   "profundidad": "118 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395660.html",
-   "lat": -19.47,
-   "lon": -69.45
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "08:41:58",
-   "lugar": "41 km al SO de Mina Collahuasi",
-   "profundidad": "105 km",
+   "hora": "13:35:22",
+   "lugar": "7 km al NO de Colchane",
+   "profundidad": "144 km",
    "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395655.html",
-   "lat": -21.13,
-   "lon": -68.89
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395675.html",
+   "lat": -19.24,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "13:00:10",
+   "lugar": "88 km al S de Socaire",
+   "profundidad": "175 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395674.html",
+   "lat": -24.38,
+   "lon": -67.96
   }
  ]
 }
