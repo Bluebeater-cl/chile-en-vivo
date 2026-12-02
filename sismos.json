@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T02:29:57.622Z",
+ "actualizado": "2026-12-02T02:37:01.479Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-01",
  "sismos": [
@@ -10,7 +10,9 @@
    "profundidad": "96 km",
    "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395571.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395571.html",
+   "lat": -20.41,
+   "lon": -68.99
   },
   {
    "fecha": "2026-12-01",
@@ -19,7 +21,9 @@
    "profundidad": "189 km",
    "magnitud": 3.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395567.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395567.html",
+   "lat": -22.25,
+   "lon": -67.69
   },
   {
    "fecha": "2026-12-01",
@@ -28,7 +32,9 @@
    "profundidad": "108 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395553.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395553.html",
+   "lat": -21.84,
+   "lon": -68.75
   },
   {
    "fecha": "2026-12-01",
@@ -37,7 +43,9 @@
    "profundidad": "40 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395549.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395549.html",
+   "lat": -30.09,
+   "lon": -71.44
   }
  ],
  "ultimos": [
@@ -48,7 +56,9 @@
    "profundidad": "96 km",
    "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395571.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395571.html",
+   "lat": -20.41,
+   "lon": -68.99
   },
   {
    "fecha": "2026-12-01",
@@ -57,7 +67,9 @@
    "profundidad": "189 km",
    "magnitud": 3.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395567.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395567.html",
+   "lat": -22.25,
+   "lon": -67.69
   },
   {
    "fecha": "2026-12-01",
@@ -66,7 +78,9 @@
    "profundidad": "108 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395553.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395553.html",
+   "lat": -21.84,
+   "lon": -68.75
   },
   {
    "fecha": "2026-12-01",
@@ -75,7 +89,9 @@
    "profundidad": "40 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395549.html"
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395549.html",
+   "lat": -30.09,
+   "lon": -71.44
   }
  ]
 }
