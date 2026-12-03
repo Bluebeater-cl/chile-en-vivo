@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-03T06:00:43.041Z",
+ "actualizado": "2026-12-03T08:28:50.841Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
   {
    "fecha": "2026-12-03",
+   "hora": "05:10:45",
+   "lugar": "68 km al SO de Ollagüe",
+   "profundidad": "117 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395767.html",
+   "lat": -21.67,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "04:42:13",
+   "lugar": "122 km al E de Alto del Carmen",
+   "profundidad": "103 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395763.html",
+   "lat": -28.29,
+   "lon": -69.35
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "04:37:21",
+   "lugar": "50 km al N de Camiña",
+   "profundidad": "105 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395760.html",
+   "lat": -18.87,
+   "lon": -69.44
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "02:28:42",
    "lugar": "66 km al NE de San Pedro de Atacama",
    "profundidad": "189 km",
@@ -13,33 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395753.html",
    "lat": -22.42,
    "lon": -67.86
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "00:59:19",
-   "lugar": "101 km al O de Caleta El Cobre",
-   "profundidad": "10 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395742.html",
-   "lat": -23.98,
-   "lon": -71.47
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "00:28:49",
-   "lugar": "85 km al E de Copiapó",
-   "profundidad": "107 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395740.html",
-   "lat": -27.38,
-   "lon": -69.47
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-03",
+   "hora": "05:10:45",
+   "lugar": "68 km al SO de Ollagüe",
+   "profundidad": "117 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395767.html",
+   "lat": -21.67,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "04:42:13",
+   "lugar": "122 km al E de Alto del Carmen",
+   "profundidad": "103 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395763.html",
+   "lat": -28.29,
+   "lon": -69.35
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "04:37:21",
+   "lugar": "50 km al N de Camiña",
+   "profundidad": "105 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395760.html",
+   "lat": -18.87,
+   "lon": -69.44
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "02:28:42",
    "lugar": "66 km al NE de San Pedro de Atacama",
    "profundidad": "189 km",
@@ -48,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395753.html",
    "lat": -22.42,
    "lon": -67.86
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "00:59:19",
-   "lugar": "101 km al O de Caleta El Cobre",
-   "profundidad": "10 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395742.html",
-   "lat": -23.98,
-   "lon": -71.47
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "00:28:49",
-   "lugar": "85 km al E de Copiapó",
-   "profundidad": "107 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395740.html",
-   "lat": -27.38,
-   "lon": -69.47
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "23:56:45",
-   "lugar": "36 km al NE de Calama",
-   "profundidad": "99 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395739.html",
-   "lat": -22.28,
-   "lon": -68.65
   }
  ]
 }
