@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-03T21:26:58.562Z",
+ "actualizado": "2026-12-03T23:05:22.329Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
   {
    "fecha": "2026-12-03",
+   "hora": "19:13:35",
+   "lugar": "22 km al O de La Higuera",
+   "profundidad": "65 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395872.html",
+   "lat": -29.5,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "17:21:56",
    "lugar": "32 km al O de Navidad",
    "profundidad": "28 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395850.html",
    "lat": -34.73,
    "lon": -73.67
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "16:13:58",
-   "lugar": "26 km al O de Punta de Choros",
-   "profundidad": "39 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395847.html",
-   "lat": -29.22,
-   "lon": -71.73
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-03",
+   "hora": "19:13:35",
+   "lugar": "22 km al O de La Higuera",
+   "profundidad": "65 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395872.html",
+   "lat": -29.5,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "17:21:56",
    "lugar": "32 km al O de Navidad",
    "profundidad": "28 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395850.html",
    "lat": -34.73,
    "lon": -73.67
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "16:13:58",
-   "lugar": "26 km al O de Punta de Choros",
-   "profundidad": "39 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395847.html",
-   "lat": -29.22,
-   "lon": -71.73
   }
  ]
 }
