@@ -1,97 +1,64 @@
 {
- "actualizado": "2026-12-03T01:10:15.868Z",
+ "actualizado": "2026-12-03T03:47:23.910Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-02",
+ "hoy": "2026-12-03",
  "sismos": [
   {
-   "fecha": "2026-12-02",
-   "hora": "21:36:41",
-   "lugar": "55 km al NE de Calama",
-   "profundidad": "101 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395728.html",
-   "lat": -22.03,
-   "lon": -68.67
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "21:11:33",
-   "lugar": "44 km al SO de Mina Collahuasi",
-   "profundidad": "121 km",
+   "fecha": "2026-12-03",
+   "hora": "00:28:49",
+   "lugar": "85 km al E de Copiapó",
+   "profundidad": "107 km",
    "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395725.html",
-   "lat": -21.2,
-   "lon": -68.81
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "19:53:23",
-   "lugar": "100 km al NE de San Pedro de Atacama",
-   "profundidad": "227 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395720.html",
-   "lat": -22.17,
-   "lon": -67.66
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "19:18:19",
-   "lugar": "53 km al S de Caldera",
-   "profundidad": "39 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395717.html",
-   "lat": -27.54,
-   "lon": -70.9
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395740.html",
+   "lat": -27.38,
+   "lon": -69.47
   }
  ],
  "ultimos": [
   {
-   "fecha": "2026-12-02",
-   "hora": "21:36:41",
-   "lugar": "55 km al NE de Calama",
-   "profundidad": "101 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395728.html",
-   "lat": -22.03,
-   "lon": -68.67
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "21:11:33",
-   "lugar": "44 km al SO de Mina Collahuasi",
-   "profundidad": "121 km",
+   "fecha": "2026-12-03",
+   "hora": "00:28:49",
+   "lugar": "85 km al E de Copiapó",
+   "profundidad": "107 km",
    "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395725.html",
-   "lat": -21.2,
-   "lon": -68.81
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395740.html",
+   "lat": -27.38,
+   "lon": -69.47
   },
   {
    "fecha": "2026-12-02",
-   "hora": "19:53:23",
-   "lugar": "100 km al NE de San Pedro de Atacama",
-   "profundidad": "227 km",
-   "magnitud": 2.8,
+   "hora": "23:56:45",
+   "lugar": "36 km al NE de Calama",
+   "profundidad": "99 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395720.html",
-   "lat": -22.17,
-   "lon": -67.66
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395739.html",
+   "lat": -22.28,
+   "lon": -68.65
   },
   {
    "fecha": "2026-12-02",
-   "hora": "19:18:19",
-   "lugar": "53 km al S de Caldera",
-   "profundidad": "39 km",
-   "magnitud": 3,
+   "hora": "22:54:51",
+   "lugar": "55 km al SO de Mina Collahuasi",
+   "profundidad": "121 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395717.html",
-   "lat": -27.54,
-   "lon": -70.9
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395737.html",
+   "lat": -21.25,
+   "lon": -68.94
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "22:37:55",
+   "lugar": "48 km al O de Ollagüe",
+   "profundidad": "121 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395735.html",
+   "lat": -21.3,
+   "lon": -68.71
   }
  ]
 }
