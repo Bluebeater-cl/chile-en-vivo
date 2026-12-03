@@ -1,8 +1,30 @@
 {
- "actualizado": "2026-12-03T03:47:23.910Z",
+ "actualizado": "2026-12-03T06:00:43.041Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
+  {
+   "fecha": "2026-12-03",
+   "hora": "02:28:42",
+   "lugar": "66 km al NE de San Pedro de Atacama",
+   "profundidad": "189 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395753.html",
+   "lat": -22.42,
+   "lon": -67.86
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "00:59:19",
+   "lugar": "101 km al O de Caleta El Cobre",
+   "profundidad": "10 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395742.html",
+   "lat": -23.98,
+   "lon": -71.47
+  },
   {
    "fecha": "2026-12-03",
    "hora": "00:28:49",
@@ -16,6 +38,28 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-03",
+   "hora": "02:28:42",
+   "lugar": "66 km al NE de San Pedro de Atacama",
+   "profundidad": "189 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395753.html",
+   "lat": -22.42,
+   "lon": -67.86
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "00:59:19",
+   "lugar": "101 km al O de Caleta El Cobre",
+   "profundidad": "10 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395742.html",
+   "lat": -23.98,
+   "lon": -71.47
+  },
   {
    "fecha": "2026-12-03",
    "hora": "00:28:49",
@@ -37,28 +81,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395739.html",
    "lat": -22.28,
    "lon": -68.65
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "22:54:51",
-   "lugar": "55 km al SO de Mina Collahuasi",
-   "profundidad": "121 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395737.html",
-   "lat": -21.25,
-   "lon": -68.94
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "22:37:55",
-   "lugar": "48 km al O de Ollagüe",
-   "profundidad": "121 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395735.html",
-   "lat": -21.3,
-   "lon": -68.71
   }
  ]
 }
