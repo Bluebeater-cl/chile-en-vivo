@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T03:04:29.110Z",
+  "actualizado": "2026-12-03T05:13:19.215Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,23 +57,27 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Imputado por muerte de carabinero había salido de la cárcel hace dos semanas",
-      "fuente": "La Tercera"
+      "titulo": "Muerte del cabo Camilo Jara: manual de Carabineros prohíbe expresamente usar patrullas como barreras",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Anglo American atribuye emergencia en Los Bronces a deshielos y descarta riesgo ambiental",
-      "fuente": "BioBioChile"
+      "titulo": "Aguas Andinas paralizó producción en seis plantas por anomalías en calidad de agua del Río Mapocho",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Mulet dice que fue amenazado por ausencia en votación de AC a Rabat y responsabiliza a Soto, Delfino y Manouchehri",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte revoca prisión preventiva de padre del subsecretario Pavez tras choque en estado de ebriedad",
+      "titulo": "Sebastián Izquierdo y resultados de la CEP: “La ciudadanía espera los resultados hoy, no mañana”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Zoom a los números de Kast, Bachelet, Boric y otras figuras políticas en la última encuesta CEP",
+      "titulo": "La renuncia anticipada de Rosanna Costa abre la carrera por la sucesión a la presidencia del Banco Central",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
       "fuente": "La Tercera"
     },
     {
@@ -81,16 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
-      "fuente": "La Tercera"
+      "titulo": "Quiroz descarta propuesta de IFE para desocupados y apunta sus dardos al Frente Amplio",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Hasta $364 mil de multa: avanza proyecto que endurece sanciones por trasladar a menores sin protección",
+      "titulo": "Muere a los 100 años la filósofa Carla Cordua, Premio Nacional de Humanidades y Ciencias Sociales",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "¿Un protocolo por buques a Malvinas? Anuncio de Milei sobre nuevo acuerdo con Chile levanta cuestionamientos jurídicos y geopolíticos",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Derribar misiles rusos sobre espacio aéreo ucraniano, el dilema que hoy divide a la OTAN",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-03T03:04:29.110Z"
+  "completo_actualizado": "2026-12-03T05:13:19.215Z"
 }
