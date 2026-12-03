@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-03T15:54:11.036Z",
+ "actualizado": "2026-12-03T17:48:05.105Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
   {
    "fecha": "2026-12-03",
-   "hora": "12:45:50",
-   "lugar": "45 km al E de Alto del Carmen",
-   "profundidad": "105 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395812.html",
-   "lat": -28.65,
-   "lon": -70.04
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "11:37:30",
-   "lugar": "40 km al O de Mina Collahuasi",
-   "profundidad": "107 km",
+   "hora": "14:04:12",
+   "lugar": "48 km al O de Valparaíso",
+   "profundidad": "23 km",
    "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395806.html",
-   "lat": -20.92,
-   "lon": -69.03
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395829.html",
+   "lat": -33.1,
+   "lon": -72.13
   },
   {
    "fecha": "2026-12-03",
-   "hora": "11:00:35",
-   "lugar": "100 km al SE de Ollagüe",
-   "profundidad": "223 km",
+   "hora": "13:34:22",
+   "lugar": "49 km al NE de Calama",
+   "profundidad": "108 km",
    "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395803.html",
-   "lat": -22,
-   "lon": -67.77
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395823.html",
+   "lat": -22.26,
+   "lon": -68.51
   },
   {
    "fecha": "2026-12-03",
-   "hora": "10:54:04",
-   "lugar": "54 km al SO de Mina Collahuasi",
-   "profundidad": "127 km",
-   "magnitud": 2.7,
+   "hora": "13:18:08",
+   "lugar": "32 km al S de Pica",
+   "profundidad": "85 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395802.html",
-   "lat": -21.25,
-   "lon": -68.91
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395820.html",
+   "lat": -20.77,
+   "lon": -69.26
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "12:53:29",
+   "lugar": "51 km al SE de San José de Maipo",
+   "profundidad": "49 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395815.html",
+   "lat": -34.05,
+   "lon": -70.13
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-03",
-   "hora": "12:45:50",
-   "lugar": "45 km al E de Alto del Carmen",
-   "profundidad": "105 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395812.html",
-   "lat": -28.65,
-   "lon": -70.04
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "11:37:30",
-   "lugar": "40 km al O de Mina Collahuasi",
-   "profundidad": "107 km",
+   "hora": "14:04:12",
+   "lugar": "48 km al O de Valparaíso",
+   "profundidad": "23 km",
    "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395806.html",
-   "lat": -20.92,
-   "lon": -69.03
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395829.html",
+   "lat": -33.1,
+   "lon": -72.13
   },
   {
    "fecha": "2026-12-03",
-   "hora": "11:00:35",
-   "lugar": "100 km al SE de Ollagüe",
-   "profundidad": "223 km",
+   "hora": "13:34:22",
+   "lugar": "49 km al NE de Calama",
+   "profundidad": "108 km",
    "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395803.html",
-   "lat": -22,
-   "lon": -67.77
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395823.html",
+   "lat": -22.26,
+   "lon": -68.51
   },
   {
    "fecha": "2026-12-03",
-   "hora": "10:54:04",
-   "lugar": "54 km al SO de Mina Collahuasi",
-   "profundidad": "127 km",
-   "magnitud": 2.7,
+   "hora": "13:18:08",
+   "lugar": "32 km al S de Pica",
+   "profundidad": "85 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395802.html",
-   "lat": -21.25,
-   "lon": -68.91
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395820.html",
+   "lat": -20.77,
+   "lon": -69.26
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "12:53:29",
+   "lugar": "51 km al SE de San José de Maipo",
+   "profundidad": "49 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395815.html",
+   "lat": -34.05,
+   "lon": -70.13
   }
  ]
 }
