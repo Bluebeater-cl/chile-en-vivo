@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-03T17:48:05.105Z",
+ "actualizado": "2026-12-03T19:30:11.807Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
   {
    "fecha": "2026-12-03",
+   "hora": "16:13:58",
+   "lugar": "26 km al O de Punta de Choros",
+   "profundidad": "39 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395847.html",
+   "lat": -29.22,
+   "lon": -71.73
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "14:04:12",
    "lugar": "48 km al O de Valparaíso",
    "profundidad": "23 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395820.html",
    "lat": -20.77,
    "lon": -69.26
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "12:53:29",
-   "lugar": "51 km al SE de San José de Maipo",
-   "profundidad": "49 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395815.html",
-   "lat": -34.05,
-   "lon": -70.13
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-03",
+   "hora": "16:13:58",
+   "lugar": "26 km al O de Punta de Choros",
+   "profundidad": "39 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395847.html",
+   "lat": -29.22,
+   "lon": -71.73
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "14:04:12",
    "lugar": "48 km al O de Valparaíso",
    "profundidad": "23 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395820.html",
    "lat": -20.77,
    "lon": -69.26
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "12:53:29",
-   "lugar": "51 km al SE de San José de Maipo",
-   "profundidad": "49 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395815.html",
-   "lat": -34.05,
-   "lon": -70.13
   }
  ]
 }
