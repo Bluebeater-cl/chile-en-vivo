@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T10:22:38.284Z",
+  "actualizado": "2026-12-03T12:45:32.954Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,7 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Banco Central: parten contactos por nuevo presidente y senadores entregan sus primeras definiciones",
+      "titulo": "Más de 40 detenidos deja operativo por organización criminal que operaba en recintos penitenciarios: 29 eran gendarmes",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Quiroz oficializa inicio de negociaciones y busca un acuerdo amplio para aprobar al reemplazante de Rosanna Costa en el Banco Central",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Mirosevic acusa a Kast de faltar a la verdad: rechaza críticas por tramitación de leyes de seguridad",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Oposición cuestiona revocación de pensiones de gracia y oficialismo defiende decisión",
       "fuente": "La Tercera"
     },
     {
@@ -65,39 +77,27 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Quiroz descarta propuesta de IFE para desocupados y apunta sus dardos al Frente Amplio",
+      "titulo": "ECOH indaga homicidio frustrado en Estación Central: hombre chileno fue baleado en las piernas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Reintegro de dinero, salud del imputado y abono a pena de cárcel: las variables detrás del acuerdo de Torrealba para no ir a juicio",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "ClicAM: agenda laboral de Kast bajo presión, Quiroz descarta IFE y Longton anticipa incumplimiento",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "¿Valió la pena la AC contra Rabat? Presidente Kast y oposición mantienen disputa tras rechazo del libelo",
-      "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "Zoom a los números de Kast, Bachelet, Boric y otras figuras políticas en la última encuesta CEP",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Al menos 43 detenidos deja operativo por banda criminal que opera en cárceles: 29 son gendarmes",
+      "titulo": "Patricio Maturana, condenado por cegar a Campillai, sale de la cárcel tras lograr libertad condicional",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
-      "fuente": "La Tercera"
+      "titulo": "\"Una olla a presión planetaria\": El Niño más intenso jamás observado se extenderá probablemente a mayo",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Gabriel Boric desde México: \"La Constitución que tenemos en Chile sigue siendo insuficiente y desactualizada\"",
-      "fuente": "The Clinic"
-    },
-    {
-      "titulo": "Chats revelan que Donoso y Hermosilla asesoraron a Piñera por Dominga mientras de Presidencia les pasaban sobres con efectivo",
-      "fuente": "- CIPER Chile"
-    },
-    {
-      "titulo": "Crisis de última hora complica a Eisenkot formación de gobierno en Israel: rechazan a facciones árabes",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Israel lanza redadas en 6 asentamientos ilegales en Cisjordania ante ataques de colonos a palestinos",
+      "titulo": "Rusia denuncia que Estados Unidos detuvo a periodista de la televisión pública rusa",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-03T10:22:38.284Z"
+  "completo_actualizado": "2026-12-03T12:45:32.954Z"
 }
