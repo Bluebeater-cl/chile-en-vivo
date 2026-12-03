@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T17:08:14.547Z",
+  "actualizado": "2026-12-03T19:05:44.123Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "Fiesta universitaria termina con joven muerto en La Pintana: serían tres los secuestrados y drogados",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Más de 40 detenidos deja operativo por organización criminal al interior de cárceles: 29 eran gendarmes",
       "fuente": "La Tercera"
     },
@@ -61,44 +65,40 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Boric aborda los procesos constituyentes y afirma que la actual Carta Magna “sigue siendo insuficiente o sigue estando desactualizada”",
+      "titulo": "La ley pareja de Quiroz: le devuelve la mano a Manouchehri e incluye en el Presupuesto un test de drogas para parlamentarios",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Tomás Jordán por tensión Kast-Mirosevic: “Pugnar con el Senado es una mala tesis”",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Naranjo señala que “nunca imaginó” costo de su votación a favor de AC contra Rabat y que Kast “lo hizo pésimo” en crisis de rebaja de condenas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Aquí se les cae todo el discurso” y “no sigan mintiendo”: El cruce entre Kast Adriasola y Mirosevic por agenda de seguridad del Gobierno",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Superintendente: No hay un problema inminente de corte de agua, pero podría llegar",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Muerte del cabo Camilo Jara: manual de Carabineros prohíbe expresamente usar patrullas como barreras",
+      "titulo": "La teoría de Neme sobre el “renovado” Germán Naranjo: aterrizó en Chile y habló sobre sus días preso por dichos contra gays",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Greta Fuchslocher queda fuera del concurso a Fiscal Regional de Valparaíso",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Noche de fiesta termina con joven hallado muerto en La Pintana: indagan si fue secuestrado y drogado",
-      "fuente": "BioBioChile"
+      "titulo": "VIDEO | Trataron de bloquearle el paso: el registro clave del accidente que provocó muerte de carabinero en Lampa",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Condenado por caso Campillai: excarabinero Patricio Maturana abandona la cárcel tras acceder a libertad condicional",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
-      "fuente": "La Tercera"
+      "titulo": "El jefe de Nvidia reconoció el desvío de chips hacia China, algo que hasta ahora había negado",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Francisca Toledo, ministra del Medio Ambiente: “Queremos mapear los lugares donde tener infraestructura pública para responder en adaptación”",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "\"Una olla a presión planetaria\": El Niño más intenso jamás observado se extenderá probablemente a mayo",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-03T17:08:14.547Z"
+  "completo_actualizado": "2026-12-03T19:05:44.123Z"
 }
