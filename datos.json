@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T22:28:42.963Z",
+  "actualizado": "2026-12-03T00:26:48.422Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,27 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "Carabineros que escoltaban a imputado por muerte del cabo Camilo Jara sufren accidente de tránsito rumbo al Centro de Justicia",
+      "titulo": "La rebelión de diputados UDI y el rol de Núñez y Alessandri para eliminar el Consejo de Asignaciones Parlamentarias",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Sebastián Izquierdo y resultados de la CEP: “La ciudadanía espera los resultados hoy, no mañana”",
+      "titulo": "Rosanna Costa anuncia sorpresiva salida del Banco Central y adelanta la renovación de su Consejo",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "La renuncia anticipada de Rosanna Costa abre la carrera por la sucesión a la presidencia del Banco Central",
-      "fuente": "Diario Financiero"
+      "titulo": "Fiscalía revela que imputado por matar al cabo Jara dejó la cárcel hace dos semanas",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "La rebelión de diputados UDI y el rol de Núñez y Alessandri para eliminar el Consejo de Asignaciones Parlamentarias",
-      "fuente": "La Tercera"
+      "titulo": "Aguas Andinas paralizó producción en seis plantas por anomalías en calidad de agua del Río Mapocho",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Vocero apunta a Mirosevic tras cruce con Kast: “Me sorprende su ignorancia sobre los resultados en materia de seguridad”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Se acaba la era del “Cachorro” Díaz como el todopoderoso dirigente sindical de Enap",
+      "titulo": "Corte de Santiago revierte prisión preventiva contra padre de subsecretario Máximo Pavez: cumplirá arresto total",
       "fuente": "La Tercera"
     },
     {
@@ -81,7 +81,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte revoca prisión preventiva de papá de subsecretario Pavez y ordena su libertad",
+      "titulo": "Desborde de río deja 20 personas aisladas y obliga a declarar Alerta Roja en Tierra Amarilla",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Hasta $364 mil de multa: avanza proyecto que endurece sanciones por trasladar a menores sin protección",
+      "titulo": "Pronostican altas temperaturas desde la región del Maule al Bío Bío: revisa las zonas afectadas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Derribar misiles rusos sobre espacio aéreo ucraniano, el dilema que hoy divide a la OTAN",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "Pentágono afirma que China probó un arma espacial",
-      "fuente": "Meganoticias"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-02T22:28:42.963Z"
+  "completo_actualizado": "2026-12-03T00:26:48.422Z"
 }
