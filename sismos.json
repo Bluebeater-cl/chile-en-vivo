@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-03T13:20:56.872Z",
+ "actualizado": "2026-12-03T15:54:11.036Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
   {
    "fecha": "2026-12-03",
-   "hora": "08:25:32",
-   "lugar": "60 km al SO de Caldera",
-   "profundidad": "30 km",
+   "hora": "12:45:50",
+   "lugar": "45 km al E de Alto del Carmen",
+   "profundidad": "105 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395812.html",
+   "lat": -28.65,
+   "lon": -70.04
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "11:37:30",
+   "lugar": "40 km al O de Mina Collahuasi",
+   "profundidad": "107 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395806.html",
+   "lat": -20.92,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "11:00:35",
+   "lugar": "100 km al SE de Ollagüe",
+   "profundidad": "223 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395803.html",
+   "lat": -22,
+   "lon": -67.77
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "10:54:04",
+   "lugar": "54 km al SO de Mina Collahuasi",
+   "profundidad": "127 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395786.html",
-   "lat": -27.38,
-   "lon": -71.31
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "07:17:50",
-   "lugar": "22 km al NO de Quintero",
-   "profundidad": "32 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395781.html",
-   "lat": -32.68,
-   "lon": -71.73
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "07:04:34",
-   "lugar": "48 km al SO de Ollagüe",
-   "profundidad": "142 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395778.html",
-   "lat": -21.53,
-   "lon": -68.58
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "06:56:37",
-   "lugar": "61 km al SO de Caldera",
-   "profundidad": "33 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395776.html",
-   "lat": -27.38,
-   "lon": -71.33
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395802.html",
+   "lat": -21.25,
+   "lon": -68.91
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-03",
-   "hora": "08:25:32",
-   "lugar": "60 km al SO de Caldera",
-   "profundidad": "30 km",
+   "hora": "12:45:50",
+   "lugar": "45 km al E de Alto del Carmen",
+   "profundidad": "105 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395812.html",
+   "lat": -28.65,
+   "lon": -70.04
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "11:37:30",
+   "lugar": "40 km al O de Mina Collahuasi",
+   "profundidad": "107 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395806.html",
+   "lat": -20.92,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "11:00:35",
+   "lugar": "100 km al SE de Ollagüe",
+   "profundidad": "223 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395803.html",
+   "lat": -22,
+   "lon": -67.77
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "10:54:04",
+   "lugar": "54 km al SO de Mina Collahuasi",
+   "profundidad": "127 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395786.html",
-   "lat": -27.38,
-   "lon": -71.31
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "07:17:50",
-   "lugar": "22 km al NO de Quintero",
-   "profundidad": "32 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395781.html",
-   "lat": -32.68,
-   "lon": -71.73
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "07:04:34",
-   "lugar": "48 km al SO de Ollagüe",
-   "profundidad": "142 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395778.html",
-   "lat": -21.53,
-   "lon": -68.58
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "06:56:37",
-   "lugar": "61 km al SO de Caldera",
-   "profundidad": "33 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395776.html",
-   "lat": -27.38,
-   "lon": -71.33
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395802.html",
+   "lat": -21.25,
+   "lon": -68.91
   }
  ]
 }
