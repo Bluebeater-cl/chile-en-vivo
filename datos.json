@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T07:40:13.283Z",
+  "actualizado": "2026-12-03T10:22:38.284Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,19 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Vocero apunta a Mirosevic tras cruce con Kast: “Me sorprende su ignorancia sobre los resultados en materia de seguridad”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Aguas Andinas paralizó producción en seis plantas por anomalías en calidad de agua del Río Mapocho",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "La renuncia anticipada de Rosanna Costa abre la carrera por la sucesión a la presidencia del Banco Central",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "En ocho meses las cirugías bariátricas superaron en un 39% las de todo 2025: el boom que Fonasa busca contener",
+      "titulo": "Banco Central: parten contactos por nuevo presidente y senadores entregan sus primeras definiciones",
       "fuente": "La Tercera"
     },
     {
@@ -73,28 +61,40 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Aguas Andinas paralizó producción en seis plantas por anomalías en calidad de agua del Río Mapocho",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Quiroz descarta propuesta de IFE para desocupados y apunta sus dardos al Frente Amplio",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "¿Valió la pena la AC contra Rabat? Presidente Kast y oposición mantienen disputa tras rechazo del libelo",
+      "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Zoom a los números de Kast, Bachelet, Boric y otras figuras políticas en la última encuesta CEP",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Al menos 43 detenidos deja operativo por banda criminal que opera en cárceles: 29 son gendarmes",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Muere a los 100 años la filósofa Carla Cordua, Premio Nacional de Humanidades y Ciencias Sociales",
-      "fuente": "BioBioChile"
+      "titulo": "Gabriel Boric desde México: \"La Constitución que tenemos en Chile sigue siendo insuficiente y desactualizada\"",
+      "fuente": "The Clinic"
     },
     {
       "titulo": "Chats revelan que Donoso y Hermosilla asesoraron a Piñera por Dominga mientras de Presidencia les pasaban sobres con efectivo",
       "fuente": "- CIPER Chile"
     },
     {
-      "titulo": "Actualizan estado de suboficiales y caballares accidentados en Angol: animales fueron sacrificados",
+      "titulo": "Crisis de última hora complica a Eisenkot formación de gobierno en Israel: rechazan a facciones árabes",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Una crisis de última hora complica formación de un nuevo gobierno en Israel",
-      "fuente": "DW.com"
     },
     {
       "titulo": "Israel lanza redadas en 6 asentamientos ilegales en Cisjordania ante ataques de colonos a palestinos",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-03T07:40:13.283Z"
+  "completo_actualizado": "2026-12-03T10:22:38.284Z"
 }
