@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T00:26:48.422Z",
+  "actualizado": "2026-12-03T03:04:29.110Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,31 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "La rebelión de diputados UDI y el rol de Núñez y Alessandri para eliminar el Consejo de Asignaciones Parlamentarias",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Rosanna Costa anuncia sorpresiva salida del Banco Central y adelanta la renovación de su Consejo",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Fiscalía revela que imputado por matar al cabo Jara dejó la cárcel hace dos semanas",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Aguas Andinas paralizó producción en seis plantas por anomalías en calidad de agua del Río Mapocho",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Vocero apunta a Mirosevic tras cruce con Kast: “Me sorprende su ignorancia sobre los resultados en materia de seguridad”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte de Santiago revierte prisión preventiva contra padre de subsecretario Máximo Pavez: cumplirá arresto total",
+      "titulo": "Imputado por muerte de carabinero había salido de la cárcel hace dos semanas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
+      "titulo": "Anglo American atribuye emergencia en Los Bronces a deshielos y descarta riesgo ambiental",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Mulet dice que fue amenazado por ausencia en votación de AC a Rabat y responsabiliza a Soto, Delfino y Manouchehri",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Corte revoca prisión preventiva de padre del subsecretario Pavez tras choque en estado de ebriedad",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Zoom a los números de Kast, Bachelet, Boric y otras figuras políticas en la última encuesta CEP",
       "fuente": "La Tercera"
     },
     {
@@ -85,20 +81,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Un protocolo por buques a Malvinas? Anuncio de Milei sobre nuevo acuerdo con Chile levanta cuestionamientos jurídicos y geopolíticos",
+      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Pronostican altas temperaturas desde la región del Maule al Bío Bío: revisa las zonas afectadas",
+      "titulo": "Hasta $364 mil de multa: avanza proyecto que endurece sanciones por trasladar a menores sin protección",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "¿Un protocolo por buques a Malvinas? Anuncio de Milei sobre nuevo acuerdo con Chile levanta cuestionamientos jurídicos y geopolíticos",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Derribar misiles rusos sobre espacio aéreo ucraniano, el dilema que hoy divide a la OTAN",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev",
-      "fuente": "DW.com"
+      "titulo": "Israel lanza redadas en 6 asentamientos ilegales en Cisjordania ante ataques de colonos a palestinos",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-03T00:26:48.422Z"
+  "completo_actualizado": "2026-12-03T03:04:29.110Z"
 }
