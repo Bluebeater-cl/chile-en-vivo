@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-03T11:02:26.063Z",
+ "actualizado": "2026-12-03T13:20:56.872Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
   {
    "fecha": "2026-12-03",
+   "hora": "08:25:32",
+   "lugar": "60 km al SO de Caldera",
+   "profundidad": "30 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395786.html",
+   "lat": -27.38,
+   "lon": -71.31
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "07:17:50",
    "lugar": "22 km al NO de Quintero",
    "profundidad": "32 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395776.html",
    "lat": -27.38,
    "lon": -71.33
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "06:43:20",
-   "lugar": "59 km al SO de Ollagüe",
-   "profundidad": "139 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395773.html",
-   "lat": -21.65,
-   "lon": -68.59
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-03",
+   "hora": "08:25:32",
+   "lugar": "60 km al SO de Caldera",
+   "profundidad": "30 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395786.html",
+   "lat": -27.38,
+   "lon": -71.31
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "07:17:50",
    "lugar": "22 km al NO de Quintero",
    "profundidad": "32 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395776.html",
    "lat": -27.38,
    "lon": -71.33
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "06:43:20",
-   "lugar": "59 km al SO de Ollagüe",
-   "profundidad": "139 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395773.html",
-   "lat": -21.65,
-   "lon": -68.59
   }
  ]
 }
