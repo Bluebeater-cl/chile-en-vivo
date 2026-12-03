@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T21:08:08.524Z",
+  "actualizado": "2026-12-03T22:47:57.655Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,11 +57,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La ley pareja de Quiroz: le devuelve la mano a Manouchehri e incluye en el Presupuesto un test de drogas para parlamentarios",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Senador Espinoza acusa trato “poco deferente” del fiscal Rebeco al prestar declaración como testigo por caso Firmas",
+      "titulo": "Caso Firmas: la presión del PPD para que se convoque la cita en la que puede salir Juan Luis Castro (PS)",
       "fuente": "La Tercera"
     },
     {
@@ -69,15 +65,15 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Oposición reúne 62 firmas para investigar rebajas de penas a condenados por delitos graves",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Comisión de Constitución sesionó más bajo la presidencia de Mirosevic que la de Araya y supera a otras donde se ven proyectos de Seguridad",
+      "titulo": "La ley pareja de Quiroz: le devuelve la mano a Manouchehri e incluye en el Presupuesto un test de drogas para parlamentarios",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Operación Alcatraz: torturas, coimas y más de $3.900 millones en la red de corrupción de Colina 2",
+      "titulo": "\"7 de cada 10 no correspondían\": Kast revoca 296 pensiones vitalicias del estallido social chileno",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Tomás Jordán por tensión Kast-Mirosevic: “Pugnar con el Senado es una mala tesis”",
       "fuente": "El Mostrador"
     },
     {
@@ -85,20 +81,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La teoría de Neme sobre el “renovado” Germán Naranjo: aterrizó en Chile y habló sobre sus días preso por dichos contra gays",
-      "fuente": "La Cuarta"
+      "titulo": "Las claves del fallo del TC que permite al Gobierno avanzar en la postergación del traspaso a SLEP",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "José Antonio Kast: \"Nada peor que prometer algo que no se va a cumplir\"",
-      "fuente": "Cooperativa"
+      "titulo": "El cuestionado viaje del delegado presidencial de Arica en helicóptero de Carabineros",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "La teoría de Neme sobre el “renovado” Germán Naranjo: aterrizó en Chile y habló sobre sus días preso por dichos contra gays",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "El jefe de Nvidia reconoció el desvío de chips hacia China, algo que hasta ahora había negado",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Francisca Toledo, ministra del Medio Ambiente: “Queremos mapear los lugares donde tener infraestructura pública para responder en adaptación”",
-      "fuente": "La Tercera"
+      "titulo": "\"Una olla a presión planetaria\": El Niño más intenso jamás observado se extenderá probablemente a mayo",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-03T21:08:08.524Z"
+  "completo_actualizado": "2026-12-03T22:47:57.655Z"
 }
