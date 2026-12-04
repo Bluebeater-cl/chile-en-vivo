@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T16:43:37.867Z",
+  "actualizado": "2026-12-04T17:44:01.483Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "El “huracán” Poduje: el nuevo dolor de cabeza que provocó en La Moneda su ofensiva contra la Dipres",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "\"Encontraron muerto a mi sobrino\": Cantante Soulfia despide a estudiante hallado sin vida en La Pintana",
       "fuente": "Teletrece"
     },
@@ -61,11 +65,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
-      "fuente": "El Mostrador"
+      "titulo": "Desmantelar sin decirlo: el fin silencioso del PMG de Género",
+      "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
+      "titulo": "Luis Hermosilla vuelve a arremeter contra Rodrigo Topelberg y amplía querella por grabación y filtración de audio",
       "fuente": "La Tercera"
     },
     {
@@ -73,24 +77,20 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Nace Magallánica Airlines: la aerolínea aún en el papel que tendría trato especial para residentes de la región",
-      "fuente": "Diario Financiero"
+      "titulo": "Rabat en aprietos: Corte amenaza con denunciar a Justicia por desacato por no resolver rebaja de pena",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Detienen en Chile a prófuga por integrar secta acusada de abusos sexuales en Argentina",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Más de 13 mil extranjeros abandonaron voluntariamente Chile desde enero: 11 mil son venezolanos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Pirata Gate: Fiscalía pide congelar bienes de exalcalde y exadministrador municipal de Coquimbo",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Clan Quilodrán: Sexto TOP de Santiago condena a autores de fraude de subvenciones",
-      "fuente": "w w w . p j u d . c l"
+      "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T16:43:37.866Z"
+  "completo_actualizado": "2026-12-04T17:44:01.483Z"
 }
