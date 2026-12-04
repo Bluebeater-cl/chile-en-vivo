@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T08:57:31.959Z",
+  "actualizado": "2026-12-04T10:02:47.164Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -65,24 +65,20 @@
       "fuente": "El Día"
     },
     {
-      "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "\"7 de cada 10 no correspondían\": Kast revoca 296 pensiones vitalicias del estallido social chileno",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Fatal riña deja un fallecido tras ataque con arma blanca afuera del Metro Cardenal Caro en Conchalí",
+      "titulo": "Franceses que profanaron Gigante de Tarapacá deberán pagar $50 millones para poder irse de Chile",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Franceses formalizados por daños al Gigante de Tarapacá deberán pagar $50 millones y no podrán volver al país en 3 años",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
@@ -91,6 +87,10 @@
     {
       "titulo": "¿Qué tan expuesta está tu comuna? Lanzan visor para conocer el riesgo de incendios forestales",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Boric aborda los procesos constituyentes y afirma que la actual Carta Magna “sigue siendo insuficiente o sigue estando desactualizada”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Aterriza en Venezuela el opositor Edmundo González Urrutia tras más de 2 años exiliado",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T08:57:31.959Z"
+  "completo_actualizado": "2026-12-04T10:02:47.164Z"
 }
