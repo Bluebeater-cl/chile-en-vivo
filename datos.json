@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T00:33:07.880Z",
+  "actualizado": "2026-12-04T02:52:56.369Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
-      "titulo": "Un compañero está en un hospital y otro con lesiones: encuentran muerto a estudiante de derecho tras noche de fiesta en Bellavista",
-      "fuente": "La Tercera"
+      "titulo": "\"Encontraron muerto a mi sobrino\": Cantante Soulfia despide a estudiante hallado sin vida en La Pintana",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Caso Firmas: la presión del PPD para que se convoque la cita en la que puede salir Juan Luis Castro (PS)",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "La ley pareja de Quiroz: le devuelve la mano a Manouchehri e incluye en el Presupuesto un test de drogas para parlamentarios",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Superintendente: No hay un problema inminente de corte de agua, pero podría llegar",
-      "fuente": "Cooperativa"
+      "titulo": "Aguas Andinas asegura que agua potable es segura pese a altos niveles de manganeso en el Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "\"7 de cada 10 no correspondían\": Kast revoca 296 pensiones vitalicias del estallido social chileno",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Comisión de Constitución sesionó más bajo la presidencia de Mirosevic que la de Araya y supera a otras donde se ven proyectos de Seguridad",
+      "titulo": "Caso Firmas: la presión del PPD para que se convoque la cita en la que puede salir Juan Luis Castro (PS)",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Comisión de Constitución aumentó ritmo de trabajo con Mirosevic contradiciendo acusaciones de Kast",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Fatal riña deja un fallecido tras ataque con arma blanca afuera del Metro Cardenal Caro en Conchalí",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Lo que dejó la reunión de Salud con la derecha: cambios al PAIG y la advertencia de eventual AC",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Las claves del fallo del TC que permite al Gobierno avanzar en la postergación del traspaso a SLEP",
+      "titulo": "La justicia chilena multó y expulsó a 14 atletas franceses por ingresar al cerro Unita sin autorización",
+      "fuente": "Infobae"
+    },
+    {
+      "titulo": "Rusia denuncia que Estados Unidos detuvo a periodista de la televisión pública rusa",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Greta Fuchslocher queda fuera del concurso a Fiscal Regional de Valparaíso",
+      "titulo": "Crisis de última hora complica a Eisenkot formación de gobierno en Israel: rechazan a facciones árabes",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El cuestionado viaje del delegado presidencial de Arica en helicóptero de Carabineros",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Contingentes de Marruecos y Uganda serán las primeras tropas de la Fuerza Internacional en Gaza",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El jefe de Nvidia reconoció el desvío de chips hacia China, algo que hasta ahora había negado",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T00:33:07.880Z"
+  "completo_actualizado": "2026-12-04T02:52:56.369Z"
 }
