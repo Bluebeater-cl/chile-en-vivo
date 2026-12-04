@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-04T12:51:59.313Z",
+ "actualizado": "2026-12-04T14:00:22.318Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-04",
  "sismos": [
   {
    "fecha": "2026-12-04",
+   "hora": "10:47:25",
+   "lugar": "23 km al NE de Calama",
+   "profundidad": "111 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395970.html",
+   "lat": -22.33,
+   "lon": -68.76
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "09:57:48",
+   "lugar": "37 km al NE de Calama",
+   "profundidad": "115 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395965.html",
+   "lat": -22.16,
+   "lon": -68.78
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "09:43:25",
    "lugar": "55 km al SO de Ollagüe",
    "profundidad": "134 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395957.html",
    "lat": -24.09,
    "lon": -67.12
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "08:21:21",
-   "lugar": "67 km al O de Iquique",
-   "profundidad": "24 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395955.html",
-   "lat": -20.18,
-   "lon": -70.79
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "07:54:04",
-   "lugar": "21 km al O de Quintero",
-   "profundidad": "30 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395952.html",
-   "lat": -32.78,
-   "lon": -71.75
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-04",
+   "hora": "10:47:25",
+   "lugar": "23 km al NE de Calama",
+   "profundidad": "111 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395970.html",
+   "lat": -22.33,
+   "lon": -68.76
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "09:57:48",
+   "lugar": "37 km al NE de Calama",
+   "profundidad": "115 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395965.html",
+   "lat": -22.16,
+   "lon": -68.78
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "09:43:25",
    "lugar": "55 km al SO de Ollagüe",
    "profundidad": "134 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395957.html",
    "lat": -24.09,
    "lon": -67.12
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "08:21:21",
-   "lugar": "67 km al O de Iquique",
-   "profundidad": "24 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395955.html",
-   "lat": -20.18,
-   "lon": -70.79
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "07:54:04",
-   "lugar": "21 km al O de Quintero",
-   "profundidad": "30 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395952.html",
-   "lat": -32.78,
-   "lon": -71.75
   }
  ]
 }
