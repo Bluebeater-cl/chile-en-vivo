@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T10:02:47.164Z",
+  "actualizado": "2026-12-04T11:02:32.545Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,7 +57,15 @@
       "fuente": "Teletrece"
     },
     {
+      "titulo": "Centro Nuclear ruso informa de emergencia con \"consecuencias graves\"",
+      "fuente": "DW.com"
+    },
+    {
       "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Tras revocación de pensiones de gracia: INDH descarta haber apoyado tales beneficios para víctimas del 18-O",
       "fuente": "La Tercera"
     },
     {
@@ -65,20 +73,8 @@
       "fuente": "El Día"
     },
     {
-      "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "\"7 de cada 10 no correspondían\": Kast revoca 296 pensiones vitalicias del estallido social chileno",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Franceses que profanaron Gigante de Tarapacá deberán pagar $50 millones para poder irse de Chile",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
@@ -89,15 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Boric aborda los procesos constituyentes y afirma que la actual Carta Magna “sigue siendo insuficiente o sigue estando desactualizada”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Aterriza en Venezuela el opositor Edmundo González Urrutia tras más de 2 años exiliado",
+      "titulo": "Cuatro detenidos por robo de llantas en La Granja: víctima encontró las suyas en Marketplace",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "¿Vuelven las lluvias a la capital? emiten aviso por probables tormentas eléctricas para siete regiones del país",
+      "fuente": "24horas"
+    },
+    {
       "titulo": "Milei activa sanciones contra cuatro firmas extranjeras por operar en islas Malvinas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Aterriza en Venezuela el opositor Edmundo González Urrutia tras más de 2 años exiliado",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T10:02:47.164Z"
+  "completo_actualizado": "2026-12-04T11:02:32.545Z"
 }
