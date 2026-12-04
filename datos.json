@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T20:42:21.186Z",
+  "actualizado": "2026-12-04T21:37:06.922Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "SML revela causa de muerte de Maximiliano Rosas tras presunto secuestro en Barrio Bellavista",
+      "fuente": "24horas"
+    },
+    {
       "titulo": "El “huracán” Poduje: el nuevo dolor de cabeza que provocó en La Moneda su ofensiva contra la Dipres",
       "fuente": "La Tercera"
     },
@@ -61,20 +65,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ministro Arrau revela la principal hipótesis que se maneja sobre muerte de joven universitario tras fiesta en Bellavista",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Cabo Monroy, el jefe de la Oficina de Clasificación que armó un negocio de traslados y movimientos fantasma en Colina 2",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Condenados por triple homicidio de carabineros: apuñalan a hermanos Antihuen en la cárcel y su abogado presenta amparo",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Desmantelar sin decirlo: el fin silencioso del PMG de Género",
       "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Condenados por triple homicidio de carabineros: apuñalan a hermanos Antihuen en la cárcel y su abogado presenta amparo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "VIDEO los delató: dos franceses detenidos por fumar en Parque Torres del Paine",
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Era todo igual\": Jóvenes denunciaron el mismo robo que estudiantes UC, pero no fueron escuchados",
-      "fuente": "Cooperativa"
+      "titulo": "Cédula de identidad con vigencia de 20 años: Quiénes pueden acceder, cuánto cuesta y cómo solicitarla",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Irán denuncia que el bloqueo naval de Estados Unidos equivale a “un castigo colectivo” que “no puede ser justificado”",
-      "fuente": "La Tercera"
+      "titulo": "Suprema de EEUU da luz verde al fusilamiento de Nidal Hasan, autor de matanza en base militar",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T20:42:21.185Z"
+  "completo_actualizado": "2026-12-04T21:37:06.921Z"
 }
