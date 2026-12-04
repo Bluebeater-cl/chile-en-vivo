@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T02:52:56.369Z",
+  "actualizado": "2026-12-04T04:08:06.869Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,24 +57,24 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Aguas Andinas asegura que agua potable es segura pese a altos niveles de manganeso en el Mapocho",
-      "fuente": "El Mostrador"
+      "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "\"7 de cada 10 no correspondían\": Kast revoca 296 pensiones vitalicias del estallido social chileno",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Caso Firmas: la presión del PPD para que se convoque la cita en la que puede salir Juan Luis Castro (PS)",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Comisión de Constitución aumentó ritmo de trabajo con Mirosevic contradiciendo acusaciones de Kast",
+      "titulo": "Oposición reúne 62 firmas para investigar rebajas de penas a condenados por delitos graves",
       "fuente": "El Mostrador"
     },
     {
       "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Ministro Quiroz descarta IFE y apunta al Frente Amplio por el desempleo",
+      "fuente": "El Día"
     },
     {
       "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Lo que dejó la reunión de Salud con la derecha: cambios al PAIG y la advertencia de eventual AC",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "La justicia chilena multó y expulsó a 14 atletas franceses por ingresar al cerro Unita sin autorización",
       "fuente": "Infobae"
     },
     {
-      "titulo": "Rusia denuncia que Estados Unidos detuvo a periodista de la televisión pública rusa",
+      "titulo": "¿Qué tan expuesta está tu comuna? Lanzan visor para conocer el riesgo de incendios forestales",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Crisis de última hora complica a Eisenkot formación de gobierno en Israel: rechazan a facciones árabes",
+      "titulo": "Hombre roba rueda lunar a la NASA y la ofrece en Marketplace: Arriesga cárcel y multa de $256 millones",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Rusia denunció que Estados Unidos detuvo a un corresponsal de su televisión estatal y advirtió que responderá con “reciprocidad”",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T02:52:56.369Z"
+  "completo_actualizado": "2026-12-04T04:08:06.869Z"
 }
