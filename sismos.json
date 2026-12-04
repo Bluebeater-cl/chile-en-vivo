@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-04T08:59:09.769Z",
+ "actualizado": "2026-12-04T09:59:48.144Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-04",
  "sismos": [
   {
    "fecha": "2026-12-04",
+   "hora": "06:16:13",
+   "lugar": "37 km al SE de Camiña",
+   "profundidad": "89 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395937.html",
+   "lat": -19.62,
+   "lon": -69.28
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "06:09:06",
+   "lugar": "80 km al O de San Antonio de los Cobres",
+   "profundidad": "193 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395935.html",
+   "lat": -24.23,
+   "lon": -67.11
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "05:46:45",
    "lugar": "28 km al NE de Socaire",
    "profundidad": "151 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395927.html",
    "lat": -31.18,
    "lon": -72.77
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "05:23:22",
-   "lugar": "72 km al NE de Socaire",
-   "profundidad": "248 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395926.html",
-   "lat": -23.25,
-   "lon": -67.28
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "05:12:41",
-   "lugar": "45 km al SE de Calama",
-   "profundidad": "104 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395920.html",
-   "lat": -22.72,
-   "lon": -68.59
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-04",
+   "hora": "06:16:13",
+   "lugar": "37 km al SE de Camiña",
+   "profundidad": "89 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395937.html",
+   "lat": -19.62,
+   "lon": -69.28
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "06:09:06",
+   "lugar": "80 km al O de San Antonio de los Cobres",
+   "profundidad": "193 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395935.html",
+   "lat": -24.23,
+   "lon": -67.11
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "05:46:45",
    "lugar": "28 km al NE de Socaire",
    "profundidad": "151 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395927.html",
    "lat": -31.18,
    "lon": -72.77
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "05:23:22",
-   "lugar": "72 km al NE de Socaire",
-   "profundidad": "248 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395926.html",
-   "lat": -23.25,
-   "lon": -67.28
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "05:12:41",
-   "lugar": "45 km al SE de Calama",
-   "profundidad": "104 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395920.html",
-   "lat": -22.72,
-   "lon": -68.59
   }
  ]
 }
