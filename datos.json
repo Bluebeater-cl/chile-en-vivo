@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T12:08:41.954Z",
+  "actualizado": "2026-12-04T13:27:38.459Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "DW.com"
     },
     {
+      "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
       "fuente": "La Tercera"
     },
@@ -69,28 +73,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ministro Quiroz descarta IFE y apunta al Frente Amplio por el desempleo",
-      "fuente": "El Día"
-    },
-    {
       "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "¿Qué tan expuesta está tu comuna? Lanzan visor para conocer el riesgo de incendios forestales",
+      "titulo": "Pirata Gate: Fiscalía pide congelar bienes de exalcalde y exadministrador municipal de Coquimbo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hace dos semanas salió de prisión: revelan antecedentes de acusado por muerte de carabinero",
-      "fuente": "El Día"
-    },
-    {
-      "titulo": "OCDE proyecta que la economía de Chile se contraerá 0,6% en 2026",
+      "titulo": "Paleontólogos advierten que nueva reforma del Ejecutivo debilitará la protección de fósiles en Chile",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Vuelven las lluvias a la capital? emiten aviso por probables tormentas eléctricas para siete regiones del país",
-      "fuente": "24horas"
+      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Anuncian proceso para regularizar deudas municipales en Santiago: habrá hasta condonación total",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "El opositor Edmundo González Urrutia regresa a Venezuela tras dos años de exilio",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T12:08:41.954Z"
+  "completo_actualizado": "2026-12-04T13:27:38.459Z"
 }
