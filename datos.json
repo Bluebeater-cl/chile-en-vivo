@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T15:45:09.803Z",
+  "actualizado": "2026-12-04T16:43:37.867Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -73,11 +73,19 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "La bolsa chilena abre la temporada de dividendos: las acciones que ofrecen retornos de hasta 47%",
+      "titulo": "Nace Magallánica Airlines: la aerolínea aún en el papel que tendría trato especial para residentes de la región",
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Más de 13 mil extranjeros abandonaron voluntariamente Chile desde enero: 11 mil son venezolanos",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Pirata Gate: Fiscalía pide congelar bienes de exalcalde y exadministrador municipal de Coquimbo",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
       "fuente": "BioBioChile"
     },
     {
@@ -85,20 +93,12 @@
       "fuente": "w w w . p j u d . c l"
     },
     {
-      "titulo": "Hace dos semanas salió de prisión: revelan antecedentes de acusado por muerte de carabinero",
-      "fuente": "El Día"
-    },
-    {
-      "titulo": "Paleontólogos advierten que nueva reforma del Ejecutivo debilitará la protección de fósiles en Chile",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Neme avisó que “ya me aburrí de los políticos”, lanzó directa pregunta personal a Matamala y le trasparentó prejuicio que tenía de él",
-      "fuente": "La Cuarta"
+      "titulo": "Irán denuncia que el bloqueo naval de Estados Unidos equivale a “un castigo colectivo” que “no puede ser justificado”",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T15:45:09.802Z"
+  "completo_actualizado": "2026-12-04T16:43:37.866Z"
 }
