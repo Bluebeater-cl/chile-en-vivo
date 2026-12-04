@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T11:02:32.545Z",
+  "actualizado": "2026-12-04T12:08:41.954Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,7 +57,7 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Centro Nuclear ruso informa de emergencia con \"consecuencias graves\"",
+      "titulo": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
       "fuente": "DW.com"
     },
     {
@@ -77,15 +77,15 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "¿Qué tan expuesta está tu comuna? Lanzan visor para conocer el riesgo de incendios forestales",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cuatro detenidos por robo de llantas en La Granja: víctima encontró las suyas en Marketplace",
+      "titulo": "Hace dos semanas salió de prisión: revelan antecedentes de acusado por muerte de carabinero",
+      "fuente": "El Día"
+    },
+    {
+      "titulo": "OCDE proyecta que la economía de Chile se contraerá 0,6% en 2026",
       "fuente": "BioBioChile"
     },
     {
@@ -93,11 +93,11 @@
       "fuente": "24horas"
     },
     {
-      "titulo": "Milei activa sanciones contra cuatro firmas extranjeras por operar en islas Malvinas",
-      "fuente": "BioBioChile"
+      "titulo": "El opositor Edmundo González Urrutia regresa a Venezuela tras dos años de exilio",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Aterriza en Venezuela el opositor Edmundo González Urrutia tras más de 2 años exiliado",
+      "titulo": "Declaraciones de Huang ante Congreso de EEUU revelan más incongruencias de Nvidia en control de chips",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T11:02:32.545Z"
+  "completo_actualizado": "2026-12-04T12:08:41.954Z"
 }
