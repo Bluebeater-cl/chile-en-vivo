@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T22:47:57.655Z",
+  "actualizado": "2026-12-04T00:33:07.880Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,23 +61,23 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Superintendente: No hay un problema inminente de corte de agua, pero podría llegar",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "La ley pareja de Quiroz: le devuelve la mano a Manouchehri e incluye en el Presupuesto un test de drogas para parlamentarios",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Superintendente: No hay un problema inminente de corte de agua, pero podría llegar",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "\"7 de cada 10 no correspondían\": Kast revoca 296 pensiones vitalicias del estallido social chileno",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Tomás Jordán por tensión Kast-Mirosevic: “Pugnar con el Senado es una mala tesis”",
-      "fuente": "El Mostrador"
+      "titulo": "Comisión de Constitución sesionó más bajo la presidencia de Mirosevic que la de Araya y supera a otras donde se ven proyectos de Seguridad",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Greta Fuchslocher queda fuera del concurso a Fiscal Regional de Valparaíso",
+      "titulo": "Lo que dejó la reunión de Salud con la derecha: cambios al PAIG y la advertencia de eventual AC",
       "fuente": "BioBioChile"
     },
     {
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Greta Fuchslocher queda fuera del concurso a Fiscal Regional de Valparaíso",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "El cuestionado viaje del delegado presidencial de Arica en helicóptero de Carabineros",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La teoría de Neme sobre el “renovado” Germán Naranjo: aterrizó en Chile y habló sobre sus días preso por dichos contra gays",
-      "fuente": "La Cuarta"
+      "titulo": "Contingentes de Marruecos y Uganda serán las primeras tropas de la Fuerza Internacional en Gaza",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "El jefe de Nvidia reconoció el desvío de chips hacia China, algo que hasta ahora había negado",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "\"Una olla a presión planetaria\": El Niño más intenso jamás observado se extenderá probablemente a mayo",
       "fuente": "DW.com"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-03T22:47:57.655Z"
+  "completo_actualizado": "2026-12-04T00:33:07.880Z"
 }
