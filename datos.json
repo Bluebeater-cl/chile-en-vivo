@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T07:55:27.398Z",
+  "actualizado": "2026-12-04T08:57:31.959Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -65,12 +65,12 @@
       "fuente": "El Día"
     },
     {
-      "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "\"7 de cada 10 no correspondían\": Kast revoca 296 pensiones vitalicias del estallido social chileno",
@@ -85,8 +85,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Hace dos semanas salió de prisión: revelan antecedentes de acusado por muerte de carabinero",
-      "fuente": "El Día"
+      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "¿Qué tan expuesta está tu comuna? Lanzan visor para conocer el riesgo de incendios forestales",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T07:55:27.398Z"
+  "completo_actualizado": "2026-12-04T08:57:31.959Z"
 }
