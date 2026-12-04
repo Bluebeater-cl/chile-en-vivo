@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-03T23:05:22.329Z",
+ "actualizado": "2026-12-04T01:16:41.474Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-03",
  "sismos": [
   {
    "fecha": "2026-12-03",
+   "hora": "21:09:41",
+   "lugar": "65 km al SO de Ollagüe",
+   "profundidad": "126 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395880.html",
+   "lat": -21.72,
+   "lon": -68.59
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "21:04:46",
+   "lugar": "42 km al SO de Ollagüe",
+   "profundidad": "143 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395878.html",
+   "lat": -21.44,
+   "lon": -68.59
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "19:13:35",
    "lugar": "22 km al O de La Higuera",
    "profundidad": "65 km",
@@ -16,41 +38,41 @@
   },
   {
    "fecha": "2026-12-03",
-   "hora": "17:21:56",
-   "lugar": "32 km al O de Navidad",
-   "profundidad": "28 km",
-   "magnitud": 2.5,
+   "hora": "18:43:56",
+   "lugar": "78 km al O de Arica",
+   "profundidad": "24 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395857.html",
-   "lat": -33.89,
-   "lon": -72.17
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "17:18:07",
-   "lugar": "38 km al E de Mina Los Pelambres",
-   "profundidad": "114 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395856.html",
-   "lat": -31.84,
-   "lon": -70.19
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "16:14:49",
-   "lugar": "132 km al NO de Constitución",
-   "profundidad": "36 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395850.html",
-   "lat": -34.73,
-   "lon": -73.67
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395869.html",
+   "lat": -18.51,
+   "lon": -71.06
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-03",
+   "hora": "21:09:41",
+   "lugar": "65 km al SO de Ollagüe",
+   "profundidad": "126 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395880.html",
+   "lat": -21.72,
+   "lon": -68.59
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "21:04:46",
+   "lugar": "42 km al SO de Ollagüe",
+   "profundidad": "143 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395878.html",
+   "lat": -21.44,
+   "lon": -68.59
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "19:13:35",
    "lugar": "22 km al O de La Higuera",
    "profundidad": "65 km",
@@ -62,36 +84,14 @@
   },
   {
    "fecha": "2026-12-03",
-   "hora": "17:21:56",
-   "lugar": "32 km al O de Navidad",
-   "profundidad": "28 km",
-   "magnitud": 2.5,
+   "hora": "18:43:56",
+   "lugar": "78 km al O de Arica",
+   "profundidad": "24 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395857.html",
-   "lat": -33.89,
-   "lon": -72.17
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "17:18:07",
-   "lugar": "38 km al E de Mina Los Pelambres",
-   "profundidad": "114 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395856.html",
-   "lat": -31.84,
-   "lon": -70.19
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "16:14:49",
-   "lugar": "132 km al NO de Constitución",
-   "profundidad": "36 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395850.html",
-   "lat": -34.73,
-   "lon": -73.67
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395869.html",
+   "lat": -18.51,
+   "lon": -71.06
   }
  ]
 }
