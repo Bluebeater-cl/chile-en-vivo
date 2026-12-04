@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T13:27:38.459Z",
+  "actualizado": "2026-12-04T14:43:21.645Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,20 +57,20 @@
       "fuente": "Teletrece"
     },
     {
+      "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Qué donar, cuándo y cómo: las recomendaciones de expertos para aprovechar la nueva ventana tributaria",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
       "fuente": "DW.com"
     },
     {
       "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Tras revocación de pensiones de gracia: INDH descarta haber apoyado tales beneficios para víctimas del 18-O",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
@@ -81,23 +81,23 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Clan Quilodrán: Sexto TOP de Santiago condena a autores de fraude de subvenciones",
+      "fuente": "w w w . p j u d . c l"
+    },
+    {
+      "titulo": "Hace dos semanas salió de prisión: revelan antecedentes de acusado por muerte de carabinero",
+      "fuente": "El Día"
+    },
+    {
       "titulo": "Paleontólogos advierten que nueva reforma del Ejecutivo debilitará la protección de fósiles en Chile",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
-      "fuente": "BioBioChile"
+      "titulo": "Milei difunde un video de IA en el que golpea y mata a reconocidos periodistas argentinos",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Anuncian proceso para regularizar deudas municipales en Santiago: habrá hasta condonación total",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El opositor Edmundo González Urrutia regresa a Venezuela tras dos años de exilio",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Declaraciones de Huang ante Congreso de EEUU revelan más incongruencias de Nvidia en control de chips",
+      "titulo": "Aterriza en Venezuela el opositor Edmundo González Urrutia tras más de 2 años exiliado",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-04T13:27:38.459Z"
+  "completo_actualizado": "2026-12-04T14:43:21.645Z"
 }
