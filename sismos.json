@@ -1,56 +1,33 @@
 {
- "actualizado": "2026-12-04T01:16:41.474Z",
+ "actualizado": "2026-12-04T03:08:04.136Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-03",
- "sismos": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "21:09:41",
-   "lugar": "65 km al SO de Ollagüe",
-   "profundidad": "126 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395880.html",
-   "lat": -21.72,
-   "lon": -68.59
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "21:04:46",
-   "lugar": "42 km al SO de Ollagüe",
-   "profundidad": "143 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395878.html",
-   "lat": -21.44,
-   "lon": -68.59
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "19:13:35",
-   "lugar": "22 km al O de La Higuera",
-   "profundidad": "65 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395872.html",
-   "lat": -29.5,
-   "lon": -71.42
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "18:43:56",
-   "lugar": "78 km al O de Arica",
-   "profundidad": "24 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395869.html",
-   "lat": -18.51,
-   "lon": -71.06
-  }
- ],
+ "hoy": "2026-12-04",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-03",
+   "hora": "23:33:04",
+   "lugar": "34 km al O de Ollagüe",
+   "profundidad": "114 km",
+   "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395889.html",
+   "lat": -21.26,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "23:28:58",
+   "lugar": "75 km al E de Socaire",
+   "profundidad": "219 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395890.html",
+   "lat": -23.35,
+   "lon": -67.21
+  },
+  {
+   "fecha": "2026-12-03",
    "hora": "21:09:41",
    "lugar": "65 km al SO de Ollagüe",
    "profundidad": "126 km",
@@ -70,28 +47,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395878.html",
    "lat": -21.44,
    "lon": -68.59
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "19:13:35",
-   "lugar": "22 km al O de La Higuera",
-   "profundidad": "65 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395872.html",
-   "lat": -29.5,
-   "lon": -71.42
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "18:43:56",
-   "lugar": "78 km al O de Arica",
-   "profundidad": "24 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395869.html",
-   "lat": -18.51,
-   "lon": -71.06
   }
  ]
 }
