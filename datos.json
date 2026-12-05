@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T10:24:16.134Z",
+  "actualizado": "2026-12-05T11:21:25.720Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
       "fuente": "La Tercera"
     },
@@ -69,8 +73,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
-      "fuente": "El Mostrador"
+      "titulo": "Corte de Valparaíso vuelve a dar ultimátum a Rabat por solicitud de rebaja de condena y amenaza con recurrir a la Fiscalía por desacato",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "'No más caballos a Lo Vásquez': Buscan prohibir carretas en la peregrinación de este 8 de diciembre",
@@ -81,15 +85,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
+      "titulo": "\"Estaba con las cuentas hasta el cogote\": las confidencias ante la PDI del vocalista de los Viking’s 5",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detienen a turistas franceses que fueron grabados fumando en Parque Nacional Torres del Paine",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Pronostican tormentas eléctricas desde Coquimbo a Los Ríos con probabilidad de chubascos",
+      "titulo": "Empresas chilenas en Perú y la recesión técnica: “Yo este año quiero meterle plata a las filiales”",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Reportan que China disparó un arma satelital contra un misil en una prueba espacial sin precedentes",
-      "fuente": "La Tercera"
+      "titulo": "Jensen Huang confesó su reunión con la supuesta espía china durante la cumbre entre Trump y Xi en Beijing",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T10:24:16.134Z"
+  "completo_actualizado": "2026-12-05T11:21:25.720Z"
 }
