@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T07:16:16.004Z",
+  "actualizado": "2026-12-05T08:27:15.628Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ministro Arrau revela la principal hipótesis que se maneja sobre muerte de joven universitario tras fiesta en Bellavista",
-      "fuente": "Teletrece"
+      "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
@@ -89,7 +89,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Chile prepara piloto de hidrógeno verde en la Antártica para descarbonizar su base científica",
+      "titulo": "El ultimátum del PC a La Moneda: una semana para responder por el IFE para cesantes o forzar votación",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Reportan que China disparó un arma satelital contra un misil en una prueba espacial sin precedentes",
-      "fuente": "La Tercera"
+      "titulo": "El opositor Edmundo González Urrutia regresa a Venezuela tras dos años de exilio",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T07:16:16.004Z"
+  "completo_actualizado": "2026-12-05T08:27:15.628Z"
 }
