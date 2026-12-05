@@ -1,64 +1,97 @@
 {
- "actualizado": "2026-12-05T03:52:24.167Z",
+ "actualizado": "2026-12-05T06:38:31.128Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-05",
  "sismos": [
   {
    "fecha": "2026-12-05",
-   "hora": "00:08:47",
-   "lugar": "30 km al SO de San Pedro de Atacama",
-   "profundidad": "127 km",
-   "magnitud": 2.7,
+   "hora": "03:18:26",
+   "lugar": "20 km al SO de Visviri",
+   "profundidad": "163 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396081.html",
-   "lat": -23.16,
-   "lon": -68.32
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396103.html",
+   "lat": -17.69,
+   "lon": -69.64
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "03:06:36",
+   "lugar": "39 km al N de Pica",
+   "profundidad": "95 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396100.html",
+   "lat": -20.14,
+   "lon": -69.3
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "03:04:33",
+   "lugar": "116 km al E de Socaire",
+   "profundidad": "254 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396099.html",
+   "lat": -23.21,
+   "lon": -66.83
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "03:00:41",
+   "lugar": "64 km al NO de Cobquecura",
+   "profundidad": "26 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396098.html",
+   "lat": -35.84,
+   "lon": -73.41
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-05",
-   "hora": "00:08:47",
-   "lugar": "30 km al SO de San Pedro de Atacama",
-   "profundidad": "127 km",
-   "magnitud": 2.7,
+   "hora": "03:18:26",
+   "lugar": "20 km al SO de Visviri",
+   "profundidad": "163 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396081.html",
-   "lat": -23.16,
-   "lon": -68.32
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396103.html",
+   "lat": -17.69,
+   "lon": -69.64
   },
   {
-   "fecha": "2026-12-04",
-   "hora": "23:53:16",
-   "lugar": "30 km al S de Mina Collahuasi",
-   "profundidad": "130 km",
-   "magnitud": 3.3,
+   "fecha": "2026-12-05",
+   "hora": "03:06:36",
+   "lugar": "39 km al N de Pica",
+   "profundidad": "95 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396080.html",
-   "lat": -21.08,
-   "lon": -68.57
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396100.html",
+   "lat": -20.14,
+   "lon": -69.3
   },
   {
-   "fecha": "2026-12-04",
-   "hora": "23:35:41",
-   "lugar": "15 km al NO de Putre",
-   "profundidad": "114 km",
-   "magnitud": 2.8,
+   "fecha": "2026-12-05",
+   "hora": "03:04:33",
+   "lugar": "116 km al E de Socaire",
+   "profundidad": "254 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396077.html",
-   "lat": -18.1,
-   "lon": -69.66
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396099.html",
+   "lat": -23.21,
+   "lon": -66.83
   },
   {
-   "fecha": "2026-12-04",
-   "hora": "23:09:13",
-   "lugar": "55 km al N de Carrizal Bajo",
-   "profundidad": "27 km",
-   "magnitud": 3.1,
+   "fecha": "2026-12-05",
+   "hora": "03:00:41",
+   "lugar": "64 km al NO de Cobquecura",
+   "profundidad": "26 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396072.html",
-   "lat": -27.62,
-   "lon": -70.98
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396098.html",
+   "lat": -35.84,
+   "lon": -73.41
   }
  ]
 }
