@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T05:07:31.729Z",
+  "actualizado": "2026-12-05T06:06:22.891Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Milei y Lula agudizan sus diferencias y abren una disputa por el futuro comercial del Mercosur",
-      "fuente": "El Mostrador"
+      "titulo": "Reportan que China disparó un arma satelital contra un misil en una prueba espacial sin precedentes",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Exasesor de Trump, John Bolton, condenado a 6 meses de prisión por compartir información clasificada",
-      "fuente": "DW.com"
+      "titulo": "Milei y Lula agudizan sus diferencias y abren una disputa por el futuro comercial del Mercosur",
+      "fuente": "El Mostrador"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T05:07:31.729Z"
+  "completo_actualizado": "2026-12-05T06:06:22.890Z"
 }
