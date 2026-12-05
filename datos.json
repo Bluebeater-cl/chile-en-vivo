@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T18:26:51.675Z",
+  "actualizado": "2026-12-05T19:26:56.935Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,31 +53,31 @@
   ],
   "noticias": [
     {
-      "titulo": "Inédita manifestación por la salida de un ministro: ciudadanos llegan a La Moneda para apoyar a Poduje",
-      "fuente": "BioBioChile"
+      "titulo": "Kast remueve a Poduje del Ministerio de Vivienda tras sus críticas al director de Presupuestos",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La ruta del gobierno para sacar a Gendarmería de la crisis y transformarla en una policía penitenciaria",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
+      "titulo": "Bellavista afirmó no percibir el \"cambio de mano\" y acusó desinterés investigativo tras caso Estudiantes",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Colisión entre vehículo menor y camión provoca incendio e interrumpe la Ruta 5 Norte en Caldera",
-      "fuente": "Atacama Noticias"
-    },
-    {
-      "titulo": "Diputado Juan Marcelo Valenzuela (PDG): “Me siento respaldado por Franco y pedí disculpas a mis compañeros”",
-      "fuente": "La Tercera"
+      "titulo": "Encuentran auto que estaría involucrado en muerte de joven universitario en Puente Alto",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Por caso Maximiliano Rosas: Gobierno se compromete a reforzar seguridad en Barrio Bellavista",
+      "titulo": "Diputado Juan Marcelo Valenzuela (PDG): “Me siento respaldado por Franco y pedí disculpas a mis compañeros”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Dos muertos deja accidente y posterior incendio en Caldera: Víctimas deberán ser reconocidas vía ADN",
       "fuente": "BioBioChile"
     },
     {
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
-      "fuente": "24horas"
-    },
-    {
       "titulo": "Fatal accidente en Panguipulli: encuentran auto volcado con dos personas fallecidas en su interior",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
+      "fuente": "24horas"
     },
     {
       "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Putin declina la invitación de Trump para asistir a la cumbre del G20 y enviará a un ministro",
-      "fuente": "BioBioChile"
+      "titulo": "Cuba denuncia provocación tras violación de su espacio aéreo",
+      "fuente": "Prensa Latina"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T18:26:51.675Z"
+  "completo_actualizado": "2026-12-05T19:26:56.935Z"
 }
