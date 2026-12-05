@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T15:14:06.290Z",
+  "actualizado": "2026-12-05T16:01:29.968Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,7 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Inédita manifestación por la salida de un ministro: ciudadanos llegan a La Moneda para apoyar a Poduje",
+      "titulo": "Kast remueve a Poduje del Ministerio de Vivienda tras sus críticas al director de Presupuestos",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
       "fuente": "BioBioChile"
     },
     {
@@ -73,32 +77,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
       "fuente": "24horas"
     },
     {
-      "titulo": "Arriagada versus Crispi: el quiebre que atiza un nuevo pacto en el Colmed",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos cuatro muertos y 17 heridos",
-      "fuente": "Infobae"
-    },
-    {
-      "titulo": "\"A mi hermano le quebraron la cabeza\": la lucha desde el exilio de Ingrid contra el régimen de Bukele",
+      "titulo": "Fatal accidente en Panguipulli: encuentran auto volcado con dos personas fallecidas en su interior",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Colisión entre vehículo menor y camión provoca incendio e interrumpe la Ruta 5 Norte en Caldera",
+      "fuente": "Atacama Noticias"
+    },
+    {
+      "titulo": "La ruta del gobierno para sacar a Gendarmería de la crisis y transformarla en una policía penitenciaria",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Cuba denuncia provocación tras violación de su espacio aéreo",
+      "fuente": "Prensa Latina"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T15:14:06.289Z"
+  "completo_actualizado": "2026-12-05T16:01:29.968Z"
 }
