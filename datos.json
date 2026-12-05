@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T12:20:21.808Z",
+  "actualizado": "2026-12-05T13:38:31.808Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,10 +61,6 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
-      "fuente": "24horas"
-    },
-    {
       "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
       "fuente": "El Mostrador"
     },
@@ -75,6 +71,10 @@
     {
       "titulo": "Ossandón (PDG) tras reunión con Parisi por AC contra Rabat: “No podría hablar que salimos fortalecidos, porque el daño es evidente”",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
+      "fuente": "24horas"
     },
     {
       "titulo": "'No más caballos a Lo Vásquez': Buscan prohibir carretas en la peregrinación de este 8 de diciembre",
@@ -93,8 +93,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Milei y Lula agudizan sus diferencias y abren una disputa por el futuro comercial del Mercosur",
-      "fuente": "El Mostrador"
+      "titulo": "Al menos 26 muertos deja incendio de camión que dejó vehículos atrapados en túnel de China",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"A mi hermano le quebraron la cabeza\": la lucha desde el exilio de Ingrid contra el régimen de Bukele",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T12:20:21.808Z"
+  "completo_actualizado": "2026-12-05T13:38:31.808Z"
 }
