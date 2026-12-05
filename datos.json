@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T02:05:55.781Z",
+  "actualizado": "2026-12-05T03:03:28.806Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -65,40 +65,40 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El encuentro de municipios progresistas que tendrá a Bachelet y Boric como protagonistas este fin de semana",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Suben a 50 los detenidos por Operación Alcatraz: habría un PDI grave por patada de gendarme en captura",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detienen a turistas franceses que fueron grabados fumando en Parque Nacional Torres del Paine",
+      "titulo": "Aguas Andinas asegura continuidad del servicio en sector oriente y alcaldes evalúan acciones legales por contaminación del río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cédula de identidad con vigencia de 20 años: Quiénes pueden acceder, cuánto cuesta y cómo solicitarla",
-      "fuente": "CNN Chile"
+      "titulo": "Parisi asume responsabilidad por crisis del PDG y anticipa fin de la libertad de acción en las AC",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "'No más caballos a Lo Vásquez': Buscan prohibir carretas en la peregrinación de este 8 de diciembre",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Un muerto deja incendio que destruyó vivienda en Reñaca Alto en Viña del Mar",
+      "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Hallan muerta a chilena de 32 años con diversas heridas en azotea de edificio de lujo en Nueva York",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Profesores califican de \"indignante\" despido de ganador del Global Teacher Prize",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Exasesor de Trump, John Bolton, condenado a 6 meses de prisión por compartir información clasificada",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Cuba denuncia que una avioneta violó su espacio aéreo y lanzó panfletos sobre La Habana",
-      "fuente": "DW.com"
+      "titulo": "Así vivieron los cubanos el sobrevuelo de la avioneta que arrojó panfletos sobre La Habana",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T02:05:55.781Z"
+  "completo_actualizado": "2026-12-05T03:03:28.806Z"
 }
