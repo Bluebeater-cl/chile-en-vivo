@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T14:29:08.660Z",
+  "actualizado": "2026-12-05T15:14:06.290Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,8 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast remueve a Poduje del Ministerio de Vivienda tras sus críticas al director de Presupuestos",
-      "fuente": "La Tercera"
+      "titulo": "Inédita manifestación por la salida de un ministro: ciudadanos llegan a La Moneda para apoyar a Poduje",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Doble homicidio frustrado en El Bosque: Encuentran cerca de 45 casquillos tras ataque a balazos",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
@@ -65,20 +69,12 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Diputado Juan Marcelo Valenzuela (PDG): “Me siento respaldado por Franco y pedí disculpas a mis compañeros”",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Ossandón (PDG) tras reunión con Parisi por AC contra Rabat: “No podría hablar que salimos fortalecidos, porque el daño es evidente”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Doble homicidio frustrado en El Bosque: Encuentran cerca de 45 casquillos tras ataque a balazos",
-      "fuente": "Meganoticias"
     },
     {
       "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
@@ -93,11 +89,15 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos cuatro muertos y 17 heridos",
       "fuente": "Infobae"
     },
     {
-      "titulo": "Al menos 26 muertos deja incendio de camión que dejó vehículos atrapados en túnel de China",
+      "titulo": "\"A mi hermano le quebraron la cabeza\": la lucha desde el exilio de Ingrid contra el régimen de Bukele",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T14:29:08.660Z"
+  "completo_actualizado": "2026-12-05T15:14:06.289Z"
 }
