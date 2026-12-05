@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T11:21:25.720Z",
+  "actualizado": "2026-12-05T12:20:21.808Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
+      "fuente": "24horas"
+    },
+    {
       "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
       "fuente": "El Mostrador"
     },
@@ -73,23 +77,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte de Valparaíso vuelve a dar ultimátum a Rabat por solicitud de rebaja de condena y amenaza con recurrir a la Fiscalía por desacato",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "'No más caballos a Lo Vásquez': Buscan prohibir carretas en la peregrinación de este 8 de diciembre",
       "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "El ultimátum del PC a La Moneda: una semana para responder por el IFE para cesantes o forzar votación",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"Estaba con las cuentas hasta el cogote\": las confidencias ante la PDI del vocalista de los Viking’s 5",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Empresas chilenas en Perú y la recesión técnica: “Yo este año quiero meterle plata a las filiales”",
+      "titulo": "\"Homenajear su memoria\": cabo Camilo Jara recibe ascenso póstumo a Suboficial Mayor de Carabineros",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Pronostican tormentas eléctricas desde Coquimbo a Los Ríos con probabilidad de chubascos",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Jensen Huang confesó su reunión con la supuesta espía china durante la cumbre entre Trump y Xi en Beijing",
-      "fuente": "Infobae"
+      "titulo": "\"A mi hermano le quebraron la cabeza\": la lucha desde el exilio de Ingrid contra el régimen de Bukele",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T11:21:25.720Z"
+  "completo_actualizado": "2026-12-05T12:20:21.808Z"
 }
