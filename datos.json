@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T22:37:43.910Z",
+  "actualizado": "2026-12-05T23:23:01.074Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "The Clinic"
     },
     {
-      "titulo": "Bellavista afirmó no percibir el \"cambio de mano\" y acusó desinterés investigativo tras caso Estudiantes",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "La ruta del gobierno para sacar a Gendarmería de la crisis y transformarla en una policía penitenciaria",
-      "fuente": "La Tercera"
+      "titulo": "Chile y Bélgica refuerzan su apuesta para que Valparaíso albergue sede del Tratado de Alta Mar",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "El modus operandi que utilizaría banda \"involucrada\" en muerte de universitario tras fiesta en Bellavista",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
-      "fuente": "BioBioChile"
+      "titulo": "Bellavista afirmó no percibir el \"cambio de mano\" y acusó desinterés investigativo tras caso Estudiantes",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "La ruta del gobierno para sacar a Gendarmería de la crisis y transformarla en una policía penitenciaria",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Dos muertos deja accidente y posterior incendio en Caldera: Víctimas deberán ser reconocidas vía ADN",
@@ -89,15 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Fatal accidente en Panguipulli: encuentran auto volcado con dos personas fallecidas en su interior",
+      "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "EEUU ejecuta a Nidal Hasan, autor de la masacre de Fort Hood: primera ejecución militar en 65 años",
-      "fuente": "BioBioChile"
+      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "De Santiago a Shanghái: aeropuerto tendrá su primera ruta a China desde mayo de 2027",
+      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T22:37:43.910Z"
+  "completo_actualizado": "2026-12-05T23:23:01.073Z"
 }
