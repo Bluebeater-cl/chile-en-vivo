@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T06:06:22.891Z",
+  "actualizado": "2026-12-05T07:16:16.004Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
-      "fuente": "Cooperativa"
+      "titulo": "Ministro Arrau revela la principal hipótesis que se maneja sobre muerte de joven universitario tras fiesta en Bellavista",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Reportan que China disparó un arma satelital contra un misil en una prueba espacial sin precedentes",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Milei y Lula agudizan sus diferencias y abren una disputa por el futuro comercial del Mercosur",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Reportan que China disparó un arma satelital contra un misil en una prueba espacial sin precedentes",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T06:06:22.890Z"
+  "completo_actualizado": "2026-12-05T07:16:16.004Z"
 }
