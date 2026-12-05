@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-05T19:43:31.630Z",
+ "actualizado": "2026-12-05T20:30:37.386Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-05",
  "sismos": [
   {
    "fecha": "2026-12-05",
+   "hora": "17:25:20",
+   "lugar": "31 km al NE de Calama",
+   "profundidad": "113 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396197.html",
+   "lat": -22.25,
+   "lon": -68.76
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "16:31:48",
    "lugar": "11 km al NE de La Ligua",
    "profundidad": "56 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396186.html",
    "lat": -21.21,
    "lon": -68.94
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "15:37:00",
-   "lugar": "2 km al NE de Parque Fray Jorge",
-   "profundidad": "28 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396179.html",
-   "lat": -30.65,
-   "lon": -71.67
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-05",
+   "hora": "17:25:20",
+   "lugar": "31 km al NE de Calama",
+   "profundidad": "113 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396197.html",
+   "lat": -22.25,
+   "lon": -68.76
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "16:31:48",
    "lugar": "11 km al NE de La Ligua",
    "profundidad": "56 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396186.html",
    "lat": -21.21,
    "lon": -68.94
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "15:37:00",
-   "lugar": "2 km al NE de Parque Fray Jorge",
-   "profundidad": "28 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396179.html",
-   "lat": -30.65,
-   "lon": -71.67
   }
  ]
 }
