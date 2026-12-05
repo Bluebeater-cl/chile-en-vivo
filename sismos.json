@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-05T07:53:22.868Z",
+ "actualizado": "2026-12-05T08:40:03.841Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-05",
  "sismos": [
   {
    "fecha": "2026-12-05",
+   "hora": "04:54:17",
+   "lugar": "52 km al NE de Calama",
+   "profundidad": "94 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396117.html",
+   "lat": -22.09,
+   "lon": -68.63
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "04:14:21",
    "lugar": "19 km al S de San Martín de Los Andes",
    "profundidad": "258 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396113.html",
    "lat": -32.96,
    "lon": -72.13
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "03:18:26",
-   "lugar": "20 km al SO de Visviri",
-   "profundidad": "163 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396103.html",
-   "lat": -17.69,
-   "lon": -69.64
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-05",
+   "hora": "04:54:17",
+   "lugar": "52 km al NE de Calama",
+   "profundidad": "94 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396117.html",
+   "lat": -22.09,
+   "lon": -68.63
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "04:14:21",
    "lugar": "19 km al S de San Martín de Los Andes",
    "profundidad": "258 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396113.html",
    "lat": -32.96,
    "lon": -72.13
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "03:18:26",
-   "lugar": "20 km al SO de Visviri",
-   "profundidad": "163 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396103.html",
-   "lat": -17.69,
-   "lon": -69.64
   }
  ]
 }
