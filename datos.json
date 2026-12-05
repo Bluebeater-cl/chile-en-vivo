@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T08:27:15.628Z",
+  "actualizado": "2026-12-05T09:24:25.963Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -65,16 +65,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Ossandón (PDG) tras reunión con Parisi por AC contra Rabat: “No podría hablar que salimos fortalecidos, porque el daño es evidente”",
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "'No más caballos a Lo Vásquez': Buscan prohibir carretas en la peregrinación de este 8 de diciembre",
       "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "El ultimátum del PC a La Moneda: una semana para responder por el IFE para cesantes o forzar votación",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Presidente Kast asiste al responso del cabo Camilo Jara en Peñalolén",
@@ -89,16 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El ultimátum del PC a La Moneda: una semana para responder por el IFE para cesantes o forzar votación",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Milei y Lula agudizan sus diferencias y abren una disputa por el futuro comercial del Mercosur",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "El opositor Edmundo González Urrutia regresa a Venezuela tras dos años de exilio",
-      "fuente": "DW.com"
+      "titulo": "Reportan que China disparó un arma satelital contra un misil en una prueba espacial sin precedentes",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T08:27:15.628Z"
+  "completo_actualizado": "2026-12-05T09:24:25.963Z"
 }
