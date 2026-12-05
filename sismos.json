@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-05T21:22:40.609Z",
+ "actualizado": "2026-12-05T22:10:28.704Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-05",
  "sismos": [
   {
    "fecha": "2026-12-05",
+   "hora": "18:43:43",
+   "lugar": "50 km al SE de Camiña",
+   "profundidad": "105 km",
+   "magnitud": 3.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396212.html",
+   "lat": -19.7,
+   "lon": -69.18
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "18:24:57",
+   "lugar": "65 km al NE de Calama",
+   "profundidad": "124 km",
+   "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396207.html",
+   "lat": -21.95,
+   "lon": -68.65
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "17:41:58",
    "lugar": "44 km al N de San Pedro de Atacama",
    "profundidad": "162 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396197.html",
    "lat": -22.25,
    "lon": -68.76
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "16:31:48",
-   "lugar": "11 km al NE de La Ligua",
-   "profundidad": "56 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396189.html",
-   "lat": -32.36,
-   "lon": -71.18
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "16:08:50",
-   "lugar": "20 km al NE de El Salvador",
-   "profundidad": "4 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396187.html",
-   "lat": -26.14,
-   "lon": -69.47
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-05",
+   "hora": "18:43:43",
+   "lugar": "50 km al SE de Camiña",
+   "profundidad": "105 km",
+   "magnitud": 3.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396212.html",
+   "lat": -19.7,
+   "lon": -69.18
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "18:24:57",
+   "lugar": "65 km al NE de Calama",
+   "profundidad": "124 km",
+   "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396207.html",
+   "lat": -21.95,
+   "lon": -68.65
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "17:41:58",
    "lugar": "44 km al N de San Pedro de Atacama",
    "profundidad": "162 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396197.html",
    "lat": -22.25,
    "lon": -68.76
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "16:31:48",
-   "lugar": "11 km al NE de La Ligua",
-   "profundidad": "56 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396189.html",
-   "lat": -32.36,
-   "lon": -71.18
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "16:08:50",
-   "lugar": "20 km al NE de El Salvador",
-   "profundidad": "4 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396187.html",
-   "lat": -26.14,
-   "lon": -69.47
   }
  ]
 }
