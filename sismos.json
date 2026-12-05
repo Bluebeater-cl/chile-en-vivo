@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-05T00:35:56.225Z",
+ "actualizado": "2026-12-05T02:03:52.818Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-04",
  "sismos": [
   {
    "fecha": "2026-12-04",
-   "hora": "21:12:15",
-   "lugar": "86 km al NE de Mina Los Pelambres",
-   "profundidad": "135 km",
-   "magnitud": 2.5,
+   "hora": "22:35:34",
+   "lugar": "14 km al O de Ancud",
+   "profundidad": "36 km",
+   "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396060.html",
-   "lat": -31.32,
-   "lon": -69.9
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396068.html",
+   "lat": -41.89,
+   "lon": -73.99
   },
   {
    "fecha": "2026-12-04",
-   "hora": "20:34:36",
-   "lugar": "46 km al S de Patache",
-   "profundidad": "39 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396057.html",
-   "lat": -21.22,
-   "lon": -70.23
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "20:15:06",
-   "lugar": "55 km al N de Mina La Escondida",
-   "profundidad": "101 km",
+   "hora": "22:07:48",
+   "lugar": "39 km al SO de Mina Collahuasi",
+   "profundidad": "115 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396055.html",
-   "lat": -23.77,
-   "lon": -69.01
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396065.html",
+   "lat": -21.13,
+   "lon": -68.85
   },
   {
    "fecha": "2026-12-04",
-   "hora": "20:04:05",
-   "lugar": "78 km al SE de Ollagüe",
-   "profundidad": "230 km",
-   "magnitud": 2.9,
+   "hora": "21:53:38",
+   "lugar": "62 km al N de Pica",
+   "profundidad": "97 km",
+   "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396053.html",
-   "lat": -21.69,
-   "lon": -67.69
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396062.html",
+   "lat": -19.94,
+   "lon": -69.27
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "21:40:50",
+   "lugar": "67 km al S de Ilo",
+   "profundidad": "23 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396061.html",
+   "lat": -18.23,
+   "lon": -71.21
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-04",
-   "hora": "21:12:15",
-   "lugar": "86 km al NE de Mina Los Pelambres",
-   "profundidad": "135 km",
-   "magnitud": 2.5,
+   "hora": "22:35:34",
+   "lugar": "14 km al O de Ancud",
+   "profundidad": "36 km",
+   "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396060.html",
-   "lat": -31.32,
-   "lon": -69.9
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396068.html",
+   "lat": -41.89,
+   "lon": -73.99
   },
   {
    "fecha": "2026-12-04",
-   "hora": "20:34:36",
-   "lugar": "46 km al S de Patache",
-   "profundidad": "39 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396057.html",
-   "lat": -21.22,
-   "lon": -70.23
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "20:15:06",
-   "lugar": "55 km al N de Mina La Escondida",
-   "profundidad": "101 km",
+   "hora": "22:07:48",
+   "lugar": "39 km al SO de Mina Collahuasi",
+   "profundidad": "115 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396055.html",
-   "lat": -23.77,
-   "lon": -69.01
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396065.html",
+   "lat": -21.13,
+   "lon": -68.85
   },
   {
    "fecha": "2026-12-04",
-   "hora": "20:04:05",
-   "lugar": "78 km al SE de Ollagüe",
-   "profundidad": "230 km",
-   "magnitud": 2.9,
+   "hora": "21:53:38",
+   "lugar": "62 km al N de Pica",
+   "profundidad": "97 km",
+   "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396053.html",
-   "lat": -21.69,
-   "lon": -67.69
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396062.html",
+   "lat": -19.94,
+   "lon": -69.27
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "21:40:50",
+   "lugar": "67 km al S de Ilo",
+   "profundidad": "23 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396061.html",
+   "lat": -18.23,
+   "lon": -71.21
   }
  ]
 }
