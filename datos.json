@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T20:17:52.234Z",
+  "actualizado": "2026-12-05T21:08:08.072Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,31 +53,39 @@
   ],
   "noticias": [
     {
-      "titulo": "Manifestantes llegan a La Moneda para respaldar a Iván Poduje tras salida del ministerio",
-      "fuente": "24horas"
+      "titulo": "Kast y Poduje se reunieron en La Moneda tras críticas del ministro a la Dipres",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "La ruta del gobierno para sacar a Gendarmería de la crisis y transformarla en una policía penitenciaria",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Bellavista afirmó no percibir el \"cambio de mano\" y acusó desinterés investigativo tras caso Estudiantes",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "\"Eternamente agradecido\": amigo sobreviviente dedica sentida despedida a Maximiliano Rosas",
+      "titulo": "Por caso Maximiliano Rosas: Gobierno se compromete a reforzar seguridad en Barrio Bellavista",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
+      "titulo": "El modus operandi que utilizaría banda \"involucrada\" en muerte de universitario tras fiesta en Bellavista",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Colapso de escenario en Festival Feriosa de Concepción deja cuatro lesionados",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
-      "fuente": "La Tercera"
+      "titulo": "Superintendente advierte posible problema de suministro de agua en tres comunas de Santiago por contaminación del Mapocho",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Mujer muere tras ser alcanzada por un rayo en el patio de su casa en La Araucanía",
+      "fuente": "24horas"
     },
     {
       "titulo": "Dos muertos deja accidente y posterior incendio en Caldera: Víctimas deberán ser reconocidas vía ADN",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Incendio consume casi toda una cuadra en el centro de Quillota: diez locales sufrieron pérdida total",
       "fuente": "BioBioChile"
     },
     {
@@ -85,20 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
-      "fuente": "24horas"
-    },
-    {
       "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Cuba denuncia provocación tras violación de su espacio aéreo",
-      "fuente": "Prensa Latina"
+      "titulo": "Suprema de EEUU da luz verde al fusilamiento de Nidal Hasan, autor de matanza en base militar",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T20:17:52.234Z"
+  "completo_actualizado": "2026-12-05T21:08:08.072Z"
 }
