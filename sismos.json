@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-05T13:29:28.187Z",
+ "actualizado": "2026-12-05T15:06:27.601Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-05",
  "sismos": [
   {
    "fecha": "2026-12-05",
+   "hora": "11:52:49",
+   "lugar": "62 km al SO de Mina Collahuasi",
+   "profundidad": "92 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396152.html",
+   "lat": -21.17,
+   "lon": -69.13
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "10:18:20",
    "lugar": "94 km al NE de El Salvador",
    "profundidad": "100 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396143.html",
    "lat": -28.15,
    "lon": -69.24
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "09:46:54",
-   "lugar": "49 km al O de Quillagua",
-   "profundidad": "80 km",
-   "magnitud": 4.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396142.html",
-   "lat": -21.56,
-   "lon": -70
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-05",
+   "hora": "11:52:49",
+   "lugar": "62 km al SO de Mina Collahuasi",
+   "profundidad": "92 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396152.html",
+   "lat": -21.17,
+   "lon": -69.13
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "10:18:20",
    "lugar": "94 km al NE de El Salvador",
    "profundidad": "100 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396143.html",
    "lat": -28.15,
    "lon": -69.24
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "09:46:54",
-   "lugar": "49 km al O de Quillagua",
-   "profundidad": "80 km",
-   "magnitud": 4.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396142.html",
-   "lat": -21.56,
-   "lon": -70
   }
  ]
 }
