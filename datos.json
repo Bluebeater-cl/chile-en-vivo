@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T16:53:24.037Z",
+  "actualizado": "2026-12-05T17:39:47.115Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -65,28 +65,28 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Diputado Juan Marcelo Valenzuela (PDG): “Me siento respaldado por Franco y pedí disculpas a mis compañeros”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "La ruta del gobierno para sacar a Gendarmería de la crisis y transformarla en una policía penitenciaria",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
+      "titulo": "Diputado Juan Marcelo Valenzuela (PDG): “Me siento respaldado por Franco y pedí disculpas a mis compañeros”",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Video: Darío Osorio regala linda asistencia en su primer partido de titular en Crystal Palace por la Premie...",
+      "fuente": "RedGol"
     },
     {
       "titulo": "Por caso Maximiliano Rosas: Gobierno se compromete a reforzar seguridad en Barrio Bellavista",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Doble homicidio frustrado en El Bosque: Encuentran cerca de 45 casquillos tras ataque a balazos",
-      "fuente": "Meganoticias"
-    },
-    {
       "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Doble homicidio frustrado en El Bosque: Encuentran cerca de 45 casquillos tras ataque a balazos",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T16:53:24.037Z"
+  "completo_actualizado": "2026-12-05T17:39:47.115Z"
 }
