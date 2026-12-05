@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-05T02:03:52.818Z",
+ "actualizado": "2026-12-05T02:58:56.113Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-04",
  "sismos": [
   {
    "fecha": "2026-12-04",
+   "hora": "23:35:41",
+   "lugar": "15 km al NO de Putre",
+   "profundidad": "114 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396077.html",
+   "lat": -18.1,
+   "lon": -69.66
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "23:09:13",
+   "lugar": "55 km al N de Carrizal Bajo",
+   "profundidad": "27 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396072.html",
+   "lat": -27.62,
+   "lon": -70.98
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "22:35:34",
    "lugar": "14 km al O de Ancud",
    "profundidad": "36 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396065.html",
    "lat": -21.13,
    "lon": -68.85
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "21:53:38",
-   "lugar": "62 km al N de Pica",
-   "profundidad": "97 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396062.html",
-   "lat": -19.94,
-   "lon": -69.27
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "21:40:50",
-   "lugar": "67 km al S de Ilo",
-   "profundidad": "23 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396061.html",
-   "lat": -18.23,
-   "lon": -71.21
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-04",
+   "hora": "23:35:41",
+   "lugar": "15 km al NO de Putre",
+   "profundidad": "114 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396077.html",
+   "lat": -18.1,
+   "lon": -69.66
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "23:09:13",
+   "lugar": "55 km al N de Carrizal Bajo",
+   "profundidad": "27 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396072.html",
+   "lat": -27.62,
+   "lon": -70.98
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "22:35:34",
    "lugar": "14 km al O de Ancud",
    "profundidad": "36 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396065.html",
    "lat": -21.13,
    "lon": -68.85
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "21:53:38",
-   "lugar": "62 km al N de Pica",
-   "profundidad": "97 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396062.html",
-   "lat": -19.94,
-   "lon": -69.27
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "21:40:50",
-   "lugar": "67 km al S de Ilo",
-   "profundidad": "23 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396061.html",
-   "lat": -18.23,
-   "lon": -71.21
   }
  ]
 }
