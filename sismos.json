@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-05T15:06:27.601Z",
+ "actualizado": "2026-12-05T16:32:11.633Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-05",
  "sismos": [
   {
    "fecha": "2026-12-05",
+   "hora": "12:55:43",
+   "lugar": "11 km al N de Tirúa",
+   "profundidad": "26 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396158.html",
+   "lat": -38.24,
+   "lon": -73.52
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "11:52:49",
    "lugar": "62 km al SO de Mina Collahuasi",
    "profundidad": "92 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396145.html",
    "lat": -20.52,
    "lon": -69.1
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "10:10:03",
-   "lugar": "139 km al SE de Copiapó",
-   "profundidad": "104 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396143.html",
-   "lat": -28.15,
-   "lon": -69.24
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-05",
+   "hora": "12:55:43",
+   "lugar": "11 km al N de Tirúa",
+   "profundidad": "26 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396158.html",
+   "lat": -38.24,
+   "lon": -73.52
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "11:52:49",
    "lugar": "62 km al SO de Mina Collahuasi",
    "profundidad": "92 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396145.html",
    "lat": -20.52,
    "lon": -69.1
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "10:10:03",
-   "lugar": "139 km al SE de Copiapó",
-   "profundidad": "104 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396143.html",
-   "lat": -28.15,
-   "lon": -69.24
   }
  ]
 }
