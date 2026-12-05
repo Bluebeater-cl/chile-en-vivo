@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T13:38:31.808Z",
+  "actualizado": "2026-12-05T14:29:08.660Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Más de 13 mil extranjeros abandonaron voluntariamente Chile desde enero: 11 mil son venezolanos",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Operación Alcatraz suma 50 detenidos: gendarme agredió a detective durante su captura",
       "fuente": "El Mostrador"
     },
@@ -73,31 +77,27 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Doble homicidio frustrado en El Bosque: Encuentran cerca de 45 casquillos tras ataque a balazos",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Macabro hallazgo en Talagante: encuentran cadáver al interior de maleta incendiada",
       "fuente": "24horas"
     },
     {
-      "titulo": "'No más caballos a Lo Vásquez': Buscan prohibir carretas en la peregrinación de este 8 de diciembre",
-      "fuente": "Meganoticias"
+      "titulo": "Arriagada versus Crispi: el quiebre que atiza un nuevo pacto en el Colmed",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Estaba con las cuentas hasta el cogote\": las confidencias ante la PDI del vocalista de los Viking’s 5",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"Homenajear su memoria\": cabo Camilo Jara recibe ascenso póstumo a Suboficial Mayor de Carabineros",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Pronostican tormentas eléctricas desde Coquimbo a Los Ríos con probabilidad de chubascos",
-      "fuente": "BioBioChile"
+      "titulo": "Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos cuatro muertos y 17 heridos",
+      "fuente": "Infobae"
     },
     {
       "titulo": "Al menos 26 muertos deja incendio de camión que dejó vehículos atrapados en túnel de China",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"A mi hermano le quebraron la cabeza\": la lucha desde el exilio de Ingrid contra el régimen de Bukele",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T13:38:31.808Z"
+  "completo_actualizado": "2026-12-05T14:29:08.660Z"
 }
