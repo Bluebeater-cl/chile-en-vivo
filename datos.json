@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T08:42:43.566Z",
+  "actualizado": "2026-12-06T09:38:14.802Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,16 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
+      "titulo": "Gobierno descarta racionamiento de agua por incidente en Los Bronces y Orrego advierte que no se puede excluir",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
-      "fuente": "El Mostrador"
+      "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
@@ -77,12 +73,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
@@ -99,6 +95,10 @@
     {
       "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "De Santiago a Shanghái: aeropuerto tendrá su primera ruta a China desde mayo de 2027",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T08:42:43.566Z"
+  "completo_actualizado": "2026-12-06T09:38:14.801Z"
 }
