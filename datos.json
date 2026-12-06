@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T01:17:15.706Z",
+  "actualizado": "2026-12-06T02:25:07.901Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "La ruta del gobierno para sacar a Gendarmería de la crisis y transformarla en una policía penitenciaria",
+      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SML revela causa de muerte de Maximiliano Rosas tras presunto secuestro en Barrio Bellavista",
-      "fuente": "24horas"
+      "titulo": "El modus operandi que utilizaría banda \"involucrada\" en muerte de universitario tras fiesta en Bellavista",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Coordinación y presencia policial: Autoridades toman medidas por violencia en barrio Bellavista",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Mujer muere en La Araucanía tras ser alcanzada por un rayo: fue encontrada en el patio de su casa",
-      "fuente": "BioBioChile"
+      "titulo": "Mujer muere tras ser alcanzada por un rayo en el patio de su casa en La Araucanía",
+      "fuente": "24horas"
     },
     {
       "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T01:17:15.706Z"
+  "completo_actualizado": "2026-12-06T02:25:07.901Z"
 }
