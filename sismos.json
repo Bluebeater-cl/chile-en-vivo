@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-06T07:44:18.408Z",
+ "actualizado": "2026-12-06T08:34:42.326Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "05:15:09",
+   "lugar": "100 km al NE de Socaire",
+   "profundidad": "244 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396279.html",
+   "lat": -23.03,
+   "lon": -67.13
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "04:03:02",
    "lugar": "27 km al O de Mina Collahuasi",
    "profundidad": "100 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396265.html",
    "lat": -23.99,
    "lon": -67.38
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "02:58:01",
-   "lugar": "78 km al O de San Antonio de los Cobres",
-   "profundidad": "204 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396264.html",
-   "lat": -23.97,
-   "lon": -67.04
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "05:15:09",
+   "lugar": "100 km al NE de Socaire",
+   "profundidad": "244 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396279.html",
+   "lat": -23.03,
+   "lon": -67.13
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "04:03:02",
    "lugar": "27 km al O de Mina Collahuasi",
    "profundidad": "100 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396265.html",
    "lat": -23.99,
    "lon": -67.38
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "02:58:01",
-   "lugar": "78 km al O de San Antonio de los Cobres",
-   "profundidad": "204 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396264.html",
-   "lat": -23.97,
-   "lon": -67.04
   }
  ]
 }
