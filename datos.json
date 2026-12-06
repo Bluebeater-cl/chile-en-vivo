@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T21:09:57.744Z",
+  "actualizado": "2026-12-06T21:55:57.777Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,11 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Los 25 minutos a solas con Kast que sellaron el destino de Poduje",
+      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "titulo": "Los 25 minutos a solas con Kast que sellaron el destino de Poduje",
       "fuente": "La Tercera"
     },
     {
@@ -85,20 +85,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
-      "fuente": "El Mostrador"
+      "titulo": "Orrego advierte posible racionamiento de agua en la RM por contaminación del río Mapocho",
+      "fuente": "24horas"
     },
     {
-      "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
+      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
-      "fuente": "DW.com"
     },
     {
       "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Israel mata al líder del brazo armado de Hamás en un ataque en el norte de Gaza",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T21:09:57.744Z"
+  "completo_actualizado": "2026-12-06T21:55:57.777Z"
 }
