@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T09:38:14.802Z",
+  "actualizado": "2026-12-06T10:33:13.250Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,6 +57,10 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
       "fuente": "La Tercera"
     },
@@ -73,23 +77,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Chilena fue encontrada muerta en azotea de lujoso edificio en Nueva York",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Lula es operado de una \"lesión basocelular\" en un brazo y sometido a una cirugía de párpados",
+      "titulo": "Correo secreto de \"Marvel\", concejales padrinos y campañas políticas: la caja pagadora del Pirata Gate",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T09:38:14.801Z"
+  "completo_actualizado": "2026-12-06T10:33:13.250Z"
 }
