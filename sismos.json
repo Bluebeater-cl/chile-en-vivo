@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-06T21:49:53.590Z",
+ "actualizado": "2026-12-06T22:30:35.076Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "18:46:48",
+   "lugar": "56 km al SO de Mina La Escondida",
+   "profundidad": "89 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396390.html",
+   "lat": -24.66,
+   "lon": -69.41
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "18:32:51",
    "lugar": "70 km al SO de Ollagüe",
    "profundidad": "127 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396381.html",
    "lat": -20.86,
    "lon": -69.47
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "17:49:04",
-   "lugar": "38 km al SE de Lebu",
-   "profundidad": "48 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396379.html",
-   "lat": -37.86,
-   "lon": -73.4
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "18:46:48",
+   "lugar": "56 km al SO de Mina La Escondida",
+   "profundidad": "89 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396390.html",
+   "lat": -24.66,
+   "lon": -69.41
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "18:32:51",
    "lugar": "70 km al SO de Ollagüe",
    "profundidad": "127 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396381.html",
    "lat": -20.86,
    "lon": -69.47
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "17:49:04",
-   "lugar": "38 km al SE de Lebu",
-   "profundidad": "48 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396379.html",
-   "lat": -37.86,
-   "lon": -73.4
   }
  ]
 }
