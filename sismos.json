@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-06T15:20:41.583Z",
+ "actualizado": "2026-12-06T16:12:33.131Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "12:21:22",
+   "lugar": "64 km al NE de Alto del Carmen",
+   "profundidad": "96 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396333.html",
+   "lat": -28.26,
+   "lon": -70.16
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "12:02:01",
    "lugar": "31 km al NO de María Elena",
    "profundidad": "73 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
    "lat": -28.92,
    "lon": -71.21
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "10:38:27",
-   "lugar": "58 km al SE de Socaire",
-   "profundidad": "242 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396316.html",
-   "lat": -23.85,
-   "lon": -67.4
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "12:21:22",
+   "lugar": "64 km al NE de Alto del Carmen",
+   "profundidad": "96 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396333.html",
+   "lat": -28.26,
+   "lon": -70.16
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "12:02:01",
    "lugar": "31 km al NO de María Elena",
    "profundidad": "73 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
    "lat": -28.92,
    "lon": -71.21
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "10:38:27",
-   "lugar": "58 km al SE de Socaire",
-   "profundidad": "242 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396316.html",
-   "lat": -23.85,
-   "lon": -67.4
   }
  ]
 }
