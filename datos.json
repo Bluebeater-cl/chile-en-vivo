@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T23:23:01.074Z",
+  "actualizado": "2026-12-06T00:08:22.545Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,23 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast y Poduje se reunieron en La Moneda tras críticas del ministro a la Dipres",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Orrego alerta por posible racionamiento de agua en Santiago: comunas del sector oriente serían las primeras afectadas según el gobernador",
-      "fuente": "The Clinic"
-    },
-    {
-      "titulo": "Chile y Bélgica refuerzan su apuesta para que Valparaíso albergue sede del Tratado de Alta Mar",
+      "titulo": "Orrego alerta: Santiago podría enfrentar su primer racionamiento de agua por contaminación del Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El modus operandi que utilizaría banda \"involucrada\" en muerte de universitario tras fiesta en Bellavista",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Bellavista afirmó no percibir el \"cambio de mano\" y acusó desinterés investigativo tras caso Estudiantes",
+      "titulo": "Kast y Poduje se reunieron en La Moneda tras críticas del ministro a la Dipres",
       "fuente": "Cooperativa"
     },
     {
@@ -77,8 +65,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Dos muertos deja accidente y posterior incendio en Caldera: Víctimas deberán ser reconocidas vía ADN",
-      "fuente": "BioBioChile"
+      "titulo": "Caso Maximiliano Rosas: hallan en Puente Alto vehículo vinculado al presunto secuestro",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "Bellavista afirmó no percibir el \"cambio de mano\" y acusó desinterés investigativo tras caso Estudiantes",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Colapso de escenario en Festival Feriosa de Concepción deja cinco lesionados",
@@ -89,15 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
+      "titulo": "Chile y Bélgica refuerzan su apuesta para que Valparaíso albergue sede del Tratado de Alta Mar",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
-      "fuente": "La Tercera"
+      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "titulo": "Rusia y Ucrania pactan tregua local para reconectar electricidad a la nuclear de Zaporiyia",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-05T23:23:01.073Z"
+  "completo_actualizado": "2026-12-06T00:08:22.545Z"
 }
