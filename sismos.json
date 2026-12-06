@@ -1,55 +1,44 @@
 {
- "actualizado": "2026-12-06T02:33:41.929Z",
+ "actualizado": "2026-12-06T03:30:33.010Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-05",
+ "hoy": "2026-12-06",
  "sismos": [
   {
-   "fecha": "2026-12-05",
-   "hora": "22:58:28",
-   "lugar": "52 km al SO de Mina Collahuasi",
-   "profundidad": "116 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396241.html",
-   "lat": -21.26,
-   "lon": -68.84
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "22:06:19",
-   "lugar": "34 km al SO de Pichidangui",
-   "profundidad": "27 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396232.html",
-   "lat": -32.35,
-   "lon": -71.78
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "21:53:09",
-   "lugar": "22 km al NE de Punta de Choros",
-   "profundidad": "52 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396230.html",
-   "lat": -29.13,
-   "lon": -71.28
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "21:31:46",
-   "lugar": "39 km al NO de Quintero",
-   "profundidad": "28 km",
+   "fecha": "2026-12-06",
+   "hora": "00:25:01",
+   "lugar": "39 km al SO de Sierra Gorda",
+   "profundidad": "86 km",
    "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396226.html",
-   "lat": -32.54,
-   "lon": -71.83
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396246.html",
+   "lat": -23.21,
+   "lon": -69.48
   }
  ],
  "ultimos": [
   {
+   "fecha": "2026-12-06",
+   "hora": "00:25:01",
+   "lugar": "39 km al SO de Sierra Gorda",
+   "profundidad": "86 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396246.html",
+   "lat": -23.21,
+   "lon": -69.48
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "23:57:39",
+   "lugar": "69 km al SE de Socaire",
+   "profundidad": "189 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396244.html",
+   "lat": -23.99,
+   "lon": -67.36
+  },
+  {
    "fecha": "2026-12-05",
    "hora": "22:58:28",
    "lugar": "52 km al SO de Mina Collahuasi",
@@ -70,28 +59,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396232.html",
    "lat": -32.35,
    "lon": -71.78
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "21:53:09",
-   "lugar": "22 km al NE de Punta de Choros",
-   "profundidad": "52 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396230.html",
-   "lat": -29.13,
-   "lon": -71.28
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "21:31:46",
-   "lugar": "39 km al NO de Quintero",
-   "profundidad": "28 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396226.html",
-   "lat": -32.54,
-   "lon": -71.83
   }
  ]
 }
