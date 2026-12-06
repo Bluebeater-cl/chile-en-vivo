@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T10:33:13.250Z",
+  "actualizado": "2026-12-06T11:27:53.693Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno descarta racionamiento de agua por incidente en Los Bronces y Orrego advierte que no se puede excluir",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "\"Las mandas las paga usted, no tiene por qué pagar el caballo\": Alcalde de Curacaví retira carretas de peregrinos a Lo Vásquez por maltrato animal",
       "fuente": "The Clinic"
     },
     {
-      "titulo": "Barrio Bellavista: autoridades buscan reforzar fiscalización, cámaras y presencia policial",
-      "fuente": "La Tercera"
+      "titulo": "Chilena fue encontrada muerta en azotea de lujoso edificio en Nueva York",
+      "fuente": "24horas"
     },
     {
       "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
-      "fuente": "La Tercera"
+      "titulo": "Tiene 16 años, hizo cursos en Harvard y llegó a la ONU: el chileno que busca cambiar la justicia",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Correo secreto de \"Marvel\", concejales padrinos y campañas políticas: la caja pagadora del Pirata Gate",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Doble homicidio frustrado en El Bosque: Encuentran cerca de 45 casquillos tras ataque a balazos",
+      "fuente": "Meganoticias"
+    },
+    {
       "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "De Santiago a Shanghái: aeropuerto tendrá su primera ruta a China desde mayo de 2027",
-      "fuente": "BioBioChile"
+      "titulo": "El Niño extremo llega a su peak de diciembre y Chile sería uno de los afectados: lo que expertos esperan que pase",
+      "fuente": "El Desconcierto"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T10:33:13.250Z"
+  "completo_actualizado": "2026-12-06T11:27:53.693Z"
 }
