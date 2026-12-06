@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-06T01:33:52.391Z",
+ "actualizado": "2026-12-06T02:33:41.929Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-05",
  "sismos": [
   {
    "fecha": "2026-12-05",
+   "hora": "22:58:28",
+   "lugar": "52 km al SO de Mina Collahuasi",
+   "profundidad": "116 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396241.html",
+   "lat": -21.26,
+   "lon": -68.84
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "22:06:19",
    "lugar": "34 km al SO de Pichidangui",
    "profundidad": "27 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396226.html",
    "lat": -32.54,
    "lon": -71.83
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "19:49:09",
-   "lugar": "36 km al SO de Pichidangui",
-   "profundidad": "31 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396220.html",
-   "lat": -32.43,
-   "lon": -71.69
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-05",
+   "hora": "22:58:28",
+   "lugar": "52 km al SO de Mina Collahuasi",
+   "profundidad": "116 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396241.html",
+   "lat": -21.26,
+   "lon": -68.84
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "22:06:19",
    "lugar": "34 km al SO de Pichidangui",
    "profundidad": "27 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396226.html",
    "lat": -32.54,
    "lon": -71.83
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "19:49:09",
-   "lugar": "36 km al SO de Pichidangui",
-   "profundidad": "31 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396220.html",
-   "lat": -32.43,
-   "lon": -71.69
   }
  ]
 }
