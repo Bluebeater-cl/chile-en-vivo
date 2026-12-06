@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T21:55:57.777Z",
+  "actualizado": "2026-12-06T22:37:51.656Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -93,11 +93,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
-      "fuente": "La Tercera"
+      "titulo": "Milei critica a Lula tras diferencias en el Mercosur: \"Pretende imponer su política proteccionista\"",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Israel mata al líder del brazo armado de Hamás en un ataque en el norte de Gaza",
+      "titulo": "Irán denuncia mal cálculo e impacto de fuego amigo como causa de derribo de F-16 de EE.UU.",
       "fuente": "DW.com"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T21:55:57.777Z"
+  "completo_actualizado": "2026-12-06T22:37:51.655Z"
 }
