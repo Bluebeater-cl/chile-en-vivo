@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T17:36:29.266Z",
+  "actualizado": "2026-12-06T18:22:52.773Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,10 +61,6 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Estudiante que sobrevivió a fatal asalto en Bellavista fue agredido por sujetos al despertar",
       "fuente": "Cooperativa"
     },
@@ -75,6 +71,10 @@
     {
       "titulo": "Peregrinación a Lo Vásquez: Anuncian cierre de la Ruta 68 este lunes y martes",
       "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
@@ -89,8 +89,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
-      "fuente": "BioBioChile"
+      "titulo": "Festival Feriosa en Concepción: caída de estructura deja cinco lesionados y obliga a cancelar jornada",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Israel mata al líder del brazo armado de Hamás en un ataque en el norte de Gaza",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T17:36:29.265Z"
+  "completo_actualizado": "2026-12-06T18:22:52.773Z"
 }
