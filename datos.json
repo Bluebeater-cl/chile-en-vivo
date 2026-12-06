@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T04:30:54.953Z",
+  "actualizado": "2026-12-06T05:34:05.049Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Orrego alerta: Santiago podría enfrentar su primer racionamiento de agua por contaminación del Mapocho",
-      "fuente": "BioBioChile"
+      "titulo": "Gobierno descarta racionamiento de agua por incidente en Los Bronces y Orrego advierte que no se puede excluir",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Manifestantes llegan a La Moneda para respaldar a Iván Poduje tras salida del ministerio",
@@ -81,20 +81,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Festival Feriosa en Concepción: caída de estructura deja cinco lesionados y obliga a cancelar jornada",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Chile y Bélgica refuerzan su apuesta para que Valparaíso albergue sede del Tratado de Alta Mar",
+      "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "ISP alerta sobre aumento de incautación de Ketamina y adulteración de drogas sintéticas",
-      "fuente": "El Mostrador"
+      "titulo": "Mujer muere tras ser alcanzada por un rayo en el patio de su casa en La Araucanía",
+      "fuente": "24horas"
     },
     {
       "titulo": "Lula es operado de una \"lesión basocelular\" en un brazo y sometido a una cirugía de párpados",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T04:30:54.952Z"
+  "completo_actualizado": "2026-12-06T05:34:05.048Z"
 }
