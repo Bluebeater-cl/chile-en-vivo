@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T03:21:45.625Z",
+  "actualizado": "2026-12-06T04:30:54.953Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,10 +61,6 @@
       "fuente": "24horas"
     },
     {
-      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
       "fuente": "Cooperativa"
     },
@@ -73,20 +69,24 @@
       "fuente": "The Clinic"
     },
     {
-      "titulo": "Coordinación y presencia policial: Autoridades toman medidas por violencia en barrio Bellavista",
-      "fuente": "El Mostrador"
+      "titulo": "Barrio Bellavista: autoridades buscan reforzar fiscalización, cámaras y presencia policial",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Chile y Bélgica refuerzan su apuesta para que Valparaíso albergue sede del Tratado de Alta Mar",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Festival Feriosa en Concepción: caída de estructura deja cinco lesionados y obliga a cancelar jornada",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Chile y Bélgica refuerzan su apuesta para que Valparaíso albergue sede del Tratado de Alta Mar",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "ISP alerta sobre aumento de incautación de Ketamina y adulteración de drogas sintéticas",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T03:21:45.625Z"
+  "completo_actualizado": "2026-12-06T04:30:54.952Z"
 }
