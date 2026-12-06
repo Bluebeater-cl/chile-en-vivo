@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T16:01:59.325Z",
+  "actualizado": "2026-12-06T16:52:13.621Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,24 +57,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Fernando Rabat: \"A determinadas decisiones que uno va a tomar hay que darles una vuelta adicional\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Estudiante que sobrevivió a fatal asalto en Bellavista fue agredido por sujetos al despertar",
-      "fuente": "Cooperativa"
+      "titulo": "Diputado Leiva advierte al Presidente Kast: \"Descalificar a otros poderes del Estado no es adecuado\"",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
-      "fuente": "El Mostrador"
+      "titulo": "Peregrinación a Lo Vásquez: Anuncian cierre de la Ruta 68 este lunes y martes",
+      "fuente": "Meganoticias"
     },
     {
-      "titulo": "Peregrinación a Lo Vásquez: Carreta tirada por caballo fue devuelta a Santiago y su conductor multado",
-      "fuente": "Meganoticias"
+      "titulo": "Estudiante que sobrevivió a fatal asalto en Bellavista fue agredido por sujetos al despertar",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T16:01:59.325Z"
+  "completo_actualizado": "2026-12-06T16:52:13.620Z"
 }
