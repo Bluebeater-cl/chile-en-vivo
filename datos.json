@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T06:31:11.851Z",
+  "actualizado": "2026-12-06T07:51:34.440Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,12 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno descarta racionamiento de agua por incidente en Los Bronces y Orrego advierte que no se puede excluir",
+      "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
-      "fuente": "La Tercera"
+      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
@@ -73,14 +77,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Ella se despidió de mí\": el relato de joven que vio morir a su madre impactada por rayo en Lautaro",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
       "fuente": "BioBioChile"
     },
@@ -89,11 +85,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Lula es operado de una \"lesión basocelular\" en un brazo y sometido a una cirugía de párpados",
-      "fuente": "BioBioChile"
+      "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "titulo": "Chilena fue encontrada muerta en azotea de lujoso edificio en Nueva York",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "Lula es operado de una \"lesión basocelular\" en un brazo y sometido a una cirugía de párpados",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T06:31:11.851Z"
+  "completo_actualizado": "2026-12-06T07:51:34.440Z"
 }
