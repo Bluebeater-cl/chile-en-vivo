@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T16:52:13.621Z",
+  "actualizado": "2026-12-06T17:36:29.266Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,28 +57,32 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Diputado Leiva advierte al Presidente Kast: \"Descalificar a otros poderes del Estado no es adecuado\"",
-      "fuente": "Universidad de Chile"
+      "titulo": "Fernando Rabat sobre una eventual renuncia: “Son temas que siempre están sobre la mesa”",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Peregrinación a Lo Vásquez: Anuncian cierre de la Ruta 68 este lunes y martes",
-      "fuente": "Meganoticias"
-    },
-    {
       "titulo": "Estudiante que sobrevivió a fatal asalto en Bellavista fue agredido por sujetos al despertar",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
-      "fuente": "El Mostrador"
+      "titulo": "Diputado Leiva advierte al Presidente Kast: \"Descalificar a otros poderes del Estado no es adecuado\"",
+      "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Peregrinación a Lo Vásquez: Anuncian cierre de la Ruta 68 este lunes y martes",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Líder vecinal de Bellavista cuestiona horarios de operativos en la zona tras muerte de estudiante UC",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
@@ -86,10 +90,6 @@
     },
     {
       "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T16:52:13.620Z"
+  "completo_actualizado": "2026-12-06T17:36:29.265Z"
 }
