@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T12:19:02.347Z",
+  "actualizado": "2026-12-06T13:26:21.651Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,44 +61,44 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
-      "fuente": "Cooperativa"
+      "titulo": "Israel anuncia haber asesinado al jefe militar de Hamás en Gaza",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Peregrinación a Lo Vásquez: Carreta tirada por caballo fue devuelta a Santiago y su conductor multado",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Quién era Génesis Garrido, chilena hallada muerta en azotea de lujoso rascacielos en Nueva York",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Las mandas las paga usted, no tiene por qué pagar el caballo\": Alcalde de Curacaví retira carretas de peregrinos a Lo Vásquez por maltrato animal",
-      "fuente": "The Clinic"
+      "titulo": "Correo secreto de \"Marvel\", concejales padrinos y campañas políticas: la caja pagadora del Pirata Gate",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detienen en Ecuador a excarabinero condenado por dos homicidios cometidos en 1973",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Junaeb abre postulaciones y renovaciones de becas 2027: revisa los plazos y requisitos",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Doble homicidio frustrado en El Bosque: Encuentran cerca de 45 casquillos tras ataque a balazos",
-      "fuente": "Meganoticias"
-    },
-    {
       "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La italiana Leonardo ofrece a Perú el M-346 Block 20 para formar a futuros pilotos de F-16",
-      "fuente": "BioBioChile"
+      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T12:19:02.347Z"
+  "completo_actualizado": "2026-12-06T13:26:21.651Z"
 }
