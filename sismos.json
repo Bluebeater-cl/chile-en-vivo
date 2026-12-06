@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-06T16:12:33.131Z",
+ "actualizado": "2026-12-06T16:59:11.430Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "13:32:59",
+   "lugar": "86 km al N de San Pedro de Atacama",
+   "profundidad": "170 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396341.html",
+   "lat": -22.19,
+   "lon": -67.93
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "12:21:22",
    "lugar": "64 km al NE de Alto del Carmen",
    "profundidad": "96 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396328.html",
    "lat": -23.93,
    "lon": -67.44
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "11:01:30",
-   "lugar": "44 km al NE de Punta de Choros",
-   "profundidad": "65 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
-   "lat": -28.92,
-   "lon": -71.21
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "13:32:59",
+   "lugar": "86 km al N de San Pedro de Atacama",
+   "profundidad": "170 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396341.html",
+   "lat": -22.19,
+   "lon": -67.93
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "12:21:22",
    "lugar": "64 km al NE de Alto del Carmen",
    "profundidad": "96 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396328.html",
    "lat": -23.93,
    "lon": -67.44
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "11:01:30",
-   "lugar": "44 km al NE de Punta de Choros",
-   "profundidad": "65 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
-   "lat": -28.92,
-   "lon": -71.21
   }
  ]
 }
