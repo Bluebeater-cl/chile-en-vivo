@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-06T05:33:43.843Z",
+ "actualizado": "2026-12-06T06:27:24.425Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "03:06:13",
+   "lugar": "72 km al NE de San Pedro de Atacama",
+   "profundidad": "183 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396266.html",
+   "lat": -22.32,
+   "lon": -67.94
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "03:02:24",
+   "lugar": "68 km al SE de Socaire",
+   "profundidad": "229 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396265.html",
+   "lat": -23.99,
+   "lon": -67.38
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "02:58:01",
+   "lugar": "78 km al O de San Antonio de los Cobres",
+   "profundidad": "204 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396264.html",
+   "lat": -23.97,
+   "lon": -67.04
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "01:57:52",
    "lugar": "53 km al NE de Calama",
    "profundidad": "119 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396258.html",
    "lat": -22.21,
    "lon": -68.5
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "01:33:16",
-   "lugar": "21 km al SE de Calama",
-   "profundidad": "108 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396256.html",
-   "lat": -22.58,
-   "lon": -68.76
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "01:10:09",
-   "lugar": "41 km al SO de Putre",
-   "profundidad": "110 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396253.html",
-   "lat": -18.47,
-   "lon": -69.82
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "00:42:29",
-   "lugar": "30 km al NO de San Pedro de Atacama",
-   "profundidad": "108 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396249.html",
-   "lat": -22.8,
-   "lon": -68.46
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "03:06:13",
+   "lugar": "72 km al NE de San Pedro de Atacama",
+   "profundidad": "183 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396266.html",
+   "lat": -22.32,
+   "lon": -67.94
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "03:02:24",
+   "lugar": "68 km al SE de Socaire",
+   "profundidad": "229 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396265.html",
+   "lat": -23.99,
+   "lon": -67.38
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "02:58:01",
+   "lugar": "78 km al O de San Antonio de los Cobres",
+   "profundidad": "204 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396264.html",
+   "lat": -23.97,
+   "lon": -67.04
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "01:57:52",
    "lugar": "53 km al NE de Calama",
    "profundidad": "119 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396258.html",
    "lat": -22.21,
    "lon": -68.5
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "01:33:16",
-   "lugar": "21 km al SE de Calama",
-   "profundidad": "108 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396256.html",
-   "lat": -22.58,
-   "lon": -68.76
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "01:10:09",
-   "lugar": "41 km al SO de Putre",
-   "profundidad": "110 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396253.html",
-   "lat": -18.47,
-   "lon": -69.82
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "00:42:29",
-   "lugar": "30 km al NO de San Pedro de Atacama",
-   "profundidad": "108 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396249.html",
-   "lat": -22.8,
-   "lon": -68.46
   }
  ]
 }
