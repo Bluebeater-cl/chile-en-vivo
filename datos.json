@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T19:26:10.012Z",
+  "actualizado": "2026-12-06T20:18:11.199Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,11 +57,15 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Ministro Rau por desempleo del 10%: \"Francamente, yo no lo pensé\" y no descarta nueva alza",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Fernando Rabat sobre una eventual renuncia: “Son temas que siempre están sobre la mesa”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
+      "titulo": "Gobierno decreta prohibición de ingreso a 13 playas del país por presencia de fragata portuguesa",
       "fuente": "BioBioChile"
     },
     {
@@ -69,20 +73,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Diputado Leiva advierte al Presidente Kast: \"Descalificar a otros poderes del Estado no es adecuado\"",
-      "fuente": "Universidad de Chile"
+      "titulo": "Peregrinación a Lo Vásquez: Anuncian cierre de la Ruta 68 este lunes y martes",
+      "fuente": "Meganoticias"
     },
     {
-      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Líder vecinal de Bellavista cuestiona horarios de operativos en la zona tras muerte de estudiante UC",
-      "fuente": "La Tercera"
+      "titulo": "Meteorología emite aviso por 'tormentas eléctricas' en sectores de cinco regiones del país",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Festival Feriosa en Concepción: caída de estructura deja cinco lesionados y obliga a cancelar jornada",
@@ -91,6 +87,10 @@
     {
       "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T19:26:10.012Z"
+  "completo_actualizado": "2026-12-06T20:18:11.199Z"
 }
