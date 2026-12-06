@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T14:21:29.553Z",
+  "actualizado": "2026-12-06T15:13:38.827Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
+      "titulo": "Los 25 minutos a solas con Kast que sellaron el destino de Poduje",
       "fuente": "La Tercera"
     },
     {
@@ -61,44 +61,44 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
-      "fuente": "Cooperativa"
+      "titulo": "“Fue parte de quienes pusieron la primera piedra”: la sentida despedida de club de rugby al fallecido estudiante de la UC",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Peregrinación a Lo Vásquez: Carreta tirada por caballo fue devuelta a Santiago y su conductor multado",
+      "fuente": "Meganoticias"
+    },
+    {
       "titulo": "Remezón en Prieto y Cia: cuatro de los 14 socios dejan la firma para irse a DLA",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Chilena fue encontrada muerta en azotea de lujoso edificio en Nueva York",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
+      "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Correo secreto de \"Marvel\", concejales padrinos y campañas políticas: la caja pagadora del Pirata Gate",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Peregrinación a Lo Vásquez: Carreta tirada por caballo fue devuelta a Santiago y su conductor multado",
-      "fuente": "Meganoticias"
     },
     {
       "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
+      "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Israel mata al líder del brazo armado de Hamás en un ataque en el norte de Gaza",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
-      "fuente": "BioBioChile"
+      "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T14:21:29.552Z"
+  "completo_actualizado": "2026-12-06T15:13:38.827Z"
 }
