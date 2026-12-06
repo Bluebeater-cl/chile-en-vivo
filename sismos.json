@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-06T13:49:51.081Z",
+ "actualizado": "2026-12-06T14:31:35.436Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "11:01:30",
+   "lugar": "44 km al NE de Punta de Choros",
+   "profundidad": "65 km",
+   "magnitud": 4.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
+   "lat": -28.92,
+   "lon": -71.21
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "10:38:27",
    "lugar": "58 km al SE de Socaire",
    "profundidad": "242 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396311.html",
    "lat": -24.1,
    "lon": -67.4
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "09:20:56",
-   "lugar": "35 km al SE de Pica",
-   "profundidad": "103 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396310.html",
-   "lat": -20.75,
-   "lon": -69.14
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "11:01:30",
+   "lugar": "44 km al NE de Punta de Choros",
+   "profundidad": "65 km",
+   "magnitud": 4.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
+   "lat": -28.92,
+   "lon": -71.21
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "10:38:27",
    "lugar": "58 km al SE de Socaire",
    "profundidad": "242 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396311.html",
    "lat": -24.1,
    "lon": -67.4
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "09:20:56",
-   "lugar": "35 km al SE de Pica",
-   "profundidad": "103 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396310.html",
-   "lat": -20.75,
-   "lon": -69.14
   }
  ]
 }
