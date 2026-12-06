@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-06T19:24:00.333Z",
+ "actualizado": "2026-12-06T20:15:24.366Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
-   "hora": "16:14:10",
-   "lugar": "86 km al SE de Socaire",
-   "profundidad": "200 km",
-   "magnitud": 3.2,
+   "hora": "16:14:11",
+   "lugar": "65 km al SE de Socaire",
+   "profundidad": "213 km",
+   "magnitud": 3.5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396359.html",
    "lat": -24.21,
@@ -51,10 +51,10 @@
  "ultimos": [
   {
    "fecha": "2026-12-06",
-   "hora": "16:14:10",
-   "lugar": "86 km al SE de Socaire",
-   "profundidad": "200 km",
-   "magnitud": 3.2,
+   "hora": "16:14:11",
+   "lugar": "65 km al SE de Socaire",
+   "profundidad": "213 km",
+   "magnitud": 3.5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396359.html",
    "lat": -24.21,
