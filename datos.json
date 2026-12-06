@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T05:34:05.049Z",
+  "actualizado": "2026-12-06T06:31:11.851Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Manifestantes llegan a La Moneda para respaldar a Iván Poduje tras salida del ministerio",
-      "fuente": "24horas"
+      "titulo": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
@@ -73,8 +73,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
-      "fuente": "La Tercera"
+      "titulo": "\"Ella se despidió de mí\": el relato de joven que vio morir a su madre impactada por rayo en Lautaro",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Senapred declara Alerta Roja en Paine por incendio forestal en Lomas del Águila",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Mujer muere tras ser alcanzada por un rayo en el patio de su casa en La Araucanía",
-      "fuente": "24horas"
+      "titulo": "Operación Alcatraz: amplían detención del último gendarme capturado y fijan formalización de 50 imputados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Lula es operado de una \"lesión basocelular\" en un brazo y sometido a una cirugía de párpados",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T05:34:05.048Z"
+  "completo_actualizado": "2026-12-06T06:31:11.851Z"
 }
