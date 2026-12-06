@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T22:37:51.656Z",
+  "actualizado": "2026-12-06T23:25:41.165Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,11 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "titulo": "Los 25 minutos a solas con Kast que sellaron el destino de Poduje",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los 25 minutos a solas con Kast que sellaron el destino de Poduje",
+      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
       "fuente": "La Tercera"
     },
     {
@@ -65,7 +65,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tomás Rau: “El desempleo va a empezar a bajar cuando la economía empiece a crecer. ¿Cuándo va a ser ese punto de inflexión? No lo sabemos",
+      "titulo": "“Desastre político” y “excusas”: oposición arremete contra Rau por incertidumbre sobre desempleo",
       "fuente": "La Tercera"
     },
     {
@@ -73,16 +73,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Gobierno decreta prohibición de ingreso a 13 playas del país por presencia de fragata portuguesa",
-      "fuente": "BioBioChile"
+      "titulo": "Minsal informa prohibición de baño en 13 playas de Coquimbo, Valparaíso y Biobío por presencia de fragata portuguesa",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Festival Feriosa en Concepción: caída de estructura deja cinco lesionados y obliga a cancelar jornada",
-      "fuente": "La Tercera"
+      "titulo": "Suspenden Festival Feriosa por colapso de escenario que dejó 5 lesionados en Concepción",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Orrego advierte posible racionamiento de agua en la RM por contaminación del río Mapocho",
@@ -93,7 +93,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Milei critica a Lula tras diferencias en el Mercosur: \"Pretende imponer su política proteccionista\"",
+      "titulo": "Papa León XIV pide asistencia humanitaria \"adecuada y urgente\" ante nuevas inundaciones en Gaza",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T22:37:51.655Z"
+  "completo_actualizado": "2026-12-06T23:25:41.165Z"
 }
