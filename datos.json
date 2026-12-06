@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T13:26:21.651Z",
+  "actualizado": "2026-12-06T14:21:29.553Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -69,19 +69,15 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Israel anuncia haber asesinado al jefe militar de Hamás en Gaza",
-      "fuente": "BioBioChile"
+      "titulo": "Remezón en Prieto y Cia: cuatro de los 14 socios dejan la firma para irse a DLA",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Peregrinación a Lo Vásquez: Carreta tirada por caballo fue devuelta a Santiago y su conductor multado",
-      "fuente": "Meganoticias"
+      "titulo": "Chilena fue encontrada muerta en azotea de lujoso edificio en Nueva York",
+      "fuente": "24horas"
     },
     {
       "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Quién era Génesis Garrido, chilena hallada muerta en azotea de lujoso rascacielos en Nueva York",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Peregrinación a Lo Vásquez: Carreta tirada por caballo fue devuelta a Santiago y su conductor multado",
+      "fuente": "Meganoticias"
+    },
+    {
       "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
-      "fuente": "BioBioChile"
+      "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
-      "fuente": "La Tercera"
+      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T13:26:21.651Z"
+  "completo_actualizado": "2026-12-06T14:21:29.552Z"
 }
