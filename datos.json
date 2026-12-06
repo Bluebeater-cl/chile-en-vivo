@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T18:22:52.773Z",
+  "actualizado": "2026-12-06T19:26:10.012Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,19 +61,19 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Estudiante que sobrevivió a fatal asalto en Bellavista fue agredido por sujetos al despertar",
-      "fuente": "Cooperativa"
+      "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Diputado Leiva advierte al Presidente Kast: \"Descalificar a otros poderes del Estado no es adecuado\"",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Peregrinación a Lo Vásquez: Anuncian cierre de la Ruta 68 este lunes y martes",
-      "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
+      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
       "fuente": "BioBioChile"
     },
     {
@@ -85,20 +85,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cierran siete playas de Valparaíso tras hallazgo de más de 440 fragatas portuguesas",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Festival Feriosa en Concepción: caída de estructura deja cinco lesionados y obliga a cancelar jornada",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Israel mata al líder del brazo armado de Hamás en un ataque en el norte de Gaza",
-      "fuente": "DW.com"
+      "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Al menos seis muertos en Kiev y otras regiones en ataques nocturnos rusos",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T18:22:52.773Z"
+  "completo_actualizado": "2026-12-06T19:26:10.012Z"
 }
