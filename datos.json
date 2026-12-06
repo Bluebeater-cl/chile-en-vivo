@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T15:13:38.827Z",
+  "actualizado": "2026-12-06T16:01:59.325Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,8 +61,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Fue parte de quienes pusieron la primera piedra”: la sentida despedida de club de rugby al fallecido estudiante de la UC",
-      "fuente": "La Tercera"
+      "titulo": "Estudiante que sobrevivió a fatal asalto en Bellavista fue agredido por sujetos al despertar",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Criteria: aprobación de Kast baja al 22% y desaprobación se dispara hasta el 70%",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Gobierno descarta racionamiento de agua tras incidente en Los Bronces y Orrego advierte riesgos",
@@ -71,10 +75,6 @@
     {
       "titulo": "Peregrinación a Lo Vásquez: Carreta tirada por caballo fue devuelta a Santiago y su conductor multado",
       "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "Remezón en Prieto y Cia: cuatro de los 14 socios dejan la firma para irse a DLA",
-      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T15:13:38.827Z"
+  "completo_actualizado": "2026-12-06T16:01:59.325Z"
 }
