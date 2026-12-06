@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T20:18:11.199Z",
+  "actualizado": "2026-12-06T21:09:57.744Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,8 +57,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ministro Rau por desempleo del 10%: \"Francamente, yo no lo pensé\" y no descarta nueva alza",
+      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Eisenkot comunica que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Tomás Rau: “El desempleo va a empezar a bajar cuando la economía empiece a crecer. ¿Cuándo va a ser ese punto de inflexión? No lo sabemos",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Fernando Rabat sobre una eventual renuncia: “Son temas que siempre están sobre la mesa”",
@@ -69,16 +77,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Peregrinación a Lo Vásquez: Anuncian cierre de la Ruta 68 este lunes y martes",
-      "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "Meteorología emite aviso por 'tormentas eléctricas' en sectores de cinco regiones del país",
-      "fuente": "Meganoticias"
     },
     {
       "titulo": "Festival Feriosa en Concepción: caída de estructura deja cinco lesionados y obliga a cancelar jornada",
@@ -89,7 +89,7 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras discusión por fogata",
+      "titulo": "ISP alerta por venta de preservativos sin autorización sanitaria en comercios de Santiago",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Atacan caravana de María Corina Machado cuando se dirigía a peregrinación en Venezuela",
-      "fuente": "BioBioChile"
+      "titulo": "Ejército de Estados Unidos ejecuta a Nidal Hasan, responsable del tiroteo de Fort Hood en 2009",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T20:18:11.199Z"
+  "completo_actualizado": "2026-12-06T21:09:57.744Z"
 }
