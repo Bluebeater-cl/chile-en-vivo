@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-06T23:20:21.587Z",
+ "actualizado": "2026-12-07T00:08:01.435Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "20:52:00",
+   "lugar": "5 km al NO de Puerto Cisnes",
+   "profundidad": "29 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396404.html",
+   "lat": -44.7,
+   "lon": -72.73
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "20:33:19",
+   "lugar": "39 km al NO de Mina Collahuasi",
+   "profundidad": "88 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396401.html",
+   "lat": -20.68,
+   "lon": -69
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "20:18:35",
+   "lugar": "65 km al SE de Socaire",
+   "profundidad": "247 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396400.html",
+   "lat": -23.88,
+   "lon": -67.33
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "19:45:34",
    "lugar": "49 km al SO de Taltal",
    "profundidad": "35 km",
-   "magnitud": 3.3,
+   "magnitud": 3.4,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396397.html",
    "lat": -25.78,
    "lon": -70.73
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:38:12",
-   "lugar": "10 km al NE de Parque Fray Jorge",
-   "profundidad": "33 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396394.html",
-   "lat": -30.59,
-   "lon": -71.61
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:29:36",
-   "lugar": "11 km al NO de Cuya",
-   "profundidad": "31 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396391.html",
-   "lat": -19.1,
-   "lon": -70.26
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "18:46:48",
-   "lugar": "56 km al SO de Mina La Escondida",
-   "profundidad": "89 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396390.html",
-   "lat": -24.66,
-   "lon": -69.41
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "20:52:00",
+   "lugar": "5 km al NO de Puerto Cisnes",
+   "profundidad": "29 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396404.html",
+   "lat": -44.7,
+   "lon": -72.73
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "20:33:19",
+   "lugar": "39 km al NO de Mina Collahuasi",
+   "profundidad": "88 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396401.html",
+   "lat": -20.68,
+   "lon": -69
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "20:18:35",
+   "lugar": "65 km al SE de Socaire",
+   "profundidad": "247 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396400.html",
+   "lat": -23.88,
+   "lon": -67.33
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "19:45:34",
    "lugar": "49 km al SO de Taltal",
    "profundidad": "35 km",
-   "magnitud": 3.3,
+   "magnitud": 3.4,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396397.html",
    "lat": -25.78,
    "lon": -70.73
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:38:12",
-   "lugar": "10 km al NE de Parque Fray Jorge",
-   "profundidad": "33 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396394.html",
-   "lat": -30.59,
-   "lon": -71.61
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:29:36",
-   "lugar": "11 km al NO de Cuya",
-   "profundidad": "31 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396391.html",
-   "lat": -19.1,
-   "lon": -70.26
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "18:46:48",
-   "lugar": "56 km al SO de Mina La Escondida",
-   "profundidad": "89 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396390.html",
-   "lat": -24.66,
-   "lon": -69.41
   }
  ]
 }
