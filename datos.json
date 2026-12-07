@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T14:08:55.610Z",
+  "actualizado": "2026-12-07T15:14:29.538Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,20 +57,20 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Con fusil en mano: PDI realiza operativo en Puente Alto tras secuestro y muerte de Maximiliano Rosas",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Carabinero dispara contra chofer RED que consumió cocaína: intentó atropellar a uniformados y colegas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
-      "fuente": "La Tercera"
+      "titulo": "Índice de Precios al Consumidor (IPC) de noviembre presentó una variación mensual de 0,6%",
+      "fuente": "Instituto Nacional de Estadísticas"
     },
     {
       "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "IPC sube más de lo esperado en noviembre y la inflación anual alcanza su mayor nivel de 2026 cercano a 5%",
-      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
@@ -81,16 +81,16 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Murió uno de los carabineros heridos en el choque en la Ruta 5 Norte",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Cadem: Desaprobación de Kast alcanza el 68% y un 61% afirma que la delincuencia aumentó en los últimos meses",
-      "fuente": "CNN Chile"
+      "titulo": "Cadem: evaluación del país cae a nota 3,0 y percepción de inseguridad crece 8 puntos desde octubre",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Conductora bajo efectos del alcohol arrasa con paradero en Quinta Normal",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Corte Suprema mantiene sentencia que acogió demanda por lesión enorme en cesión de derechos hereditarios",
+      "fuente": "PJud.cl"
     },
     {
       "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T14:08:55.610Z"
+  "completo_actualizado": "2026-12-07T15:14:29.538Z"
 }
