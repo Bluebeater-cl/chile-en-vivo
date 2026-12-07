@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T07:40:43.708Z",
+  "actualizado": "2026-12-07T09:10:48.665Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,8 +61,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Orrego advierte posible racionamiento de agua en la RM por contaminación del río Mapocho",
-      "fuente": "24horas"
+      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T07:40:43.708Z"
+  "completo_actualizado": "2026-12-07T09:10:48.665Z"
 }
