@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-07T11:00:08.423Z",
+ "actualizado": "2026-12-07T11:52:14.985Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
   {
    "fecha": "2026-12-07",
-   "hora": "07:43:02",
-   "lugar": "76 km al SO de Ollagüe",
-   "profundidad": "125 km",
-   "magnitud": 2.6,
+   "hora": "08:13:46",
+   "lugar": "35 km al S de Mina Collahuasi",
+   "profundidad": "150 km",
+   "magnitud": 3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396486.html",
-   "lat": -21.84,
-   "lon": -68.57
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396493.html",
+   "lat": -21.14,
+   "lon": -68.7
   },
   {
    "fecha": "2026-12-07",
-   "hora": "07:26:13",
-   "lugar": "38 km al NO de San Pedro de Atacama",
-   "profundidad": "80 km",
+   "hora": "08:11:06",
+   "lugar": "2 km al N de Mejillones",
+   "profundidad": "44 km",
    "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396480.html",
-   "lat": -22.71,
-   "lon": -68.5
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396492.html",
+   "lat": -23.08,
+   "lon": -70.45
   },
   {
    "fecha": "2026-12-07",
-   "hora": "07:14:45",
-   "lugar": "32 km al SO de Canela Baja",
-   "profundidad": "28 km",
-   "magnitud": 3.5,
+   "hora": "08:01:04",
+   "lugar": "50 km al NE de Calama",
+   "profundidad": "115 km",
+   "magnitud": 4.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396478.html",
-   "lat": -31.59,
-   "lon": -71.71
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "07:03:36",
-   "lugar": "40 km al SE de Calama",
-   "profundidad": "108 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396476.html",
-   "lat": -22.74,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html",
+   "lat": -22.09,
    "lon": -68.68
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "08:00:01",
+   "lugar": "65 km al SO de Ollagüe",
+   "profundidad": "127 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396487.html",
+   "lat": -21.66,
+   "lon": -68.67
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-07",
-   "hora": "07:43:02",
-   "lugar": "76 km al SO de Ollagüe",
-   "profundidad": "125 km",
-   "magnitud": 2.6,
+   "hora": "08:13:46",
+   "lugar": "35 km al S de Mina Collahuasi",
+   "profundidad": "150 km",
+   "magnitud": 3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396486.html",
-   "lat": -21.84,
-   "lon": -68.57
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396493.html",
+   "lat": -21.14,
+   "lon": -68.7
   },
   {
    "fecha": "2026-12-07",
-   "hora": "07:26:13",
-   "lugar": "38 km al NO de San Pedro de Atacama",
-   "profundidad": "80 km",
+   "hora": "08:11:06",
+   "lugar": "2 km al N de Mejillones",
+   "profundidad": "44 km",
    "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396480.html",
-   "lat": -22.71,
-   "lon": -68.5
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396492.html",
+   "lat": -23.08,
+   "lon": -70.45
   },
   {
    "fecha": "2026-12-07",
-   "hora": "07:14:45",
-   "lugar": "32 km al SO de Canela Baja",
-   "profundidad": "28 km",
-   "magnitud": 3.5,
+   "hora": "08:01:04",
+   "lugar": "50 km al NE de Calama",
+   "profundidad": "115 km",
+   "magnitud": 4.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396478.html",
-   "lat": -31.59,
-   "lon": -71.71
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "07:03:36",
-   "lugar": "40 km al SE de Calama",
-   "profundidad": "108 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396476.html",
-   "lat": -22.74,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html",
+   "lat": -22.09,
    "lon": -68.68
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "08:00:01",
+   "lugar": "65 km al SO de Ollagüe",
+   "profundidad": "127 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396487.html",
+   "lat": -21.66,
+   "lon": -68.67
   }
  ]
 }
