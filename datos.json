@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T11:40:34.941Z",
+  "actualizado": "2026-12-07T12:44:00.432Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,15 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Salida de Poduje abre flanco en sectores afines al gobierno: Kaiser acusa falta de transparencia y el Partido Cristiano expresa preocupación",
+      "titulo": "IPC de noviembre sube más de lo esperado e inflación anual anota un nuevo mayor nivel en más de un año",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Carabinero dispara contra chofer RED que estaba bajo efectos de psicotrópicos en terminal de Maipú",
+      "titulo": "El desplome de las viviendas sociales que sale a flote tras la caída de Poduje",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Carabinero dispara contra chofer RED que consumió cocaína: intentó atropellar a uniformados y colegas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cadem: evaluación del país cae a nota 3,0 y percepción de inseguridad crece 8 puntos desde octubre",
+      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
       "fuente": "La Tercera"
     },
     {
@@ -69,15 +73,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
+      "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El IPC varía 0,6% en noviembre y empuja la inflación anual al 4,8%: suben el gas y la carne de vacuno",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
+      "titulo": "Cadem: evaluación del país cae a nota 3,0 y percepción de inseguridad crece 8 puntos desde octubre",
       "fuente": "La Tercera"
     },
     {
@@ -89,15 +89,15 @@
       "fuente": "Ejército de Chile"
     },
     {
-      "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
-      "fuente": "Cooperativa"
+      "titulo": "Conductora bajo efectos del alcohol arrasa con paradero en Quinta Normal",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría en Israel",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Papa León XIV pide asistencia humanitaria \"adecuada y urgente\" ante nuevas inundaciones en Gaza",
+      "titulo": "Candidato presidencial de la socialdemocracia advierte que \"si Francia cae en 2027, Europa también\"",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T11:40:34.941Z"
+  "completo_actualizado": "2026-12-07T12:44:00.432Z"
 }
