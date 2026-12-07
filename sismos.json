@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-07T03:29:13.440Z",
+ "actualizado": "2026-12-07T04:46:11.302Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
+  {
+   "fecha": "2026-12-07",
+   "hora": "01:42:37",
+   "lugar": "32 km al NE de Pica",
+   "profundidad": "99 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396441.html",
+   "lat": -20.24,
+   "lon": -69.18
+  },
   {
    "fecha": "2026-12-07",
    "hora": "00:11:17",
@@ -16,6 +27,17 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-07",
+   "hora": "01:42:37",
+   "lugar": "32 km al NE de Pica",
+   "profundidad": "99 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396441.html",
+   "lat": -20.24,
+   "lon": -69.18
+  },
   {
    "fecha": "2026-12-07",
    "hora": "00:11:17",
@@ -48,17 +70,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396418.html",
    "lat": -23.3,
    "lon": -66.85
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "22:02:19",
-   "lugar": "16 km al N de Vichuquén",
-   "profundidad": "18 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396413.html",
-   "lat": -34.74,
-   "lon": -72.01
   }
  ]
 }
