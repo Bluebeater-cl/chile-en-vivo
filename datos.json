@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T20:49:29.832Z",
+  "actualizado": "2026-12-07T21:44:54.823Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -61,7 +61,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Fallida acusación a Rabat golpea pacto de gobernabilidad en la Cámara y Mulet se abre a nuevo acuerdo para la presidencia",
+      "titulo": "Secuelas de la fallida acusación contra Rabat ponen en riesgo el control oficialista de la Cámara",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Los chats entre Sergio Yáber y Francisco Cruz que revelan cómo se gestó el pacto para repartirse el poder en la Corte de San Miguel",
       "fuente": "La Tercera"
     },
     {
@@ -73,24 +77,20 @@
       "fuente": "Instituto Nacional de Estadísticas"
     },
     {
-      "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Carabinero dispara contra chofer RED que consumió cocaína: intentó atropellar a uniformados y colegas",
-      "fuente": "BioBioChile"
+      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "A 4.860 metros sobre el mar: Chile instala la estación meteorológica más alta de la Antártica",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Exministras de la Mujer se unen para exigir al Gobierno mantener PMG de Género vigente hace 25 años",
-      "fuente": "BioBioChile"
+      "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "A quemarropa y dentro de una comisaría: sujeto dispara a carabinero y permanece prófugo en La Serena",
-      "fuente": "BioBioChile"
+      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Menor de 12 años enfrenta audiencia por el brutal asesinato de un ciudadano chino en Nueva York",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T20:49:29.832Z"
+  "completo_actualizado": "2026-12-07T21:44:54.823Z"
 }
