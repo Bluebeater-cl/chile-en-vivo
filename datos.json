@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T18:24:33.773Z",
+  "actualizado": "2026-12-07T19:56:31.814Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Con fusil en mano: PDI realiza operativo en Puente Alto tras secuestro y muerte de Maximiliano Rosas",
-      "fuente": "BioBioChile"
+      "titulo": "Buscan a los hermanos Ñanco: Fiscalía confirma solicitud de dos órdenes de detención por muerte de estudiante UC",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Fallida acusación a Rabat golpea pacto de gobernabilidad en la Cámara y Mulet se abre a nuevo acuerdo para la presidencia",
@@ -69,23 +69,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Índice de Precios al Consumidor (IPC) de noviembre presentó una variación mensual de 0,6%",
-      "fuente": "Instituto Nacional de Estadísticas"
-    },
-    {
       "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
-      "fuente": "Cooperativa"
+      "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "A 4.860 metros sobre el mar: Chile instala la estación meteorológica más alta de la Antártica",
+      "titulo": "Carabinero dispara contra chofer RED que consumió cocaína: intentó atropellar a uniformados y colegas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "A quemarropa y dentro de una comisaría: sujeto dispara a carabinero y permanece prófugo en La Serena",
+      "titulo": "A 4.860 metros sobre el mar: Chile instala la estación meteorológica más alta de la Antártica",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El jefe nuclear de Irán dice que Jameneí no ha autorizado negociaciones atómicas con EEUU",
+      "titulo": "A quemarropa y dentro de una comisaría: sujeto dispara a carabinero y permanece prófugo en La Serena",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
-      "fuente": "DW.com"
+      "titulo": "Francia anuncia nuevas medidas para frenar las protestas estudiantiles: 100 mil ayudas económicas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Brutal asesinato de ciudadano chino a manos de tres adolescentes desata protestas contra Mamdani en NY",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T18:24:33.773Z"
+  "completo_actualizado": "2026-12-07T19:56:31.813Z"
 }
