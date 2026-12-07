@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-07T05:53:29.724Z",
+ "actualizado": "2026-12-07T07:04:10.654Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
   {
    "fecha": "2026-12-07",
+   "hora": "03:10:24",
+   "lugar": "47 km al S de Pica",
+   "profundidad": "107 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396454.html",
+   "lat": -20.9,
+   "lon": -69.23
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "02:31:44",
    "lugar": "48 km al SO de Ollagüe",
    "profundidad": "132 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396445.html",
    "lat": -21.11,
    "lon": -67.95
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "01:49:22",
-   "lugar": "58 km al SE de Socaire",
-   "profundidad": "227 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396442.html",
-   "lat": -23.88,
-   "lon": -67.43
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-07",
+   "hora": "03:10:24",
+   "lugar": "47 km al S de Pica",
+   "profundidad": "107 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396454.html",
+   "lat": -20.9,
+   "lon": -69.23
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "02:31:44",
    "lugar": "48 km al SO de Ollagüe",
    "profundidad": "132 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396445.html",
    "lat": -21.11,
    "lon": -67.95
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "01:49:22",
-   "lugar": "58 km al SE de Socaire",
-   "profundidad": "227 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396442.html",
-   "lat": -23.88,
-   "lon": -67.43
   }
  ]
 }
