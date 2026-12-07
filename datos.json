@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T00:12:20.137Z",
+  "actualizado": "2026-12-07T01:38:21.975Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
-      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "titulo": "Arenas declara que Poduje ya no tenía la confianza del Presidente: “Los ministros no pueden andar peleándose por los diarios”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Eisenkot comunica que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
-      "fuente": "BioBioChile"
+      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "“Desastre político” y “excusas”: oposición arremete contra Rau por incertidumbre sobre desempleo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Arenas declara que Poduje ya no tenía la confianza del Presidente: “Los ministros no pueden andar peleándose por los diarios”",
-      "fuente": "La Tercera"
+      "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría en Israel",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Fernando Rabat sobre una eventual renuncia: “Son temas que siempre están sobre la mesa”",
+      "titulo": "Zapallar, Cachagua y Papudo: Prohíben bañarse en 13 playas por presencia de fragatas portuguesas",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Minsal informa prohibición de baño en 13 playas de Coquimbo, Valparaíso y Biobío por presencia de fragata portuguesa",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Suspenden Festival Feriosa por colapso de escenario que dejó 5 lesionados en Concepción",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Orrego advierte posible racionamiento de agua en la RM por contaminación del río Mapocho",
       "fuente": "24horas"
     },
     {
+      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "\"Está con morfina\": madre de niña en UCI tras colapso de escenario en Feriosa anuncia acciones legales",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Papa León XIV pide asistencia humanitaria \"adecuada y urgente\" ante nuevas inundaciones en Gaza",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Irán denuncia mal cálculo e impacto de fuego amigo como causa de derribo de F-16 de EE.UU.",
-      "fuente": "DW.com"
+      "titulo": "EE.UU. derribó por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T00:12:20.137Z"
+  "completo_actualizado": "2026-12-07T01:38:21.975Z"
 }
