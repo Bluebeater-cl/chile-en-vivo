@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-07T00:08:01.435Z",
+ "actualizado": "2026-12-07T01:15:40.989Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-06",
  "sismos": [
   {
    "fecha": "2026-12-06",
+   "hora": "22:02:19",
+   "lugar": "16 km al N de Vichuquén",
+   "profundidad": "18 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396413.html",
+   "lat": -34.74,
+   "lon": -72.01
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "21:36:57",
+   "lugar": "25 km al S de Mina Los Pelambres",
+   "profundidad": "84 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396408.html",
+   "lat": -32.04,
+   "lon": -70.65
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "20:52:00",
    "lugar": "5 km al NO de Puerto Cisnes",
    "profundidad": "29 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396401.html",
    "lat": -20.68,
    "lon": -69
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "20:18:35",
-   "lugar": "65 km al SE de Socaire",
-   "profundidad": "247 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396400.html",
-   "lat": -23.88,
-   "lon": -67.33
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:45:34",
-   "lugar": "49 km al SO de Taltal",
-   "profundidad": "35 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396397.html",
-   "lat": -25.78,
-   "lon": -70.73
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-06",
+   "hora": "22:02:19",
+   "lugar": "16 km al N de Vichuquén",
+   "profundidad": "18 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396413.html",
+   "lat": -34.74,
+   "lon": -72.01
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "21:36:57",
+   "lugar": "25 km al S de Mina Los Pelambres",
+   "profundidad": "84 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396408.html",
+   "lat": -32.04,
+   "lon": -70.65
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "20:52:00",
    "lugar": "5 km al NO de Puerto Cisnes",
    "profundidad": "29 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396401.html",
    "lat": -20.68,
    "lon": -69
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "20:18:35",
-   "lugar": "65 km al SE de Socaire",
-   "profundidad": "247 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396400.html",
-   "lat": -23.88,
-   "lon": -67.33
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:45:34",
-   "lugar": "49 km al SO de Taltal",
-   "profundidad": "35 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396397.html",
-   "lat": -25.78,
-   "lon": -70.73
   }
  ]
 }
