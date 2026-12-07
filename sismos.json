@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-07T21:41:41.482Z",
+ "actualizado": "2026-12-07T22:42:35.226Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
   {
    "fecha": "2026-12-07",
+   "hora": "19:28:43",
+   "lugar": "23 km al SE de Pica",
+   "profundidad": "93 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396579.html",
+   "lat": -20.58,
+   "lon": -69.13
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "18:48:36",
+   "lugar": "66 km al SO de Tocopilla",
+   "profundidad": "36 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396577.html",
+   "lat": -22.53,
+   "lon": -70.63
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "17:58:25",
    "lugar": "10 km al NE de Quintero",
    "profundidad": "22 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396565.html",
    "lat": -21.14,
    "lon": -68.63
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:51:29",
-   "lugar": "23 km al NE de Calama",
-   "profundidad": "97 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396564.html",
-   "lat": -22.38,
-   "lon": -68.73
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "16:49:42",
-   "lugar": "36 km al NO de Navidad",
-   "profundidad": "20 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396557.html",
-   "lat": -33.78,
-   "lon": -72.16
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-07",
+   "hora": "19:28:43",
+   "lugar": "23 km al SE de Pica",
+   "profundidad": "93 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396579.html",
+   "lat": -20.58,
+   "lon": -69.13
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "18:48:36",
+   "lugar": "66 km al SO de Tocopilla",
+   "profundidad": "36 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396577.html",
+   "lat": -22.53,
+   "lon": -70.63
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "17:58:25",
    "lugar": "10 km al NE de Quintero",
    "profundidad": "22 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396565.html",
    "lat": -21.14,
    "lon": -68.63
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:51:29",
-   "lugar": "23 km al NE de Calama",
-   "profundidad": "97 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396564.html",
-   "lat": -22.38,
-   "lon": -68.73
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "16:49:42",
-   "lugar": "36 km al NO de Navidad",
-   "profundidad": "20 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396557.html",
-   "lat": -33.78,
-   "lon": -72.16
   }
  ]
 }
