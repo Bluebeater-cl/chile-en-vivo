@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T09:10:48.665Z",
+  "actualizado": "2026-12-07T10:38:16.177Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,8 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Salida de Poduje abre flanco en sectores afines al gobierno: Kaiser acusa falta de transparencia y el Partido Cristiano expresa preocupación",
+      "titulo": "Conductor de bus RED es baleado tras intentar atropellar a Carabineros: habría estado bajo los efectos de psicotrópicos",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "El desplome de las viviendas sociales que sale a flote tras la caída de Poduje",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
@@ -73,23 +77,19 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Minsal informa prohibición de baño en 13 playas de Coquimbo, Valparaíso y Biobío por presencia de fragata portuguesa",
+      "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
-      "fuente": "La Tercera"
+      "titulo": "Prohíben el baño en 13 playas por presencia de fragata portuguesa: revisa cuáles son",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Ejército inicia reconocimiento de 756 kilómetros para la futura Ruta 8",
+      "fuente": "Ejército de Chile"
     },
     {
       "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Murió uno de los carabineros heridos en el choque en la Ruta 5 Norte",
       "fuente": "Cooperativa"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T09:10:48.665Z"
+  "completo_actualizado": "2026-12-07T10:38:16.177Z"
 }
