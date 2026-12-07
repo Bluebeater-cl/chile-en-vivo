@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T19:56:31.814Z",
+  "actualizado": "2026-12-07T20:49:29.832Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -65,12 +65,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Primeros ajustes en el equipo de Rabat: jefa de gabinete de Justicia asume cargo en Hacienda",
+      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
-      "fuente": "La Tercera"
+      "titulo": "Índice de Precios al Consumidor (IPC) de noviembre presentó una variación mensual de 0,6%",
+      "fuente": "Instituto Nacional de Estadísticas"
     },
     {
       "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
-      "fuente": "La Tercera"
+      "titulo": "Exministras de la Mujer se unen para exigir al Gobierno mantener PMG de Género vigente hace 25 años",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "A quemarropa y dentro de una comisaría: sujeto dispara a carabinero y permanece prófugo en La Serena",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Francia anuncia nuevas medidas para frenar las protestas estudiantiles: 100 mil ayudas económicas",
+      "titulo": "Menor de 12 años enfrenta audiencia por el brutal asesinato de un ciudadano chino en Nueva York",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Brutal asesinato de ciudadano chino a manos de tres adolescentes desata protestas contra Mamdani en NY",
+      "titulo": "El jefe nuclear de Irán dice que Jameneí no ha autorizado negociaciones atómicas con EEUU",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T19:56:31.813Z"
+  "completo_actualizado": "2026-12-07T20:49:29.832Z"
 }
