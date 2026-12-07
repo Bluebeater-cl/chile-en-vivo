@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T03:47:04.979Z",
+  "actualizado": "2026-12-07T04:56:58.929Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,23 +57,27 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Desastre político” y “excusas”: oposición arremete contra Rau por incertidumbre sobre desempleo",
-      "fuente": "La Tercera"
+      "titulo": "Anglo American reporta avances en Los Bronces y refuerza monitoreo de la calidad del agua del Mapocho",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría en Israel",
       "fuente": "DW.com"
     },
     {
+      "titulo": "“Desastre político” y “excusas”: oposición arremete contra Rau por incertidumbre sobre desempleo",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American reporta avances en Los Bronces y refuerza monitoreo de la calidad del agua del Mapocho",
-      "fuente": "BioBioChile"
+      "titulo": "Criteria: Aprobación de Kast vuelve a bajar y aumenta decepción para concretar “cambio radical”",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
+      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
       "fuente": "BioBioChile"
     },
     {
@@ -81,7 +85,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
+      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Madre de niña lesionada en Festival Feriosa: “Cayó encima del cuerpo de mi hija”",
-      "fuente": "La Tercera"
+      "titulo": "El EE.UU. derriba por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Papa León XIV pide asistencia humanitaria \"adecuada y urgente\" ante nuevas inundaciones en Gaza",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El EE.UU. derriba por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T03:47:04.979Z"
+  "completo_actualizado": "2026-12-07T04:56:58.929Z"
 }
