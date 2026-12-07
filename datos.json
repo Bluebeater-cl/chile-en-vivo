@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T16:26:58.526Z",
+  "actualizado": "2026-12-07T17:28:35.871Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -69,11 +69,11 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
-      "fuente": "La Tercera"
+      "titulo": "Fernando Rabat sobre una eventual renuncia: “Son temas que siempre están sobre la mesa”",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
+      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
       "fuente": "La Tercera"
     },
     {
@@ -89,15 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Murió uno de los carabineros heridos en el choque en la Ruta 5 Norte",
-      "fuente": "Cooperativa"
+      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "¿Más alta que el Himalaya? Hallan los restos de lo que sería la cordillera más grande de la Tierra",
+      "titulo": "Candidato presidencial de la socialdemocracia advierte que \"si Francia cae en 2027, Europa también\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Choque con Meloni? Canciller italiano marca distancia de Le Pen y alerta por la estabilidad en Europa",
+      "titulo": "¿Más alta que el Himalaya? Hallan los restos de lo que sería la cordillera más grande de la Tierra",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T16:26:58.525Z"
+  "completo_actualizado": "2026-12-07T17:28:35.871Z"
 }
