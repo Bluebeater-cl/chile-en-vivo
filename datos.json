@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T02:43:33.841Z",
+  "actualizado": "2026-12-07T03:47:04.979Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -69,19 +69,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Orrego advierte posible racionamiento de agua en la RM por contaminación del río Mapocho",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Zapallar, Cachagua y Papudo: Prohíben bañarse en 13 playas por presencia de fragatas portuguesas",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"Está con morfina\": madre de niña en UCI tras colapso de escenario en Feriosa anuncia acciones legales",
+      "titulo": "Anglo American reporta avances en Los Bronces y refuerza monitoreo de la calidad del agua del Mapocho",
       "fuente": "BioBioChile"
     },
     {
@@ -89,7 +77,19 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Minsal informa prohibición de baño en 13 playas de Coquimbo, Valparaíso y Biobío por presencia de fragata portuguesa",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Madre de niña lesionada en Festival Feriosa: “Cayó encima del cuerpo de mi hija”",
       "fuente": "La Tercera"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "EE.UU. derribó por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
-      "fuente": "BioBioChile"
+      "titulo": "El EE.UU. derriba por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T02:43:33.841Z"
+  "completo_actualizado": "2026-12-07T03:47:04.979Z"
 }
