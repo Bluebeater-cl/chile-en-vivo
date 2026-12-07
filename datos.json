@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T22:45:45.208Z",
+  "actualizado": "2026-12-07T23:40:39.786Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -69,20 +69,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Fallida acusación a Rabat golpea pacto de gobernabilidad en la Cámara y Mulet se abre a nuevo acuerdo para la presidencia",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Los chats entre Sergio Yáber y Francisco Cruz que revelan cómo se gestó el pacto para repartirse el poder en la Corte de San Miguel",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Revocan arresto domiciliario a Martín de los Santos y tendrá que regresar a Santiago 1",
-      "fuente": "Chilevisión"
-    },
-    {
-      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
-      "fuente": "Cooperativa"
+      "titulo": "Fallida acusación a Rabat golpea pacto de gobernabilidad en la Cámara y Mulet se abre a nuevo acuerdo para la presidencia",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
@@ -93,12 +85,20 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Prohíben el baño en 13 playas por presencia de fragata portuguesa: revisa cuáles son",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El jefe nuclear de Irán dice que Jameneí no ha autorizado negociaciones atómicas con EEUU",
-      "fuente": "BioBioChile"
+      "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T22:45:45.208Z"
+  "completo_actualizado": "2026-12-07T23:40:39.786Z"
 }
