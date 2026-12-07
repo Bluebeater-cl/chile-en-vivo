@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-07T22:42:35.226Z",
+ "actualizado": "2026-12-07T23:38:48.776Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
   {
    "fecha": "2026-12-07",
+   "hora": "20:15:08",
+   "lugar": "59 km al S de Mina Collahuasi",
+   "profundidad": "126 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396585.html",
+   "lat": -21.33,
+   "lon": -68.84
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:11:09",
+   "lugar": "92 km al NE de Socaire",
+   "profundidad": "258 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396586.html",
+   "lat": -23.23,
+   "lon": -67.08
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:09:47",
+   "lugar": "43 km al S de Huasco",
+   "profundidad": "50 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396588.html",
+   "lat": -28.85,
+   "lon": -71.3
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "19:28:43",
    "lugar": "23 km al SE de Pica",
    "profundidad": "93 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396579.html",
    "lat": -20.58,
    "lon": -69.13
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "18:48:36",
-   "lugar": "66 km al SO de Tocopilla",
-   "profundidad": "36 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396577.html",
-   "lat": -22.53,
-   "lon": -70.63
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:58:25",
-   "lugar": "10 km al NE de Quintero",
-   "profundidad": "22 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396568.html",
-   "lat": -32.69,
-   "lon": -71.48
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:56:35",
-   "lugar": "35 km al S de Mina Collahuasi",
-   "profundidad": "129 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396565.html",
-   "lat": -21.14,
-   "lon": -68.63
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-07",
+   "hora": "20:15:08",
+   "lugar": "59 km al S de Mina Collahuasi",
+   "profundidad": "126 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396585.html",
+   "lat": -21.33,
+   "lon": -68.84
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:11:09",
+   "lugar": "92 km al NE de Socaire",
+   "profundidad": "258 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396586.html",
+   "lat": -23.23,
+   "lon": -67.08
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:09:47",
+   "lugar": "43 km al S de Huasco",
+   "profundidad": "50 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396588.html",
+   "lat": -28.85,
+   "lon": -71.3
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "19:28:43",
    "lugar": "23 km al SE de Pica",
    "profundidad": "93 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396579.html",
    "lat": -20.58,
    "lon": -69.13
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "18:48:36",
-   "lugar": "66 km al SO de Tocopilla",
-   "profundidad": "36 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396577.html",
-   "lat": -22.53,
-   "lon": -70.63
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:58:25",
-   "lugar": "10 km al NE de Quintero",
-   "profundidad": "22 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396568.html",
-   "lat": -32.69,
-   "lon": -71.48
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:56:35",
-   "lugar": "35 km al S de Mina Collahuasi",
-   "profundidad": "129 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396565.html",
-   "lat": -21.14,
-   "lon": -68.63
   }
  ]
 }
