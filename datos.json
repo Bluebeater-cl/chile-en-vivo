@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T01:38:21.975Z",
+  "actualizado": "2026-12-07T02:43:33.841Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "“Desastre político” y “excusas”: oposición arremete contra Rau por incertidumbre sobre desempleo",
       "fuente": "La Tercera"
     },
@@ -69,12 +65,16 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Zapallar, Cachagua y Papudo: Prohíben bañarse en 13 playas por presencia de fragatas portuguesas",
-      "fuente": "El Mostrador"
+      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Orrego advierte posible racionamiento de agua en la RM por contaminación del río Mapocho",
       "fuente": "24horas"
+    },
+    {
+      "titulo": "Zapallar, Cachagua y Papudo: Prohíben bañarse en 13 playas por presencia de fragatas portuguesas",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T01:38:21.975Z"
+  "completo_actualizado": "2026-12-07T02:43:33.841Z"
 }
