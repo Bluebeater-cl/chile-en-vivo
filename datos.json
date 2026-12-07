@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T10:38:16.177Z",
+  "actualizado": "2026-12-07T11:40:34.941Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,19 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Conductor de bus RED es baleado tras intentar atropellar a Carabineros: habría estado bajo los efectos de psicotrópicos",
+      "titulo": "Salida de Poduje abre flanco en sectores afines al gobierno: Kaiser acusa falta de transparencia y el Partido Cristiano expresa preocupación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El desplome de las viviendas sociales que sale a flote tras la caída de Poduje",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
+      "titulo": "Carabinero dispara contra chofer RED que estaba bajo efectos de psicotrópicos en terminal de Maipú",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
+      "titulo": "Cadem: evaluación del país cae a nota 3,0 y percepción de inseguridad crece 8 puntos desde octubre",
       "fuente": "La Tercera"
     },
     {
@@ -73,16 +69,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Criteria: Aprobación de Kast vuelve a bajar y aumenta decepción para concretar “cambio radical”",
-      "fuente": "El Mostrador"
+      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "El IPC varía 0,6% en noviembre y empuja la inflación anual al 4,8%: suben el gas y la carne de vacuno",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Prohíben el baño en 13 playas por presencia de fragata portuguesa: revisa cuáles son",
-      "fuente": "Teletrece"
+      "titulo": "Minsal informa prohibición de baño en 13 playas de Coquimbo, Valparaíso y Biobío por presencia de fragata portuguesa",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Ejército inicia reconocimiento de 756 kilómetros para la futura Ruta 8",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T10:38:16.177Z"
+  "completo_actualizado": "2026-12-07T11:40:34.941Z"
 }
