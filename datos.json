@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T17:28:35.871Z",
+  "actualizado": "2026-12-07T18:24:33.773Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,11 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "El desplome de las viviendas sociales que sale a flote tras la caída de Poduje",
-      "fuente": "El Mostrador"
+      "titulo": "Kast define sucesor para Poduje sin abrir el gabinete a los partidos",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
+      "titulo": "Con fusil en mano: PDI realiza operativo en Puente Alto tras secuestro y muerte de Maximiliano Rosas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Fallida acusación a Rabat golpea pacto de gobernabilidad en la Cámara y Mulet se abre a nuevo acuerdo para la presidencia",
       "fuente": "La Tercera"
     },
     {
@@ -65,20 +69,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Fernando Rabat sobre una eventual renuncia: “Son temas que siempre están sobre la mesa”",
-      "fuente": "El Mostrador"
+      "titulo": "Índice de Precios al Consumidor (IPC) de noviembre presentó una variación mensual de 0,6%",
+      "fuente": "Instituto Nacional de Estadísticas"
     },
     {
       "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Carabinero dispara contra chofer RED que consumió cocaína: intentó atropellar a uniformados y colegas",
-      "fuente": "BioBioChile"
+      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "A 4.860 metros sobre el mar: Chile instala la estación meteorológica más alta de la Antártica",
@@ -93,12 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Candidato presidencial de la socialdemocracia advierte que \"si Francia cae en 2027, Europa también\"",
+      "titulo": "El jefe nuclear de Irán dice que Jameneí no ha autorizado negociaciones atómicas con EEUU",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Más alta que el Himalaya? Hallan los restos de lo que sería la cordillera más grande de la Tierra",
-      "fuente": "BioBioChile"
+      "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T17:28:35.871Z"
+  "completo_actualizado": "2026-12-07T18:24:33.773Z"
 }
