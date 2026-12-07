@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T06:02:17.045Z",
+  "actualizado": "2026-12-07T07:40:43.708Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,20 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Arenas declara que Poduje ya no tenía la confianza del Presidente: “Los ministros no pueden andar peleándose por los diarios”",
+      "titulo": "Salida de Poduje abre flanco en sectores afines al gobierno: Kaiser acusa falta de transparencia y el Partido Cristiano expresa preocupación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American reporta avances en Los Bronces y refuerza monitoreo de la calidad del agua del Mapocho",
+      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría en Israel",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "“Desastre político” y “excusas”: oposición arremete contra Rau por incertidumbre sobre desempleo",
-      "fuente": "La Tercera"
+      "titulo": "Orrego advierte posible racionamiento de agua en la RM por contaminación del río Mapocho",
+      "fuente": "24horas"
     },
     {
       "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
@@ -77,7 +73,7 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
+      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
       "fuente": "BioBioChile"
     },
     {
@@ -85,15 +81,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte de Ruta 68 y 1.2 millones de personas esperadas: las medidas por peregrinación a Lo Vásquez",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "A 50 años de la Carretera Austral: Gobierno proyecta nueva Ruta 8 para unir Villa O’Higgins con Puerto Natales",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El EE.UU. derriba por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
+      "titulo": "Nuevos allanamientos dejan a 31 gendarmes detenidos por corrupción",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Murió uno de los carabineros heridos en el choque en la Ruta 5 Norte",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría en Israel",
       "fuente": "DW.com"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T06:02:17.045Z"
+  "completo_actualizado": "2026-12-07T07:40:43.708Z"
 }
