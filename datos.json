@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T23:25:41.165Z",
+  "actualizado": "2026-12-07T00:12:20.137Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -53,10 +53,6 @@
   ],
   "noticias": [
     {
-      "titulo": "Los 25 minutos a solas con Kast que sellaron el destino de Poduje",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "“Confió en personas en las que no debía”: familia y cercanos a Maximiliano Rosas despiden al estudiante fallecido",
       "fuente": "La Tercera"
     },
@@ -66,6 +62,10 @@
     },
     {
       "titulo": "“Desastre político” y “excusas”: oposición arremete contra Rau por incertidumbre sobre desempleo",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Arenas declara que Poduje ya no tenía la confianza del Presidente: “Los ministros no pueden andar peleándose por los diarios”",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-06T23:25:41.165Z"
+  "completo_actualizado": "2026-12-07T00:12:20.137Z"
 }
