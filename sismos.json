@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-07T11:52:14.985Z",
+ "actualizado": "2026-12-07T12:49:27.595Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
   {
    "fecha": "2026-12-07",
+   "hora": "09:22:10",
+   "lugar": "44 km al N de Pica",
+   "profundidad": "92 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396499.html",
+   "lat": -20.1,
+   "lon": -69.33
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "08:13:46",
    "lugar": "35 km al S de Mina Collahuasi",
    "profundidad": "150 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html",
    "lat": -22.09,
    "lon": -68.68
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:00:01",
-   "lugar": "65 km al SO de Ollagüe",
-   "profundidad": "127 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396487.html",
-   "lat": -21.66,
-   "lon": -68.67
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-07",
+   "hora": "09:22:10",
+   "lugar": "44 km al N de Pica",
+   "profundidad": "92 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396499.html",
+   "lat": -20.1,
+   "lon": -69.33
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "08:13:46",
    "lugar": "35 km al S de Mina Collahuasi",
    "profundidad": "150 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html",
    "lat": -22.09,
    "lon": -68.68
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:00:01",
-   "lugar": "65 km al SO de Ollagüe",
-   "profundidad": "127 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396487.html",
-   "lat": -21.66,
-   "lon": -68.67
   }
  ]
 }
