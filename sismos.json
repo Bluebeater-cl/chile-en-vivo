@@ -1,55 +1,33 @@
 {
- "actualizado": "2026-12-07T02:27:12.992Z",
+ "actualizado": "2026-12-07T03:29:13.440Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-06",
+ "hoy": "2026-12-07",
  "sismos": [
   {
-   "fecha": "2026-12-06",
-   "hora": "23:12:30",
-   "lugar": "21 km al SO de Huasco",
-   "profundidad": "43 km",
-   "magnitud": 2.9,
+   "fecha": "2026-12-07",
+   "hora": "00:11:17",
+   "lugar": "78 km al NO de Tongoy",
+   "profundidad": "20 km",
+   "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396422.html",
-   "lat": -28.64,
-   "lon": -71.3
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "22:29:12",
-   "lugar": "111 km al E de Socaire",
-   "profundidad": "232 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396418.html",
-   "lat": -23.3,
-   "lon": -66.85
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "22:02:19",
-   "lugar": "16 km al N de Vichuquén",
-   "profundidad": "18 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396413.html",
-   "lat": -34.74,
-   "lon": -72.01
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "21:36:57",
-   "lugar": "25 km al S de Mina Los Pelambres",
-   "profundidad": "84 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396408.html",
-   "lat": -32.04,
-   "lon": -70.65
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396428.html",
+   "lat": -29.9,
+   "lon": -72.19
   }
  ],
  "ultimos": [
   {
+   "fecha": "2026-12-07",
+   "hora": "00:11:17",
+   "lugar": "78 km al NO de Tongoy",
+   "profundidad": "20 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396428.html",
+   "lat": -29.9,
+   "lon": -72.19
+  },
+  {
    "fecha": "2026-12-06",
    "hora": "23:12:30",
    "lugar": "21 km al SO de Huasco",
@@ -81,17 +59,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396413.html",
    "lat": -34.74,
    "lon": -72.01
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "21:36:57",
-   "lugar": "25 km al S de Mina Los Pelambres",
-   "profundidad": "84 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396408.html",
-   "lat": -32.04,
-   "lon": -70.65
   }
  ]
 }
