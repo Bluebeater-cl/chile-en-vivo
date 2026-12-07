@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T21:44:54.823Z",
+  "actualizado": "2026-12-07T22:45:45.208Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,15 +57,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Buscan a los hermanos Ñanco: Fiscalía confirma solicitud de dos órdenes de detención por muerte de estudiante UC",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Secuelas de la fallida acusación contra Rabat ponen en riesgo el control oficialista de la Cámara",
+      "titulo": "Muerte de estudiante UC: Fiscalía identifica a dos hermanos sospechosos y solicita su detención",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los chats entre Sergio Yáber y Francisco Cruz que revelan cómo se gestó el pacto para repartirse el poder en la Corte de San Miguel",
+      "titulo": "Tras cuestionamientos de Vitacura: CDE se ofrece a notificar a Torrealba luego de solicitar postergar juicio",
       "fuente": "La Tercera"
     },
     {
@@ -73,16 +69,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Índice de Precios al Consumidor (IPC) de noviembre presentó una variación mensual de 0,6%",
-      "fuente": "Instituto Nacional de Estadísticas"
+      "titulo": "Fallida acusación a Rabat golpea pacto de gobernabilidad en la Cámara y Mulet se abre a nuevo acuerdo para la presidencia",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Los chats entre Sergio Yáber y Francisco Cruz que revelan cómo se gestó el pacto para repartirse el poder en la Corte de San Miguel",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Revocan arresto domiciliario a Martín de los Santos y tendrá que regresar a Santiago 1",
+      "fuente": "Chilevisión"
     },
     {
       "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "A 4.860 metros sobre el mar: Chile instala la estación meteorológica más alta de la Antártica",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ruta 68 cerrará por peregrinación a Lo Vásquez: autoridades refuerzan seguridad y proyectan 1,2 millones de asistentes",
@@ -93,8 +93,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Menor de 12 años enfrenta audiencia por el brutal asesinato de un ciudadano chino en Nueva York",
-      "fuente": "BioBioChile"
+      "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "El jefe nuclear de Irán dice que Jameneí no ha autorizado negociaciones atómicas con EEUU",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T21:44:54.823Z"
+  "completo_actualizado": "2026-12-07T22:45:45.208Z"
 }
