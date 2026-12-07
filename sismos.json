@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-07T12:49:27.595Z",
+ "actualizado": "2026-12-07T14:10:22.608Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
   {
    "fecha": "2026-12-07",
+   "hora": "10:29:38",
+   "lugar": "23 km al O de Patache",
+   "profundidad": "35 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396509.html",
+   "lat": -20.86,
+   "lon": -70.42
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "10:12:16",
+   "lugar": "86 km al NE de El Salvador",
+   "profundidad": "122 km",
+   "magnitud": 4.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396505.html",
+   "lat": -25.63,
+   "lon": -69.11
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "09:22:10",
    "lugar": "44 km al N de Pica",
    "profundidad": "92 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396493.html",
    "lat": -21.14,
    "lon": -68.7
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:11:06",
-   "lugar": "2 km al N de Mejillones",
-   "profundidad": "44 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396492.html",
-   "lat": -23.08,
-   "lon": -70.45
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:01:04",
-   "lugar": "50 km al NE de Calama",
-   "profundidad": "115 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html",
-   "lat": -22.09,
-   "lon": -68.68
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-07",
+   "hora": "10:29:38",
+   "lugar": "23 km al O de Patache",
+   "profundidad": "35 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396509.html",
+   "lat": -20.86,
+   "lon": -70.42
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "10:12:16",
+   "lugar": "86 km al NE de El Salvador",
+   "profundidad": "122 km",
+   "magnitud": 4.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396505.html",
+   "lat": -25.63,
+   "lon": -69.11
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "09:22:10",
    "lugar": "44 km al N de Pica",
    "profundidad": "92 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396493.html",
    "lat": -21.14,
    "lon": -68.7
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:11:06",
-   "lugar": "2 km al N de Mejillones",
-   "profundidad": "44 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396492.html",
-   "lat": -23.08,
-   "lon": -70.45
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:01:04",
-   "lugar": "50 km al NE de Calama",
-   "profundidad": "115 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html",
-   "lat": -22.09,
-   "lon": -68.68
   }
  ]
 }
