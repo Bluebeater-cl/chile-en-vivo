@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T08:43:53.626Z",
+  "actualizado": "2026-12-08T09:53:41.242Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "\"NAZA\": cómo, dónde y desde cuándo se puede ver gratis el documental sobre la guerra en Gaza",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T08:43:53.626Z"
+  "completo_actualizado": "2026-12-08T09:53:41.242Z"
 }
