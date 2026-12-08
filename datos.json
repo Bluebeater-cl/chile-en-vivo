@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T14:23:58.794Z",
+  "actualizado": "2026-12-08T15:30:30.832Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,31 +53,35 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
-      "fuente": "Teletrece"
+      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "De vendedor de fragancias a las puertas del poder con AfD: ¿quién es Ulrich Siegmund en Alemania?",
       "fuente": "DW.com"
     },
     {
+      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Alarma por \"robo de pelo\" en Santiago: surgen nuevas víctimas y una denuncia en el Metro",
-      "fuente": "BioBioChile"
+      "titulo": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Le hablaron por Messenger al pololo e hicieron exigencia: liberan a joven de 22 años que fue secuestrada en San Bernardo",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "“Tenemos que enseñarles a esos chilenos”: venezolano envía directo mensaje y recibe ovación de sus compatriotas en Chile",
       "fuente": "La Cuarta"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Me mostró que tenía $3 millones en la cuenta”: Los nuevos testimonios de presuntas víctimas de los hermanos Ñanco en Bellavista",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Trump prevé un cambio político en Cuba y fija un plazo aproximado: \"Dos años, quizá mucho antes\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Desaparece en los Everglades piloto canadiense Steven Mylrea que sobrevoló La Habana",
-      "fuente": "DW.com"
+      "titulo": "\"NAZA\": cómo, dónde y desde cuándo se puede ver gratis el documental sobre la guerra en Gaza",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T14:23:58.794Z"
+  "completo_actualizado": "2026-12-08T15:30:30.832Z"
 }
