@@ -1,9 +1,32 @@
 {
- "actualizado": "2026-12-08T03:43:43.282Z",
+ "actualizado": "2026-12-08T04:45:53.646Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
- "sismos": [],
+ "sismos": [
+  {
+   "fecha": "2026-12-08",
+   "hora": "01:26:05",
+   "lugar": "59 km al SO de Tocopilla",
+   "profundidad": "20 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396619.html",
+   "lat": -22.53,
+   "lon": -70.53
+  }
+ ],
  "ultimos": [
+  {
+   "fecha": "2026-12-08",
+   "hora": "01:26:05",
+   "lugar": "59 km al SO de Tocopilla",
+   "profundidad": "20 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396619.html",
+   "lat": -22.53,
+   "lon": -70.53
+  },
   {
    "fecha": "2026-12-07",
    "hora": "23:36:08",
@@ -36,17 +59,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396608.html",
    "lat": -28.56,
    "lon": -71.16
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "22:35:17",
-   "lugar": "90 km al S de Ilo",
-   "profundidad": "20 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396602.html",
-   "lat": -18.45,
-   "lon": -71.37
   }
  ]
 }
