@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-08T12:25:45.728Z",
+ "actualizado": "2026-12-08T13:45:14.949Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "10:01:07",
+   "lugar": "30 km al S de Pica",
+   "profundidad": "102 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396667.html",
+   "lat": -20.75,
+   "lon": -69.25
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "09:08:45",
    "lugar": "46 km al E de Calama",
    "profundidad": "112 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396652.html",
    "lat": -21.1,
    "lon": -70.22
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:02:56",
-   "lugar": "63 km al SE de Socaire",
-   "profundidad": "197 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396650.html",
-   "lat": -23.88,
-   "lon": -67.36
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "10:01:07",
+   "lugar": "30 km al S de Pica",
+   "profundidad": "102 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396667.html",
+   "lat": -20.75,
+   "lon": -69.25
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "09:08:45",
    "lugar": "46 km al E de Calama",
    "profundidad": "112 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396652.html",
    "lat": -21.1,
    "lon": -70.22
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:02:56",
-   "lugar": "63 km al SE de Socaire",
-   "profundidad": "197 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396650.html",
-   "lat": -23.88,
-   "lon": -67.36
   }
  ]
 }
