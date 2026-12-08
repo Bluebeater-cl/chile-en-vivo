@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T09:53:41.242Z",
+  "actualizado": "2026-12-08T10:50:38.088Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T09:53:41.242Z"
+  "completo_actualizado": "2026-12-08T10:50:38.088Z"
 }
