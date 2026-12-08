@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T10:50:38.088Z",
+  "actualizado": "2026-12-08T11:52:21.365Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -73,7 +73,7 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Criteria: Aprobación de Kast vuelve a bajar y aumenta decepción para concretar “cambio radical”",
+      "titulo": "CFA advierte: indicaciones del Gobierno a reforma al mercado de capitales agravan deterioro fiscal",
       "fuente": "El Mostrador"
     },
     {
@@ -81,24 +81,24 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "La \"bala chilena\" y una amante: exescolta de Pinochet se querella contra director de \"Cocaína Negra\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "¿Cuándo vuelven las lluvias a Santiago? Los días en que se esperan precipitaciones esta semana",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Revisa AQUÍ las playas que actualmente se encuentran con prohibición de ingreso por fragata portuguesa",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Declaran Monumento Histórico la \"Casona Exss\", actual Casa de la Cultura de Mariquina: data de 1895",
+      "titulo": "Trump prevé un cambio político en Cuba y fija un plazo aproximado: \"Dos años, quizá mucho antes\"",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "\"NAZA\": cómo, dónde y desde cuándo se puede ver gratis el documental sobre la guerra en Gaza",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
-      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T10:50:38.088Z"
+  "completo_actualizado": "2026-12-08T11:52:21.365Z"
 }
