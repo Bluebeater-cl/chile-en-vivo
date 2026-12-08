@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T22:27:32.256Z",
+  "actualizado": "2026-12-08T23:29:18.799Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Codina descarta riesgo inminente de racionamiento de agua en la RM tras emergencia en Los Bronces",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Canciller argentino exige autorización a buque chileno rumbo a Malvinas y descarta necesidad de escolta militar",
@@ -81,12 +81,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Helicóptero con siete tripulantes cae en el Aeródromo Pichoy de Los Ríos por causas desconocidas",
-      "fuente": "La Tercera"
+      "titulo": "Muere niño de 13 años que se ahogó en una piscina durante paseo de curso en Puerto Varas",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Prisión preventiva para conductor de Bus RED que manejaba drogado e intentó atropellar a carabineros",
-      "fuente": "BioBioChile"
+      "titulo": "Helicóptero con siete tripulantes cae en el Aeródromo Pichoy de Los Ríos por causas desconocidas",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Incendio afecta la feria navideña más grande de Antofagasta: alrededor de 70 locales afectados",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T22:27:32.256Z"
+  "completo_actualizado": "2026-12-08T23:29:18.799Z"
 }
