@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-08T17:38:36.627Z",
+ "actualizado": "2026-12-08T19:30:07.455Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "15:30:00",
+   "lugar": "7 km al E de Copiapó",
+   "profundidad": "87 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396709.html",
+   "lat": -27.37,
+   "lon": -70.26
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "14:06:50",
    "lugar": "64 km al SE de Socaire",
    "profundidad": "210 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396681.html",
    "lat": -21.75,
    "lon": -68.61
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "12:21:43",
-   "lugar": "11 km al S de Putre",
-   "profundidad": "119 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396678.html",
-   "lat": -18.29,
-   "lon": -69.58
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "15:30:00",
+   "lugar": "7 km al E de Copiapó",
+   "profundidad": "87 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396709.html",
+   "lat": -27.37,
+   "lon": -70.26
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "14:06:50",
    "lugar": "64 km al SE de Socaire",
    "profundidad": "210 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396681.html",
    "lat": -21.75,
    "lon": -68.61
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "12:21:43",
-   "lugar": "11 km al S de Putre",
-   "profundidad": "119 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396678.html",
-   "lat": -18.29,
-   "lon": -69.58
   }
  ]
 }
