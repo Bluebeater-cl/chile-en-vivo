@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T20:35:54.916Z",
+  "actualizado": "2026-12-08T21:28:13.877Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,31 +53,31 @@
   ],
   "noticias": [
     {
-      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Helicóptero cae en aeródromo Pichoy en Los Ríos: cuatro adultos y tres menores involucrados",
+      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Siegmund se convierte en el primer político de ultraderecha desde 1945 en ser electo como jefe de gobierno estatal",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presidente Kast habría elegido a Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
-      "fuente": "ADN Radio"
-    },
-    {
-      "titulo": "Caos por el consulado móvil de Venezuela: vecinos de Providencia critican falta de baños, ruido desde anoche y filas eternas",
-      "fuente": "The Clinic"
+      "titulo": "Con esperas de hasta 16 horas inauguran primer Consulado Móvil de Venezuela en Chile",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Prisión preventiva para conductor de Bus RED que manejaba drogado e intentó atropellar a carabineros",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Helicóptero cae en aeródromo Pichoy en Los Ríos: cuatro adultos y tres menores involucrados",
       "fuente": "BioBioChile"
     },
     {
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Delegación Presidencial ordena desalojo de alrededor de 15 familias instaladas en playa Los Metales de Antofagasta",
+      "titulo": "Buscan a los hermanos Ñanco: Fiscalía confirma solicitud de dos órdenes de detención por muerte de estudiante UC",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
-      "fuente": "Teletrece"
+      "titulo": "Delegación Presidencial ordena desalojo de alrededor de 15 familias instaladas en playa Los Metales de Antofagasta",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "'NAZA', el documental sobre Gaza que enfureció a Netanyahu, ya se puede ver gratis en todo el mundo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T20:35:54.916Z"
+  "completo_actualizado": "2026-12-08T21:28:13.877Z"
 }
