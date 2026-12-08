@@ -1,53 +1,8 @@
 {
- "actualizado": "2026-12-08T02:45:46.265Z",
+ "actualizado": "2026-12-08T03:43:43.282Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-07",
- "sismos": [
-  {
-   "fecha": "2026-12-07",
-   "hora": "23:36:08",
-   "lugar": "46 km al SE de Pica",
-   "profundidad": "112 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396612.html",
-   "lat": -20.87,
-   "lon": -69.15
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "23:16:58",
-   "lugar": "95 km al E de Copiapó",
-   "profundidad": "104 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396609.html",
-   "lat": -27.41,
-   "lon": -69.37
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "23:08:28",
-   "lugar": "12 km al SE de Huasco",
-   "profundidad": "48 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396608.html",
-   "lat": -28.56,
-   "lon": -71.16
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "22:35:17",
-   "lugar": "90 km al S de Ilo",
-   "profundidad": "20 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396602.html",
-   "lat": -18.45,
-   "lon": -71.37
-  }
- ],
+ "hoy": "2026-12-08",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-07",
