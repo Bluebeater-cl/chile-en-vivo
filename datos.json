@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T04:00:30.849Z",
+  "actualizado": "2026-12-08T05:05:09.958Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
       "fuente": "Teletrece"
+    },
+    {
+      "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
@@ -81,7 +81,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ánfora con restos humanos en plena calle deriva en competencia de matinales: \"Llegaron los copiones\"",
+      "titulo": "Incendio afecta inmueble en barrio Meiggs y moviliza a Bomberos ante peligro de propagación",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Detienen a 2 funcionarios de la Armada por amenazas y conducción en estado de ebriedad en Viña del Mar",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Exministras de la Mujer se unen para exigir al Gobierno mantener PMG de Género vigente hace 25 años",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Financiamiento colectivo al estilo norcoreano: Kim Jong-un pide a sus ciudadanos que paguen por buques de guerra",
-      "fuente": "La Tercera"
+      "titulo": "Denuncian que Nicolás Maduro y Cilia Flores lideraron una red de corrupción de más de 36.000 millones de dólares",
+      "fuente": "Clarin.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T04:00:30.849Z"
+  "completo_actualizado": "2026-12-08T05:05:09.958Z"
 }
