@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-08T11:23:58.021Z",
+ "actualizado": "2026-12-08T12:25:45.728Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "09:08:45",
+   "lugar": "46 km al E de Calama",
+   "profundidad": "112 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396664.html",
+   "lat": -22.55,
+   "lon": -68.5
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "08:29:26",
+   "lugar": "52 km al SO de Ollagüe",
+   "profundidad": "132 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396654.html",
+   "lat": -21.6,
+   "lon": -68.54
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "08:13:27",
    "lugar": "32 km al S de Patache",
    "profundidad": "34 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396650.html",
    "lat": -23.88,
    "lon": -67.36
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:00:16",
-   "lugar": "35 km al N de Punta de Choros",
-   "profundidad": "30 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396649.html",
-   "lat": -28.94,
-   "lon": -71.49
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "06:46:26",
-   "lugar": "31 km al E de Vichuquén",
-   "profundidad": "45 km",
-   "magnitud": 2.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396645.html",
-   "lat": -34.79,
-   "lon": -71.67
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "09:08:45",
+   "lugar": "46 km al E de Calama",
+   "profundidad": "112 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396664.html",
+   "lat": -22.55,
+   "lon": -68.5
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "08:29:26",
+   "lugar": "52 km al SO de Ollagüe",
+   "profundidad": "132 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396654.html",
+   "lat": -21.6,
+   "lon": -68.54
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "08:13:27",
    "lugar": "32 km al S de Patache",
    "profundidad": "34 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396650.html",
    "lat": -23.88,
    "lon": -67.36
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:00:16",
-   "lugar": "35 km al N de Punta de Choros",
-   "profundidad": "30 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396649.html",
-   "lat": -28.94,
-   "lon": -71.49
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "06:46:26",
-   "lugar": "31 km al E de Vichuquén",
-   "profundidad": "45 km",
-   "magnitud": 2.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396645.html",
-   "lat": -34.79,
-   "lon": -71.67
   }
  ]
 }
