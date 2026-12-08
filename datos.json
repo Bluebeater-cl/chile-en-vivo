@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T02:00:17.709Z",
+  "actualizado": "2026-12-08T03:00:20.899Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,24 +57,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
+      "titulo": "El VIDEO de carabinero baleando a chofer de bus en Maipú: sujeto manejaba drogado",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "Conmebol rechazó apelación de Colo Colo y mantuvo castigo para la Libertadores 2027",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Duro golpe a Colo Colo",
-      "fuente": "AS Chile"
+      "titulo": "Detienen a 2 funcionarios de la Armada por amenazas y conducción en estado de ebriedad en Viña del Mar",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Cadem: Desaprobación de Kast alcanza el 68% y un 61% afirma que la delincuencia aumentó en los últimos meses",
@@ -85,11 +89,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Prohíben el baño en 13 playas por presencia de fragata portuguesa: revisa cuáles son",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Exministras de la Mujer se unen para exigir al Gobierno mantener PMG de Género vigente hace 25 años",
+      "titulo": "Revisa AQUÍ las playas que actualmente se encuentran con prohibición de ingreso por fragata portuguesa",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T02:00:17.709Z"
+  "completo_actualizado": "2026-12-08T03:00:20.899Z"
 }
