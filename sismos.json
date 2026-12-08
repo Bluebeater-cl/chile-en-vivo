@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-07T23:38:48.776Z",
+ "actualizado": "2026-12-08T00:29:11.398Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-07",
  "sismos": [
   {
    "fecha": "2026-12-07",
+   "hora": "21:01:05",
+   "lugar": "54 km al SE de Ilo",
+   "profundidad": "68 km",
+   "magnitud": 4.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396594.html",
+   "lat": -18.07,
+   "lon": -71.09
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:52:05",
+   "lugar": "48 km al O de La Serena",
+   "profundidad": "32 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396593.html",
+   "lat": -29.74,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "20:15:08",
    "lugar": "59 km al S de Mina Collahuasi",
    "profundidad": "126 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396586.html",
    "lat": -23.23,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "20:09:47",
-   "lugar": "43 km al S de Huasco",
-   "profundidad": "50 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396588.html",
-   "lat": -28.85,
-   "lon": -71.3
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "19:28:43",
-   "lugar": "23 km al SE de Pica",
-   "profundidad": "93 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396579.html",
-   "lat": -20.58,
-   "lon": -69.13
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-07",
+   "hora": "21:01:05",
+   "lugar": "54 km al SE de Ilo",
+   "profundidad": "68 km",
+   "magnitud": 4.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396594.html",
+   "lat": -18.07,
+   "lon": -71.09
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:52:05",
+   "lugar": "48 km al O de La Serena",
+   "profundidad": "32 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396593.html",
+   "lat": -29.74,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "20:15:08",
    "lugar": "59 km al S de Mina Collahuasi",
    "profundidad": "126 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396586.html",
    "lat": -23.23,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "20:09:47",
-   "lugar": "43 km al S de Huasco",
-   "profundidad": "50 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396588.html",
-   "lat": -28.85,
-   "lon": -71.3
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "19:28:43",
-   "lugar": "23 km al SE de Pica",
-   "profundidad": "93 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396579.html",
-   "lat": -20.58,
-   "lon": -69.13
   }
  ]
 }
