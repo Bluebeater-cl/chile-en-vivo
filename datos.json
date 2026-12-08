@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T05:05:09.958Z",
+  "actualizado": "2026-12-08T06:06:01.529Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
@@ -73,20 +73,20 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Duro golpe a Colo Colo",
-      "fuente": "AS Chile"
+      "titulo": "Criteria: Aprobación de Kast vuelve a bajar y aumenta decepción para concretar “cambio radical”",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Formalizarán a chofer RED baleado por Carabineros tras dar positivo a cocaína e intentar embestirlos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Incendio afecta inmueble en barrio Meiggs y moviliza a Bomberos ante peligro de propagación",
+      "titulo": "Incendio destruye casona en barrio Meiggs y moviliza a Bomberos ante peligro de propagación",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detienen a 2 funcionarios de la Armada por amenazas y conducción en estado de ebriedad en Viña del Mar",
-      "fuente": "BioBioChile"
+      "titulo": "Chileno acusado de racismo en Brasil podría volver a la cárcel, ahora acusado de soborno en Santiago",
+      "fuente": "Ex-ante"
     },
     {
       "titulo": "Revisa AQUÍ las playas que actualmente se encuentran con prohibición de ingreso por fragata portuguesa",
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Denuncian que Nicolás Maduro y Cilia Flores lideraron una red de corrupción de más de 36.000 millones de dólares",
-      "fuente": "Clarin.com"
+      "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T05:05:09.958Z"
+  "completo_actualizado": "2026-12-08T06:06:01.528Z"
 }
