@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T23:40:39.786Z",
+  "actualizado": "2026-12-08T00:40:29.972Z",
   "semanal_actualizado": "2026-12-02T00:43:35.588Z",
   "cifras": [
     {
@@ -57,12 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Muerte de estudiante UC: Fiscalía identifica a dos hermanos sospechosos y solicita su detención",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Tras cuestionamientos de Vitacura: CDE se ofrece a notificar a Torrealba luego de solicitar postergar juicio",
-      "fuente": "La Tercera"
+      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
@@ -73,7 +69,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Fallida acusación a Rabat golpea pacto de gobernabilidad en la Cámara y Mulet se abre a nuevo acuerdo para la presidencia",
+      "titulo": "Tras cuestionamientos de Vitacura: CDE se ofrece a notificar a Torrealba luego de solicitar postergar juicio",
       "fuente": "La Tercera"
     },
     {
@@ -81,24 +77,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Prohíben el baño en 13 playas por presencia de fragata portuguesa: revisa cuáles son",
-      "fuente": "Teletrece"
+      "titulo": "Germán Naranjo podría volver a la cárcel, ahora por soborno",
+      "fuente": "Ex-ante"
     },
     {
-      "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
+      "titulo": "Emiten aviso por tormentas eléctricas en cuatro regiones del país para este lunes",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Revisa AQUÍ las playas que actualmente se encuentran con prohibición de ingreso por fragata portuguesa",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Israel Katz acusa a Gadi Eisenkot de anunciar gobierno para evitar ataque a Irán",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-07T23:40:39.786Z"
+  "completo_actualizado": "2026-12-08T00:40:29.972Z"
 }
