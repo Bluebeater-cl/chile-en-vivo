@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-08T13:45:14.949Z",
+ "actualizado": "2026-12-08T14:46:26.031Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "11:00:37",
+   "lugar": "33 km al SE de Calama",
+   "profundidad": "76 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396671.html",
+   "lat": -22.66,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "10:52:30",
+   "lugar": "80 km al NO de San Antonio de los Cobres",
+   "profundidad": "217 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396670.html",
+   "lat": -23.72,
+   "lon": -66.87
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "10:01:07",
    "lugar": "30 km al S de Pica",
    "profundidad": "102 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396664.html",
    "lat": -22.55,
    "lon": -68.5
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:29:26",
-   "lugar": "52 km al SO de Ollagüe",
-   "profundidad": "132 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396654.html",
-   "lat": -21.6,
-   "lon": -68.54
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:13:27",
-   "lugar": "32 km al S de Patache",
-   "profundidad": "34 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396652.html",
-   "lat": -21.1,
-   "lon": -70.22
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "11:00:37",
+   "lugar": "33 km al SE de Calama",
+   "profundidad": "76 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396671.html",
+   "lat": -22.66,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "10:52:30",
+   "lugar": "80 km al NO de San Antonio de los Cobres",
+   "profundidad": "217 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396670.html",
+   "lat": -23.72,
+   "lon": -66.87
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "10:01:07",
    "lugar": "30 km al S de Pica",
    "profundidad": "102 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396664.html",
    "lat": -22.55,
    "lon": -68.5
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:29:26",
-   "lugar": "52 km al SO de Ollagüe",
-   "profundidad": "132 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396654.html",
-   "lat": -21.6,
-   "lon": -68.54
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "08:13:27",
-   "lugar": "32 km al S de Patache",
-   "profundidad": "34 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396652.html",
-   "lat": -21.1,
-   "lon": -70.22
   }
  ]
 }
