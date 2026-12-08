@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T07:24:44.046Z",
+  "actualizado": "2026-12-08T08:43:53.626Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Crónica de una muerte anunciada: el audio de Poduje que anticipó su salida del Gobierno",
-      "fuente": "El Mostrador"
+      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
@@ -69,20 +69,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Cadem: evaluación del país cae a nota 3,0 y percepción de inseguridad crece 8 puntos desde octubre",
-      "fuente": "La Tercera"
+      "titulo": "Cadem: Desaprobación de Kast alcanza el 68% y un 61% afirma que la delincuencia aumentó en los últimos meses",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Criteria: Aprobación de Kast vuelve a bajar y aumenta decepción para concretar “cambio radical”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Incendio destruye casona en barrio Meiggs y moviliza a Bomberos ante peligro de propagación",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Revisa AQUÍ las playas que actualmente se encuentran con prohibición de ingreso por fragata portuguesa",
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoción en EE.UU.",
-      "fuente": "La Tercera"
+      "titulo": "\"NAZA\": cómo, dónde y desde cuándo se puede ver gratis el documental sobre la guerra en Gaza",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T07:24:44.046Z"
+  "completo_actualizado": "2026-12-08T08:43:53.626Z"
 }
