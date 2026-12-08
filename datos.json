@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T15:30:30.832Z",
+  "actualizado": "2026-12-08T16:41:04.283Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,8 +57,16 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "'Realmente es una situación inhumana': Venezolanos llevan más de 20 horas en fila para realizar trámites en Providencia",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "De vendedor de fragancias a las puertas del poder con AfD: ¿quién es Ulrich Siegmund en Alemania?",
@@ -69,11 +77,7 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
+      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
       "fuente": "Cooperativa"
     },
     {
@@ -81,23 +85,19 @@
       "fuente": "La Cuarta"
     },
     {
+      "titulo": "Indagan homicidio en Valparaíso: Hombre murió tras ser baleado en el torso",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "“Tenemos que enseñarles a esos chilenos”: venezolano envía directo mensaje y recibe ovación de sus compatriotas en Chile",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "La \"bala chilena\" y una amante: exescolta de Pinochet se querella contra director de \"Cocaína Negra\"",
-      "fuente": "BioBioChile"
+      "titulo": "El Pentágono prepara orden para cortar ayuda a Ucrania si cierra el Gobierno, según CNN",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Trump prevé un cambio político en Cuba y fija un plazo aproximado: \"Dos años, quizá mucho antes\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"NAZA\": cómo, dónde y desde cuándo se puede ver gratis el documental sobre la guerra en Gaza",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T15:30:30.832Z"
+  "completo_actualizado": "2026-12-08T16:41:04.283Z"
 }
