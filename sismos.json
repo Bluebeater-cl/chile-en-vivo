@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-08T19:30:07.455Z",
+ "actualizado": "2026-12-08T20:28:04.393Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "16:46:45",
+   "lugar": "22 km al SO de Chañaral",
+   "profundidad": "32 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396725.html",
+   "lat": -26.44,
+   "lon": -70.82
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "15:30:00",
    "lugar": "7 km al E de Copiapó",
    "profundidad": "87 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396682.html",
    "lat": -24.24,
    "lon": -69.44
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "12:57:02",
-   "lugar": "69 km al SO de Ollagüe",
-   "profundidad": "116 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396681.html",
-   "lat": -21.75,
-   "lon": -68.61
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "16:46:45",
+   "lugar": "22 km al SO de Chañaral",
+   "profundidad": "32 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396725.html",
+   "lat": -26.44,
+   "lon": -70.82
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "15:30:00",
    "lugar": "7 km al E de Copiapó",
    "profundidad": "87 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396682.html",
    "lat": -24.24,
    "lon": -69.44
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "12:57:02",
-   "lugar": "69 km al SO de Ollagüe",
-   "profundidad": "116 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396681.html",
-   "lat": -21.75,
-   "lon": -68.61
   }
  ]
 }
