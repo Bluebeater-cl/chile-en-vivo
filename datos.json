@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T11:52:21.365Z",
+  "actualizado": "2026-12-08T13:00:19.108Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,12 +53,16 @@
   ],
   "noticias": [
     {
+      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SMA ordena nuevas medidas urgentes y transitorias a Anglo American por contaminar el río Mapocho",
-      "fuente": "BioBioChile"
+      "titulo": "Escuchó llamados desde el exterior de su casa y fue baleada al salir: mujer permanece en riesgo vital en Conchalí",
+      "fuente": "Chilevisión"
     },
     {
       "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
@@ -69,28 +73,24 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Cadem: Desaprobación de Kast alcanza el 68% y un 61% afirma que la delincuencia aumentó en los últimos meses",
-      "fuente": "CNN Chile"
+      "titulo": "Le hablaron por Messenger al pololo e hicieron exigencia: liberan a joven de 22 años que fue secuestrada en San Bernardo",
+      "fuente": "La Cuarta"
     },
     {
-      "titulo": "CFA advierte: indicaciones del Gobierno a reforma al mercado de capitales agravan deterioro fiscal",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Incendio destruye casona en barrio Meiggs y moviliza a Bomberos ante peligro de propagación",
-      "fuente": "BioBioChile"
+      "titulo": "Incendio de proporciones afecta a casona abandonada en Santiago y amenaza con propagarse a inmuebles aledaños",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La \"bala chilena\" y una amante: exescolta de Pinochet se querella contra director de \"Cocaína Negra\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Cuándo vuelven las lluvias a Santiago? Los días en que se esperan precipitaciones esta semana",
-      "fuente": "La Tercera"
+      "titulo": "Cadem: Chile obtiene nota 3.0 en 2026 y desempleo se instala como la noticia más relevante del año",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
-      "fuente": "Cooperativa"
+      "titulo": "¿Cuándo vuelven las lluvias a Santiago? Los días en que se esperan precipitaciones esta semana",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Trump prevé un cambio político en Cuba y fija un plazo aproximado: \"Dos años, quizá mucho antes\"",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T11:52:21.365Z"
+  "completo_actualizado": "2026-12-08T13:00:19.108Z"
 }
