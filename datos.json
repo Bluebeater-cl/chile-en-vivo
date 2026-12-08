@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T03:00:20.899Z",
+  "actualizado": "2026-12-08T04:00:30.849Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -69,20 +69,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "El VIDEO de carabinero baleando a chofer de bus en Maipú: sujeto manejaba drogado",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Conmebol rechazó apelación de Colo Colo y mantuvo castigo para la Libertadores 2027",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Detienen a 2 funcionarios de la Armada por amenazas y conducción en estado de ebriedad en Viña del Mar",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Cadem: Desaprobación de Kast alcanza el 68% y un 61% afirma que la delincuencia aumentó en los últimos meses",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Duro golpe a Colo Colo",
+      "fuente": "AS Chile"
+    },
+    {
+      "titulo": "Formalizarán a chofer RED baleado por Carabineros tras dar positivo a cocaína e intentar embestirlos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ánfora con restos humanos en plena calle deriva en competencia de matinales: \"Llegaron los copiones\"",
@@ -90,6 +86,10 @@
     },
     {
       "titulo": "Revisa AQUÍ las playas que actualmente se encuentran con prohibición de ingreso por fragata portuguesa",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Exministras de la Mujer se unen para exigir al Gobierno mantener PMG de Género vigente hace 25 años",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T03:00:20.899Z"
+  "completo_actualizado": "2026-12-08T04:00:30.849Z"
 }
