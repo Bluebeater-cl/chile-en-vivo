@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-08T16:45:27.957Z",
+ "actualizado": "2026-12-08T17:38:36.627Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "14:06:50",
+   "lugar": "64 km al SE de Socaire",
+   "profundidad": "210 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396697.html",
+   "lat": -23.96,
+   "lon": -67.42
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "13:03:06",
    "lugar": "39 km al O de Mina La Escondida",
    "profundidad": "86 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396678.html",
    "lat": -18.29,
    "lon": -69.58
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "12:06:10",
-   "lugar": "23 km al SE de Quillota",
-   "profundidad": "67 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396676.html",
-   "lat": -33.05,
-   "lon": -71.1
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "14:06:50",
+   "lugar": "64 km al SE de Socaire",
+   "profundidad": "210 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396697.html",
+   "lat": -23.96,
+   "lon": -67.42
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "13:03:06",
    "lugar": "39 km al O de Mina La Escondida",
    "profundidad": "86 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396678.html",
    "lat": -18.29,
    "lon": -69.58
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "12:06:10",
-   "lugar": "23 km al SE de Quillota",
-   "profundidad": "67 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396676.html",
-   "lat": -33.05,
-   "lon": -71.1
   }
  ]
 }
