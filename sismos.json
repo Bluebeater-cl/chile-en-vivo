@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-08T04:45:53.646Z",
+ "actualizado": "2026-12-08T05:40:54.726Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
+  {
+   "fecha": "2026-12-08",
+   "hora": "01:51:11",
+   "lugar": "49 km al NE de Calama",
+   "profundidad": "115 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396623.html",
+   "lat": -22.1,
+   "lon": -68.66
+  },
   {
    "fecha": "2026-12-08",
    "hora": "01:26:05",
@@ -16,6 +27,17 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-08",
+   "hora": "01:51:11",
+   "lugar": "49 km al NE de Calama",
+   "profundidad": "115 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396623.html",
+   "lat": -22.1,
+   "lon": -68.66
+  },
   {
    "fecha": "2026-12-08",
    "hora": "01:26:05",
@@ -48,17 +70,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396609.html",
    "lat": -27.41,
    "lon": -69.37
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "23:08:28",
-   "lugar": "12 km al SE de Huasco",
-   "profundidad": "48 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396608.html",
-   "lat": -28.56,
-   "lon": -71.16
   }
  ]
 }
