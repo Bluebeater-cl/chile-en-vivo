@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T18:32:03.252Z",
+  "actualizado": "2026-12-08T19:42:36.158Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -65,16 +65,24 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Helicóptero cae en aeródromo Pichoy en Los Ríos: siete personas involucradas",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Siegmund se convierte en el primer político de ultraderecha desde 1945 en ser electo como jefe de gobierno estatal",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "'Realmente es una situación inhumana': Venezolanos llevan más de 20 horas en fila para realizar trámites en Providencia",
-      "fuente": "Meganoticias"
+      "titulo": "Prisión preventiva para conductor de Bus RED que manejaba drogado e intentó atropellar a carabineros",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Chofer de bus RED fue baleado tras denuncia por conducción errática en terminal de Maipú",
-      "fuente": "Cooperativa"
+      "titulo": "Con esperas de hasta 16 horas inauguran primer Consulado Móvil de Venezuela en Chile",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Incendio afecta la feria navideña más grande de Antofagasta",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Antofagasta: Delegada anuncia desalojo de familias que instalaron campamento en playa Los Metales",
@@ -85,20 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Indagan homicidio en Valparaíso: Hombre murió tras ser baleado en el torso",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "“Tenemos que enseñarles a esos chilenos”: venezolano envía directo mensaje y recibe ovación de sus compatriotas en Chile",
-      "fuente": "La Cuarta"
-    },
-    {
       "titulo": "El Pentágono prepara orden para cortar ayuda a Ucrania si cierra el Gobierno, según CNN",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Trump prevé un cambio político en Cuba y fija un plazo aproximado: \"Dos años, quizá mucho antes\"",
-      "fuente": "BioBioChile"
+      "titulo": "'NAZA', el documental sobre Gaza que enfureció a Netanyahu, ya se puede ver gratis en todo el mundo",
+      "fuente": "France 24"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T18:32:03.252Z"
+  "completo_actualizado": "2026-12-08T19:42:36.157Z"
 }
