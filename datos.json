@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T12:59:21.144Z",
+  "actualizado": "2026-12-09T14:54:51.296Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,20 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Inicia la cuenta regresiva para el tercer cambio de gabinete de Kast tras la salida de Poduje",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Caso Maximiliano Rosas: los detalles de la caída de los hermanos Ñanco en Argentina",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Cuatro ciudadanos argentinos mueren tras accidente en el Camino Internacional de Los Andes",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
+      "titulo": "Tercer cambio de gabinete de Kast: Guillermo Rolando asume como ministro de Vivienda y Gonzalo Arenas como titular de la Segegob",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Caso Maximiliano Rosas: detectan a hermanos Ñanco saliendo de Chile rumbo a Argentina",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Contaminación por manganeso pone al Mapocho al límite",
@@ -77,27 +69,35 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Mujer murió apuñalada en estacionamiento de supermercado en límite de Cerrillos y Maipú",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Apadrina una carta de Navidad en Correos de Chile: revisa cómo participar antes del 18 de diciembre",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Cómo van a mentir si son honorables: las confesiones del comité sin dientes que fiscaliza al Congreso",
+      "titulo": "Cuatro ciudadanos argentinos mueren tras accidente en el Camino Internacional de Los Andes",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Denuncian presunta profanación a tumbas en Cementerio General de Antofagasta",
+      "titulo": "Migraciones habilita oficina en el aeropuerto ante aumento de venezolanos que buscan salir de Chile",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Zelenski afirma que Estados Unidos no quiere que Ucrania gane la guerra con Rusia",
-      "fuente": "BioBioChile"
+      "titulo": "Alta concurrencia en consulado móvil de Venezuela obliga a reforzar medidas en Providencia",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Parlamento de Israel deroga una parte clave de la reforma judicial de Netanyahu una día antes de su eventual salida del poder",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Ex Jefe de estadísticas de Perú denuncia presiones de Fujimori para alterar cifras de homicidios",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Partido de extrema derecha en Alemania gobernará una región por primera vez desde 1945",
       "fuente": "La Tercera"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T12:59:21.144Z"
+  "completo_actualizado": "2026-12-09T14:54:51.296Z"
 }
