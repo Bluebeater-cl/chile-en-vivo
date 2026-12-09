@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T14:54:51.296Z",
+  "actualizado": "2026-12-09T16:32:52.260Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -69,16 +69,12 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Los mensajes que envió Maximiliano Rosas a su familia antes de morir",
+      "fuente": "24horas"
+    },
+    {
       "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Mujer murió apuñalada en estacionamiento de supermercado en límite de Cerrillos y Maipú",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Cuatro ciudadanos argentinos mueren tras accidente en el Camino Internacional de Los Andes",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Migraciones habilita oficina en el aeropuerto ante aumento de venezolanos que buscan salir de Chile",
@@ -89,16 +85,20 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "La contaminación de los vertederos de ropa en el desierto chileno amenaza con llegar a Bolivia",
+      "fuente": "EL PAÍS"
+    },
+    {
+      "titulo": "Mujer murió apuñalada en estacionamiento de supermercado en límite de Cerrillos y Maipú",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Parlamento de Israel deroga una parte clave de la reforma judicial de Netanyahu una día antes de su eventual salida del poder",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ex Jefe de estadísticas de Perú denuncia presiones de Fujimori para alterar cifras de homicidios",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Partido de extrema derecha en Alemania gobernará una región por primera vez desde 1945",
-      "fuente": "La Tercera"
+      "titulo": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
+      "fuente": "BBC"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T14:54:51.296Z"
+  "completo_actualizado": "2026-12-09T16:32:52.260Z"
 }
