@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T01:53:13.361Z",
+  "actualizado": "2026-12-09T02:57:37.026Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,16 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast encabeza cambio de gabinete en Vivienda: inviste a Guillermo Rolando en medio de presión de los partidos por un ajuste mayor",
+      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Accidente minero fatal en Copiapó: trabajador muere tras desprendimiento de rocas en faena subterránea",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "DPR descarta riesgo inminente de racionamiento de agua potable en la RM tras contingencia en Los Bronces",
@@ -77,11 +73,19 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Municipio de Calbuco decreta duelo comunal y anuncia querella tras muerte de niño de 13 años",
+      "titulo": "Canciller argentino exige autorización a buque chileno rumbo a Malvinas y descarta necesidad de escolta militar",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Municipalidad de Calbuco anuncia querella contra complejo turístico de Puerto Varas tras muerte de estudiante en paseo escolar",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Accidente minero fatal en Copiapó: trabajador muere tras desprendimiento de rocas en faena subterránea",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Helicóptero con siete tripulantes cae en el Aeródromo Pichoy de Los Ríos por causas desconocidas",
+      "titulo": "Caída de helicóptero en Mariquina: Fiscalía reporta una mujer con lesiones graves e instruyó alcoholemia y examen toxicológico al piloto",
       "fuente": "La Tercera"
     },
     {
@@ -89,12 +93,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Incendio afecta la feria navideña más grande de Antofagasta: alrededor de 70 locales afectados",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Siegmund se convierte en el primer político de ultraderecha desde 1945 en ser electo como jefe de gobierno estatal",
-      "fuente": "La Tercera"
+      "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "fuente": "BBC"
     },
     {
       "titulo": "Netanyahu llama a manifestarse frente al Parlamento israelí para frenar la llegada de Eisenkot al gobierno",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T01:53:13.361Z"
+  "completo_actualizado": "2026-12-09T02:57:37.026Z"
 }
