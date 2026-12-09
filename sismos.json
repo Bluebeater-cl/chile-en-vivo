@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-09T18:31:28.974Z",
+ "actualizado": "2026-12-09T21:53:36.749Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-09",
  "sismos": [
   {
    "fecha": "2026-12-09",
+   "hora": "18:33:22",
+   "lugar": "31 km al SO de Ushuaia",
+   "profundidad": "27 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396890.html",
+   "lat": -54.96,
+   "lon": -68.65
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "18:24:08",
+   "lugar": "60 km al E de La Higuera",
+   "profundidad": "74 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396887.html",
+   "lat": -29.36,
+   "lon": -70.6
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "14:53:41",
    "lugar": "31 km al N de Camiña",
    "profundidad": "92 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396859.html",
    "lat": -22.18,
    "lon": -67.85
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "13:19:34",
-   "lugar": "27 km al S de Caldera",
-   "profundidad": "39 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396858.html",
-   "lat": -27.31,
-   "lon": -70.77
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "11:34:26",
-   "lugar": "73 km al O de Valparaíso",
-   "profundidad": "30 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396847.html",
-   "lat": -32.93,
-   "lon": -72.38
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-09",
+   "hora": "18:33:22",
+   "lugar": "31 km al SO de Ushuaia",
+   "profundidad": "27 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396890.html",
+   "lat": -54.96,
+   "lon": -68.65
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "18:24:08",
+   "lugar": "60 km al E de La Higuera",
+   "profundidad": "74 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396887.html",
+   "lat": -29.36,
+   "lon": -70.6
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "14:53:41",
    "lugar": "31 km al N de Camiña",
    "profundidad": "92 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396859.html",
    "lat": -22.18,
    "lon": -67.85
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "13:19:34",
-   "lugar": "27 km al S de Caldera",
-   "profundidad": "39 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396858.html",
-   "lat": -27.31,
-   "lon": -70.77
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "11:34:26",
-   "lugar": "73 km al O de Valparaíso",
-   "profundidad": "30 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396847.html",
-   "lat": -32.93,
-   "lon": -72.38
   }
  ]
 }
