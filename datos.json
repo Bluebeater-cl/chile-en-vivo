@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T11:28:34.785Z",
+  "actualizado": "2026-12-09T12:59:21.144Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,11 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Revelan que hay un tercer detenido junto a hermanos Ñanco en Argentina: se desconoce su implicación",
+      "titulo": "Inicia la cuenta regresiva para el tercer cambio de gabinete de Kast tras la salida de Poduje",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
+      "titulo": "Caso Maximiliano Rosas: los detalles de la caída de los hermanos Ñanco en Argentina",
       "fuente": "La Tercera"
     },
     {
@@ -65,8 +65,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Me mostró que tenía $3 millones en la cuenta”: Los nuevos testimonios de presuntas víctimas de los hermanos Ñanco en Bellavista",
-      "fuente": "Teletrece"
+      "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Contaminación por manganeso pone al Mapocho al límite",
@@ -81,23 +81,23 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Apadrina una carta de Navidad en Correos de Chile: revisa cómo participar antes del 18 de diciembre",
+      "fuente": "24horas"
+    },
+    {
       "titulo": "Cómo van a mentir si son honorables: las confesiones del comité sin dientes que fiscaliza al Congreso",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Incendio arrasa con cinco locales comerciales en Macul",
+      "titulo": "Denuncian presunta profanación a tumbas en Cementerio General de Antofagasta",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Alta concurrencia en consulado móvil de Venezuela obliga a reforzar medidas en Providencia",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Zelenski afirma que Estados Unidos no quiere que Ucrania gane la guerra con Rusia",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Partido de extrema derecha en Alemania gobernará una región por primera vez desde 1945",
+      "titulo": "Parlamento de Israel deroga una parte clave de la reforma judicial de Netanyahu una día antes de su eventual salida del poder",
       "fuente": "La Tercera"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T11:28:34.784Z"
+  "completo_actualizado": "2026-12-09T12:59:21.144Z"
 }
