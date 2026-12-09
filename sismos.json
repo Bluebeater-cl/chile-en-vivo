@@ -1,86 +1,97 @@
 {
- "actualizado": "2026-12-09T05:32:07.408Z",
+ "actualizado": "2026-12-09T07:13:26.875Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-09",
  "sismos": [
   {
    "fecha": "2026-12-09",
-   "hora": "02:10:03",
-   "lugar": "133 km al NE de Socaire",
-   "profundidad": "260 km",
-   "magnitud": 4.4,
+   "hora": "02:56:06",
+   "lugar": "24 km al E de Cauquenes",
+   "profundidad": "56 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396786.html",
-   "lat": -23.07,
-   "lon": -66.72
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396792.html",
+   "lat": -36.03,
+   "lon": -72.06
   },
   {
    "fecha": "2026-12-09",
-   "hora": "01:54:02",
-   "lugar": "50 km al O de Ollagüe",
-   "profundidad": "120 km",
-   "magnitud": 3.1,
+   "hora": "02:54:38",
+   "lugar": "90 km al SE de Socaire",
+   "profundidad": "204 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396784.html",
-   "lat": -21.36,
-   "lon": -68.71
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396791.html",
+   "lat": -24.25,
+   "lon": -67.38
   },
   {
    "fecha": "2026-12-09",
-   "hora": "01:46:09",
-   "lugar": "50 km al O de Arica",
-   "profundidad": "21 km",
-   "magnitud": 2.8,
+   "hora": "02:42:42",
+   "lugar": "20 km al SO de Huasco",
+   "profundidad": "35 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396781.html",
-   "lat": -18.52,
-   "lon": -70.79
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396788.html",
+   "lat": -28.6,
+   "lon": -71.35
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "02:17:43",
+   "lugar": "50 km al NE de Calama",
+   "profundidad": "107 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396787.html",
+   "lat": -22.14,
+   "lon": -68.59
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-09",
-   "hora": "02:10:03",
-   "lugar": "133 km al NE de Socaire",
-   "profundidad": "260 km",
-   "magnitud": 4.4,
+   "hora": "02:56:06",
+   "lugar": "24 km al E de Cauquenes",
+   "profundidad": "56 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396786.html",
-   "lat": -23.07,
-   "lon": -66.72
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396792.html",
+   "lat": -36.03,
+   "lon": -72.06
   },
   {
    "fecha": "2026-12-09",
-   "hora": "01:54:02",
-   "lugar": "50 km al O de Ollagüe",
-   "profundidad": "120 km",
-   "magnitud": 3.1,
+   "hora": "02:54:38",
+   "lugar": "90 km al SE de Socaire",
+   "profundidad": "204 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396784.html",
-   "lat": -21.36,
-   "lon": -68.71
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396791.html",
+   "lat": -24.25,
+   "lon": -67.38
   },
   {
    "fecha": "2026-12-09",
-   "hora": "01:46:09",
-   "lugar": "50 km al O de Arica",
-   "profundidad": "21 km",
-   "magnitud": 2.8,
+   "hora": "02:42:42",
+   "lugar": "20 km al SO de Huasco",
+   "profundidad": "35 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396781.html",
-   "lat": -18.52,
-   "lon": -70.79
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396788.html",
+   "lat": -28.6,
+   "lon": -71.35
   },
   {
-   "fecha": "2026-12-08",
-   "hora": "21:40:40",
-   "lugar": "91 km al E de Alto del Carmen",
-   "profundidad": "115 km",
+   "fecha": "2026-12-09",
+   "hora": "02:17:43",
+   "lugar": "50 km al NE de Calama",
+   "profundidad": "107 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396758.html",
-   "lat": -28.66,
-   "lon": -69.56
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396787.html",
+   "lat": -22.14,
+   "lon": -68.59
   }
  ]
 }
