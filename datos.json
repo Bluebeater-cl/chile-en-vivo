@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T23:29:18.799Z",
+  "actualizado": "2026-12-09T00:27:14.943Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,28 +57,24 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Codina descarta riesgo inminente de racionamiento de agua en la RM tras emergencia en Los Bronces",
+      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Desprendimiento de rocas en mina Fresia de Copiapó deja un fallecido",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Canciller argentino exige autorización a buque chileno rumbo a Malvinas y descarta necesidad de escolta militar",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Presidente Kast habría elegido a Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
-      "fuente": "ADN Radio"
-    },
-    {
-      "titulo": "Más de 100 mm de lluvia en pleno diciembre: el modelo europeo aumenta las precipitaciones previstas para Chile central",
-      "fuente": "Meteored Chile"
-    },
-    {
-      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Con esperas de hasta 16 horas inauguran primer Consulado Móvil de Venezuela en Chile",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Muere niño de 13 años que se ahogó en una piscina durante paseo de curso en Puerto Varas",
@@ -93,11 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Netanyahu llama a manifestarse ante el parlamento para frenar el Gobierno de Eisenkot",
-      "fuente": "BioBioChile"
+      "titulo": "Detienen a siete conductores de buses tras peregrinación a Lo Vásquez: seis dieron positivo a drogas",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Siegmund se convierte en el primer político de ultraderecha desde 1945 en ser electo como jefe de gobierno estatal",
+      "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "fuente": "BBC"
+    },
+    {
+      "titulo": "Netanyahu llama a manifestarse frente al Parlamento israelí para frenar la llegada de Eisenkot al gobierno",
       "fuente": "La Tercera"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-08T23:29:18.799Z"
+  "completo_actualizado": "2026-12-09T00:27:14.942Z"
 }
