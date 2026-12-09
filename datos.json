@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T02:57:37.026Z",
+  "actualizado": "2026-12-09T04:20:45.751Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,32 +57,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
-      "fuente": "La Tercera"
+      "titulo": "Cambio de planes: ministra Lincolao hará pausa en su agenda para asistir a cambio de gabinete",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
+      "titulo": "Contaminación por manganeso pone al Mapocho al límite",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "DPR descarta riesgo inminente de racionamiento de agua potable en la RM tras contingencia en Los Bronces",
+      "titulo": "Balance preliminar por peregrinación a Lo Vásquez: Carabineros reporta más de 150 infracciones",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Pronostican 6 días de lluvia con hasta 80 mm en Chile: estas serán las regiones más afectadas por nuevo sistema frontal",
-      "fuente": "ADN Radio"
+      "titulo": "Accidente minero en Copiapó deja una persona fallecida tras derrumbe en mina subterránea",
+      "fuente": "24horas"
     },
     {
-      "titulo": "Canciller argentino exige autorización a buque chileno rumbo a Malvinas y descarta necesidad de escolta militar",
-      "fuente": "La Tercera"
+      "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Municipalidad de Calbuco anuncia querella contra complejo turístico de Puerto Varas tras muerte de estudiante en paseo escolar",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Accidente minero fatal en Copiapó: trabajador muere tras desprendimiento de rocas en faena subterránea",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Caída de helicóptero en Mariquina: Fiscalía reporta una mujer con lesiones graves e instruyó alcoholemia y examen toxicológico al piloto",
@@ -93,11 +89,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
-      "fuente": "BBC"
+      "titulo": "Apadrina una carta de Navidad en Correos de Chile: revisa cómo participar antes del 18 de diciembre",
+      "fuente": "24horas"
     },
     {
-      "titulo": "Netanyahu llama a manifestarse frente al Parlamento israelí para frenar la llegada de Eisenkot al gobierno",
+      "titulo": "Pentágono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Siegmund se convierte en el primer político de ultraderecha desde 1945 en ser electo como jefe de gobierno estatal",
       "fuente": "La Tercera"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T02:57:37.026Z"
+  "completo_actualizado": "2026-12-09T04:20:45.751Z"
 }
