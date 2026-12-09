@@ -1,55 +1,33 @@
 {
- "actualizado": "2026-12-09T01:33:40.983Z",
+ "actualizado": "2026-12-09T04:02:13.764Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-08",
+ "hoy": "2026-12-09",
  "sismos": [
   {
-   "fecha": "2026-12-08",
-   "hora": "21:40:40",
-   "lugar": "91 km al E de Alto del Carmen",
-   "profundidad": "115 km",
-   "magnitud": 2.7,
+   "fecha": "2026-12-09",
+   "hora": "00:17:17",
+   "lugar": "22 km al E de Pica",
+   "profundidad": "90 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396758.html",
-   "lat": -28.66,
-   "lon": -69.56
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "21:27:48",
-   "lugar": "57 km al E de Putre",
-   "profundidad": "85 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396757.html",
-   "lat": -18,
-   "lon": -69.06
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "20:59:18",
-   "lugar": "67 km al SE de Sierra Gorda",
-   "profundidad": "86 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396755.html",
-   "lat": -23.44,
-   "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "20:26:53",
-   "lugar": "15 km al SO de Camiña",
-   "profundidad": "111 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396750.html",
-   "lat": -19.43,
-   "lon": -69.49
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396771.html",
+   "lat": -20.44,
+   "lon": -69.13
   }
  ],
  "ultimos": [
   {
+   "fecha": "2026-12-09",
+   "hora": "00:17:17",
+   "lugar": "22 km al E de Pica",
+   "profundidad": "90 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396771.html",
+   "lat": -20.44,
+   "lon": -69.13
+  },
+  {
    "fecha": "2026-12-08",
    "hora": "21:40:40",
    "lugar": "91 km al E de Alto del Carmen",
@@ -81,17 +59,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396755.html",
    "lat": -23.44,
    "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "20:26:53",
-   "lugar": "15 km al SO de Camiña",
-   "profundidad": "111 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396750.html",
-   "lat": -19.43,
-   "lon": -69.49
   }
  ]
 }
