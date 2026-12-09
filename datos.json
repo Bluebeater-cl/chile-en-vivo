@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T20:11:18.103Z",
+  "actualizado": "2026-12-09T21:25:28.767Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,16 +57,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Hermanos Ñanco podrían ser expulsados para evitar extradición: tercer implicado seguiría en Chile",
+      "titulo": "Crimen de Maximiliano Rosas: revelan cuál era el rol de prófugo que operaba junto a los hermanos Ñanco",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
-      "fuente": "Clarin.com"
     },
     {
       "titulo": "Tercer cambio de gabinete de Kast abre críticas en la oposición y llamados a nuevos ajustes en RN",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
+      "fuente": "Clarin.com"
     },
     {
       "titulo": "La empresa que encontró a los 33 mineros va a la quiebra tras incumplir acuerdo con acreedores por $ 5 mil millones",
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ministro Quiroz: \"Las cosas van a cambiar (...) si se levanta temprano a trabajar y se va tarde\"",
-      "fuente": "BioBioChile"
+      "titulo": "La jugada de Samuel Donoso ante el CDE: reclama contra el consejero Daniel Martorell y pide inhabilitarlo de su caso",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Ex Jefe de estadísticas de Perú denuncia presiones de Fujimori para alterar cifras de homicidios",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Varios estados alemanes impulsan una moción para examinar una posible prohibición de AfD",
-      "fuente": "Deutsche Welle"
+      "titulo": "Partido de extrema derecha en Alemania gobernará una región por primera vez desde 1945",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T20:11:18.103Z"
+  "completo_actualizado": "2026-12-09T21:25:28.767Z"
 }
