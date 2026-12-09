@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T09:46:11.416Z",
+  "actualizado": "2026-12-09T11:28:34.785Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,12 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Caso Maximiliano Rosas: detectan a hermanos Ñanco saliendo de Chile rumbo a Argentina",
+      "titulo": "Revelan que hay un tercer detenido junto a hermanos Ñanco en Argentina: se desconoce su implicación",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quién es Guillermo Rolando, el exsubsecretario de Piñera que sucedería a Iván Poduje en Vivienda",
+      "titulo": "Cuatro ciudadanos argentinos mueren tras accidente en el Camino Internacional de Los Andes",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "“Me mostró que tenía $3 millones en la cuenta”: Los nuevos testimonios de presuntas víctimas de los hermanos Ñanco en Bellavista",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Contaminación por manganeso pone al Mapocho al límite",
@@ -69,36 +77,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cuatro ciudadanos argentinos mueren tras accidente en el Camino Internacional de Los Andes",
+      "titulo": "Mujer murió apuñalada en estacionamiento de supermercado en límite de Cerrillos y Maipú",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Cómo van a mentir si son honorables: las confesiones del comité sin dientes que fiscaliza al Congreso",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Apadrina una carta de Navidad en Correos de Chile: revisa cómo participar antes del 18 de diciembre",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Mujer murió apuñalada en estacionamiento de supermercado en límite de Cerrillos y Maipú",
-      "fuente": "Cooperativa"
+      "titulo": "Incendio arrasa con cinco locales comerciales en Macul",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Alta concurrencia en consulado móvil de Venezuela obliga a reforzar medidas en Providencia",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Turnos 7×7: nuevas reglas comenzarán a regir el 14 de diciembre",
-      "fuente": "Chile País Minero"
-    },
-    {
-      "titulo": "Reportan 13 heridos tras ataque contra el Kingdom Centre, emblemático edificio de la capital de Arabia Saudita",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Siegmund se convierte en el primer jefe de Gobierno estatal de extrema derecha en Alemania desde 1945",
+      "titulo": "Zelenski afirma que Estados Unidos no quiere que Ucrania gane la guerra con Rusia",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Partido de extrema derecha en Alemania gobernará una región por primera vez desde 1945",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T09:46:11.416Z"
+  "completo_actualizado": "2026-12-09T11:28:34.784Z"
 }
