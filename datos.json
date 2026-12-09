@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T22:34:58.727Z",
+  "actualizado": "2026-12-09T23:40:54.272Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,20 +53,16 @@
   ],
   "noticias": [
     {
+      "titulo": "Cae tercer implicado en asesinato de Maximiliano Rosas: cometió homicidio en Plaza Italia hace 12 años",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "El ajuste de última hora de Lincolao para estar en el cambio de gabinete tras malestar de La Moneda por su foto con Poduje",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Crimen de Maximiliano Rosas: revelan cuál era el rol de prófugo que operaba junto a los hermanos Ñanco",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
       "fuente": "Clarin.com"
-    },
-    {
-      "titulo": "Tercer cambio de gabinete de Kast abre críticas en la oposición y llamados a nuevos ajustes en RN",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "La empresa que encontró a los 33 mineros va a la quiebra tras incumplir acuerdo con acreedores por $ 5 mil millones",
@@ -75,6 +71,10 @@
     {
       "titulo": "El emplazamiento de Kast por contribuciones: “A aquellas personas que nos criticaron y que decían ‘yo puedo pagar’, espero que ninguno deje de pagar ahora”",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Contaminación por manganeso pone al Mapocho al límite",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La jugada de Samuel Donoso ante el CDE: reclama contra el consejero Daniel Martorell y pide inhabilitarlo de su caso",
+      "titulo": "Complicidad, bromas y críticas a Kast: el nuevo encuentro de Boric y Bachelet a días de su cara a cara con la oposición",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Parlamento de Israel votará el jueves sobre el gobierno de Eisenkot",
+      "fuente": "dw.com"
     },
     {
       "titulo": "Ex Jefe de estadísticas de Perú denuncia presiones de Fujimori para alterar cifras de homicidios",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Partido de extrema derecha en Alemania gobernará una región por primera vez desde 1945",
-      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T22:34:58.727Z"
+  "completo_actualizado": "2026-12-09T23:40:54.272Z"
 }
