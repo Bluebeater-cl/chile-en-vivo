@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T18:58:26.580Z",
+  "actualizado": "2026-12-09T20:11:18.103Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,28 +53,32 @@
   ],
   "noticias": [
     {
-      "titulo": "Nuevo cambio en el gabinete de Kast: Juana Nazal reemplaza a Natalia Aguilar en la subsecretaría de Vivienda",
+      "titulo": "El ajuste de última hora de Lincolao para estar en el cambio de gabinete tras malestar de La Moneda por su foto con Poduje",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Maximiliano Rosas: quién es el tercer detenido en Argentina junto a los hermanos Ñanco",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "La empresa que encontró a los 33 mineros va a la quiebra tras incumplir acuerdo con acreedores por $ 5 mil millones",
-      "fuente": "Diario Financiero"
+      "titulo": "Hermanos Ñanco podrían ser expulsados para evitar extradición: tercer implicado seguiría en Chile",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
       "fuente": "Clarin.com"
     },
     {
+      "titulo": "Tercer cambio de gabinete de Kast abre críticas en la oposición y llamados a nuevos ajustes en RN",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "La empresa que encontró a los 33 mineros va a la quiebra tras incumplir acuerdo con acreedores por $ 5 mil millones",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "DPR descarta riesgo inminente de racionamiento de agua potable en la RM tras contingencia en Los Bronces",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Balance preliminar por peregrinación a Lo Vásquez: Carabineros reporta más de 150 infracciones",
-      "fuente": "La Tercera"
+      "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
@@ -85,11 +89,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El emplazamiento de Kast por contribuciones: “A aquellas personas que nos criticaron y que decían ‘yo puedo pagar’, espero que ninguno deje de pagar ahora”",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Temía por su vida: revelan los últimos mensajes que Maximiliano Rosas habría enviado a su familia",
+      "titulo": "Ministro Quiroz: \"Las cosas van a cambiar (...) si se levanta temprano a trabajar y se va tarde\"",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
-      "fuente": "BBC"
+      "titulo": "Varios estados alemanes impulsan una moción para examinar una posible prohibición de AfD",
+      "fuente": "Deutsche Welle"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T18:58:26.580Z"
+  "completo_actualizado": "2026-12-09T20:11:18.103Z"
 }
