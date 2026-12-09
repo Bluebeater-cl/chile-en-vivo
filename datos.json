@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T07:51:28.508Z",
+  "actualizado": "2026-12-09T09:46:11.416Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -69,6 +69,10 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Cuatro ciudadanos argentinos mueren tras accidente en el Camino Internacional de Los Andes",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
       "fuente": "Diario Financiero"
     },
@@ -77,12 +81,8 @@
       "fuente": "24horas"
     },
     {
-      "titulo": "Accidente minero fatal en Copiapó: trabajador muere tras desprendimiento de rocas en faena subterránea",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Pronostican 6 días de lluvia con hasta 80 mm en Chile: estas serán las regiones más afectadas por nuevo sistema frontal",
-      "fuente": "ADN Radio"
+      "titulo": "Mujer murió apuñalada en estacionamiento de supermercado en límite de Cerrillos y Maipú",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Alta concurrencia en consulado móvil de Venezuela obliga a reforzar medidas en Providencia",
@@ -97,8 +97,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Pentágono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
-      "fuente": "La Tercera"
+      "titulo": "Siegmund se convierte en el primer jefe de Gobierno estatal de extrema derecha en Alemania desde 1945",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T07:51:28.508Z"
+  "completo_actualizado": "2026-12-09T09:46:11.416Z"
 }
