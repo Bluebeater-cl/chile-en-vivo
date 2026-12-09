@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-09T21:53:36.749Z",
+ "actualizado": "2026-12-09T23:46:49.179Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-09",
  "sismos": [
   {
    "fecha": "2026-12-09",
+   "hora": "19:55:34",
+   "lugar": "163 km al NO de Constitución",
+   "profundidad": "31 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396899.html",
+   "lat": -34.61,
+   "lon": -73.97
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "18:33:22",
    "lugar": "31 km al SO de Ushuaia",
    "profundidad": "27 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396866.html",
    "lat": -19.04,
    "lon": -69.48
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "13:23:11",
-   "lugar": "90 km al NE de San Pedro de Atacama",
-   "profundidad": "192 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396859.html",
-   "lat": -22.18,
-   "lon": -67.85
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-09",
+   "hora": "19:55:34",
+   "lugar": "163 km al NO de Constitución",
+   "profundidad": "31 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396899.html",
+   "lat": -34.61,
+   "lon": -73.97
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "18:33:22",
    "lugar": "31 km al SO de Ushuaia",
    "profundidad": "27 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396866.html",
    "lat": -19.04,
    "lon": -69.48
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "13:23:11",
-   "lugar": "90 km al NE de San Pedro de Atacama",
-   "profundidad": "192 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396859.html",
-   "lat": -22.18,
-   "lon": -67.85
   }
  ]
 }
