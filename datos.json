@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T16:32:52.260Z",
+  "actualizado": "2026-12-09T18:00:58.556Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,24 +53,32 @@
   ],
   "noticias": [
     {
-      "titulo": "Tercer cambio de gabinete de Kast: Guillermo Rolando asume como ministro de Vivienda y Gonzalo Arenas como titular de la Segegob",
-      "fuente": "Diario Financiero"
+      "titulo": "Nuevo cambio en el gabinete de Kast: Juana Nazal reemplaza a Natalia Aguilar en la subsecretaría de Vivienda",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Maximiliano Rosas: detectan a hermanos Ñanco saliendo de Chile rumbo a Argentina",
-      "fuente": "La Tercera"
+      "titulo": "Caso Maximiliano Rosas: quién es el tercer detenido en Argentina junto a los hermanos Ñanco",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
+      "fuente": "Clarin.com"
+    },
+    {
+      "titulo": "La empresa que encontró a los 33 mineros va a la quiebra tras incumplir acuerdo con acreedores por $ 5 mil millones",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Contaminación por manganeso pone al Mapocho al límite",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Balance preliminar por peregrinación a Lo Vásquez: Carabineros reporta más de 150 infracciones",
-      "fuente": "La Tercera"
+      "titulo": "Cerca de 700 mil peregrinos llegan al Santuario de Lo Vásquez este martes en una jornada tranquila",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los mensajes que envió Maximiliano Rosas a su familia antes de morir",
-      "fuente": "24horas"
+      "titulo": "El emplazamiento de Kast por contribuciones: “A aquellas personas que nos criticaron y que decían ‘yo puedo pagar’, espero que ninguno deje de pagar ahora”",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
@@ -81,24 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Alta concurrencia en consulado móvil de Venezuela obliga a reforzar medidas en Providencia",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "La contaminación de los vertederos de ropa en el desierto chileno amenaza con llegar a Bolivia",
-      "fuente": "EL PAÍS"
-    },
-    {
-      "titulo": "Mujer murió apuñalada en estacionamiento de supermercado en límite de Cerrillos y Maipú",
-      "fuente": "Cooperativa"
+      "titulo": "Temía por su vida: revelan los últimos mensajes que Maximiliano Rosas habría enviado a su familia",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Parlamento de Israel deroga una parte clave de la reforma judicial de Netanyahu una día antes de su eventual salida del poder",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
-      "fuente": "BBC"
+      "titulo": "Ex Jefe de estadísticas de Perú denuncia presiones de Fujimori para alterar cifras de homicidios",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T16:32:52.260Z"
+  "completo_actualizado": "2026-12-09T18:00:58.556Z"
 }
