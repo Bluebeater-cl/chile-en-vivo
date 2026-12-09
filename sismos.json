@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-09T00:12:58.867Z",
+ "actualizado": "2026-12-09T01:33:40.983Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "21:40:40",
+   "lugar": "91 km al E de Alto del Carmen",
+   "profundidad": "115 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396758.html",
+   "lat": -28.66,
+   "lon": -69.56
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "21:27:48",
+   "lugar": "57 km al E de Putre",
+   "profundidad": "85 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396757.html",
+   "lat": -18,
+   "lon": -69.06
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "20:59:18",
    "lugar": "67 km al SE de Sierra Gorda",
    "profundidad": "86 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396750.html",
    "lat": -19.43,
    "lon": -69.49
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:49:10",
-   "lugar": "23 km al NO de San Pedro de Atacama",
-   "profundidad": "125 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396748.html",
-   "lat": -22.83,
-   "lon": -68.4
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:30:03",
-   "lugar": "74 km al O de Paposo",
-   "profundidad": "21 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396746.html",
-   "lat": -25.12,
-   "lon": -71.19
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "21:40:40",
+   "lugar": "91 km al E de Alto del Carmen",
+   "profundidad": "115 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396758.html",
+   "lat": -28.66,
+   "lon": -69.56
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "21:27:48",
+   "lugar": "57 km al E de Putre",
+   "profundidad": "85 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396757.html",
+   "lat": -18,
+   "lon": -69.06
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "20:59:18",
    "lugar": "67 km al SE de Sierra Gorda",
    "profundidad": "86 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396750.html",
    "lat": -19.43,
    "lon": -69.49
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:49:10",
-   "lugar": "23 km al NO de San Pedro de Atacama",
-   "profundidad": "125 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396748.html",
-   "lat": -22.83,
-   "lon": -68.4
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:30:03",
-   "lugar": "74 km al O de Paposo",
-   "profundidad": "21 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396746.html",
-   "lat": -25.12,
-   "lon": -71.19
   }
  ]
 }
