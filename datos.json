@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T00:27:14.943Z",
+  "actualizado": "2026-12-09T01:53:13.361Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,31 +53,31 @@
   ],
   "noticias": [
     {
+      "titulo": "Caso Maximiliano Rosas: detectan a hermanos Ñanco saliendo de Chile rumbo a Argentina",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Kast encabeza cambio de gabinete en Vivienda: inviste a Guillermo Rolando en medio de presión de los partidos por un ajuste mayor",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "EXCLUSIVO | Robos violentos y VIF: el prontuario de los dos hermanos buscados por la muerte de universitario UC",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
+      "titulo": "Accidente minero fatal en Copiapó: trabajador muere tras desprendimiento de rocas en faena subterránea",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast opta por Guillermo Rolando como nuevo ministro de Vivienda en reemplazo de Iván Poduje",
+      "titulo": "DPR descarta riesgo inminente de racionamiento de agua potable en la RM tras contingencia en Los Bronces",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Desprendimiento de rocas en mina Fresia de Copiapó deja un fallecido",
-      "fuente": "BioBioChile"
+      "titulo": "Pronostican 6 días de lluvia con hasta 80 mm en Chile: estas serán las regiones más afectadas por nuevo sistema frontal",
+      "fuente": "ADN Radio"
     },
     {
-      "titulo": "Canciller argentino exige autorización a buque chileno rumbo a Malvinas y descarta necesidad de escolta militar",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Muere niño de 13 años que se ahogó en una piscina durante paseo de curso en Puerto Varas",
+      "titulo": "Municipio de Calbuco decreta duelo comunal y anuncia querella tras muerte de niño de 13 años",
       "fuente": "BioBioChile"
     },
     {
@@ -85,16 +85,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Incendio afecta la feria navideña más grande de Antofagasta: alrededor de 70 locales afectados",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Detienen a siete conductores de buses tras peregrinación a Lo Vásquez: seis dieron positivo a drogas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
-      "fuente": "BBC"
+      "titulo": "Incendio afecta la feria navideña más grande de Antofagasta: alrededor de 70 locales afectados",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Siegmund se convierte en el primer político de ultraderecha desde 1945 en ser electo como jefe de gobierno estatal",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Netanyahu llama a manifestarse frente al Parlamento israelí para frenar la llegada de Eisenkot al gobierno",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T00:27:14.942Z"
+  "completo_actualizado": "2026-12-09T01:53:13.361Z"
 }
