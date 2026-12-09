@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T18:00:58.556Z",
+  "actualizado": "2026-12-09T18:58:26.580Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -61,24 +61,20 @@
       "fuente": "24horas"
     },
     {
-      "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
-      "fuente": "Clarin.com"
-    },
-    {
       "titulo": "La empresa que encontró a los 33 mineros va a la quiebra tras incumplir acuerdo con acreedores por $ 5 mil millones",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Contaminación por manganeso pone al Mapocho al límite",
-      "fuente": "El Mostrador"
+      "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
+      "fuente": "Clarin.com"
     },
     {
-      "titulo": "Cerca de 700 mil peregrinos llegan al Santuario de Lo Vásquez este martes en una jornada tranquila",
-      "fuente": "BioBioChile"
+      "titulo": "DPR descarta riesgo inminente de racionamiento de agua potable en la RM tras contingencia en Los Bronces",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "El emplazamiento de Kast por contribuciones: “A aquellas personas que nos criticaron y que decían ‘yo puedo pagar’, espero que ninguno deje de pagar ahora”",
-      "fuente": "CNN Chile"
+      "titulo": "Balance preliminar por peregrinación a Lo Vásquez: Carabineros reporta más de 150 infracciones",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
@@ -89,16 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "El emplazamiento de Kast por contribuciones: “A aquellas personas que nos criticaron y que decían ‘yo puedo pagar’, espero que ninguno deje de pagar ahora”",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "Temía por su vida: revelan los últimos mensajes que Maximiliano Rosas habría enviado a su familia",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Parlamento de Israel deroga una parte clave de la reforma judicial de Netanyahu una día antes de su eventual salida del poder",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Ex Jefe de estadísticas de Perú denuncia presiones de Fujimori para alterar cifras de homicidios",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
+      "fuente": "BBC"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T18:00:58.556Z"
+  "completo_actualizado": "2026-12-09T18:58:26.580Z"
 }
