@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T06:02:43.888Z",
+  "actualizado": "2026-12-09T07:51:28.508Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,7 +57,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cambio de planes: ministra Lincolao hará pausa en su agenda para asistir a cambio de gabinete",
+      "titulo": "Quién es Guillermo Rolando, el exsubsecretario de Piñera que sucedería a Iván Poduje en Vivienda",
       "fuente": "BioBioChile"
     },
     {
@@ -81,23 +81,23 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Municipalidad de Calbuco anuncia querella contra complejo turístico de Puerto Varas tras muerte de estudiante en paseo escolar",
+      "titulo": "Pronostican 6 días de lluvia con hasta 80 mm en Chile: estas serán las regiones más afectadas por nuevo sistema frontal",
+      "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Alta concurrencia en consulado móvil de Venezuela obliga a reforzar medidas en Providencia",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caída de helicóptero en Mariquina: Fiscalía reporta una mujer con lesiones graves e instruyó alcoholemia y examen toxicológico al piloto",
-      "fuente": "La Tercera"
+      "titulo": "Turnos 7×7: nuevas reglas comenzarán a regir el 14 de diciembre",
+      "fuente": "Chile País Minero"
     },
     {
-      "titulo": "Detienen a siete conductores de buses tras peregrinación a Lo Vásquez: seis dieron positivo a drogas",
+      "titulo": "Reportan 13 heridos tras ataque contra el Kingdom Centre, emblemático edificio de la capital de Arabia Saudita",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Pentágono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Reportan 13 heridos tras ataque contra el Kingdom Centre, emblemático edificio de la capital de Arabia Saudita",
       "fuente": "La Tercera"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T06:02:43.888Z"
+  "completo_actualizado": "2026-12-09T07:51:28.508Z"
 }
