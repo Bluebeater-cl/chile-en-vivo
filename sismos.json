@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-08T23:11:55.821Z",
+ "actualizado": "2026-12-09T00:12:58.867Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-08",
  "sismos": [
   {
    "fecha": "2026-12-08",
+   "hora": "20:59:18",
+   "lugar": "67 km al SE de Sierra Gorda",
+   "profundidad": "86 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396755.html",
+   "lat": -23.44,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "20:26:53",
+   "lugar": "15 km al SO de Camiña",
+   "profundidad": "111 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396750.html",
+   "lat": -19.43,
+   "lon": -69.49
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "19:49:10",
    "lugar": "23 km al NO de San Pedro de Atacama",
    "profundidad": "125 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396746.html",
    "lat": -25.12,
    "lon": -71.19
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:07:41",
-   "lugar": "29 km al SE de Pica",
-   "profundidad": "111 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396744.html",
-   "lat": -20.73,
-   "lon": -69.22
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "16:46:45",
-   "lugar": "22 km al SO de Chañaral",
-   "profundidad": "32 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396725.html",
-   "lat": -26.44,
-   "lon": -70.82
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-08",
+   "hora": "20:59:18",
+   "lugar": "67 km al SE de Sierra Gorda",
+   "profundidad": "86 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396755.html",
+   "lat": -23.44,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "20:26:53",
+   "lugar": "15 km al SO de Camiña",
+   "profundidad": "111 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396750.html",
+   "lat": -19.43,
+   "lon": -69.49
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "19:49:10",
    "lugar": "23 km al NO de San Pedro de Atacama",
    "profundidad": "125 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396746.html",
    "lat": -25.12,
    "lon": -71.19
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:07:41",
-   "lugar": "29 km al SE de Pica",
-   "profundidad": "111 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396744.html",
-   "lat": -20.73,
-   "lon": -69.22
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "16:46:45",
-   "lugar": "22 km al SO de Chañaral",
-   "profundidad": "32 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396725.html",
-   "lat": -26.44,
-   "lon": -70.82
   }
  ]
 }
