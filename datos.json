@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T04:20:45.751Z",
+  "actualizado": "2026-12-09T06:02:43.888Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -69,12 +69,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Accidente minero en Copiapó deja una persona fallecida tras derrumbe en mina subterránea",
+      "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Apadrina una carta de Navidad en Correos de Chile: revisa cómo participar antes del 18 de diciembre",
       "fuente": "24horas"
     },
     {
-      "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
-      "fuente": "Diario Financiero"
+      "titulo": "Accidente minero fatal en Copiapó: trabajador muere tras desprendimiento de rocas en faena subterránea",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Municipalidad de Calbuco anuncia querella contra complejo turístico de Puerto Varas tras muerte de estudiante en paseo escolar",
@@ -89,15 +93,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Apadrina una carta de Navidad en Correos de Chile: revisa cómo participar antes del 18 de diciembre",
-      "fuente": "24horas"
-    },
-    {
       "titulo": "Pentágono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Siegmund se convierte en el primer político de ultraderecha desde 1945 en ser electo como jefe de gobierno estatal",
+      "titulo": "Reportan 13 heridos tras ataque contra el Kingdom Centre, emblemático edificio de la capital de Arabia Saudita",
       "fuente": "La Tercera"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-09T04:20:45.751Z"
+  "completo_actualizado": "2026-12-09T06:02:43.888Z"
 }
