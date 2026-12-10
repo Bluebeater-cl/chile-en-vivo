@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T18:35:32.872Z",
+  "actualizado": "2026-12-10T20:04:55.033Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
-      "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Caso Bellavista: Tercer implicado mató a un estudiante en 2014 en la Plaza Italia",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Benzodiacepinas: Qué efectos provoca la sustancia con la que habrían drogado a Maximiliano Rosas antes de morir",
-      "fuente": "Teletrece"
+      "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "“Ha habido un malentendido”: Quiroz sale al paso de dichos de la UDI y descarta nuevas medidas de empleo para próxima semana",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quiroz y Alvarado intervienen en pugna Dipres-Mujer tras reclamo de ministra Marín para mantener continuidad del PMG de género",
-      "fuente": "La Tercera"
+      "titulo": "Los mensajes que envió Maximiliano Rosas a su familia antes de morir",
+      "fuente": "24horas"
     },
     {
-      "titulo": "De Mapocho Pedaleable a Paseo Fluvial: tras 16 años de trámites, partirá construcción de icónica obra en Santiago",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Chubascos, tormentas eléctricas y viento: a qué hora comienza la lluvia hoy en la Región Metropolitana",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Detienen a dos turistas alemanes por fumar en Torres del Paine: uno agredió a la denunciante",
-      "fuente": "ADN Radio"
+      "titulo": "Denuncian a Anglo American ante PDI por descargas que \"amenazan suministro de agua potable\" en la RM",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Corte de Valparaíso rechaza reposición de Rabat y lo acorrala por última vez para que resuelva una reducción de condena en 24 horas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ácido en ladera, agua limpia a los desechos y medidor roto: la cifra que Anglo American debió corregir",
+      "titulo": "Chubascos, tormentas eléctricas y viento: a qué hora comienza la lluvia hoy en la Región Metropolitana",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Fumar en Torres del Paine le costará $30 millones a dos alemanes: no podrán salir de Chile hasta pagar",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"No tomen el pelo a Rusia\": Putin ofrece garantías de seguridad a Europa, pero lanza dura advertencia",
+      "titulo": "Contraloría aprueba reglamento de la Ley Uber: Estos son los nuevos requisitos para conductores y vehículos",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "A 20 años de la muerte de Pinochet: dictador pierde condena social mientras defensores ganan espacio",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Cuba responde a Rubio y dice que EEUU no tiene autoridad para aplicar un castigo colectivo a la isla",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Putin anuncia refuerzo de defensa en Kaliningrado y dice que arsenal ruso es \"superior\" al de la OTAN",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T18:35:32.872Z"
+  "completo_actualizado": "2026-12-10T20:04:55.033Z"
 }
