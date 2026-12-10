@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T21:20:55.296Z",
+  "actualizado": "2026-12-10T22:40:35.085Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,19 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Amplían detención de imputados por crimen de Maximiliano Rosas a la espera de confirmarse más delitos",
-      "fuente": "BioBioChile"
+      "titulo": "Caso Bellavista: Tercer implicado mató a un estudiante en 2014 en la Plaza Italia",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Gadi Eisenkot se convierte en primer ministro y pone fin a la era Netanyahu en Israel",
+      "titulo": "Gadi Eisenkot: quién es el general retirado que perdió un hijo en Gaza y ahora releva a Netanyahu como primer ministro de Israel",
+      "fuente": "BBC"
+    },
+    {
+      "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Juana Nazal declina asumir como subsecretaria de Vivienda en medio del recambio de autoridades del ministerio",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "“Ha habido un malentendido”: Quiroz sale al paso de dichos de la UDI y descarta nuevas medidas de empleo para próxima semana",
+      "titulo": "Giannini entra en modo contralora: Seguridad accede al listado de prófugos y arremete con cruce de datos para fiscalizar",
       "fuente": "La Tercera"
     },
     {
@@ -73,11 +73,7 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "\"Mi hijo también importaba\": la carta de madre de Julio César tras avances en caso Maximiliano Rosas",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Chubascos, tormentas eléctricas y viento: a qué hora comienza la lluvia hoy en la Región Metropolitana",
+      "titulo": "“Ha habido un malentendido”: Quiroz sale al paso de dichos de la UDI y descarta nuevas medidas de empleo para próxima semana",
       "fuente": "La Tercera"
     },
     {
@@ -85,11 +81,15 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Contraloría aprueba reglamento de la Ley Uber: Estos son los nuevos requisitos para conductores y vehículos",
-      "fuente": "CNN Chile"
+      "titulo": "Contraloría toma razón del reglamento de la Ley Uber, paso clave para su entrada en vigencia",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Corte de Valparaíso rechaza reposición de Rabat y lo acorrala por última vez para que resuelva una reducción de condena en 24 horas",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "“Estoy a tu disposición amigo, para lo que necesites”: los chats con Yáber que elevan la presión contra la fiscal de la Corte de Santiago",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T21:20:55.296Z"
+  "completo_actualizado": "2026-12-10T22:40:35.085Z"
 }
