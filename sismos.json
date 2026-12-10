@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-09T23:46:49.179Z",
+ "actualizado": "2026-12-10T00:51:21.785Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-09",
  "sismos": [
   {
    "fecha": "2026-12-09",
+   "hora": "20:39:59",
+   "lugar": "25 km al SE de Cobquecura",
+   "profundidad": "38 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396902.html",
+   "lat": -36.33,
+   "lon": -72.66
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "19:55:34",
    "lugar": "163 km al NO de Constitución",
    "profundidad": "31 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396887.html",
    "lat": -29.36,
    "lon": -70.6
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "14:53:41",
-   "lugar": "31 km al N de Camiña",
-   "profundidad": "92 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396866.html",
-   "lat": -19.04,
-   "lon": -69.48
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-09",
+   "hora": "20:39:59",
+   "lugar": "25 km al SE de Cobquecura",
+   "profundidad": "38 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396902.html",
+   "lat": -36.33,
+   "lon": -72.66
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "19:55:34",
    "lugar": "163 km al NO de Constitución",
    "profundidad": "31 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396887.html",
    "lat": -29.36,
    "lon": -70.6
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "14:53:41",
-   "lugar": "31 km al N de Camiña",
-   "profundidad": "92 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396866.html",
-   "lat": -19.04,
-   "lon": -69.48
   }
  ]
 }
