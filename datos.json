@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T13:50:53.734Z",
+  "actualizado": "2026-12-10T15:33:50.297Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,31 +57,31 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | El perfil del último detenido en caso Bellavista: Pasó por el Sename, cursó hasta tercero básico y empezó a delinquir a los 8 años",
-      "fuente": "Teletrece"
+      "titulo": "Caso Maximiliano Rosas: quién es el tercer detenido en Argentina junto a los hermanos Ñanco",
+      "fuente": "24horas"
     },
     {
-      "titulo": "Ministro Quiroz: “Las cosas van a cambiar si uno emprende los caminos con disciplina, se levanta temprano a trabajar y se va tarde hasta que la pega queda hecha”",
-      "fuente": "CNN Chile"
+      "titulo": "De Mapocho Pedaleable a Paseo Fluvial: tras 16 años de trámites, partirá construcción de icónica obra en Santiago",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Chile confirma reclamo a Argentina por incursión militar en Campos de Hielo Sur que tensiona relación",
-      "fuente": "BioBioChile"
+      "titulo": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Gobierno instalará punto de control en Campos de Hielo Sur y Cancillería revela reclamo contra Argentina por ejercicios militares",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Experto por manganeso en el río Mapocho: ¿Qué efectos puede tener en la salud y qué precauciones tomar?",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Santiago tendrá un fin de semana con lluvias, vientos y posibles tormentas",
-      "fuente": "Cooperativa"
+      "titulo": "Chubascos, tormentas eléctricas y viento: a qué hora comienza la lluvia hoy en la Región Metropolitana",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Hombre queda grave tras ser baleado en la cabeza en Colina: familia no quiso denunciar el hecho",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "ANEF cifra en más de 2.000 los despidos en el sector público y no descartan posibles movilizaciones",
+      "titulo": "Quiroz desmiente medidas de reactivación anunciadas por la UDI: \"Yo creo que hubo un malentendido\"",
       "fuente": "BioBioChile"
     },
     {
@@ -89,7 +89,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
+      "titulo": "ANEF cifra en más de 2.000 los despidos en el sector público y no descartan posibles movilizaciones",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T13:50:53.734Z"
+  "completo_actualizado": "2026-12-10T15:33:50.297Z"
 }
