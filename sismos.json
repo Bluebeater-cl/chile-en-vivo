@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-10T06:11:35.131Z",
+ "actualizado": "2026-12-10T08:11:07.392Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-10",
  "sismos": [
   {
    "fecha": "2026-12-10",
+   "hora": "04:51:39",
+   "lugar": "36 km al SO de Ollagüe",
+   "profundidad": "121 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396951.html",
+   "lat": -21.49,
+   "lon": -68.45
+  },
+  {
+   "fecha": "2026-12-10",
    "hora": "02:52:34",
    "lugar": "75 km al NE de Vallenar",
    "profundidad": "71 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396943.html",
    "lat": -20.86,
    "lon": -69.23
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "02:30:12",
-   "lugar": "37 km al E de Ollagüe",
-   "profundidad": "244 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396942.html",
-   "lat": -21.09,
-   "lon": -67.92
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-10",
+   "hora": "04:51:39",
+   "lugar": "36 km al SO de Ollagüe",
+   "profundidad": "121 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396951.html",
+   "lat": -21.49,
+   "lon": -68.45
+  },
+  {
+   "fecha": "2026-12-10",
    "hora": "02:52:34",
    "lugar": "75 km al NE de Vallenar",
    "profundidad": "71 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396943.html",
    "lat": -20.86,
    "lon": -69.23
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "02:30:12",
-   "lugar": "37 km al E de Ollagüe",
-   "profundidad": "244 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396942.html",
-   "lat": -21.09,
-   "lon": -67.92
   }
  ]
 }
