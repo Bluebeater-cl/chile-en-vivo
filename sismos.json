@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-10T08:11:07.392Z",
+ "actualizado": "2026-12-10T10:16:06.453Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-10",
  "sismos": [
   {
    "fecha": "2026-12-10",
-   "hora": "04:51:39",
-   "lugar": "36 km al SO de Ollagüe",
-   "profundidad": "121 km",
+   "hora": "07:04:16",
+   "lugar": "22 km al O de Ollagüe",
+   "profundidad": "132 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396951.html",
-   "lat": -21.49,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396968.html",
+   "lat": -21.29,
    "lon": -68.45
   },
   {
    "fecha": "2026-12-10",
-   "hora": "02:52:34",
-   "lugar": "75 km al NE de Vallenar",
-   "profundidad": "71 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396946.html",
-   "lat": -28.06,
-   "lon": -70.26
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "02:35:04",
-   "lugar": "40 km al O de Navidad",
-   "profundidad": "24 km",
+   "hora": "06:41:57",
+   "lugar": "22 km al O de Sierra Gorda",
+   "profundidad": "76 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396945.html",
-   "lat": -33.85,
-   "lon": -72.24
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396965.html",
+   "lat": -22.85,
+   "lon": -69.53
   },
   {
    "fecha": "2026-12-10",
-   "hora": "02:34:48",
-   "lugar": "42 km al S de Pica",
-   "profundidad": "110 km",
-   "magnitud": 3.1,
+   "hora": "05:55:24",
+   "lugar": "70 km al E de Combarbalá",
+   "profundidad": "17 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396943.html",
-   "lat": -20.86,
-   "lon": -69.23
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396961.html",
+   "lat": -31.23,
+   "lon": -70.27
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "05:42:49",
+   "lugar": "81 km al O de Arica",
+   "profundidad": "15 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396960.html",
+   "lat": -18.63,
+   "lon": -71.08
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-10",
-   "hora": "04:51:39",
-   "lugar": "36 km al SO de Ollagüe",
-   "profundidad": "121 km",
+   "hora": "07:04:16",
+   "lugar": "22 km al O de Ollagüe",
+   "profundidad": "132 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396951.html",
-   "lat": -21.49,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396968.html",
+   "lat": -21.29,
    "lon": -68.45
   },
   {
    "fecha": "2026-12-10",
-   "hora": "02:52:34",
-   "lugar": "75 km al NE de Vallenar",
-   "profundidad": "71 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396946.html",
-   "lat": -28.06,
-   "lon": -70.26
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "02:35:04",
-   "lugar": "40 km al O de Navidad",
-   "profundidad": "24 km",
+   "hora": "06:41:57",
+   "lugar": "22 km al O de Sierra Gorda",
+   "profundidad": "76 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396945.html",
-   "lat": -33.85,
-   "lon": -72.24
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396965.html",
+   "lat": -22.85,
+   "lon": -69.53
   },
   {
    "fecha": "2026-12-10",
-   "hora": "02:34:48",
-   "lugar": "42 km al S de Pica",
-   "profundidad": "110 km",
-   "magnitud": 3.1,
+   "hora": "05:55:24",
+   "lugar": "70 km al E de Combarbalá",
+   "profundidad": "17 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396943.html",
-   "lat": -20.86,
-   "lon": -69.23
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396961.html",
+   "lat": -31.23,
+   "lon": -70.27
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "05:42:49",
+   "lugar": "81 km al O de Arica",
+   "profundidad": "15 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396960.html",
+   "lat": -18.63,
+   "lon": -71.08
   }
  ]
 }
