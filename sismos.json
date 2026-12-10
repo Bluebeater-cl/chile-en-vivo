@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-10T16:49:05.408Z",
+ "actualizado": "2026-12-10T18:15:14.769Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-10",
  "sismos": [
   {
    "fecha": "2026-12-10",
-   "hora": "12:47:14",
-   "lugar": "66 km al O de Ollagüe",
-   "profundidad": "118 km",
+   "hora": "14:32:39",
+   "lugar": "39 km al SO de Ollagüe",
+   "profundidad": "136 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397005.html",
-   "lat": -21.39,
-   "lon": -68.86
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397020.html",
+   "lat": -21.5,
+   "lon": -68.47
   },
   {
    "fecha": "2026-12-10",
-   "hora": "12:08:43",
-   "lugar": "15 km al N de La Serena",
-   "profundidad": "47 km",
+   "hora": "14:31:14",
+   "lugar": "64 km al E de Ollagüe",
+   "profundidad": "205 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397017.html",
+   "lat": -21.11,
+   "lon": -67.65
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "14:17:45",
+   "lugar": "35 km al SE de Pica",
+   "profundidad": "85 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397004.html",
-   "lat": -29.77,
-   "lon": -71.21
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397015.html",
+   "lat": -20.76,
+   "lon": -69.16
   },
   {
    "fecha": "2026-12-10",
-   "hora": "11:45:30",
-   "lugar": "194 km al E de San Pedro de Atacama",
-   "profundidad": "300 km",
-   "magnitud": 3.3,
+   "hora": "13:56:50",
+   "lugar": "60 km al E de Socaire",
+   "profundidad": "251 km",
+   "magnitud": 4.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397000.html",
-   "lat": -22.39,
-   "lon": -66.4
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "11:12:38",
-   "lugar": "66 km al O de Valparaíso",
-   "profundidad": "16 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396997.html",
-   "lat": -33.16,
-   "lon": -72.31
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397009.html",
+   "lat": -23.69,
+   "lon": -67.32
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-10",
-   "hora": "12:47:14",
-   "lugar": "66 km al O de Ollagüe",
-   "profundidad": "118 km",
+   "hora": "14:32:39",
+   "lugar": "39 km al SO de Ollagüe",
+   "profundidad": "136 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397005.html",
-   "lat": -21.39,
-   "lon": -68.86
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397020.html",
+   "lat": -21.5,
+   "lon": -68.47
   },
   {
    "fecha": "2026-12-10",
-   "hora": "12:08:43",
-   "lugar": "15 km al N de La Serena",
-   "profundidad": "47 km",
+   "hora": "14:31:14",
+   "lugar": "64 km al E de Ollagüe",
+   "profundidad": "205 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397017.html",
+   "lat": -21.11,
+   "lon": -67.65
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "14:17:45",
+   "lugar": "35 km al SE de Pica",
+   "profundidad": "85 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397004.html",
-   "lat": -29.77,
-   "lon": -71.21
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397015.html",
+   "lat": -20.76,
+   "lon": -69.16
   },
   {
    "fecha": "2026-12-10",
-   "hora": "11:45:30",
-   "lugar": "194 km al E de San Pedro de Atacama",
-   "profundidad": "300 km",
-   "magnitud": 3.3,
+   "hora": "13:56:50",
+   "lugar": "60 km al E de Socaire",
+   "profundidad": "251 km",
+   "magnitud": 4.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397000.html",
-   "lat": -22.39,
-   "lon": -66.4
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "11:12:38",
-   "lugar": "66 km al O de Valparaíso",
-   "profundidad": "16 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396997.html",
-   "lat": -33.16,
-   "lon": -72.31
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397009.html",
+   "lat": -23.69,
+   "lon": -67.32
   }
  ]
 }
