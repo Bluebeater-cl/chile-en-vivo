@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T00:53:56.508Z",
+  "actualizado": "2026-12-10T02:45:08.182Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,7 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Cae tercer implicado en asesinato de Maximiliano Rosas: cometió homicidio en Plaza Italia hace 12 años",
+      "titulo": "Deportes Antofagasta vs San Luis: A qué hora y dónde ver la FINAL de la liguilla",
+      "fuente": "TVN"
+    },
+    {
+      "titulo": "EXCLUSIVO | El perfil del último detenido en caso Bellavista: Pasó por el Sename, cursó hasta tercero básico y empezó a delinquir a los 8 años",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Alerta por soberanía en Campo de Hielo: piden sesión secreta por incursión militar y turistas ilegales",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
       "fuente": "BioBioChile"
     },
     {
@@ -61,27 +73,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
-      "fuente": "Clarin.com"
-    },
-    {
-      "titulo": "La empresa que encontró a los 33 mineros va a la quiebra tras incumplir acuerdo con acreedores por $ 5 mil millones",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El emplazamiento de Kast por contribuciones: “A aquellas personas que nos criticaron y que decían ‘yo puedo pagar’, espero que ninguno deje de pagar ahora”",
+      "titulo": "Ministro Quiroz: “Las cosas van a cambiar si uno emprende los caminos con disciplina, se levanta temprano a trabajar y se va tarde hasta que la pega queda hecha”",
       "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Contaminación por manganeso pone al Mapocho al límite",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La abogada que asume como nueva jefa de gabinete de Rabat tras la crisis por las rebajas de condena",
+      "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
       "fuente": "La Tercera"
     },
     {
@@ -93,12 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Parlamento de Israel votará el jueves sobre el gobierno de Eisenkot",
-      "fuente": "dw.com"
+      "titulo": "Varios estados alemanes impulsan una moción para examinar una posible prohibición de AfD",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Ex Jefe de estadísticas de Perú denuncia presiones de Fujimori para alterar cifras de homicidios",
-      "fuente": "BioBioChile"
+      "titulo": "Parlamento de Israel votará el jueves sobre el gobierno de Eisenkot",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T00:53:56.508Z"
+  "completo_actualizado": "2026-12-10T02:45:08.182Z"
 }
