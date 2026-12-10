@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T08:31:35.599Z",
+  "actualizado": "2026-12-10T10:27:51.571Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "El ajuste de última hora de Lincolao para estar en el cambio de gabinete tras malestar de La Moneda por su foto con Poduje",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "EXCLUSIVO | El perfil del último detenido en caso Bellavista: Pasó por el Sename, cursó hasta tercero básico y empezó a delinquir a los 8 años",
       "fuente": "Teletrece"
     },
@@ -61,20 +65,16 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "El ajuste de última hora de Lincolao para estar en el cambio de gabinete tras malestar de La Moneda por su foto con Poduje",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Doctrina Lincolao para IA en Chile es chipe libre para hoy y cobro para mañana",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Ministro Quiroz: “Las cosas van a cambiar si uno emprende los caminos con disciplina, se levanta temprano a trabajar y se va tarde hasta que la pega queda hecha”",
-      "fuente": "CNN Chile"
+      "titulo": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Fueron en bicicleta y terminaron caminando o escuchando a un DJ en el túnel: el lado B de una nueva peregrinación a Lo Vásquez",
       "fuente": "The Clinic"
+    },
+    {
+      "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Chile confirma reclamo a Argentina por incursión militar en Campos de Hielo Sur que tensiona relación",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Alerta mundial por ébola: Minsal establece restricciones fronterizas y cuarentenas en Chile",
       "fuente": "24horas"
     },
     {
-      "titulo": "Ministros de AfD en Sajonia-Anhalt son exdirigentes neonazis, pese al rechazo oficial del partido",
-      "fuente": "DW.com"
+      "titulo": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Pentágono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "\"Es 1933 de nuevo\": comunidad judía alerta sobre llegada de AfD al Gobierno regional en Sajonia-Anhalt",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T08:31:35.599Z"
+  "completo_actualizado": "2026-12-10T10:27:51.571Z"
 }
