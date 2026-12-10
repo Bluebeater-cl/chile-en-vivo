@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T06:17:50.810Z",
+  "actualizado": "2026-12-10T08:31:35.599Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Doctrina Lincolao para IA en Chile es chipe libre para hoy y cobro para mañana",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Ministro Quiroz: “Las cosas van a cambiar si uno emprende los caminos con disciplina, se levanta temprano a trabajar y se va tarde hasta que la pega queda hecha”",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "La apuesta de Arauco por las paltas: forestal del grupo Angelini se alía con MBI para desarrollar negocio agrícola",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
-      "fuente": "El Mostrador"
+      "titulo": "Fueron en bicicleta y terminaron caminando o escuchando a un DJ en el túnel: el lado B de una nueva peregrinación a Lo Vásquez",
+      "fuente": "The Clinic"
     },
     {
       "titulo": "Chile confirma reclamo a Argentina por incursión militar en Campos de Hielo Sur que tensiona relación",
@@ -89,16 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
-      "fuente": "BioBioChile"
+      "titulo": "Alerta mundial por ébola: Minsal establece restricciones fronterizas y cuarentenas en Chile",
+      "fuente": "24horas"
     },
     {
       "titulo": "Ministros de AfD en Sajonia-Anhalt son exdirigentes neonazis, pese al rechazo oficial del partido",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Atentado con dron contra el presidente de Colombia mató a dos personas",
-      "fuente": "Cooperativa"
+      "titulo": "Pentágono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T06:17:50.810Z"
+  "completo_actualizado": "2026-12-10T08:31:35.599Z"
 }
