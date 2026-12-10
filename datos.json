@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T04:29:01.610Z",
+  "actualizado": "2026-12-10T06:17:50.810Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
-      "fuente": "BioBioChile"
+      "titulo": "Experto por manganeso en el río Mapocho: ¿Qué efectos puede tener en la salud y qué precauciones tomar?",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "El ajuste de última hora de Lincolao para estar en el cambio de gabinete tras malestar de La Moneda por su foto con Poduje",
@@ -69,15 +69,19 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Arrau destaca baja de delitos en Bellavista respecto a 2025, pero admite que “es insuficiente” ante casos graves",
-      "fuente": "La Tercera"
+      "titulo": "La apuesta de Arauco por las paltas: forestal del grupo Angelini se alía con MBI para desarrollar negocio agrícola",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Alerta por soberanía en Campo de Hielo: piden sesión secreta por incursión militar y turistas ilegales",
+      "titulo": "Chile confirma reclamo a Argentina por incursión militar en Campos de Hielo Sur que tensiona relación",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "ANEF cifra en más de 2.000 los despidos en el sector público y no descartan posibles movilizaciones",
       "fuente": "BioBioChile"
     },
     {
@@ -85,11 +89,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "ANEF cifra en más de 2.000 los despidos en el sector público y no descartan posibles movilizaciones",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Naveillán (PNL) aprueba regular casinos online y cuestiona cobro de impuestos antes de aprobar una ley",
+      "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
       "fuente": "BioBioChile"
     },
     {
@@ -97,7 +97,7 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Atentado con dron contra el presidente de Colombia mató a una mujer",
+      "titulo": "Atentado con dron contra el presidente de Colombia mató a dos personas",
       "fuente": "Cooperativa"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T04:29:01.610Z"
+  "completo_actualizado": "2026-12-10T06:17:50.810Z"
 }
