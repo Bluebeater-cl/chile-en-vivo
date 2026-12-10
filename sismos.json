@@ -1,53 +1,8 @@
 {
- "actualizado": "2026-12-10T02:41:36.679Z",
+ "actualizado": "2026-12-10T04:25:41.591Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-09",
- "sismos": [
-  {
-   "fecha": "2026-12-09",
-   "hora": "23:25:52",
-   "lugar": "50 km al O de Tongoy",
-   "profundidad": "24 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396924.html",
-   "lat": -30.18,
-   "lon": -72.01
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "23:09:32",
-   "lugar": "29 km al NO de Socaire",
-   "profundidad": "148 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396921.html",
-   "lat": -23.37,
-   "lon": -68.04
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "20:39:59",
-   "lugar": "25 km al SE de Cobquecura",
-   "profundidad": "38 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396902.html",
-   "lat": -36.33,
-   "lon": -72.66
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "19:55:34",
-   "lugar": "163 km al NO de Constitución",
-   "profundidad": "31 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396899.html",
-   "lat": -34.61,
-   "lon": -73.97
-  }
- ],
+ "hoy": "2026-12-10",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-09",
