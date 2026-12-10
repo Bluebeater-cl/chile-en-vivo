@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T12:05:37.719Z",
+  "actualizado": "2026-12-10T13:50:53.734Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,35 +53,31 @@
   ],
   "noticias": [
     {
+      "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "EXCLUSIVO | El perfil del último detenido en caso Bellavista: Pasó por el Sename, cursó hasta tercero básico y empezó a delinquir a los 8 años",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Kast llama al orden a su gabinete tras salida de Poduje y separa la vocería de Interior en nuevo ajuste ministerial",
-      "fuente": "La Tercera"
+      "titulo": "Ministro Quiroz: “Las cosas van a cambiar si uno emprende los caminos con disciplina, se levanta temprano a trabajar y se va tarde hasta que la pega queda hecha”",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Chile confirma reclamo a Argentina por incursión militar en Campos de Hielo Sur que tensiona relación",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Experto por manganeso en el río Mapocho: ¿Qué efectos puede tener en la salud y qué precauciones tomar?",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
+      "titulo": "Santiago tendrá un fin de semana con lluvias, vientos y posibles tormentas",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "“Va a ser intenso”: anuncian lluvias fuertes para Santiago este día",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Fueron en bicicleta y terminaron caminando o escuchando a un DJ en el túnel: el lado B de una nueva peregrinación a Lo Vásquez",
-      "fuente": "The Clinic"
-    },
-    {
       "titulo": "Hombre queda grave tras ser baleado en la cabeza en Colina: familia no quiso denunciar el hecho",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Chile confirma reclamo a Argentina por incursión militar en Campos de Hielo Sur que tensiona relación",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Pentágono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
-      "fuente": "La Tercera"
+      "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Es 1933 de nuevo\": comunidad judía alerta sobre llegada de AfD al Gobierno regional en Sajonia-Anhalt",
-      "fuente": "DW.com"
+      "titulo": "\"No tomen el pelo a Rusia\": Putin ofrece garantías de seguridad a Europa, pero lanza dura advertencia",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "55 detenidos en operativo internacional contra redes para drogar y violar mujeres con \"patrón Pelicot\"",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T12:05:37.719Z"
+  "completo_actualizado": "2026-12-10T13:50:53.734Z"
 }
