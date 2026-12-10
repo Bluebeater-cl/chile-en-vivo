@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T02:45:08.182Z",
+  "actualizado": "2026-12-10T04:29:01.610Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,16 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Deportes Antofagasta vs San Luis: A qué hora y dónde ver la FINAL de la liguilla",
-      "fuente": "TVN"
-    },
-    {
       "titulo": "EXCLUSIVO | El perfil del último detenido en caso Bellavista: Pasó por el Sename, cursó hasta tercero básico y empezó a delinquir a los 8 años",
       "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Alerta por soberanía en Campo de Hielo: piden sesión secreta por incursión militar y turistas ilegales",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Manganeso 12 veces sobre el límite y ácido al río: cómo Anglo American terminó contaminando el Mapocho",
@@ -77,7 +69,15 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Incautan 2,6 toneladas de droga en operativos en Antofagasta: uno incluyó persecución y disparos",
+      "titulo": "Arrau destaca baja de delitos en Bellavista respecto a 2025, pero admite que “es insuficiente” ante casos graves",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Peregrinación a Lo Vásquez 2026: cortes de calles, cierre de Ruta 68, horarios y desvíos",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Alerta por soberanía en Campo de Hielo: piden sesión secreta por incursión militar y turistas ilegales",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Complicidad, bromas y críticas a Kast: el nuevo encuentro de Boric y Bachelet a días de su cara a cara con la oposición",
-      "fuente": "La Tercera"
+      "titulo": "Naveillán (PNL) aprueba regular casinos online y cuestiona cobro de impuestos antes de aprobar una ley",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Varios estados alemanes impulsan una moción para examinar una posible prohibición de AfD",
+      "titulo": "Ministros de AfD en Sajonia-Anhalt son exdirigentes neonazis, pese al rechazo oficial del partido",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Parlamento de Israel votará el jueves sobre el gobierno de Eisenkot",
-      "fuente": "DW.com"
+      "titulo": "Atentado con dron contra el presidente de Colombia mató a una mujer",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T02:45:08.182Z"
+  "completo_actualizado": "2026-12-10T04:29:01.610Z"
 }
