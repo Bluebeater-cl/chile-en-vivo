@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-10T10:16:06.453Z",
+ "actualizado": "2026-12-10T11:56:57.843Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-10",
  "sismos": [
   {
    "fecha": "2026-12-10",
-   "hora": "07:04:16",
-   "lugar": "22 km al O de Ollagüe",
-   "profundidad": "132 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396968.html",
-   "lat": -21.29,
-   "lon": -68.45
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "06:41:57",
-   "lugar": "22 km al O de Sierra Gorda",
-   "profundidad": "76 km",
+   "hora": "08:46:25",
+   "lugar": "21 km al E de Mina Collahuasi",
+   "profundidad": "33 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396965.html",
-   "lat": -22.85,
-   "lon": -69.53
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396981.html",
+   "lat": -20.81,
+   "lon": -68.46
   },
   {
    "fecha": "2026-12-10",
-   "hora": "05:55:24",
-   "lugar": "70 km al E de Combarbalá",
-   "profundidad": "17 km",
-   "magnitud": 2.9,
+   "hora": "08:15:16",
+   "lugar": "36 km al O de Coronel",
+   "profundidad": "25 km",
+   "magnitud": 3.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396961.html",
-   "lat": -31.23,
-   "lon": -70.27
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396976.html",
+   "lat": -36.96,
+   "lon": -73.54
   },
   {
    "fecha": "2026-12-10",
-   "hora": "05:42:49",
-   "lugar": "81 km al O de Arica",
-   "profundidad": "15 km",
-   "magnitud": 2.5,
+   "hora": "08:08:45",
+   "lugar": "246 km al SE de Puerto Williams",
+   "profundidad": "20 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396960.html",
-   "lat": -18.63,
-   "lon": -71.08
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396975.html",
+   "lat": -57.06,
+   "lon": -66.45
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "07:40:32",
+   "lugar": "6 km al E de Ollagüe",
+   "profundidad": "186 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396972.html",
+   "lat": -21.22,
+   "lon": -68.2
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-10",
-   "hora": "07:04:16",
-   "lugar": "22 km al O de Ollagüe",
-   "profundidad": "132 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396968.html",
-   "lat": -21.29,
-   "lon": -68.45
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "06:41:57",
-   "lugar": "22 km al O de Sierra Gorda",
-   "profundidad": "76 km",
+   "hora": "08:46:25",
+   "lugar": "21 km al E de Mina Collahuasi",
+   "profundidad": "33 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396965.html",
-   "lat": -22.85,
-   "lon": -69.53
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396981.html",
+   "lat": -20.81,
+   "lon": -68.46
   },
   {
    "fecha": "2026-12-10",
-   "hora": "05:55:24",
-   "lugar": "70 km al E de Combarbalá",
-   "profundidad": "17 km",
-   "magnitud": 2.9,
+   "hora": "08:15:16",
+   "lugar": "36 km al O de Coronel",
+   "profundidad": "25 km",
+   "magnitud": 3.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396961.html",
-   "lat": -31.23,
-   "lon": -70.27
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396976.html",
+   "lat": -36.96,
+   "lon": -73.54
   },
   {
    "fecha": "2026-12-10",
-   "hora": "05:42:49",
-   "lugar": "81 km al O de Arica",
-   "profundidad": "15 km",
-   "magnitud": 2.5,
+   "hora": "08:08:45",
+   "lugar": "246 km al SE de Puerto Williams",
+   "profundidad": "20 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396960.html",
-   "lat": -18.63,
-   "lon": -71.08
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396975.html",
+   "lat": -57.06,
+   "lon": -66.45
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "07:40:32",
+   "lugar": "6 km al E de Ollagüe",
+   "profundidad": "186 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396972.html",
+   "lat": -21.22,
+   "lon": -68.2
   }
  ]
 }
