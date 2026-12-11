@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-11T14:57:55.554Z",
+ "actualizado": "2026-12-11T16:23:56.206Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-11",
  "sismos": [
   {
    "fecha": "2026-12-11",
+   "hora": "11:59:48",
+   "lugar": "67 km al NE de Calama",
+   "profundidad": "123 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397154.html",
+   "lat": -21.94,
+   "lon": -68.62
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "11:55:57",
+   "lugar": "52 km al NE de Calama",
+   "profundidad": "108 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397153.html",
+   "lat": -22.12,
+   "lon": -68.6
+  },
+  {
+   "fecha": "2026-12-11",
    "hora": "11:39:55",
    "lugar": "85 km al E de Colchane",
    "profundidad": "221 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397138.html",
    "lat": -23.98,
    "lon": -67.32
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "08:33:53",
-   "lugar": "83 km al SE de Socaire",
-   "profundidad": "222 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397137.html",
-   "lat": -23.95,
-   "lon": -67.17
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "07:25:24",
-   "lugar": "14 km al N de Concepción",
-   "profundidad": "26 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397135.html",
-   "lat": -36.71,
-   "lon": -73.06
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-11",
+   "hora": "11:59:48",
+   "lugar": "67 km al NE de Calama",
+   "profundidad": "123 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397154.html",
+   "lat": -21.94,
+   "lon": -68.62
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "11:55:57",
+   "lugar": "52 km al NE de Calama",
+   "profundidad": "108 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397153.html",
+   "lat": -22.12,
+   "lon": -68.6
+  },
+  {
+   "fecha": "2026-12-11",
    "hora": "11:39:55",
    "lugar": "85 km al E de Colchane",
    "profundidad": "221 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397138.html",
    "lat": -23.98,
    "lon": -67.32
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "08:33:53",
-   "lugar": "83 km al SE de Socaire",
-   "profundidad": "222 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397137.html",
-   "lat": -23.95,
-   "lon": -67.17
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "07:25:24",
-   "lugar": "14 km al N de Concepción",
-   "profundidad": "26 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397135.html",
-   "lat": -36.71,
-   "lon": -73.06
   }
  ]
 }
