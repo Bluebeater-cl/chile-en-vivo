@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T09:55:41.089Z",
+  "actualizado": "2026-12-11T11:24:15.887Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
+      "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Crece disputa de socios chilenos de aseguradora Continental: rol de árbitro designado agita el conflicto",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Los registros del tercer detenido, un año antes del crimen de Maximiliano Rosas",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Parlamento de Israel aprueba el nombramiento de Eisenkot como primer ministro",
       "fuente": "DW.com"
     },
     {
-      "titulo": "La particular pulsera que llamó la atención en salida de Iván Poduje del gabinete",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Tribunal amplía detención de los tres sospechosos del crimen de Maximiliano Rosas y formalización será este viernes",
+      "titulo": "Chubascos, tormentas eléctricas y viento: a qué hora comienza la lluvia hoy en la Región Metropolitana",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Denuncian a Anglo American ante PDI por descargas que \"amenazan suministro de agua potable\" en la RM",
+      "titulo": "El dilema del cobre y el agua en Chile: un vertido minero paraliza plantas de agua en Santiago",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Nuevo homicidio en Melipilla: hombre muere tras ataque a tiros en plena vía pública",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Experto ante llegada de sistema frontal: Hay que prepararse para el peor escenario",
+      "titulo": "Fiscalía Anticorrupción confirma indagatoria contra Iván Poduje por presuntas irregularidades en reconstrucción de El Olivar",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "\"¿Si tomamos una cerveza?\": cómo captaban a sus víctimas los acusados del crimen de Maximiliano Rosas",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Los drogaron y simularon ayudarlos ante la crisis de salud: el 'método' Ñanco que terminó con la vida del estudiante UC",
-      "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "Poduje y otras autoridades están como imputados tras querella de empresa por reconstrucción en Viña",
+      "titulo": "Delincuentes atan a dentista y fingen ser sus pacientes para evitar detención en La Reina",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Turistas alemanes formalizados por fumar en Torres del Paine deberán donar $30 millones a Bomberos antes de salir del país",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Adultos mayores de Atacama podrán dejar de pagar contribuciones: conoce los requisitos y cómo solicitar el beneficio",
-      "fuente": "NOSTÁLGICA cl"
-    },
-    {
-      "titulo": "TC desestima ofensiva contra el INDH y da 3 días al Gobierno para aclarar impugnación de 25 glosas",
-      "fuente": "El Mostrador"
+      "titulo": "Muere Punch, el mono japonés abandonado al nacer que se viralizó junto a su peluche",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Guardia iraní asegura que derrotará el bloqueo naval de EEUU tras fracaso del cerco aéreo y terrestre",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Putin anuncia refuerzo de defensa en Kaliningrado y dice que arsenal ruso es \"superior\" al de la OTAN",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-11T09:55:41.089Z"
+  "completo_actualizado": "2026-12-11T11:24:15.887Z"
 }
