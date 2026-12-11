@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T17:50:34.615Z",
+  "actualizado": "2026-12-11T18:56:46.773Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,27 +53,31 @@
   ],
   "noticias": [
     {
-      "titulo": "Crimen de Maximiliano Rosas: Hermanos Ñanco niegan haberlo drogado y justifican huida a Argentina",
-      "fuente": "Cooperativa"
+      "titulo": "Crimen de Maximiliano Rosas: decretan prisión preventiva para los tres imputados",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Reforma migratoria: gobierno mide fuerzas con Mirosevic y oficialismo evalúa votarla en sala sin informe de Constitución",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Gremio de jueces se lanza contra libertarios por anuncio de acusaciones contra supremos: “Los vamos a defender”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Abogado de 4 alumnos de Colegio Alemán niega actos de connotación sexual contra estudiante agredido",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Arenas señala que mientras Mirosevic presida la Comisión de Constitución “todos los inmigrantes ilegales pueden dormir en paz”",
+      "titulo": "Suprema deja firme condena contra alcalde Cicardini y da luz verde a multa por más de $ 600 millones tras irregularidades en Copiapó",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno instalará punto de control en Campos de Hielo Sur y Cancillería revela reclamo contra Argentina por ejercicios militares",
-      "fuente": "La Tercera"
+      "titulo": "Senado sesionará en Cancillería por ingresos irregulares de militares en Campos de Hielo Sur",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "“Ha habido un malentendido”: Quiroz sale al paso de dichos de la UDI y descarta nuevas medidas de empleo para próxima semana",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Declaran alerta amarilla para 10 comunas de la RM por lluvias, tormentas eléctricas y riesgo de aluviones",
       "fuente": "La Tercera"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Decretan alerta amarilla en 10 comunas de la RM ante pronóstico de lluvias, granizo y tormentas eléctricas: ¿Cuáles son?",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Eisenkot llama a la unidad de Israel en sus primeras horas como primer ministro",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Cuál fue la causa de muerte de Punch, el monito viral que se robó el corazón de Internet",
-      "fuente": "La Tercera"
+      "titulo": "Niño de 12 años acusado de asesinar a golpes a chef en Nueva York habría pedido perdón desde prisión",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-11T17:50:34.615Z"
+  "completo_actualizado": "2026-12-11T18:56:46.773Z"
 }
