@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T23:53:35.479Z",
+  "actualizado": "2026-12-11T01:04:17.731Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,12 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Caso Bellavista: Tercer implicado mató a un estudiante en 2014 en la Plaza Italia",
-      "fuente": "Cooperativa"
+      "titulo": "Amplían detención de imputados por crimen de Maximiliano Rosas a la espera de confirmarse más delitos",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Eisenkot derroca a Netanyahu en histórica votación israelí",
-      "fuente": "La Tercera"
+      "titulo": "Gadi Eisenkot: quién es el general retirado que perdió un hijo en Gaza y ahora releva a Netanyahu como primer ministro de Israel",
+      "fuente": "BBC"
+    },
+    {
+      "titulo": "“Mi hijo también importaba”: Madre de estudiante asesinado en 2024 emplaza a Kast tras detenciones por crimen de Maximiliano Rosas",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Giannini entra en modo contralora: Seguridad accede al listado de prófugos y arremete con cruce de datos para fiscalizar",
@@ -73,32 +77,28 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "“La UDI se va a oponer a una idea como esa”: Ramírez descarta que su partido apoye retiro de fondos propuesto por el PDG",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Detienen a dos turistas alemanes por fumar en Torres del Paine: uno agredió a la denunciante",
       "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Presidente Kast encabeza investidura de 91 nuevos oficiales de la Armada en Valparaíso",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Declaran Alerta Amarilla en 10 comunas de la RM por riesgo de aluviones, granizos y tormenta eléctrica",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ley Uber tiene reglamento: los cambios al sistema tras aprobación de Contraloría",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Denuncian a Anglo American ante PDI por descargas que \"amenazan suministro de agua potable\" en la RM",
-      "fuente": "BioBioChile"
+      "titulo": "Ahora le imputan otro chanchullo con platas públicas: nuevo antecedente empeora el panorama a Joaquín Lavín Jr",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores rompe el silencio a tres años de accidente aéreo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cuba responde a Rubio y dice que EEUU no tiene autoridad para aplicar un castigo colectivo a la isla",
-      "fuente": "BioBioChile"
+      "titulo": "2027 será \"con seguridad\" el año más caluroso jamás registrado, según el Met",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-10T23:53:35.479Z"
+  "completo_actualizado": "2026-12-11T01:04:17.731Z"
 }
