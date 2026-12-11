@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-11T17:54:53.095Z",
+ "actualizado": "2026-12-11T18:56:26.910Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-11",
  "sismos": [
   {
    "fecha": "2026-12-11",
+   "hora": "15:22:40",
+   "lugar": "65 km al N de Pica",
+   "profundidad": "90 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397177.html",
+   "lat": -19.91,
+   "lon": -69.28
+  },
+  {
+   "fecha": "2026-12-11",
    "hora": "14:28:57",
    "lugar": "25 km al S de Mina Collahuasi",
    "profundidad": "132 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397153.html",
    "lat": -22.12,
    "lon": -68.6
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "11:39:55",
-   "lugar": "85 km al E de Colchane",
-   "profundidad": "221 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397150.html",
-   "lat": -19.22,
-   "lon": -67.83
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-11",
+   "hora": "15:22:40",
+   "lugar": "65 km al N de Pica",
+   "profundidad": "90 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397177.html",
+   "lat": -19.91,
+   "lon": -69.28
+  },
+  {
+   "fecha": "2026-12-11",
    "hora": "14:28:57",
    "lugar": "25 km al S de Mina Collahuasi",
    "profundidad": "132 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397153.html",
    "lat": -22.12,
    "lon": -68.6
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "11:39:55",
-   "lugar": "85 km al E de Colchane",
-   "profundidad": "221 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397150.html",
-   "lat": -19.22,
-   "lon": -67.83
   }
  ]
 }
