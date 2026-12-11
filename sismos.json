@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-11T08:57:47.956Z",
+ "actualizado": "2026-12-11T10:32:23.374Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-11",
  "sismos": [
   {
    "fecha": "2026-12-11",
-   "hora": "05:30:44",
-   "lugar": "51 km al SO de Mina La Escondida",
-   "profundidad": "81 km",
-   "magnitud": 2.9,
+   "hora": "07:13:10",
+   "lugar": "77 km al SO de Patache",
+   "profundidad": "36 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397120.html",
-   "lat": -24.62,
-   "lon": -69.37
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397133.html",
+   "lat": -21.44,
+   "lon": -70.52
   },
   {
    "fecha": "2026-12-11",
-   "hora": "05:07:13",
-   "lugar": "133 km al NE de Socaire",
-   "profundidad": "285 km",
-   "magnitud": 3,
+   "hora": "07:00:02",
+   "lugar": "44 km al O de Concepción",
+   "profundidad": "40 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397115.html",
-   "lat": -22.88,
-   "lon": -66.83
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397130.html",
+   "lat": -36.72,
+   "lon": -73.53
   },
   {
    "fecha": "2026-12-11",
-   "hora": "04:02:16",
-   "lugar": "84 km al O de San Antonio de los Cobres",
-   "profundidad": "174 km",
-   "magnitud": 3.9,
+   "hora": "06:48:51",
+   "lugar": "29 km al SE de Ollagüe",
+   "profundidad": "142 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397110.html",
-   "lat": -24.22,
-   "lon": -67.15
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397129.html",
+   "lat": -21.46,
+   "lon": -68.14
   },
   {
    "fecha": "2026-12-11",
-   "hora": "02:57:30",
-   "lugar": "53 km al NE de Quillagua",
-   "profundidad": "91 km",
-   "magnitud": 2.9,
+   "hora": "06:46:32",
+   "lugar": "39 km al SO de Mina Collahuasi",
+   "profundidad": "127 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397102.html",
-   "lat": -21.29,
-   "lon": -69.22
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397128.html",
+   "lat": -21.14,
+   "lon": -68.84
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-11",
-   "hora": "05:30:44",
-   "lugar": "51 km al SO de Mina La Escondida",
-   "profundidad": "81 km",
-   "magnitud": 2.9,
+   "hora": "07:13:10",
+   "lugar": "77 km al SO de Patache",
+   "profundidad": "36 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397120.html",
-   "lat": -24.62,
-   "lon": -69.37
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397133.html",
+   "lat": -21.44,
+   "lon": -70.52
   },
   {
    "fecha": "2026-12-11",
-   "hora": "05:07:13",
-   "lugar": "133 km al NE de Socaire",
-   "profundidad": "285 km",
-   "magnitud": 3,
+   "hora": "07:00:02",
+   "lugar": "44 km al O de Concepción",
+   "profundidad": "40 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397115.html",
-   "lat": -22.88,
-   "lon": -66.83
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397130.html",
+   "lat": -36.72,
+   "lon": -73.53
   },
   {
    "fecha": "2026-12-11",
-   "hora": "04:02:16",
-   "lugar": "84 km al O de San Antonio de los Cobres",
-   "profundidad": "174 km",
-   "magnitud": 3.9,
+   "hora": "06:48:51",
+   "lugar": "29 km al SE de Ollagüe",
+   "profundidad": "142 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397110.html",
-   "lat": -24.22,
-   "lon": -67.15
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397129.html",
+   "lat": -21.46,
+   "lon": -68.14
   },
   {
    "fecha": "2026-12-11",
-   "hora": "02:57:30",
-   "lugar": "53 km al NE de Quillagua",
-   "profundidad": "91 km",
-   "magnitud": 2.9,
+   "hora": "06:46:32",
+   "lugar": "39 km al SO de Mina Collahuasi",
+   "profundidad": "127 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397102.html",
-   "lat": -21.29,
-   "lon": -69.22
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397128.html",
+   "lat": -21.14,
+   "lon": -68.84
   }
  ]
 }
