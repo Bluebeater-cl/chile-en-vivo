@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T01:04:17.731Z",
+  "actualizado": "2026-12-11T02:53:44.471Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,19 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Amplían detención de imputados por crimen de Maximiliano Rosas a la espera de confirmarse más delitos",
+      "titulo": "Parlamento de Israel aprueba el nombramiento de Eisenkot como primer ministro",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Tras caso Bellavista: mamá de joven asesinado fuera de McDonald's de Providencia exige justicia a Kast",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gadi Eisenkot: quién es el general retirado que perdió un hijo en Gaza y ahora releva a Netanyahu como primer ministro de Israel",
-      "fuente": "BBC"
-    },
-    {
-      "titulo": "“Mi hijo también importaba”: Madre de estudiante asesinado en 2024 emplaza a Kast tras detenciones por crimen de Maximiliano Rosas",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Giannini entra en modo contralora: Seguridad accede al listado de prófugos y arremete con cruce de datos para fiscalizar",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Tribunal amplía detención de los tres sospechosos del crimen de Maximiliano Rosas y formalización será este viernes",
       "fuente": "La Tercera"
     },
     {
@@ -77,24 +77,24 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Detienen a dos turistas alemanes por fumar en Torres del Paine: uno agredió a la denunciante",
-      "fuente": "ADN Radio"
+      "titulo": "Poduje y otras autoridades están como imputados tras querella de empresa por reconstrucción en Viña",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Presidente Kast encabeza investidura de 91 nuevos oficiales de la Armada en Valparaíso",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Robaron más de $80 millones de sus productos bancarios: indagan a hermanos Ñanco por otro ilícito que dejó a víctima inconsciente en la Alameda",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Declaran Alerta Amarilla en 10 comunas de la RM por riesgo de aluviones, granizos y tormenta eléctrica",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ahora le imputan otro chanchullo con platas públicas: nuevo antecedente empeora el panorama a Joaquín Lavín Jr",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores rompe el silencio a tres años de accidente aéreo",
-      "fuente": "La Tercera"
+      "titulo": "Capturan a 4 sospechosos de atentado fallido contra Presidente de Colombia y que dejó 2 muertos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "2027 será \"con seguridad\" el año más caluroso jamás registrado, según el Met",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-11T01:04:17.731Z"
+  "completo_actualizado": "2026-12-11T02:53:44.471Z"
 }
