@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T08:09:28.010Z",
+  "actualizado": "2026-12-11T09:55:41.089Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,48 +57,48 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Tribunal amplía detención de los tres sospechosos del crimen de Maximiliano Rosas y formalización será este viernes",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "La particular pulsera que llamó la atención en salida de Iván Poduje del gabinete",
       "fuente": "24horas"
     },
     {
-      "titulo": "Posible eliminación de la renta presunta en la reforma tributaria del gobierno abre intenso debate en los gremios PYME y especialistas",
-      "fuente": "Diario Financiero"
+      "titulo": "Tribunal amplía detención de los tres sospechosos del crimen de Maximiliano Rosas y formalización será este viernes",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Denuncian a Anglo American ante PDI por descargas que \"amenazan suministro de agua potable\" en la RM",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Experto ante llegada de sistema frontal: Hay que prepararse para el peor escenario",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Los drogaron y simularon ayudarlos ante la crisis de salud: el 'método' Ñanco que terminó con la vida del estudiante UC",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Fiscalía Anticorrupción confirma indagatoria contra Iván Poduje por presuntas irregularidades en reconstrucción de El Olivar",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Robaron más de $80 millones de sus productos bancarios: indagan a hermanos Ñanco por otro ilícito que dejó a víctima inconsciente en la Alameda",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Rachas de hasta 80 km/h: emiten alerta por vientos para cuatro regiones de la zona central",
+      "titulo": "Poduje y otras autoridades están como imputados tras querella de empresa por reconstrucción en Viña",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Turistas alemanes formalizados por fumar en Torres del Paine deberán donar $30 millones a Bomberos antes de salir del país",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Adultos mayores de Atacama podrán dejar de pagar contribuciones: conoce los requisitos y cómo solicitar el beneficio",
       "fuente": "NOSTÁLGICA cl"
     },
     {
-      "titulo": "Putin anuncia refuerzo de defensa en Kaliningrado y dice que arsenal ruso es \"superior\" al de la OTAN",
-      "fuente": "DW.com"
+      "titulo": "TC desestima ofensiva contra el INDH y da 3 días al Gobierno para aclarar impugnación de 25 glosas",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ucrania busca a Yulia Mendel, exportavoz de Zelenski acusada de alta traición",
+      "titulo": "Guardia iraní asegura que derrotará el bloqueo naval de EEUU tras fracaso del cerco aéreo y terrestre",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Putin anuncia refuerzo de defensa en Kaliningrado y dice que arsenal ruso es \"superior\" al de la OTAN",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-11T08:09:28.010Z"
+  "completo_actualizado": "2026-12-11T09:55:41.089Z"
 }
