@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T11:24:15.887Z",
+  "actualizado": "2026-12-11T12:53:41.130Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,51 +53,51 @@
   ],
   "noticias": [
     {
-      "titulo": "Juana Nazal se cae del nuevo gabinete de Kast: no asumirá como subsecretaria de Vivienda",
+      "titulo": "La particular pulsera que llamó la atención en salida de Iván Poduje del gabinete",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "Caso Maximiliano Rosas suma nuevos antecedentes: los tres jóvenes sufrieron uso fraudulento de sus tarjetas",
+      "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Santiago bajo el temporal: cómo afectará el sistema frontal a la capital",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Crece disputa de socios chilenos de aseguradora Continental: rol de árbitro designado agita el conflicto",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Los registros del tercer detenido, un año antes del crimen de Maximiliano Rosas",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Parlamento de Israel aprueba el nombramiento de Eisenkot como primer ministro",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Chubascos, tormentas eléctricas y viento: a qué hora comienza la lluvia hoy en la Región Metropolitana",
-      "fuente": "La Tercera"
+      "titulo": "Bachelet y Boric lideran ofensiva para reconstruir el progresismo",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "El dilema del cobre y el agua en Chile: un vertido minero paraliza plantas de agua en Santiago",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Nuevo homicidio en Melipilla: hombre muere tras ataque a tiros en plena vía pública",
-      "fuente": "BioBioChile"
+      "titulo": "Los registros del tercer detenido, un año antes del crimen de Maximiliano Rosas",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Fiscalía Anticorrupción confirma indagatoria contra Iván Poduje por presuntas irregularidades en reconstrucción de El Olivar",
-      "fuente": "La Tercera"
+      "titulo": "Nuevo homicidio en Melipilla: hombre muere tras ataque a tiros en plena vía pública",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"¿Si tomamos una cerveza?\": cómo captaban a sus víctimas los acusados del crimen de Maximiliano Rosas",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Delincuentes atan a dentista y fingen ser sus pacientes para evitar detención en La Reina",
+      "titulo": "Corte Suprema condena al Fisco a pagar indemnización a joven sometido a prisión política y torturas en Concepción",
+      "fuente": "Poder Judicial"
+    },
+    {
+      "titulo": "La Araucanía tiene más de 30 pasos ilegales que son usados para contrabando y traficar drogas y armas",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Parlamento de Israel aprueba el nombramiento de Eisenkot como primer ministro",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Muere Punch, el mono japonés abandonado al nacer que se viralizó junto a su peluche",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Guardia iraní asegura que derrotará el bloqueo naval de EEUU tras fracaso del cerco aéreo y terrestre",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-11T11:24:15.887Z"
+  "completo_actualizado": "2026-12-11T12:53:41.130Z"
 }
