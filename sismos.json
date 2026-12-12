@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-12T05:06:15.095Z",
+ "actualizado": "2026-12-12T06:32:01.962Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-12",
  "sismos": [
   {
    "fecha": "2026-12-12",
+   "hora": "03:12:10",
+   "lugar": "62 km al NE de Calama",
+   "profundidad": "119 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397274.html",
+   "lat": -22,
+   "lon": -68.6
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "01:57:50",
+   "lugar": "107 km al SE de Ollagüe",
+   "profundidad": "214 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397265.html",
+   "lat": -22.03,
+   "lon": -67.69
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "01:48:53",
    "lugar": "75 km al O de San Antonio de los Cobres",
    "profundidad": "197 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397262.html",
    "lat": -23.28,
    "lon": -68.19
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "01:15:40",
-   "lugar": "58 km al O de Cuya",
-   "profundidad": "31 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397260.html",
-   "lat": -19.12,
-   "lon": -70.73
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "01:14:32",
-   "lugar": "11 km al S de Tongoy",
-   "profundidad": "39 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397259.html",
-   "lat": -30.35,
-   "lon": -71.49
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-12",
+   "hora": "03:12:10",
+   "lugar": "62 km al NE de Calama",
+   "profundidad": "119 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397274.html",
+   "lat": -22,
+   "lon": -68.6
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "01:57:50",
+   "lugar": "107 km al SE de Ollagüe",
+   "profundidad": "214 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397265.html",
+   "lat": -22.03,
+   "lon": -67.69
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "01:48:53",
    "lugar": "75 km al O de San Antonio de los Cobres",
    "profundidad": "197 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397262.html",
    "lat": -23.28,
    "lon": -68.19
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "01:15:40",
-   "lugar": "58 km al O de Cuya",
-   "profundidad": "31 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397260.html",
-   "lat": -19.12,
-   "lon": -70.73
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "01:14:32",
-   "lugar": "11 km al S de Tongoy",
-   "profundidad": "39 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397259.html",
-   "lat": -30.35,
-   "lon": -71.49
   }
  ]
 }
