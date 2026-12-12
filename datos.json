@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T00:44:55.258Z",
+  "actualizado": "2026-12-12T02:35:37.604Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,11 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Gravedad de los delitos, abandono de las víctimas e intento de fuga: hermanos Ñanco y Santibáñez quedan en prisión preventiva",
+      "titulo": "En medio de controversia por viaje del Danstar a las Malvinas: Milei decide reemplazar a su embajador en Chile",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cancillería por el Danstar: los trámites requeridos a las embarcaciones privadas “son de su exclusiva responsabilidad”",
+      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
+      "fuente": "EL PAÍS"
+    },
+    {
+      "titulo": "Rabat discrepa de orden de tribunal de alzada para resolver rebaja de condena en 24 horas: “Es contraria a la resolución que dictó la Corte Suprema”",
       "fuente": "La Tercera"
     },
     {
@@ -65,23 +69,15 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Suprema deja firme condena contra alcalde Cicardini y da luz verde a multa por más de $ 600 millones tras irregularidades en Copiapó",
-      "fuente": "La Tercera"
+      "titulo": "Crimen de Maximiliano Rosas: Hermanos Ñanco niegan haberlo drogado y justifican huida a Argentina",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "El dilema del cobre y el agua en Chile: un vertido minero paraliza plantas de agua en Santiago",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Arenas señala que mientras Mirosevic presida la Comisión de Constitución “todos los inmigrantes ilegales pueden dormir en paz”",
-      "fuente": "La Tercera"
+      "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Dejan en prisión preventiva a seis médicos extranjeros imputados por haber emitido más de 18 mil licencias médicas fraudulentas",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "El tirón de orejas de la Contraloría al Ministerio de Transportes por atraso en el reglamento de Ley Uber",
       "fuente": "La Tercera"
     },
     {
@@ -89,16 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "24 horas para resolver: Corte frena intento de Rabat por ganar tiempo en rebaja de condena a pederasta",
-      "fuente": "BioBioChile"
+      "titulo": "El dilema del cobre y el agua en Chile: un vertido minero paraliza plantas de agua en Santiago",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Trump dice ya “era hora” de que Netanyahu abandonara el poder tras dejar la reputación de Israel “bajo mínimos”",
-      "fuente": "La Tercera"
+      "titulo": "Revelan a qué se dedicaban los hermanos Ñanco antes de su detención por crimen de Maximiliano Rosas",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Trump dice que Putin aceptó dos treguas y un intercambio de prisioneros con Ucrania",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Tiroteo en un centro islámico de Milwaukee habría dejado al menos un fallecido",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T00:44:55.258Z"
+  "completo_actualizado": "2026-12-12T02:35:37.603Z"
 }
