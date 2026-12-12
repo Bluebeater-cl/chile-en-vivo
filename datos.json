@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T23:41:46.825Z",
+  "actualizado": "2026-12-12T00:44:55.258Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,19 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Reforma migratoria: gobierno mide fuerzas con Mirosevic y oficialismo evalúa votarla en sala sin informe de Constitución",
+      "titulo": "Gravedad de los delitos, abandono de las víctimas e intento de fuga: hermanos Ñanco y Santibáñez quedan en prisión preventiva",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Canciller inicia ronda de diálogos para tratar relación con Argentina y refuerza declaración sobre soberanía en el Estrecho de Magallanes",
+      "titulo": "Cancillería por el Danstar: los trámites requeridos a las embarcaciones privadas “son de su exclusiva responsabilidad”",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Bachelet y Boric llaman a la unidad de la oposición y a construir una alternativa al Gobierno",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Crimen de Maximiliano Rosas: decretan prisión preventiva para los tres imputados",
       "fuente": "El Mostrador"
     },
     {
@@ -75,6 +71,14 @@
     {
       "titulo": "El dilema del cobre y el agua en Chile: un vertido minero paraliza plantas de agua en Santiago",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Arenas señala que mientras Mirosevic presida la Comisión de Constitución “todos los inmigrantes ilegales pueden dormir en paz”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Dejan en prisión preventiva a seis médicos extranjeros imputados por haber emitido más de 18 mil licencias médicas fraudulentas",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "El tirón de orejas de la Contraloría al Ministerio de Transportes por atraso en el reglamento de Ley Uber",
@@ -87,10 +91,6 @@
     {
       "titulo": "24 horas para resolver: Corte frena intento de Rabat por ganar tiempo en rebaja de condena a pederasta",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Revelan a qué se dedicaban los hermanos Ñanco antes de su detención por crimen de Maximiliano Rosas",
-      "fuente": "Teletrece"
     },
     {
       "titulo": "Trump dice ya “era hora” de que Netanyahu abandonara el poder tras dejar la reputación de Israel “bajo mínimos”",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-11T23:41:46.825Z"
+  "completo_actualizado": "2026-12-12T00:44:55.258Z"
 }
