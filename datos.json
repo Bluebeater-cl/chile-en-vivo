@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T13:41:26.956Z",
+  "actualizado": "2026-12-12T14:52:48.880Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "En medio de controversia por viaje del Danstar a las Malvinas: Milei decide reemplazar a su embajador en Chile",
-      "fuente": "La Tercera"
+      "titulo": "Serbia: una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos",
+      "fuente": "BBC"
     },
     {
-      "titulo": "Los antecedentes que ponen en duda las pruebas de la Fiscalía en el caso Julia Chuñil",
-      "fuente": "La Tercera"
+      "titulo": "Ojo con las tormentas eléctricas y viento: a qué hora empieza a llover en Santiago",
+      "fuente": "24horas"
     },
     {
       "titulo": "Imputados por caso Bellavista quedan en prisión preventiva: Fiscalía indaga participación en otros delitos",
@@ -81,24 +81,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Voy a hacer una compra grande\": Imputado por muerte de Maximiliano Rosas intentó adquirir auto con su tarjeta",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Contaminación del Mapocho: DW pone el foco en las falencias de la fiscalización ambiental en Chile",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Llamado a evitar peleas por la prensa y dardo al gobierno: Bachelet y Boric entregan declaración conjunta tras cónclave opositor",
+      "titulo": "Suprema deja firme condena contra alcalde Cicardini y da luz verde a multa por más de $ 600 millones tras irregularidades en Copiapó",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Serbia: una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos",
-      "fuente": "BBC"
+      "titulo": "Los tres detenidos por la muerte del universitario Maxi Rosas compraron carne con su tarjeta bancaria tras abandonarlo en La Pintana",
+      "fuente": "EL PAÍS"
     },
     {
-      "titulo": "Washington propone a cúpula cubana exiliarse, según la prensa estadounidense",
-      "fuente": "DW.com"
+      "titulo": "Bachelet y Boric llaman a la unidad de la oposición y a construir una alternativa al Gobierno",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Cuba, a casi un año de Venezuela: ¿Qué tan probable es una intervención militar de EEUU en la isla?",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
+      "fuente": "Universidad de Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T13:41:26.956Z"
+  "completo_actualizado": "2026-12-12T14:52:48.880Z"
 }
