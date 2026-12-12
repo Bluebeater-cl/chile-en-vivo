@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T18:54:26.164Z",
+  "actualizado": "2026-12-12T20:14:47.868Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,7 +57,7 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "En medio de controversia por viaje del Danstar a las Malvinas: Milei decide reemplazar a su embajador en Chile",
+      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
       "fuente": "La Tercera"
     },
     {
@@ -65,32 +65,32 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Muerte de estudiante UC destapa fenómeno delictual desbordado en barrio Bellavista",
-      "fuente": "La Tercera"
+      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Imputados por caso Bellavista quedan en prisión preventiva: Fiscalía indaga participación en otros delitos",
-      "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "World Press Photo retira atribución a Orlando Lagos de histórica foto de Allende y reconoce disputa por su autoría",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Fiscal ecuatoriano denuncia estafa de taxista en Providencia: por carrera de $9.000 le cobró 1 millón",
+      "titulo": "World Press Photo retira autoría a Orlando Lagos de histórica foto de Allende durante golpe de Estado",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Santiago bajo el temporal: cómo afectará el sistema frontal a la capital",
+      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
+      "fuente": "EL PAÍS"
+    },
+    {
+      "titulo": "Detienen a taxista que habría cobrado 972 dólares a fiscal ecuatoriano por un viaje de 9 mil pesos en Providencia",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo",
-      "fuente": "Cooperativa"
+      "titulo": "Prisión preventiva a joven acusado de matar a su hermano menor de 15 años en Quillota",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Dos estadounidenses y un ucraniano: Fiscalía procesa a otros tres extranjeros por uso indebido de fuego en Torres del Paine",
-      "fuente": "La Tercera"
+      "titulo": "Tormentas eléctricas podrían afectar a la RM y otras 9 regiones desde este viernes, según la DMC",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Corte Suprema confirma condena por más de $668 millones contra alcalde Maglio Cicardini",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Potentes deflagraciones en Serbia dejan siete muertos y más de 1.300 heridos",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T18:54:26.164Z"
+  "completo_actualizado": "2026-12-12T20:14:47.868Z"
 }
