@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T15:52:52.847Z",
+  "actualizado": "2026-12-12T16:55:51.013Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -65,24 +65,24 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Santiago bajo el temporal: cómo afectará el sistema frontal a la capital",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
+      "titulo": "PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Imputados por caso Bellavista quedan en prisión preventiva: Fiscalía indaga participación en otros delitos",
-      "fuente": "Universidad de Chile"
+      "titulo": "World Press Photo retira atribución a Orlando Lagos de histórica foto de Allende y reconoce disputa por su autoría",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Lluvias se intensificarán en Santiago: ¿Hasta cuándo durarán?",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Corte Suprema confirma condena por más de $668 millones contra alcalde Maglio Cicardini",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Más de 40 mil clientes sin luz entre RM y O’Higgins en medio de monitoreo por sistema frontal",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Suprema deja firme condena contra alcalde Cicardini y da luz verde a multa por más de $ 600 millones tras irregularidades en Copiapó",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Dos estadounidenses y un ucraniano: Fiscalía procesa a otros tres extranjeros por uso indebido de fuego en Torres del Paine",
@@ -93,8 +93,8 @@
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "\"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos",
-      "fuente": "BBC"
+      "titulo": "Potentes deflagraciones en Serbia dejan siete muertos y más de 1.300 heridos",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Cuba, a casi un año de Venezuela: ¿Qué tan probable es una intervención militar de EEUU en la isla?",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T15:52:52.847Z"
+  "completo_actualizado": "2026-12-12T16:55:51.013Z"
 }
