@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T16:55:51.013Z",
+  "actualizado": "2026-12-12T17:55:48.459Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,36 +53,36 @@
   ],
   "noticias": [
     {
-      "titulo": "Muerte de estudiante UC destapa fenómeno delictual desbordado en barrio Bellavista",
+      "titulo": "Más de 55 mil clientes están sin luz tras el sistema frontal: Revisa las zonas más afectadas",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "En medio de controversia por viaje del Danstar a las Malvinas: Milei decide reemplazar a su embajador en Chile",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Milei ordena regreso de embajador argentino en Chile en medio de tensión por el Danstar",
-      "fuente": "El Mostrador"
+      "titulo": "Muerte de estudiante UC destapa fenómeno delictual desbordado en barrio Bellavista",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"",
-      "fuente": "BioBioChile"
+      "titulo": "Lluvias se intensificarán en Santiago: ¿Hasta cuándo durarán?",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "World Press Photo retira atribución a Orlando Lagos de histórica foto de Allende y reconoce disputa por su autoría",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Lluvias se intensificarán en Santiago: ¿Hasta cuándo durarán?",
-      "fuente": "Cooperativa"
+      "titulo": "Fiscal ecuatoriano denuncia estafa de taxista en Providencia: por carrera de $9.000 le cobró 1 millón",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Corte Suprema confirma condena por más de $668 millones contra alcalde Maglio Cicardini",
       "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Más de 40 mil clientes sin luz entre RM y O’Higgins en medio de monitoreo por sistema frontal",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Dos estadounidenses y un ucraniano: Fiscalía procesa a otros tres extranjeros por uso indebido de fuego en Torres del Paine",
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Cuba, a casi un año de Venezuela: ¿Qué tan probable es una intervención militar de EEUU en la isla?",
-      "fuente": "BioBioChile"
+      "titulo": "EE.UU. ofreció exilio a la cúpula del gobierno cubano ante eventual intervención militar en la isla",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T16:55:51.013Z"
+  "completo_actualizado": "2026-12-12T17:55:48.459Z"
 }
