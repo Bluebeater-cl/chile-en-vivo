@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T06:58:39.819Z",
+  "actualizado": "2026-12-12T08:44:28.008Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,14 +57,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Rabat discrepa de orden de tribunal de alzada para resolver rebaja de condena en 24 horas: “Es contraria a la resolución que dictó la Corte Suprema”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
-      "fuente": "EL PAÍS"
-    },
-    {
       "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
       "fuente": "BioBioChile"
     },
@@ -77,6 +69,14 @@
       "fuente": "Teletrece"
     },
     {
+      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
+      "fuente": "EL PAÍS"
+    },
+    {
+      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
+      "fuente": "Universidad de Chile"
+    },
+    {
       "titulo": "Desvían vuelos con destino a Iquique por incidente con aeronave militar en pista del aeropuerto",
       "fuente": "BioBioChile"
     },
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ojo con las tormentas eléctricas y viento: a qué hora empieza a llover en Santiago",
-      "fuente": "24horas"
-    },
-    {
       "titulo": "Llamado a evitar peleas por la prensa y dardo al gobierno: Bachelet y Boric entregan declaración conjunta tras cónclave opositor",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Ojo con las tormentas eléctricas y viento: a qué hora empieza a llover en Santiago",
+      "fuente": "24horas"
     },
     {
       "titulo": "Murió Punch, el mono rechazado por su madre, pero su peluche lo seguirá acompañando",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Trump dice ya “era hora” de que Netanyahu abandonara el poder tras dejar la reputación de Israel “bajo mínimos”",
-      "fuente": "La Tercera"
+      "titulo": "\"Es terrorismo\": Nuevo ministro de Seguridad israelí promete combatir violencia colona en Cisjordania",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T06:58:39.819Z"
+  "completo_actualizado": "2026-12-12T08:44:28.008Z"
 }
