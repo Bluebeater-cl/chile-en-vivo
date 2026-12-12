@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T04:07:20.025Z",
+  "actualizado": "2026-12-12T05:33:29.365Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
-      "fuente": "EL PAÍS"
-    },
-    {
       "titulo": "Rabat discrepa de orden de tribunal de alzada para resolver rebaja de condena en 24 horas: “Es contraria a la resolución que dictó la Corte Suprema”",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Crimen de Maximiliano Rosas: decretan prisión preventiva para los tres imputados",
@@ -81,24 +81,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Dejan en prisión preventiva a seis médicos extranjeros imputados por haber emitido más de 18 mil licencias médicas fraudulentas",
+      "titulo": "Dos estadounidenses y un ucraniano: Fiscalía procesa a otros tres extranjeros por uso indebido de fuego en Torres del Paine",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Turistas alemanes formalizados por fumar en Torres del Paine deberán donar $30 millones a Bomberos antes de salir del país",
-      "fuente": "La Tercera"
+      "titulo": "El dilema del cobre y el agua en Chile: un vertido minero paraliza plantas de agua en Santiago",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Ojo con las tormentas eléctricas y viento: a qué hora empieza a llover en Santiago",
-      "fuente": "24horas"
+      "titulo": "Decretan alerta amarilla en 10 comunas de la RM ante pronóstico de lluvias, granizo y tormentas eléctricas: ¿Cuáles son?",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Tiroteo en un centro islámico de Milwaukee habría dejado al menos un fallecido",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Murió Punch, el mono rechazado por su madre, pero su peluche lo seguirá acompañando",
-      "fuente": "DW.com"
+      "titulo": "Trump dice ya “era hora” de que Netanyahu abandonara el poder tras dejar la reputación de Israel “bajo mínimos”",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T04:07:20.024Z"
+  "completo_actualizado": "2026-12-12T05:33:29.365Z"
 }
