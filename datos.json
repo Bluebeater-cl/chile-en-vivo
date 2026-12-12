@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T10:02:03.942Z",
+  "actualizado": "2026-12-12T11:08:59.473Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -65,20 +65,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Revelan a qué se dedicaban los hermanos Ñanco antes de su detención por crimen de Maximiliano Rosas",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
-      "fuente": "Universidad de Chile"
+      "titulo": "\"Voy a hacer una compra grande\": Imputado por muerte de Maximiliano Rosas intentó adquirir auto con su tarjeta",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Desvían vuelos con destino a Iquique por incidente con aeronave militar en pista del aeropuerto",
-      "fuente": "BioBioChile"
+      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Anglo American enfrenta denuncia, fiscalización y posible cárcel por vertimientos en Los Bronces",
@@ -89,15 +85,19 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "“Se acabó el tiempo”: Alessandri presiona al Gobierno por nuevas medidas para enfrentar el desempleo",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Ojo con las tormentas eléctricas y viento: a qué hora empieza a llover en Santiago",
       "fuente": "24horas"
     },
     {
-      "titulo": "Murió Punch, el mono rechazado por su madre, pero su peluche lo seguirá acompañando",
-      "fuente": "DW.com"
+      "titulo": "Cuba, a casi un año de Venezuela: ¿Qué tan probable es una intervención militar de EEUU en la isla?",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Es terrorismo\": Nuevo ministro de Seguridad israelí promete combatir violencia colona en Cisjordania",
+      "titulo": "Cómo reconocer una mordedura de araña de rincón en mascotas: revisa síntomas a tener en cuenta",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T10:02:03.942Z"
+  "completo_actualizado": "2026-12-12T11:08:59.472Z"
 }
