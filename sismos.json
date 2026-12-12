@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-12T22:42:12.012Z",
+ "actualizado": "2026-12-12T23:42:03.934Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-12",
  "sismos": [
   {
    "fecha": "2026-12-12",
+   "hora": "19:47:18",
+   "lugar": "26 km al SE de Pisagua",
+   "profundidad": "62 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397392.html",
+   "lat": -19.81,
+   "lon": -70.11
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "18:40:57",
    "lugar": "61 km al SO de Caldera",
    "profundidad": "40 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397353.html",
    "lat": -18.41,
    "lon": -69.91
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "13:46:10",
-   "lugar": "77 km al SE de Socaire",
-   "profundidad": "191 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397346.html",
-   "lat": -23.97,
-   "lon": -67.26
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-12",
+   "hora": "19:47:18",
+   "lugar": "26 km al SE de Pisagua",
+   "profundidad": "62 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397392.html",
+   "lat": -19.81,
+   "lon": -70.11
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "18:40:57",
    "lugar": "61 km al SO de Caldera",
    "profundidad": "40 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397353.html",
    "lat": -18.41,
    "lon": -69.91
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "13:46:10",
-   "lugar": "77 km al SE de Socaire",
-   "profundidad": "191 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397346.html",
-   "lat": -23.97,
-   "lon": -67.26
   }
  ]
 }
