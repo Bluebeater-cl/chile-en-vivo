@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T22:36:15.853Z",
+  "actualizado": "2026-12-12T23:34:35.541Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Más de 84 mil clientes están sin luz tras el sistema frontal: Revisa las zonas más afectadas",
+      "titulo": "Aumentan a más de 120 mil los clientes sin luz tras el sistema frontal: Revisa las zonas más afectadas",
       "fuente": "Meganoticias"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "La Fiscalía de Bolivia investiga al expresidente Luis Arce por el alzamiento militar en 2024",
-      "fuente": "BioBioChile"
+      "titulo": "Trump dice que Putin aceptó dos treguas y un intercambio de prisioneros con Ucrania",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T22:36:15.853Z"
+  "completo_actualizado": "2026-12-12T23:34:35.541Z"
 }
