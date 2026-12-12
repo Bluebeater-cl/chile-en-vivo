@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-12T15:04:28.489Z",
+ "actualizado": "2026-12-12T16:06:17.681Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-12",
  "sismos": [
   {
    "fecha": "2026-12-12",
+   "hora": "12:37:35",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "215 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397337.html",
+   "lat": -24.1,
+   "lon": -67.4
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "12:31:16",
+   "lugar": "46 km al O de Ollagüe",
+   "profundidad": "138 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397335.html",
+   "lat": -21.29,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "11:47:14",
    "lugar": "45 km al NO de Caldera",
    "profundidad": "34 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397331.html",
    "lat": -23.83,
    "lon": -67.34
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "10:45:22",
-   "lugar": "30 km al O de Castro",
-   "profundidad": "14 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397329.html",
-   "lat": -42.47,
-   "lon": -74.13
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "10:40:38",
-   "lugar": "60 km al N de Calama",
-   "profundidad": "93 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397328.html",
-   "lat": -21.93,
-   "lon": -68.94
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-12",
+   "hora": "12:37:35",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "215 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397337.html",
+   "lat": -24.1,
+   "lon": -67.4
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "12:31:16",
+   "lugar": "46 km al O de Ollagüe",
+   "profundidad": "138 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397335.html",
+   "lat": -21.29,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "11:47:14",
    "lugar": "45 km al NO de Caldera",
    "profundidad": "34 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397331.html",
    "lat": -23.83,
    "lon": -67.34
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "10:45:22",
-   "lugar": "30 km al O de Castro",
-   "profundidad": "14 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397329.html",
-   "lat": -42.47,
-   "lon": -74.13
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "10:40:38",
-   "lugar": "60 km al N de Calama",
-   "profundidad": "93 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397328.html",
-   "lat": -21.93,
-   "lon": -68.94
   }
  ]
 }
