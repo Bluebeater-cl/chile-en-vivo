@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T02:35:37.604Z",
+  "actualizado": "2026-12-12T04:07:20.025Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -65,15 +65,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Bachelet y Boric llaman a la unidad de la oposición y a construir una alternativa al Gobierno",
+      "titulo": "Crimen de Maximiliano Rosas: decretan prisión preventiva para los tres imputados",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Crimen de Maximiliano Rosas: Hermanos Ñanco niegan haberlo drogado y justifican huida a Argentina",
-      "fuente": "Cooperativa"
+      "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
+      "titulo": "Revelan a qué se dedicaban los hermanos Ñanco antes de su detención por crimen de Maximiliano Rosas",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Desvían vuelos con destino a Iquique por incidente con aeronave militar en pista del aeropuerto",
       "fuente": "BioBioChile"
     },
     {
@@ -81,24 +85,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Expulsiones y sanciones de hasta $30 millones: extranjeros complican su estadía en Torres del Paine",
-      "fuente": "BioBioChile"
+      "titulo": "Turistas alemanes formalizados por fumar en Torres del Paine deberán donar $30 millones a Bomberos antes de salir del país",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "El dilema del cobre y el agua en Chile: un vertido minero paraliza plantas de agua en Santiago",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Revelan a qué se dedicaban los hermanos Ñanco antes de su detención por crimen de Maximiliano Rosas",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Trump dice que Putin aceptó dos treguas y un intercambio de prisioneros con Ucrania",
-      "fuente": "DW.com"
+      "titulo": "Ojo con las tormentas eléctricas y viento: a qué hora empieza a llover en Santiago",
+      "fuente": "24horas"
     },
     {
       "titulo": "Tiroteo en un centro islámico de Milwaukee habría dejado al menos un fallecido",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Murió Punch, el mono rechazado por su madre, pero su peluche lo seguirá acompañando",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T02:35:37.603Z"
+  "completo_actualizado": "2026-12-12T04:07:20.024Z"
 }
