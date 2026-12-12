@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T12:15:06.991Z",
+  "actualizado": "2026-12-12T13:41:26.956Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
+      "titulo": "Muerte de estudiante UC destapa fenómeno delictual desbordado en barrio Bellavista",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "En medio de controversia por viaje del Danstar a las Malvinas: Milei decide reemplazar a su embajador en Chile",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Los antecedentes que ponen en duda las pruebas de la Fiscalía en el caso Julia Chuñil",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Imputados por caso Bellavista quedan en prisión preventiva: Fiscalía indaga participación en otros delitos",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Padres de Maximiliano Rosas acusan: “Lo abandonaron y no pudo pedir auxilio”",
-      "fuente": "Teletrece"
+      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
+      "fuente": "EL PAÍS"
     },
     {
-      "titulo": "Crimen de Maximiliano Rosas: decretan prisión preventiva para los tres imputados",
-      "fuente": "El Mostrador"
+      "titulo": "Más de 40 mil clientes sin luz entre RM y O’Higgins en medio de monitoreo por sistema frontal",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"Voy a hacer una compra grande\": Imputado por muerte de Maximiliano Rosas intentó adquirir auto con su tarjeta",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
-      "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "Anglo American enfrenta denuncia, fiscalización y posible cárcel por vertimientos en Los Bronces",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Bachelet y Boric llaman a la unidad de la oposición y a construir una alternativa al Gobierno",
+      "titulo": "Contaminación del Mapocho: DW pone el foco en las falencias de la fiscalización ambiental en Chile",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "“Se acabó el tiempo”: Alessandri presiona al Gobierno por nuevas medidas para enfrentar el desempleo",
-      "fuente": "El Mostrador"
+      "titulo": "Llamado a evitar peleas por la prensa y dardo al gobierno: Bachelet y Boric entregan declaración conjunta tras cónclave opositor",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Escándalo tras golpe a mafia china: PDI desmanteló unidad que investigó al Clan Chen tras 72 horas del operativo",
-      "fuente": "ADN Radio"
+      "titulo": "Serbia: una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos",
+      "fuente": "BBC"
     },
     {
-      "titulo": "Cuba, a casi un año de Venezuela: ¿Qué tan probable es una intervención militar de EEUU en la isla?",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Cómo reconocer una mordedura de araña de rincón en mascotas: revisa síntomas a tener en cuenta",
-      "fuente": "BioBioChile"
+      "titulo": "Washington propone a cúpula cubana exiliarse, según la prensa estadounidense",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T12:15:06.991Z"
+  "completo_actualizado": "2026-12-12T13:41:26.956Z"
 }
