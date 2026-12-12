@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T17:55:48.459Z",
+  "actualizado": "2026-12-12T18:54:26.164Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Más de 55 mil clientes están sin luz tras el sistema frontal: Revisa las zonas más afectadas",
+      "titulo": "Más de 84 mil clientes están sin luz tras el sistema frontal: Revisa las zonas más afectadas",
       "fuente": "Meganoticias"
     },
     {
@@ -61,16 +61,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Muerte de estudiante UC destapa fenómeno delictual desbordado en barrio Bellavista",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Lluvias se intensificarán en Santiago: ¿Hasta cuándo durarán?",
-      "fuente": "Cooperativa"
+      "titulo": "Muerte de estudiante UC destapa fenómeno delictual desbordado en barrio Bellavista",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Imputados por caso Bellavista quedan en prisión preventiva: Fiscalía indaga participación en otros delitos",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "World Press Photo retira atribución a Orlando Lagos de histórica foto de Allende y reconoce disputa por su autoría",
@@ -81,16 +81,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Corte Suprema confirma condena por más de $668 millones contra alcalde Maglio Cicardini",
-      "fuente": "Teletrece"
+      "titulo": "Santiago bajo el temporal: cómo afectará el sistema frontal a la capital",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Dos estadounidenses y un ucraniano: Fiscalía procesa a otros tres extranjeros por uso indebido de fuego en Torres del Paine",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
-      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Potentes deflagraciones en Serbia dejan siete muertos y más de 1.300 heridos",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T17:55:48.459Z"
+  "completo_actualizado": "2026-12-12T18:54:26.164Z"
 }
