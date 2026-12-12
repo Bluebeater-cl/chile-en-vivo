@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T14:52:48.880Z",
+  "actualizado": "2026-12-12T15:52:52.847Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,24 +57,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Serbia: una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos",
-      "fuente": "BBC"
+      "titulo": "Milei ordena regreso de embajador argentino en Chile en medio de tensión por el Danstar",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ojo con las tormentas eléctricas y viento: a qué hora empieza a llover en Santiago",
-      "fuente": "24horas"
+      "titulo": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Imputados por caso Bellavista quedan en prisión preventiva: Fiscalía indaga participación en otros delitos",
-      "fuente": "Universidad de Chile"
+      "titulo": "Santiago bajo el temporal: cómo afectará el sistema frontal a la capital",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
-      "fuente": "EL PAÍS"
+      "titulo": "Imputados por caso Bellavista quedan en prisión preventiva: Fiscalía indaga participación en otros delitos",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Más de 40 mil clientes sin luz entre RM y O’Higgins en medio de monitoreo por sistema frontal",
@@ -85,20 +85,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los tres detenidos por la muerte del universitario Maxi Rosas compraron carne con su tarjeta bancaria tras abandonarlo en La Pintana",
+      "titulo": "Dos estadounidenses y un ucraniano: Fiscalía procesa a otros tres extranjeros por uso indebido de fuego en Torres del Paine",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "“Nunca vi a estos sujetos beber”: los testimonios de los sobrevivientes sobre la noche en que murió Maximiliano Rosas",
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "Bachelet y Boric llaman a la unidad de la oposición y a construir una alternativa al Gobierno",
-      "fuente": "El Mostrador"
+      "titulo": "\"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos",
+      "fuente": "BBC"
     },
     {
       "titulo": "Cuba, a casi un año de Venezuela: ¿Qué tan probable es una intervención militar de EEUU en la isla?",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
-      "fuente": "Universidad de Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T14:52:48.880Z"
+  "completo_actualizado": "2026-12-12T15:52:52.847Z"
 }
