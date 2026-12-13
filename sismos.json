@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-13T04:20:44.290Z",
+ "actualizado": "2026-12-13T06:33:10.979Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
-   "hora": "01:07:06",
-   "lugar": "75 km al SO de Ollagüe",
-   "profundidad": "137 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397421.html",
-   "lat": -21.83,
-   "lon": -68.56
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "00:35:21",
-   "lugar": "32 km al S de Mina Collahuasi",
-   "profundidad": "117 km",
+   "hora": "03:07:21",
+   "lugar": "35 km al S de Mina Collahuasi",
+   "profundidad": "113 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397417.html",
-   "lat": -21.12,
-   "lon": -68.68
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397430.html",
+   "lat": -21.14,
+   "lon": -68.61
   },
   {
    "fecha": "2026-12-13",
-   "hora": "00:28:06",
-   "lugar": "92 km al E de Farellones",
-   "profundidad": "34 km",
-   "magnitud": 2.7,
+   "hora": "02:33:56",
+   "lugar": "17 km al S de Pichilemu",
+   "profundidad": "20 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397416.html",
-   "lat": -33.58,
-   "lon": -69.36
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397427.html",
+   "lat": -34.54,
+   "lon": -71.97
   },
   {
    "fecha": "2026-12-13",
-   "hora": "00:23:42",
-   "lugar": "80 km al SE de Socaire",
-   "profundidad": "213 km",
+   "hora": "02:17:12",
+   "lugar": "14 km al NO de Calama",
+   "profundidad": "95 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397426.html",
+   "lat": -22.36,
+   "lon": -68.99
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "01:27:50",
+   "lugar": "43 km al E de Punta de Choros",
+   "profundidad": "62 km",
    "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397414.html",
-   "lat": -24.18,
-   "lon": -67.44
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397424.html",
+   "lat": -29.13,
+   "lon": -71.05
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
-   "hora": "01:07:06",
-   "lugar": "75 km al SO de Ollagüe",
-   "profundidad": "137 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397421.html",
-   "lat": -21.83,
-   "lon": -68.56
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "00:35:21",
-   "lugar": "32 km al S de Mina Collahuasi",
-   "profundidad": "117 km",
+   "hora": "03:07:21",
+   "lugar": "35 km al S de Mina Collahuasi",
+   "profundidad": "113 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397417.html",
-   "lat": -21.12,
-   "lon": -68.68
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397430.html",
+   "lat": -21.14,
+   "lon": -68.61
   },
   {
    "fecha": "2026-12-13",
-   "hora": "00:28:06",
-   "lugar": "92 km al E de Farellones",
-   "profundidad": "34 km",
-   "magnitud": 2.7,
+   "hora": "02:33:56",
+   "lugar": "17 km al S de Pichilemu",
+   "profundidad": "20 km",
+   "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397416.html",
-   "lat": -33.58,
-   "lon": -69.36
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397427.html",
+   "lat": -34.54,
+   "lon": -71.97
   },
   {
    "fecha": "2026-12-13",
-   "hora": "00:23:42",
-   "lugar": "80 km al SE de Socaire",
-   "profundidad": "213 km",
+   "hora": "02:17:12",
+   "lugar": "14 km al NO de Calama",
+   "profundidad": "95 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397426.html",
+   "lat": -22.36,
+   "lon": -68.99
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "01:27:50",
+   "lugar": "43 km al E de Punta de Choros",
+   "profundidad": "62 km",
    "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397414.html",
-   "lat": -24.18,
-   "lon": -67.44
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397424.html",
+   "lat": -29.13,
+   "lon": -71.05
   }
  ]
 }
