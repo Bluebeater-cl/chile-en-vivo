@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-13T13:52:57.480Z",
+ "actualizado": "2026-12-13T14:54:11.405Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "11:36:42",
+   "lugar": "48 km al NE de Carrizal Bajo",
+   "profundidad": "44 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397487.html",
+   "lat": -27.67,
+   "lon": -70.98
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "10:45:23",
    "lugar": "51 km al SO de Mina Collahuasi",
    "profundidad": "115 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397478.html",
    "lat": -24.02,
    "lon": -67.51
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "09:41:11",
-   "lugar": "22 km al O de Ovalle",
-   "profundidad": "62 km",
-   "magnitud": 4.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397476.html",
-   "lat": -30.68,
-   "lon": -71.41
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "11:36:42",
+   "lugar": "48 km al NE de Carrizal Bajo",
+   "profundidad": "44 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397487.html",
+   "lat": -27.67,
+   "lon": -70.98
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "10:45:23",
    "lugar": "51 km al SO de Mina Collahuasi",
    "profundidad": "115 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397478.html",
    "lat": -24.02,
    "lon": -67.51
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "09:41:11",
-   "lugar": "22 km al O de Ovalle",
-   "profundidad": "62 km",
-   "magnitud": 4.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397476.html",
-   "lat": -30.68,
-   "lon": -71.41
   }
  ]
 }
