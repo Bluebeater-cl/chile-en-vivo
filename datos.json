@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T22:42:08.572Z",
+  "actualizado": "2026-12-13T23:41:16.684Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,8 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Firmas: Karina Delfino cree que Castro debiera dar un paso al costado como jefe de comité",
+      "titulo": "Oficialismo prepara cónclave bajo reserva en Cerro Castillo en medio de baja aprobación de Kast",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "La metáfora Poduje y la hipérbole Quiroz",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
@@ -73,24 +77,20 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Gobernador Orrego respalda demanda contra Anglo American por contaminar río Mapocho",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Mujer muere atropellada al bajar de su auto en Ñuble: su hija de 6 años estaba dentro del vehículo",
-      "fuente": "BioBioChile"
+      "titulo": "Riña en reunión familiar termina con hombre de 49 años muerto tras ser agredido con un arma cortante en Quintero",
+      "fuente": "Puranoticia.cl"
     },
     {
       "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La desgarradora carta de los padres de Maximiliano Rosas: Piden que nadie vuelva a vivir su dolor",
-      "fuente": "BioBioChile"
+      "titulo": "Gobernador Orrego respalda demanda contra Anglo American por contaminar río Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Situación de palestinos en Gaza es “tragedia humana”, dice nuevo canciller israelí",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T22:42:08.572Z"
+  "completo_actualizado": "2026-12-13T23:41:16.684Z"
 }
