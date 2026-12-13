@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-13T20:57:14.184Z",
+ "actualizado": "2026-12-13T23:44:35.900Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "20:06:06",
+   "lugar": "51 km al SO de Mina Collahuasi",
+   "profundidad": "110 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397537.html",
+   "lat": -21.12,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "17:31:34",
    "lugar": "47 km al SO de Cobquecura",
    "profundidad": "27 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397518.html",
    "lat": -30.89,
    "lon": -71.66
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "13:04:06",
-   "lugar": "54 km al SE de Socaire",
-   "profundidad": "208 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397500.html",
-   "lat": -24,
-   "lon": -67.6
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "20:06:06",
+   "lugar": "51 km al SO de Mina Collahuasi",
+   "profundidad": "110 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397537.html",
+   "lat": -21.12,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "17:31:34",
    "lugar": "47 km al SO de Cobquecura",
    "profundidad": "27 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397518.html",
    "lat": -30.89,
    "lon": -71.66
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "13:04:06",
-   "lugar": "54 km al SE de Socaire",
-   "profundidad": "208 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397500.html",
-   "lat": -24,
-   "lon": -67.6
   }
  ]
 }
