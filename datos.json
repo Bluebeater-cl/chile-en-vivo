@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T10:02:21.688Z",
+  "actualizado": "2026-12-13T11:24:43.369Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
+      "titulo": "Faurie considera que viaje del Danstar “pone en cuestión” respaldo de Chile al reclamo argentino por las Malvinas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Más de 84 mil clientes se mantienen sin luz tras el sistema frontal: Revisa las zonas más afectadas",
-      "fuente": "Meganoticias"
+      "titulo": "Newsletter Poder: Kast pierde la inocencia",
+      "fuente": "The Clinic"
     },
     {
       "titulo": "Gobernador Orrego respalda demanda contra Anglo American por contaminar río Mapocho",
@@ -69,12 +69,20 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Las reservadas lecciones de Boric y Bachelet a la oposición en su mal momento",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a dichos de Arrau",
-      "fuente": "El Mostrador"
+      "titulo": "Senapred actualiza balance por sistema frontal de Atacama a Bío Bío: RM concentra cortes de luz",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Detienen a carabinero acusado de extraer dinero de cajeros con tarjetas de detenidos en Concepción",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Previo a regreso de los 30°C: pronostican hasta 15 mm de lluvia y tormentas para este domingo en la RM",
@@ -83,14 +91,6 @@
     {
       "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Armada advierte por marejadas anormales desde Arica hasta el Golfo de Arauco durante cuatro días",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"Hazme un favor Toti...\": Abogada de familia de Maximiliano relató diálogo que uno de los imputados tuvo con amiga del joven tras fallecer",
-      "fuente": "Teletrece"
     },
     {
       "titulo": "Milei cumplió tres años de presidente con Argentina en recesión y en disputa por cifras de pobreza",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T10:02:21.688Z"
+  "completo_actualizado": "2026-12-13T11:24:43.369Z"
 }
