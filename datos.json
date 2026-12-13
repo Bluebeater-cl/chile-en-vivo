@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T00:43:41.367Z",
+  "actualizado": "2026-12-13T02:28:01.328Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Más de 84 mil clientes están sin luz tras el sistema frontal: Revisa las zonas más afectadas",
-      "fuente": "Meganoticias"
+      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Faurie considera que viaje del Danstar “pone en cuestión” respaldo de Chile al reclamo argentino por las Malvinas",
-      "fuente": "La Tercera"
+      "titulo": "Más de 84 mil clientes se mantienen sin luz tras el sistema frontal: Revisa las zonas más afectadas",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
@@ -77,11 +77,11 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Detienen a taxista que habría cobrado 972 dólares a fiscal ecuatoriano por un viaje de 9 mil pesos en Providencia",
+      "titulo": "Detienen a hombre acusado de golpear a su madre de 65 años para robarle $8 millones en Buin",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Detienen en Buin a sujeto que propinó brutal golpiza a su mamá de 65 años para robarle $8 millones",
+      "titulo": "Armada advierte por marejadas anormales desde Arica hasta el Golfo de Arauco durante cuatro días",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Armada advierte por marejadas anormales desde Arica hasta el Golfo de Arauco durante cuatro días",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Trump dice que Putin aceptó dos treguas y un intercambio de prisioneros con Ucrania",
-      "fuente": "DW.com"
+      "titulo": "Declaran culpable a banda que estafó por $3 mil millones a cientos de personas en Chile y España",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
+      "fuente": "Universidad de Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T00:43:41.367Z"
+  "completo_actualizado": "2026-12-13T02:28:01.328Z"
 }
