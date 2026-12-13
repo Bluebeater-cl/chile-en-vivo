@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-13T11:20:47.802Z",
+ "actualizado": "2026-12-13T12:25:42.676Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "09:10:31",
+   "lugar": "69 km al E de Quillagua",
+   "profundidad": "99 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397473.html",
+   "lat": -21.75,
+   "lon": -68.88
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "08:53:44",
+   "lugar": "69 km al SO de Ollagüe",
+   "profundidad": "112 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397470.html",
+   "lat": -21.75,
+   "lon": -68.6
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "07:09:03",
    "lugar": "40 km al SO de Ollagüe",
    "profundidad": "141 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397454.html",
    "lat": -28.52,
    "lon": -70.87
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "06:35:56",
-   "lugar": "47 km al SO de Ollagüe",
-   "profundidad": "137 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397453.html",
-   "lat": -21.62,
-   "lon": -68.44
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "05:27:25",
-   "lugar": "92 km al O de Pisagua",
-   "profundidad": "33 km",
-   "magnitud": 3.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397448.html",
-   "lat": -19.92,
-   "lon": -71.03
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "09:10:31",
+   "lugar": "69 km al E de Quillagua",
+   "profundidad": "99 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397473.html",
+   "lat": -21.75,
+   "lon": -68.88
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "08:53:44",
+   "lugar": "69 km al SO de Ollagüe",
+   "profundidad": "112 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397470.html",
+   "lat": -21.75,
+   "lon": -68.6
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "07:09:03",
    "lugar": "40 km al SO de Ollagüe",
    "profundidad": "141 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397454.html",
    "lat": -28.52,
    "lon": -70.87
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "06:35:56",
-   "lugar": "47 km al SO de Ollagüe",
-   "profundidad": "137 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397453.html",
-   "lat": -21.62,
-   "lon": -68.44
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "05:27:25",
-   "lugar": "92 km al O de Pisagua",
-   "profundidad": "33 km",
-   "magnitud": 3.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397448.html",
-   "lat": -19.92,
-   "lon": -71.03
   }
  ]
 }
