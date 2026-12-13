@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-13T18:48:53.746Z",
+ "actualizado": "2026-12-13T20:00:51.862Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "16:17:33",
+   "lugar": "57 km al NE de Pica",
+   "profundidad": "111 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397521.html",
+   "lat": -20.25,
+   "lon": -68.85
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "15:17:11",
    "lugar": "26 km al S de Parque Fray Jorge",
    "profundidad": "27 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397497.html",
    "lat": -21.05,
    "lon": -68.92
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "11:36:42",
-   "lugar": "48 km al NE de Carrizal Bajo",
-   "profundidad": "44 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397487.html",
-   "lat": -27.67,
-   "lon": -70.98
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "16:17:33",
+   "lugar": "57 km al NE de Pica",
+   "profundidad": "111 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397521.html",
+   "lat": -20.25,
+   "lon": -68.85
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "15:17:11",
    "lugar": "26 km al S de Parque Fray Jorge",
    "profundidad": "27 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397497.html",
    "lat": -21.05,
    "lon": -68.92
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "11:36:42",
-   "lugar": "48 km al NE de Carrizal Bajo",
-   "profundidad": "44 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397487.html",
-   "lat": -27.67,
-   "lon": -70.98
   }
  ]
 }
