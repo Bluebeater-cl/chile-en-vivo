@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T08:31:26.659Z",
+  "actualizado": "2026-12-13T10:02:21.688Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Las reservadas lecciones de Boric y Bachelet a la oposición en su mal momento",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a dichos de Arrau",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Previo a regreso de los 30°C: pronostican hasta 15 mm de lluvia y tormentas para este domingo en la RM",
@@ -89,12 +89,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Diputados UDI exigen renuncia del director del INDH y anuncian indicaciones para “reducir facultades” del organismo",
-      "fuente": "La Tercera"
+      "titulo": "\"Hazme un favor Toti...\": Abogada de familia de Maximiliano relató diálogo que uno de los imputados tuvo con amiga del joven tras fallecer",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Miles de israelíes se manifiestan en Tel Aviv a favor y en contra del nuevo gobierno de Eisenkot",
-      "fuente": "DW.com"
+      "titulo": "Milei cumplió tres años de presidente con Argentina en recesión y en disputa por cifras de pobreza",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T08:31:26.659Z"
+  "completo_actualizado": "2026-12-13T10:02:21.688Z"
 }
