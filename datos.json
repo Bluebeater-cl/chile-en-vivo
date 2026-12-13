@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T06:20:38.846Z",
+  "actualizado": "2026-12-13T08:31:26.659Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Faurie considera que viaje del Danstar “pone en cuestión” respaldo de Chile al reclamo argentino por las Malvinas",
+      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
       "fuente": "La Tercera"
     },
     {
@@ -69,19 +69,11 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Con Boric y Bachelet: Presidentes de la oposición destacan encuentro y lo califican como un “hito relevante”",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detienen a hombre acusado de golpear a su madre de 65 años para robarle $8 millones en Buin",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Declaran culpable a banda que estafó por $3 mil millones a cientos de personas en Chile y España",
+      "titulo": "Las reservadas lecciones de Boric y Bachelet a la oposición en su mal momento",
       "fuente": "La Tercera"
     },
     {
@@ -89,16 +81,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Senapred declara Alerta Temprana por marejadas anormales en diez regiones del país incluida la Región de Valparaíso",
-      "fuente": "Puranoticia.cl"
+      "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Armada advierte por marejadas anormales desde Arica hasta el Golfo de Arauco durante cuatro días",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Diputados UDI exigen renuncia del director del INDH y anuncian indicaciones para “reducir facultades” del organismo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Miles de israelíes se manifiestan en Tel Aviv a favor y en contra del nuevo gobierno de Eisenkot",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Prva Iskra, la fábrica serbia de explosivos bombardeada en 1999 y que explotó este sábado",
-      "fuente": "BioBioChile"
+      "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T06:20:38.846Z"
+  "completo_actualizado": "2026-12-13T08:31:26.659Z"
 }
