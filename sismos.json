@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-13T08:35:23.458Z",
+ "actualizado": "2026-12-13T10:00:11.465Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "06:35:59",
+   "lugar": "13 km al NO de Vallenar",
+   "profundidad": "61 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397454.html",
+   "lat": -28.52,
+   "lon": -70.87
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "06:35:56",
+   "lugar": "47 km al SO de Ollagüe",
+   "profundidad": "137 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397453.html",
+   "lat": -21.62,
+   "lon": -68.44
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "05:27:25",
    "lugar": "92 km al O de Pisagua",
    "profundidad": "33 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397430.html",
    "lat": -21.14,
    "lon": -68.61
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "02:33:56",
-   "lugar": "17 km al S de Pichilemu",
-   "profundidad": "20 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397427.html",
-   "lat": -34.54,
-   "lon": -71.97
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "02:17:12",
-   "lugar": "14 km al NO de Calama",
-   "profundidad": "95 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397426.html",
-   "lat": -22.36,
-   "lon": -68.99
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "06:35:59",
+   "lugar": "13 km al NO de Vallenar",
+   "profundidad": "61 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397454.html",
+   "lat": -28.52,
+   "lon": -70.87
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "06:35:56",
+   "lugar": "47 km al SO de Ollagüe",
+   "profundidad": "137 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397453.html",
+   "lat": -21.62,
+   "lon": -68.44
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "05:27:25",
    "lugar": "92 km al O de Pisagua",
    "profundidad": "33 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397430.html",
    "lat": -21.14,
    "lon": -68.61
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "02:33:56",
-   "lugar": "17 km al S de Pichilemu",
-   "profundidad": "20 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397427.html",
-   "lat": -34.54,
-   "lon": -71.97
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "02:17:12",
-   "lugar": "14 km al NO de Calama",
-   "profundidad": "95 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397426.html",
-   "lat": -22.36,
-   "lon": -68.99
   }
  ]
 }
