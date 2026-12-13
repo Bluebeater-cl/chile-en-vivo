@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T12:30:25.749Z",
+  "actualizado": "2026-12-13T13:58:12.011Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,6 +57,14 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Carabinero se encuentra desaparecido luego que su camioneta fuese arrastrada en río de Machalí",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "PDI detiene a ocho chilenos deportados desde Estados Unidos por órdenes de aprehensión vigentes",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Gobernador Orrego respalda demanda contra Anglo American por contaminar río Mapocho",
       "fuente": "El Mostrador"
     },
@@ -65,40 +73,32 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Joven médica penquista Katia Schulten muere durante sus vacaciones en Brasil",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Ciudadano colombiano muere en Santiago tras ataque de 5 sujetos: investigan intento de secuestro",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
-      "fuente": "El Mostrador"
+      "titulo": "Expulsan de Argentina a menor de 16 años que era buscado por al menos siete turbazos en Santiago",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Las reservadas lecciones de Boric y Bachelet a la oposición en su mal momento",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Senapred actualiza balance por sistema frontal de Atacama a Bío Bío: RM concentra cortes de luz",
-      "fuente": "BioBioChile"
+      "titulo": "Padres de Maximiliano Rosas entregaron estremecedor relato tras recordar sus últimas horas con vida",
+      "fuente": "Página 7"
     },
     {
-      "titulo": "Munición de guerra en Papudo: el \"cabezazo\" que permitió hallar material bélico en operativo por robos",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Previo a regreso de los 30°C: pronostican hasta 15 mm de lluvia y tormentas para este domingo en la RM",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Saborear la cultura de las vides: la apuesta de los viñedos por el enoturismo ante la crisis del vino",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
+      "titulo": "Potentes deflagraciones en Serbia dejan once muertos y más de 1.600 heridos",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Milei cumplió tres años de presidente con Argentina en recesión y en disputa por cifras de pobreza",
-      "fuente": "Cooperativa"
+      "titulo": "EE.UU. ofreció exilio a la cúpula del gobierno cubano ante eventual intervención militar en la isla",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T12:30:25.748Z"
+  "completo_actualizado": "2026-12-13T13:58:12.010Z"
 }
