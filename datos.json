@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T20:33:56.473Z",
+  "actualizado": "2026-12-13T21:38:25.297Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,15 +57,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Dan de baja a carabinero acusado de sacar dinero de cajeros con tarjetas de detenidos",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
+      "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
+      "titulo": "Caso Firmas: Karina Delfino cree que Castro debiera dar un paso al costado como jefe de comité",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
       "fuente": "Diario Financiero"
     },
     {
@@ -77,10 +81,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Búsqueda de carabinero arrastrado por río Pangal en Machalí sigue sin resultados positivos",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
       "fuente": "BioBioChile"
     },
@@ -89,11 +89,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Todas las cosas perdidas\": feria navideña queda inundada tras aumento de caudal de estero Marga Marga",
-      "fuente": "BioBioChile"
+      "titulo": "Carabinero permanece desaparecido tras ser arrastrada su camioneta por río en Machalí",
+      "fuente": "24horas"
     },
     {
-      "titulo": "Aumentan a 13 los muertos por explosiones en Serbia, que declara luto nacional",
+      "titulo": "Situación de palestinos en Gaza es “tragedia humana”, dice nuevo canciller israelí",
       "fuente": "DW.com"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T20:33:56.473Z"
+  "completo_actualizado": "2026-12-13T21:38:25.297Z"
 }
