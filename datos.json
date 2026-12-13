@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T19:30:44.509Z",
+  "actualizado": "2026-12-13T20:33:56.473Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,16 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Mirosevic responde a emplazamientos del Ejecutivo por retrasos en la agenda de seguridad: “El Presidente faltó a la verdad”",
+      "titulo": "Arrau critica gestión de Mirosevic en Comisión de Seguridad y proyecta tramitación de ACOT en último tramo del año",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Dan de baja a carabinero acusado de sacar dinero de cajeros con tarjetas de detenidos",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El gabinete de Kast bajo escrutinio",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
@@ -93,12 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "\"Todas las cosas perdidas\": feria navideña queda inundada tras aumento de caudal de estero Marga Marga",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Aumentan a 13 los muertos por explosiones en Serbia, que declara luto nacional",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Tres petroleros se incendiaron tras chocar con minas, según Irán",
-      "fuente": "DW.com"
+      "titulo": "Miles de personas se manifiestan en Tel Aviv a favor y en contra del nuevo gobierno israelí",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T19:30:44.509Z"
+  "completo_actualizado": "2026-12-13T20:33:56.473Z"
 }
