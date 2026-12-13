@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T14:59:35.092Z",
+  "actualizado": "2026-12-13T16:00:52.767Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,15 +57,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Criteria: Aprobación de Kast retrocede a 19% y desaprobación vuelve al máximo histórico de 72%",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "May Chomali: “Podemos decir que hemos hecho más con lo mismo”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Reforma migratoria: gobierno mide fuerzas con Mirosevic y oficialismo evalúa votarla en sala sin informe de Constitución",
+      "titulo": "Criteria: Aprobación de Kast retrocede a 19% y desaprobación vuelve al máximo histórico de 72%",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "PDI detiene a ocho chilenos deportados desde Estados Unidos por órdenes de aprehensión vigentes",
       "fuente": "La Tercera"
     },
     {
@@ -73,24 +77,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "La metáfora Poduje y la hipérbole Quiroz",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "PDI detiene a ocho chilenos deportados desde Estados Unidos por órdenes de aprehensión vigentes",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Hombre muere baleado en plena calle en Santiago: habrían intentado secuestrarlo",
-      "fuente": "24horas"
+      "titulo": "Hombre murió tras ser reducido y baleado por sujetos en la vía pública en Santiago",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Expulsan de Argentina a menor de 16 años que era buscado por al menos siete turbazos en Santiago",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Carabinero se encuentra desaparecido luego que su camioneta fuese arrastrada en río de Machalí",
-      "fuente": "BioBioChile"
+      "titulo": "Carabinero permanece desaparecido tras ser arrastrada su camioneta por río en Machalí",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "Carabineros de Chile instalará un puesto de control en el paso Marconi para vigilar el acceso desde Argentina a Campos de Hielo Sur",
+      "fuente": "Infodefensa"
     },
     {
       "titulo": "Aumentan a 13 los muertos por explosiones en Serbia, que declara luto nacional",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T14:59:35.092Z"
+  "completo_actualizado": "2026-12-13T16:00:52.767Z"
 }
