@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-13T06:33:10.979Z",
+ "actualizado": "2026-12-13T08:35:23.458Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "05:27:25",
+   "lugar": "92 km al O de Pisagua",
+   "profundidad": "33 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397448.html",
+   "lat": -19.92,
+   "lon": -71.03
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "03:07:21",
    "lugar": "35 km al S de Mina Collahuasi",
    "profundidad": "113 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397426.html",
    "lat": -22.36,
    "lon": -68.99
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "01:27:50",
-   "lugar": "43 km al E de Punta de Choros",
-   "profundidad": "62 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397424.html",
-   "lat": -29.13,
-   "lon": -71.05
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "05:27:25",
+   "lugar": "92 km al O de Pisagua",
+   "profundidad": "33 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397448.html",
+   "lat": -19.92,
+   "lon": -71.03
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "03:07:21",
    "lugar": "35 km al S de Mina Collahuasi",
    "profundidad": "113 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397426.html",
    "lat": -22.36,
    "lon": -68.99
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "01:27:50",
-   "lugar": "43 km al E de Punta de Choros",
-   "profundidad": "62 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397424.html",
-   "lat": -29.13,
-   "lon": -71.05
   }
  ]
 }
