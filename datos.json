@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T23:34:35.541Z",
+  "actualizado": "2026-12-13T00:43:41.367Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,11 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Aumentan a más de 120 mil los clientes sin luz tras el sistema frontal: Revisa las zonas más afectadas",
+      "titulo": "Gobierno ingresa proyecto de salida voluntaria para migrantes irregulares: contempla condonación de multas",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Más de 84 mil clientes están sin luz tras el sistema frontal: Revisa las zonas más afectadas",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
+      "titulo": "Faurie considera que viaje del Danstar “pone en cuestión” respaldo de Chile al reclamo argentino por las Malvinas",
       "fuente": "La Tercera"
     },
     {
@@ -69,12 +73,8 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a dichos de Arrau",
+      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "World Press Photo retira atribución a Orlando Lagos de histórica foto de Allende y reconoce disputa por su autoría",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Detienen a taxista que habría cobrado 972 dólares a fiscal ecuatoriano por un viaje de 9 mil pesos en Providencia",
@@ -93,11 +93,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
+      "titulo": "Trump dice que Putin aceptó dos treguas y un intercambio de prisioneros con Ucrania",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Trump dice que Putin aceptó dos treguas y un intercambio de prisioneros con Ucrania",
+      "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
       "fuente": "DW.com"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-12T23:34:35.541Z"
+  "completo_actualizado": "2026-12-13T00:43:41.367Z"
 }
