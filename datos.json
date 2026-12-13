@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T11:24:43.369Z",
+  "actualizado": "2026-12-13T12:30:25.749Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,19 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Faurie considera que viaje del Danstar “pone en cuestión” respaldo de Chile al reclamo argentino por las Malvinas",
+      "titulo": "El gabinete de Kast bajo escrutinio",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Newsletter Poder: Kast pierde la inocencia",
-      "fuente": "The Clinic"
     },
     {
       "titulo": "Gobernador Orrego respalda demanda contra Anglo American por contaminar río Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Rolando cuestiona gestión de Poduje con particular analogía de avión a punto de caer",
+      "titulo": "La metáfora Poduje y la hipérbole Quiroz",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Ciudadano colombiano muere en Santiago tras ataque de 5 sujetos: investigan intento de secuestro",
       "fuente": "BioBioChile"
     },
     {
@@ -81,7 +81,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detienen a carabinero acusado de extraer dinero de cajeros con tarjetas de detenidos en Concepción",
+      "titulo": "Munición de guerra en Papudo: el \"cabezazo\" que permitió hallar material bélico en operativo por robos",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
+      "titulo": "Saborear la cultura de las vides: la apuesta de los viñedos por el enoturismo ante la crisis del vino",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Milei cumplió tres años de presidente con Argentina en recesión y en disputa por cifras de pobreza",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Milei cumplió tres años de presidente con Argentina en recesión y en disputa por cifras de pobreza",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T11:24:43.369Z"
+  "completo_actualizado": "2026-12-13T12:30:25.748Z"
 }
