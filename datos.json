@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T13:58:12.011Z",
+  "actualizado": "2026-12-13T14:59:35.092Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,11 +57,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Carabinero se encuentra desaparecido luego que su camioneta fuese arrastrada en río de Machalí",
+      "titulo": "Criteria: Aprobación de Kast retrocede a 19% y desaprobación vuelve al máximo histórico de 72%",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "PDI detiene a ocho chilenos deportados desde Estados Unidos por órdenes de aprehensión vigentes",
+      "titulo": "May Chomali: “Podemos decir que hemos hecho más con lo mismo”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Reforma migratoria: gobierno mide fuerzas con Mirosevic y oficialismo evalúa votarla en sala sin informe de Constitución",
       "fuente": "La Tercera"
     },
     {
@@ -73,27 +77,23 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Joven médica penquista Katia Schulten muere durante sus vacaciones en Brasil",
-      "fuente": "BioBioChile"
+      "titulo": "PDI detiene a ocho chilenos deportados desde Estados Unidos por órdenes de aprehensión vigentes",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Ciudadano colombiano muere en Santiago tras ataque de 5 sujetos: investigan intento de secuestro",
-      "fuente": "BioBioChile"
+      "titulo": "Hombre muere baleado en plena calle en Santiago: habrían intentado secuestrarlo",
+      "fuente": "24horas"
     },
     {
       "titulo": "Expulsan de Argentina a menor de 16 años que era buscado por al menos siete turbazos en Santiago",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Las reservadas lecciones de Boric y Bachelet a la oposición en su mal momento",
-      "fuente": "La Tercera"
+      "titulo": "Carabinero se encuentra desaparecido luego que su camioneta fuese arrastrada en río de Machalí",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Padres de Maximiliano Rosas entregaron estremecedor relato tras recordar sus últimas horas con vida",
-      "fuente": "Página 7"
-    },
-    {
-      "titulo": "Potentes deflagraciones en Serbia dejan once muertos y más de 1.600 heridos",
+      "titulo": "Aumentan a 13 los muertos por explosiones en Serbia, que declara luto nacional",
       "fuente": "DW.com"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T13:58:12.010Z"
+  "completo_actualizado": "2026-12-13T14:59:35.092Z"
 }
