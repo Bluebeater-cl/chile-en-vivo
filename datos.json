@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T18:13:59.194Z",
+  "actualizado": "2026-12-13T19:30:44.509Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -57,15 +57,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El gabinete de Kast bajo escrutinio",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Dan de baja a carabinero acusado de sacar dinero de cajeros con tarjetas de detenidos",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "El gabinete de Kast bajo escrutinio",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
       "fuente": "Diario Financiero"
     },
     {
@@ -73,24 +77,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Black & White: Aprobación del Gobierno cayó a mínimo histórico del 12%",
-      "fuente": "Cooperativa"
+      "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Búsqueda de carabinero arrastrado por río Pangal en Machalí sigue sin resultados positivos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Impacto por muerte de joven médica chilena durante sus vacaciones en Brasil: tenía 29 años",
-      "fuente": "24horas"
+      "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hombre murió tras ser reducido y baleado por sujetos en la vía pública en Santiago",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "PDI detiene a ocho chilenos deportados desde Estados Unidos por órdenes de aprehensión vigentes",
-      "fuente": "La Tercera"
+      "titulo": "La desgarradora carta de los padres de Maximiliano Rosas: Piden que nadie vuelva a vivir su dolor",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Aumentan a 13 los muertos por explosiones en Serbia, que declara luto nacional",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T18:13:59.194Z"
+  "completo_actualizado": "2026-12-13T19:30:44.509Z"
 }
