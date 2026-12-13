@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T02:28:01.328Z",
+  "actualizado": "2026-12-13T04:14:21.937Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,16 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno ingresa proyecto de salida voluntaria para migrantes irregulares: contempla condonación de multas",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
+      "titulo": "Faurie considera que viaje del Danstar “pone en cuestión” respaldo de Chile al reclamo argentino por las Malvinas",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Más de 84 mil clientes se mantienen sin luz tras el sistema frontal: Revisa las zonas más afectadas",
       "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Gobierno ingresa proyecto de salida voluntaria para migrantes irregulares: contempla condonación de multas",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
@@ -73,11 +77,11 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
-      "fuente": "El Mostrador"
+      "titulo": "Detienen a hombre acusado de golpear a su madre de 65 años para robarle $8 millones en Buin",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Detienen a hombre acusado de golpear a su madre de 65 años para robarle $8 millones en Buin",
+      "titulo": "Declaran culpable a banda que estafó por $3 mil millones a cientos de personas en Chile y España",
       "fuente": "La Tercera"
     },
     {
@@ -85,20 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Prisión preventiva a joven acusado de matar a su hermano menor de 15 años en Quillota",
-      "fuente": "BioBioChile"
+      "titulo": "Con Boric y Bachelet: Presidentes de la oposición destacan encuentro y lo califican como un “hito relevante”",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Declaran culpable a banda que estafó por $3 mil millones a cientos de personas en Chile y España",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe",
+      "titulo": "Miles de israelíes se manifiestan en Tel Aviv a favor y en contra del nuevo gobierno de Eisenkot",
       "fuente": "DW.com"
     },
     {
-      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
-      "fuente": "Universidad de Chile"
+      "titulo": "Potentes deflagraciones en Serbia dejan siete muertos y más de 1.300 heridos",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T02:28:01.328Z"
+  "completo_actualizado": "2026-12-13T04:14:21.937Z"
 }
