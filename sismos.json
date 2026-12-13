@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-12T23:42:03.934Z",
+ "actualizado": "2026-12-13T00:53:10.609Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-12",
  "sismos": [
   {
    "fecha": "2026-12-12",
+   "hora": "21:32:25",
+   "lugar": "38 km al O de Ollagüe",
+   "profundidad": "131 km",
+   "magnitud": 4.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397399.html",
+   "lat": -21.17,
+   "lon": -68.61
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "20:57:54",
+   "lugar": "44 km al S de Sierra Gorda",
+   "profundidad": "72 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397394.html",
+   "lat": -23.29,
+   "lon": -69.29
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "19:47:18",
    "lugar": "26 km al SE de Pisagua",
    "profundidad": "62 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397384.html",
    "lat": -27.52,
    "lon": -71.18
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "15:27:59",
-   "lugar": "81 km al S de Socaire",
-   "profundidad": "204 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397364.html",
-   "lat": -24.28,
-   "lon": -67.62
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "14:27:16",
-   "lugar": "44 km al E de Arica",
-   "profundidad": "85 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397353.html",
-   "lat": -18.41,
-   "lon": -69.91
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-12",
+   "hora": "21:32:25",
+   "lugar": "38 km al O de Ollagüe",
+   "profundidad": "131 km",
+   "magnitud": 4.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397399.html",
+   "lat": -21.17,
+   "lon": -68.61
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "20:57:54",
+   "lugar": "44 km al S de Sierra Gorda",
+   "profundidad": "72 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397394.html",
+   "lat": -23.29,
+   "lon": -69.29
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "19:47:18",
    "lugar": "26 km al SE de Pisagua",
    "profundidad": "62 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397384.html",
    "lat": -27.52,
    "lon": -71.18
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "15:27:59",
-   "lugar": "81 km al S de Socaire",
-   "profundidad": "204 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397364.html",
-   "lat": -24.28,
-   "lon": -67.62
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "14:27:16",
-   "lugar": "44 km al E de Arica",
-   "profundidad": "85 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397353.html",
-   "lat": -18.41,
-   "lon": -69.91
   }
  ]
 }
