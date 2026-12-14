@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-14T00:45:48.390Z",
+ "actualizado": "2026-12-14T02:38:46.046Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "23:12:31",
+   "lugar": "66 km al O de Cuya",
+   "profundidad": "33 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397546.html",
+   "lat": -19.32,
+   "lon": -70.79
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "21:45:55",
+   "lugar": "142 km al O de Lebu",
+   "profundidad": "24 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397543.html",
+   "lat": -38.08,
+   "lon": -75.16
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "21:20:10",
    "lugar": "12 km al NO de Calama",
    "profundidad": "87 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397537.html",
    "lat": -21.12,
    "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "17:31:34",
-   "lugar": "47 km al SO de Cobquecura",
-   "profundidad": "27 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397526.html",
-   "lat": -36.37,
-   "lon": -73.23
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "16:17:33",
-   "lugar": "57 km al NE de Pica",
-   "profundidad": "111 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397521.html",
-   "lat": -20.25,
-   "lon": -68.85
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "23:12:31",
+   "lugar": "66 km al O de Cuya",
+   "profundidad": "33 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397546.html",
+   "lat": -19.32,
+   "lon": -70.79
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "21:45:55",
+   "lugar": "142 km al O de Lebu",
+   "profundidad": "24 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397543.html",
+   "lat": -38.08,
+   "lon": -75.16
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "21:20:10",
    "lugar": "12 km al NO de Calama",
    "profundidad": "87 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397537.html",
    "lat": -21.12,
    "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "17:31:34",
-   "lugar": "47 km al SO de Cobquecura",
-   "profundidad": "27 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397526.html",
-   "lat": -36.37,
-   "lon": -73.23
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "16:17:33",
-   "lugar": "57 km al NE de Pica",
-   "profundidad": "111 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397521.html",
-   "lat": -20.25,
-   "lon": -68.85
   }
  ]
 }
