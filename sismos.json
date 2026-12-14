@@ -1,55 +1,33 @@
 {
- "actualizado": "2026-12-14T02:38:46.046Z",
+ "actualizado": "2026-12-14T04:21:27.373Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-13",
+ "hoy": "2026-12-14",
  "sismos": [
   {
-   "fecha": "2026-12-13",
-   "hora": "23:12:31",
-   "lugar": "66 km al O de Cuya",
-   "profundidad": "33 km",
-   "magnitud": 3.4,
+   "fecha": "2026-12-14",
+   "hora": "00:32:00",
+   "lugar": "42 km al SO de Mina Collahuasi",
+   "profundidad": "115 km",
+   "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397546.html",
-   "lat": -19.32,
-   "lon": -70.79
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "21:45:55",
-   "lugar": "142 km al O de Lebu",
-   "profundidad": "24 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397543.html",
-   "lat": -38.08,
-   "lon": -75.16
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "21:20:10",
-   "lugar": "12 km al NO de Calama",
-   "profundidad": "87 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397541.html",
-   "lat": -22.42,
-   "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "20:06:06",
-   "lugar": "51 km al SO de Mina Collahuasi",
-   "profundidad": "110 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397537.html",
-   "lat": -21.12,
-   "lon": -69.03
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397554.html",
+   "lat": -20.99,
+   "lon": -69.02
   }
  ],
  "ultimos": [
   {
+   "fecha": "2026-12-14",
+   "hora": "00:32:00",
+   "lugar": "42 km al SO de Mina Collahuasi",
+   "profundidad": "115 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397554.html",
+   "lat": -20.99,
+   "lon": -69.02
+  },
+  {
    "fecha": "2026-12-13",
    "hora": "23:12:31",
    "lugar": "66 km al O de Cuya",
@@ -80,17 +58,6 @@
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397541.html",
    "lat": -22.42,
-   "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "20:06:06",
-   "lugar": "51 km al SO de Mina Collahuasi",
-   "profundidad": "110 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397537.html",
-   "lat": -21.12,
    "lon": -69.03
   }
  ]
