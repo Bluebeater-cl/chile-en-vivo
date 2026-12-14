@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T00:50:10.745Z",
-  "semanal_actualizado": "2026-12-08T02:03:00.307Z",
+  "actualizado": "2026-12-14T02:43:20.800Z",
+  "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
       "id": "poblacion",
@@ -53,68 +53,68 @@
   ],
   "noticias": [
     {
-      "titulo": "La U evita el doblete de Colo Colo y se corona como campeón de la Copa Chile en un Superclásico lleno de polémicas",
+      "titulo": "Presidentes oficialistas fijan expectativas de cara al comité político de este lunes con foco en empleo y economía",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Oficialismo prepara cónclave bajo reserva en Cerro Castillo en medio de baja aprobación de Kast",
+      "titulo": "Gobierno ingresa proyecto para incentivar salida voluntaria de migrantes irregulares y condonar multas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La metáfora Poduje y la hipérbole Quiroz",
+      "titulo": "Kast sin contener la caída: desaprobación según Criteria llega al 72%",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Meteored pronosticó \"cambio brusco\" en el clima para inicio de semana, con hasta 30 grados",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Mujer muere atropellada al bajar de su auto en Ñuble: su hija de 6 años estaba dentro del vehículo",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
+      "titulo": "Alcalde Cicardini cuestiona condena por más de $600 millones en contratos de basura en Copiapó: “No estuvo exento de vicios”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Riña en reunión familiar termina con hombre de 49 años muerto tras ser agredido con un arma cortante en Quintero",
-      "fuente": "Puranoticia.cl"
+      "titulo": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Del paraguas a los 32 °C: el calor regresa a Santiago tras un lluvioso fin de semana",
+      "fuente": "Meteored Chile"
+    },
+    {
+      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Situación de palestinos en Gaza es “tragedia humana”, dice nuevo canciller israelí",
-      "fuente": "DW.com"
+      "titulo": "De un encuentro aparentemente casual en la calle a un robo con homicidio: los dramáticos últimos momentos de Maximiliano Rosas",
+      "fuente": "EL PAÍS"
     },
     {
-      "titulo": "Miles de personas se manifiestan en Tel Aviv a favor y en contra del nuevo gobierno israelí",
+      "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Los primeros cambios de Eisenkot al mando de Israel",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Situación de palestinos en Gaza es “tragedia humana”, dice nuevo canciller israelí",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
     "1": {
       "comida": [
         {
-          "nombre": "Kiru",
-          "detalle": "peruana,fusión · Amunátegui"
+          "nombre": "Mercado Centenario",
+          "detalle": "cocina y Viveres"
         },
         {
-          "nombre": "La Mayor",
-          "detalle": "sándwiches"
+          "nombre": "Monorganiko",
+          "detalle": "helados, pasteles"
         },
         {
-          "nombre": "La Picada del Pescador",
-          "detalle": "cocina regional, pescados y mariscos · Manuel"
+          "nombre": "Muselina",
+          "detalle": "café"
         }
       ],
       "bencina": {
@@ -133,16 +133,16 @@
     "2": {
       "comida": [
         {
-          "nombre": "Amares",
-          "detalle": "cocina peruana, pescados y mariscos · Antonin"
+          "nombre": "Boa Brasa",
+          "detalle": "hamburguesas, parrilla"
         },
         {
-          "nombre": "Aromas Del Inca",
-          "detalle": "cocina peruana · Avenida Angamos"
+          "nombre": "Donde Mauro",
+          "detalle": "cocina peruana · Galleguillos Lorca"
         },
         {
-          "nombre": "Bien Taypá",
-          "detalle": "sándwiches, cocina peruana · Avenida Angamos"
+          "nombre": "El Horno de Barro",
+          "detalle": "cocina regional · Orella"
         }
       ],
       "bencina": {
@@ -161,16 +161,16 @@
     "3": {
       "comida": [
         {
-          "nombre": "Silvy George",
-          "detalle": "café, cocina regional · Maipú"
+          "nombre": "Il Giardino",
+          "detalle": "italiana · Rancagua"
         },
         {
-          "nombre": "Sujay",
+          "nombre": "Liberata Emporio",
+          "detalle": "cocina regional · Atacama"
+        },
+        {
+          "nombre": "Luz",
           "detalle": "internacional · Los Carrera"
-        },
-        {
-          "nombre": "Donde Camilo y la Pichina",
-          "detalle": "cocina regional · O´Higgins"
         }
       ],
       "bencina": {
@@ -189,16 +189,16 @@
     "4": {
       "comida": [
         {
-          "nombre": "Bocá Comida Al Paso",
-          "detalle": "sushi, pizzas · Avenida Francisco de Aguirre"
+          "nombre": "El Bandito",
+          "detalle": "cocina local"
         },
         {
-          "nombre": "Casona del 900",
-          "detalle": "parrilla, cocina local"
+          "nombre": "Hug Cocina y Color",
+          "detalle": "japonesa, pescados y mariscos"
         },
         {
-          "nombre": "Donde El Guatón",
-          "detalle": "cocina local · Brasil"
+          "nombre": "Kcomo Express",
+          "detalle": "cocina local"
         }
       ],
       "bencina": {
@@ -217,16 +217,16 @@
     "5": {
       "comida": [
         {
-          "nombre": "Alma Mila",
-          "detalle": "cocina regional · Almirante Montt"
+          "nombre": "Café del Pintor",
+          "detalle": "cocina regional · Urriola"
         },
         {
-          "nombre": "Blancas Margaritas",
-          "detalle": "cocina local, pescados · Cochrane"
+          "nombre": "Café Journal",
+          "detalle": "café, cocina local · Cochrane"
         },
         {
-          "nombre": "Bote Salvavidas",
-          "detalle": "cocina regional, pescados y mariscos · Muelle"
+          "nombre": "Café Peru",
+          "detalle": "sándwiches, pizzas"
         }
       ],
       "bencina": {
@@ -245,16 +245,16 @@
     "6": {
       "comida": [
         {
-          "nombre": "La Mesa Del Inca",
-          "detalle": "cocina peruana"
+          "nombre": "Comedor popular",
+          "detalle": "noodles, cocina regional · Oficiales Gamero"
         },
         {
-          "nombre": "Rincon Jumbo",
-          "detalle": "sándwiches, pollo"
+          "nombre": "El Viejo Rancagua",
+          "detalle": "cocina local · Paseo Peatonal del Estado"
         },
         {
-          "nombre": "Rincon Sureño",
-          "detalle": "cocina regional · Avenida Capitán Ramón Freir"
+          "nombre": "Feroz",
+          "detalle": "parrilla, salad"
         }
       ],
       "bencina": {
@@ -273,16 +273,16 @@
     "7": {
       "comida": [
         {
-          "nombre": "Juan y Medio",
-          "detalle": "cocina regional · Calle 3 Oriente"
+          "nombre": "Mozzafiato",
+          "detalle": "café, helados · Avenida Colín"
         },
         {
-          "nombre": "LaMetroPizza",
-          "detalle": "pizzas · Calle 5 Oriente"
+          "nombre": "Napoles",
+          "detalle": "pizzas"
         },
         {
-          "nombre": "Los Olivares",
-          "detalle": "pollo"
+          "nombre": "Rossini",
+          "detalle": "sándwiches · 1 Norte"
         }
       ],
       "bencina": {
@@ -301,16 +301,16 @@
     "8": {
       "comida": [
         {
-          "nombre": "Rincón Marino",
-          "detalle": "pescados y mariscos · Colo Colo"
-        },
-        {
-          "nombre": "Faro Belén",
-          "detalle": "pescados y mariscos · Manuel Bulnes"
-        },
-        {
           "nombre": "Fina Estampa",
-          "detalle": "cocina peruana · Tucapel"
+          "detalle": "cocina peruana"
+        },
+        {
+          "nombre": "La Parrilla.com",
+          "detalle": "cocina regional · Bandera"
+        },
+        {
+          "nombre": "La picá de Pedro",
+          "detalle": "cocina regional, parrilla · Rengo"
         }
       ],
       "bencina": {
@@ -329,16 +329,16 @@
     "9": {
       "comida": [
         {
-          "nombre": "Sabores del Che",
-          "detalle": "parrilla · Tiburcio Saavedra"
+          "nombre": "Hotel Bayern",
+          "detalle": "cocina regional · Arturo Prat"
         },
         {
-          "nombre": "Treng Treng Kay Kay",
-          "detalle": "cocina regional, café"
-        },
-        {
-          "nombre": "Caballero Chalán",
+          "nombre": "Imperio Peruano",
           "detalle": "cocina peruana"
+        },
+        {
+          "nombre": "La campesina",
+          "detalle": "breakfast, parrilla · Miraflores"
         }
       ],
       "bencina": {
@@ -357,16 +357,16 @@
     "10": {
       "comida": [
         {
-          "nombre": "Sabor Peruano",
-          "detalle": "cocina peruana, pescados · Baquedano"
+          "nombre": "Cocinería Rossy",
+          "detalle": "pescados, cocina regional"
         },
         {
-          "nombre": "Betta's",
-          "detalle": "pescados y mariscos, cocina regional · Avenid"
+          "nombre": "El Fogón de Pepe",
+          "detalle": "parrilla · Rengifo"
         },
         {
-          "nombre": "Cocinería Celestita",
-          "detalle": "cocina regional"
+          "nombre": "La Picá del Capitán",
+          "detalle": "cocina local · Constitución"
         }
       ],
       "bencina": {
@@ -385,16 +385,16 @@
     "11": {
       "comida": [
         {
-          "nombre": "Casa Ciprés",
-          "detalle": "cocina regional"
+          "nombre": "Fogón Patagón",
+          "detalle": "cocina local · 21 de Mayo"
         },
         {
-          "nombre": "Chelenko Patagonia Steakhouse",
-          "detalle": "parrilla · Paseo Horn"
+          "nombre": "Fogón Puesto Viejo",
+          "detalle": "parrilla, parrilla · Arturo Prat"
         },
         {
-          "nombre": "El bajón",
-          "detalle": "cocina local · Balmaceda"
+          "nombre": "Kalu",
+          "detalle": "parrilla"
         }
       ],
       "bencina": {
@@ -413,16 +413,16 @@
     "12": {
       "comida": [
         {
-          "nombre": "Café del Inmigrante",
-          "detalle": "cocina regional · Quillota"
-        },
-        {
-          "nombre": "Cocineria Anita",
+          "nombre": "Donde Mariano",
           "detalle": "cocina regional"
         },
         {
-          "nombre": "Donde Hueicha",
-          "detalle": "cocina regional · Avenida Salvador Allende Go"
+          "nombre": "El \"Mercado Chilote\"",
+          "detalle": "cocina regional"
+        },
+        {
+          "nombre": "El Mercado",
+          "detalle": "cocina local · Mejicana"
         }
       ],
       "bencina": {
@@ -441,16 +441,16 @@
     "13": {
       "comida": [
         {
-          "nombre": "Bar Nacional",
-          "detalle": "cocina local · Matías Cousiño"
+          "nombre": "Paraiso Marino II",
+          "detalle": "cocina peruana · Avenida Almirante Blanco Enc"
         },
         {
-          "nombre": "Barrio Perú",
-          "detalle": "cocina peruana · Eleuterio Ramírez"
+          "nombre": "Portada del Sol Restaurant Peruano",
+          "detalle": "cocina peruana · Avenida Santa Rosa"
         },
         {
-          "nombre": "Brown Tea & Soup",
-          "detalle": "café, picada · Profesora Amanda Labarca"
+          "nombre": "Rancho",
+          "detalle": "cocina regional"
         }
       ],
       "bencina": {
@@ -469,16 +469,16 @@
     "14": {
       "comida": [
         {
-          "nombre": "El Mordisco",
-          "detalle": "cocina regional · Aníbal Pinto"
-        },
-        {
           "nombre": "El Rey del Marisco",
           "detalle": "pescados, pescados y mariscos"
         },
         {
           "nombre": "Entre Mar y Tierra",
           "detalle": "cocina regional, pescados y mariscos · Carlos"
+        },
+        {
+          "nombre": "Fogón del Leñador",
+          "detalle": "cocina regional, parrilla · Avenida Los Roble"
         }
       ],
       "bencina": {
@@ -497,16 +497,16 @@
     "15": {
       "comida": [
         {
-          "nombre": "AMAZ",
+          "nombre": "El Ganguita",
+          "detalle": "cocina regional"
+        },
+        {
+          "nombre": "Jaimito",
           "detalle": "cocina peruana"
         },
         {
-          "nombre": "Don Floro",
-          "detalle": "cocina local"
-        },
-        {
-          "nombre": "Doña Lurdes",
-          "detalle": "cocina peruana"
+          "nombre": "Mata-Rangi",
+          "detalle": "pescados, pescados y mariscos"
         }
       ],
       "bencina": {
@@ -525,16 +525,16 @@
     "16": {
       "comida": [
         {
-          "nombre": "Akami Sushi Quilamapu",
-          "detalle": "sushi · Francisco de Goya"
-        },
-        {
           "nombre": "Bangó",
           "detalle": "pizzas · Avenida Paul Harris"
         },
         {
           "nombre": "Café Alma Ata",
           "detalle": "café, breakfast · Arauco"
+        },
+        {
+          "nombre": "Café Antonjitos",
+          "detalle": "café"
         }
       ],
       "bencina": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T00:50:10.745Z"
+  "completo_actualizado": "2026-12-14T02:43:20.799Z"
 }
