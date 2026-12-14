@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-13T23:44:35.900Z",
+ "actualizado": "2026-12-14T00:45:48.390Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-13",
  "sismos": [
   {
    "fecha": "2026-12-13",
+   "hora": "21:20:10",
+   "lugar": "12 km al NO de Calama",
+   "profundidad": "87 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397541.html",
+   "lat": -22.42,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "20:06:06",
    "lugar": "51 km al SO de Mina Collahuasi",
    "profundidad": "110 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397521.html",
    "lat": -20.25,
    "lon": -68.85
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "15:17:11",
-   "lugar": "26 km al S de Parque Fray Jorge",
-   "profundidad": "27 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397518.html",
-   "lat": -30.89,
-   "lon": -71.66
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-13",
+   "hora": "21:20:10",
+   "lugar": "12 km al NO de Calama",
+   "profundidad": "87 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397541.html",
+   "lat": -22.42,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "20:06:06",
    "lugar": "51 km al SO de Mina Collahuasi",
    "profundidad": "110 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397521.html",
    "lat": -20.25,
    "lon": -68.85
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "15:17:11",
-   "lugar": "26 km al S de Parque Fray Jorge",
-   "profundidad": "27 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397518.html",
-   "lat": -30.89,
-   "lon": -71.66
   }
  ]
 }
