@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T06:41:07.476Z",
+  "actualizado": "2026-12-14T09:19:13.536Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -73,14 +73,6 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Resultado Colo-Colo vs U. de Chile (3-4): marcador final, goles, resumen y posiciones (Copa Chile) | All Football",
-      "fuente": "懂球帝"
-    },
-    {
-      "titulo": "Extraditan desde Argentina a joven chileno de 24 años imputado por homicidio registrado en La Cisterna",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Metro de Santiago modifica Ruta Expresa de Línea 5 desde este lunes: revisa las estaciones con cambios",
       "fuente": "BioBioChile"
     },
@@ -93,12 +85,20 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Línea 8 del Metro: las seis comunas que conectará el nuevo trazado",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "\"Todas las cosas perdidas\": feria navideña queda inundada tras aumento de caudal de estero Marga Marga",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Piloto canadiense que arrojó panfletos sobre Cuba fue arrestado en Florida",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gadi Eisenkot viajará la próxima semana a EE.UU. para reunirse con Donald Trump",
-      "fuente": "BioBioChile"
+      "titulo": "EE.UU. niega que cinco petroleros chocaran contra minas en Ormuz como afirma Irán",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T06:41:07.476Z"
+  "completo_actualizado": "2026-12-14T09:19:13.535Z"
 }
