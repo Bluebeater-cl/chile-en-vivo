@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T15:14:50.117Z",
+  "actualizado": "2026-12-14T16:56:01.726Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,23 +57,23 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Kast anuncia rebaja de uno de los peajes más caros de Chile en la región de Valparaíso",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "La familia Piñera activa una arremetida judicial tras la anulación a su proyecto en Ranco: “Afecta la institucionalidad ambiental”",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Alvarado se suma a críticas contra Mirosevic por avance de la agenda de seguridad: “Hay un problema de disposición y de voluntad”",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Luisa Durán critica a la izquierda, habla de la relación Boric-Lagos y rechaza eventuales repostulaciones: “No creo que sea bueno que la gente vuelva”",
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Arrau critica gestión de Mirosevic en Comisión de Constitución y proyecta tramitación de ACOT en último tramo del año",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Presidente Kast llega a Quillota para anunciar rebaja del peaje más caro de Chile",
-      "fuente": "El Observador"
-    },
-    {
-      "titulo": "Kast cae al 19 % de aprobación y Mirosevic acusa al Presidente de faltar a la verdad",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+      "titulo": "Para reforzar el control fronterizo: instalan avanzada de Carabineros en Campos de Hielo Sur",
       "fuente": "La Tercera"
     },
     {
@@ -81,24 +81,24 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Caso Maximiliano Rosas: abogada de la familia solicitará presidio perpetuo calificado para los tres imputados",
+      "titulo": "Vivanco rechaza declaración de Migueles y afirma que no se dio cuenta de “los dineros que estaba recibiendo” su expareja",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caravana Coca-Cola en Las Condes HOY: recorrido, horario y calles por donde pasará este sábado 12 de diciembre",
-      "fuente": "TNT Sports"
+      "titulo": "Sistema frontal: desaparece carabinero luego que su vehículo fuera arrastrado por un río",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Maite Orsini vende su lujosa casa en Papudo: le pagará más de $7 millones a quien le encuentre un comprador",
-      "fuente": "La Cuarta"
+      "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
+      "fuente": "24horas"
     },
     {
       "titulo": "“Las lágrimas de cocodrilo no funcionan conmigo”: una maniobra policial contra una anciana estremece a Oklahoma",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Eisenkot anuncia comisión estatal para investigar los ataques de Hamás del 7 de octubre de 2023",
-      "fuente": "DW.com"
+      "titulo": "Rusia confirma que habrá alto al fuego en Ucrania por Navidad, Año Nuevo y la Navidad Ortodoxa",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T15:14:50.117Z"
+  "completo_actualizado": "2026-12-14T16:56:01.726Z"
 }
