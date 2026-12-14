@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T09:19:13.536Z",
+  "actualizado": "2026-12-14T11:20:57.620Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Cicardini (PS) tras fallo contra su padre, alcalde de Copiapó: \"Nadie está por sobre la ley\"",
+      "titulo": "Tres lesionados deja accidente de alta energía en pleno centro de Santiago: uno de ellos es carabinero",
       "fuente": "BioBioChile"
     },
     {
@@ -61,16 +61,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "De un encuentro aparentemente casual en la calle a un robo con homicidio: los dramáticos últimos momentos de Maximiliano Rosas",
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "La metáfora Poduje y la hipérbole Quiroz",
-      "fuente": "El Mostrador"
+      "titulo": "Arrau critica gestión de Mirosevic en Comisión de Seguridad y proyecta tramitación de ACOT en último tramo del año",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Al menos 61 muertos y 88 heridos por fuerte terremoto en zona noroeste de China",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Se trataría de un sargento: todo lo que se sabe del carabinero dado de baja por usar tarjetas bancarias de detenidos",
+      "fuente": "24horas"
     },
     {
       "titulo": "Metro de Santiago modifica Ruta Expresa de Línea 5 desde este lunes: revisa las estaciones con cambios",
@@ -81,24 +89,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Línea 8 del Metro: las seis comunas que conectará el nuevo trazado",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "\"Todas las cosas perdidas\": feria navideña queda inundada tras aumento de caudal de estero Marga Marga",
+      "titulo": "Detienen a 3 sujetos por fatal atropello de mujer en Ñuble: uno tiene antecedentes por manejar ebrio",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Piloto canadiense que arrojó panfletos sobre Cuba fue arrestado en Florida",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "EE.UU. niega que cinco petroleros chocaran contra minas en Ormuz como afirma Irán",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "EE.UU. ofreció exilio a la cúpula del gobierno cubano ante eventual intervención militar en la isla",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T09:19:13.535Z"
+  "completo_actualizado": "2026-12-14T11:20:57.620Z"
 }
