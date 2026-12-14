@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T18:09:48.573Z",
+  "actualizado": "2026-12-14T19:32:07.566Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,16 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Homicidio frustrado, lavado y tráfico de armas: las acusaciones contra sindicato minero",
-      "fuente": "El Mostrador"
+      "titulo": "Suprema anula juicio contra médicos de megafraude a Fonasa: juezas viajaron al extranjero con licencia",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast interviene en episodio entre Cancillería y Defensa por Campos de Hielo Sur y pide a ministro Barros replegarse",
+      "titulo": "Quiroz entrega el balance de su gestión: “Hemos estado ordenando la casa”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La familia Piñera activa una arremetida judicial tras la anulación a su proyecto en Ranco: “Afecta la institucionalidad ambiental”",
-      "fuente": "Diario Financiero"
+      "titulo": "Kast interviene en episodio entre Cancillería y Defensa por Campos de Hielo Sur y pide que ministro Barros se repliegue",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Homicidio frustrado, lavado y tráfico de armas: las acusaciones contra sindicato minero",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Fin del misterio: Fuerza Aérea revela que viaje de subsecretario Pavez a República Dominicana costó más de $130 millones",
@@ -70,10 +74,6 @@
     },
     {
       "titulo": "Alvarado se suma a críticas contra Mirosevic por avance de la agenda de seguridad: “Hay un problema de disposición y de voluntad”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
       "fuente": "La Tercera"
     },
     {
@@ -85,20 +85,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Carabinero de la escolta presidencial resultó herido: conductor ebrio provoca choque y volcamiento en Santiago Centro",
-      "fuente": "ADN Radio"
-    },
-    {
       "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Las lágrimas de cocodrilo no funcionan conmigo”: una maniobra policial contra una anciana estremece a Oklahoma",
-      "fuente": "La Tercera"
+      "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
+      "fuente": "24horas"
     },
     {
       "titulo": "Rusia confirma que habrá alto al fuego en Ucrania por Navidad, Año Nuevo y la Navidad Ortodoxa",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "“Las lágrimas de cocodrilo no funcionan conmigo”: una maniobra policial contra una anciana estremece a Oklahoma",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T18:09:48.573Z"
+  "completo_actualizado": "2026-12-14T19:32:07.565Z"
 }
