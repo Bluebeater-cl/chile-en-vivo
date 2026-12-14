@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T23:41:16.684Z",
+  "actualizado": "2026-12-14T00:50:10.745Z",
   "semanal_actualizado": "2026-12-08T02:03:00.307Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Arrau critica gestión de Mirosevic en Comisión de Seguridad y proyecta tramitación de ACOT en último tramo del año",
+      "titulo": "La U evita el doblete de Colo Colo y se corona como campeón de la Copa Chile en un Superclásico lleno de polémicas",
       "fuente": "La Tercera"
     },
     {
@@ -65,16 +65,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
       "fuente": "24horas"
     },
     {
       "titulo": "Meteored pronosticó \"cambio brusco\" en el clima para inicio de semana, con hasta 30 grados",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Mujer muere atropellada al bajar de su auto en Ñuble: su hija de 6 años estaba dentro del vehículo",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
@@ -87,10 +91,6 @@
     {
       "titulo": "World Travel Awards: Chile es elegido por octava vez como Mejor Destino de Turismo Aventura del Mundo",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Gobernador Orrego respalda demanda contra Anglo American por contaminar río Mapocho",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Situación de palestinos en Gaza es “tragedia humana”, dice nuevo canciller israelí",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-13T23:41:16.684Z"
+  "completo_actualizado": "2026-12-14T00:50:10.745Z"
 }
