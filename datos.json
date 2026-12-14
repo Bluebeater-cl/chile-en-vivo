@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T16:56:01.726Z",
+  "actualizado": "2026-12-14T18:09:48.573Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,27 +53,35 @@
   ],
   "noticias": [
     {
-      "titulo": "20 detenidos y armas incautadas en megaoperativo contra sindicato minero en varias regiones",
-      "fuente": "BioBioChile"
+      "titulo": "Homicidio frustrado, lavado y tráfico de armas: las acusaciones contra sindicato minero",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Kast anuncia rebaja de uno de los peajes más caros de Chile en la región de Valparaíso",
-      "fuente": "BioBioChile"
+      "titulo": "Kast interviene en episodio entre Cancillería y Defensa por Campos de Hielo Sur y pide a ministro Barros replegarse",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La familia Piñera activa una arremetida judicial tras la anulación a su proyecto en Ranco: “Afecta la institucionalidad ambiental”",
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Fin del misterio: Fuerza Aérea revela que viaje de subsecretario Pavez a República Dominicana costó más de $130 millones",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Alvarado se suma a críticas contra Mirosevic por avance de la agenda de seguridad: “Hay un problema de disposición y de voluntad”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Luisa Durán critica a la izquierda, habla de la relación Boric-Lagos y rechaza eventuales repostulaciones: “No creo que sea bueno que la gente vuelva”",
-      "fuente": "ADN Radio"
+      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Para reforzar el control fronterizo: instalan avanzada de Carabineros en Campos de Hielo Sur",
+      "titulo": "Kast anuncia rebaja de uno de los peajes más caros de Chile en la región de Valparaíso",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Vivanco rechaza declaración de Migueles y afirma que no se dio cuenta de “los dineros que estaba recibiendo” su expareja",
       "fuente": "La Tercera"
     },
     {
@@ -81,16 +89,8 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Vivanco rechaza declaración de Migueles y afirma que no se dio cuenta de “los dineros que estaba recibiendo” su expareja",
+      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Sistema frontal: desaparece carabinero luego que su vehículo fuera arrastrado por un río",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
-      "fuente": "24horas"
     },
     {
       "titulo": "“Las lágrimas de cocodrilo no funcionan conmigo”: una maniobra policial contra una anciana estremece a Oklahoma",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T16:56:01.726Z"
+  "completo_actualizado": "2026-12-14T18:09:48.573Z"
 }
