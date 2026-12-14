@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T19:32:07.566Z",
+  "actualizado": "2026-12-14T20:57:21.010Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -73,19 +73,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Alvarado se suma a críticas contra Mirosevic por avance de la agenda de seguridad: “Hay un problema de disposición y de voluntad”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Kast anuncia rebaja de uno de los peajes más caros de Chile en la región de Valparaíso",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Vivanco rechaza declaración de Migueles y afirma que no se dio cuenta de “los dineros que estaba recibiendo” su expareja",
+      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+      "titulo": "Vivanco rechaza declaración de Migueles y afirma que no se dio cuenta de “los dineros que estaba recibiendo” su expareja",
       "fuente": "La Tercera"
     },
     {
@@ -93,12 +89,16 @@
       "fuente": "24horas"
     },
     {
+      "titulo": "Hallan cuerpo en medio de búsqueda de carabinero desaparecido en río de Machalí",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Rusia confirma que habrá alto al fuego en Ucrania por Navidad, Año Nuevo y la Navidad Ortodoxa",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Las lágrimas de cocodrilo no funcionan conmigo”: una maniobra policial contra una anciana estremece a Oklahoma",
-      "fuente": "La Tercera"
+      "titulo": "Eisenkot anuncia comisión estatal para investigar los ataques de Hamás del 7 de octubre de 2023",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T19:32:07.565Z"
+  "completo_actualizado": "2026-12-14T20:57:21.010Z"
 }
