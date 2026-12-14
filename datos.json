@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T04:30:38.752Z",
+  "actualizado": "2026-12-14T06:41:07.476Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,20 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Presidentes oficialistas fijan expectativas de cara al comité político de este lunes con foco en empleo y economía",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Cicardini (PS) tras fallo contra su padre, alcalde de Copiapó: \"Nadie está por sobre la ley\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno ingresa proyecto de salida voluntaria para migrantes irregulares: contempla condonación de multas",
+      "titulo": "Cadem: Kast pierde apoyo entre sus propios votantes y registra su peor evaluación a un año de ganar las elecciones presidenciales",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Kast sin contener la caída: desaprobación según Criteria llega al 72%",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
@@ -77,6 +69,14 @@
       "fuente": "EL PAÍS"
     },
     {
+      "titulo": "La metáfora Poduje y la hipérbole Quiroz",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Resultado Colo-Colo vs U. de Chile (3-4): marcador final, goles, resumen y posiciones (Copa Chile) | All Football",
+      "fuente": "懂球帝"
+    },
+    {
       "titulo": "Extraditan desde Argentina a joven chileno de 24 años imputado por homicidio registrado en La Cisterna",
       "fuente": "BioBioChile"
     },
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los primeros cambios de Eisenkot al mando de Israel",
+      "titulo": "Confirman fallecimiento de doctora chilena Katia Schulten en Brasil: “Su partida enluta a la comunidad médica”",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Piloto canadiense que arrojó panfletos sobre Cuba fue arrestado en Florida",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Gadi Eisenkot viajará la próxima semana a EE.UU. para reunirse con Donald Trump",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T04:30:38.752Z"
+  "completo_actualizado": "2026-12-14T06:41:07.476Z"
 }
