@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T13:11:14.262Z",
+  "actualizado": "2026-12-14T15:14:50.117Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
-      "titulo": "Tres lesionados deja colisión de alta energía en pleno centro de Santiago: uno de ellos es carabinero",
+      "titulo": "20 detenidos y armas incautadas en megaoperativo contra sindicato minero en varias regiones",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Arrau critica gestión de Mirosevic en Comisión de Seguridad y proyecta tramitación de ACOT en último tramo del año",
+      "titulo": "Luisa Durán critica a la izquierda, habla de la relación Boric-Lagos y rechaza eventuales repostulaciones: “No creo que sea bueno que la gente vuelva”",
+      "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Arrau critica gestión de Mirosevic en Comisión de Constitución y proyecta tramitación de ACOT en último tramo del año",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Presidente Kast llega a Quillota para anunciar rebaja del peaje más caro de Chile",
+      "fuente": "El Observador"
     },
     {
       "titulo": "Kast cae al 19 % de aprobación y Mirosevic acusa al Presidente de faltar a la verdad",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Caso Maximiliano Rosas: abogada de la familia solicitará presidio perpetuo calificado para los tres imputados",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Leones vencieron a UdeC en quinto partido y avanzaron a final de LNB para citarse con Valdivia",
-      "fuente": "BioBioChile"
+      "titulo": "Carabinero de la escolta presidencial resultó herido: conductor ebrio provoca choque y volcamiento en Santiago Centro",
+      "fuente": "ADN Radio"
     },
     {
-      "titulo": "Detienen a 3 sujetos por fatal atropello de mujer en Ñuble: uno tiene antecedentes por manejar ebrio",
-      "fuente": "BioBioChile"
+      "titulo": "Caso Maximiliano Rosas: abogada de la familia solicitará presidio perpetuo calificado para los tres imputados",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "20 detenidos y armas incautadas en megaoperativo contra sindicato minero en varias regiones",
-      "fuente": "BioBioChile"
+      "titulo": "Caravana Coca-Cola en Las Condes HOY: recorrido, horario y calles por donde pasará este sábado 12 de diciembre",
+      "fuente": "TNT Sports"
     },
     {
-      "titulo": "PDI reitera que fenómeno delictual de sumisión química no es excepcional, pese a los dichos de Arrau",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Metro de Santiago modifica Ruta Expresa de Línea 5 desde este lunes: revisa las estaciones con cambios",
-      "fuente": "BioBioChile"
+      "titulo": "Maite Orsini vende su lujosa casa en Papudo: le pagará más de $7 millones a quien le encuentre un comprador",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "“Las lágrimas de cocodrilo no funcionan conmigo”: una maniobra policial contra una anciana estremece a Oklahoma",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Sismo de magnitud 5,8 en el noroeste de China deja al menos 16 muertos",
-      "fuente": "BioBioChile"
+      "titulo": "Eisenkot anuncia comisión estatal para investigar los ataques de Hamás del 7 de octubre de 2023",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T13:11:14.262Z"
+  "completo_actualizado": "2026-12-14T15:14:50.117Z"
 }
