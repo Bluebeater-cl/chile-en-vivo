@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-14T17:42:53.804Z",
+ "actualizado": "2026-12-14T19:00:14.888Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-14",
  "sismos": [
   {
    "fecha": "2026-12-14",
+   "hora": "15:15:53",
+   "lugar": "39 km al SE de Calama",
+   "profundidad": "90 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397636.html",
+   "lat": -22.74,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "14:04:54",
    "lugar": "62 km al N de Calama",
    "profundidad": "118 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397612.html",
    "lat": -21.15,
    "lon": -68.81
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "12:23:57",
-   "lugar": "63 km al O de Cobquecura",
-   "profundidad": "29 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397609.html",
-   "lat": -36.18,
-   "lon": -73.5
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-14",
+   "hora": "15:15:53",
+   "lugar": "39 km al SE de Calama",
+   "profundidad": "90 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397636.html",
+   "lat": -22.74,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "14:04:54",
    "lugar": "62 km al N de Calama",
    "profundidad": "118 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397612.html",
    "lat": -21.15,
    "lon": -68.81
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "12:23:57",
-   "lugar": "63 km al O de Cobquecura",
-   "profundidad": "29 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397609.html",
-   "lat": -36.18,
-   "lon": -73.5
   }
  ]
 }
