@@ -1,14 +1,36 @@
 {
- "actualizado": "2026-12-14T16:08:56.077Z",
+ "actualizado": "2026-12-14T17:42:53.804Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-14",
  "sismos": [
   {
    "fecha": "2026-12-14",
+   "hora": "14:04:54",
+   "lugar": "62 km al N de Calama",
+   "profundidad": "118 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397624.html",
+   "lat": -21.93,
+   "lon": -68.75
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "13:11:13",
+   "lugar": "56 km al NE de Alto del Carmen",
+   "profundidad": "90 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397618.html",
+   "lat": -28.36,
+   "lon": -70.14
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "12:49:48",
-   "lugar": "39 km al SO de Mina Collahuasi",
-   "profundidad": "127 km",
-   "magnitud": 2.7,
+   "lugar": "38 km al SO de Mina Collahuasi",
+   "profundidad": "128 km",
+   "magnitud": 2.5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397612.html",
    "lat": -21.15,
@@ -17,44 +39,44 @@
   {
    "fecha": "2026-12-14",
    "hora": "12:23:57",
-   "lugar": "64 km al O de Cobquecura",
-   "profundidad": "19 km",
-   "magnitud": 3.2,
+   "lugar": "63 km al O de Cobquecura",
+   "profundidad": "29 km",
+   "magnitud": 3.3,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397609.html",
    "lat": -36.18,
    "lon": -73.5
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "11:08:39",
-   "lugar": "16 km al SO de Los Vilos",
-   "profundidad": "29 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397603.html",
-   "lat": -32,
-   "lon": -71.65
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "10:35:22",
-   "lugar": "77 km al NO de San Antonio de los Cobres",
-   "profundidad": "198 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397602.html",
-   "lat": -23.84,
-   "lon": -66.94
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-14",
+   "hora": "14:04:54",
+   "lugar": "62 km al N de Calama",
+   "profundidad": "118 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397624.html",
+   "lat": -21.93,
+   "lon": -68.75
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "13:11:13",
+   "lugar": "56 km al NE de Alto del Carmen",
+   "profundidad": "90 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397618.html",
+   "lat": -28.36,
+   "lon": -70.14
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "12:49:48",
-   "lugar": "39 km al SO de Mina Collahuasi",
-   "profundidad": "127 km",
-   "magnitud": 2.7,
+   "lugar": "38 km al SO de Mina Collahuasi",
+   "profundidad": "128 km",
+   "magnitud": 2.5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397612.html",
    "lat": -21.15,
@@ -63,35 +85,13 @@
   {
    "fecha": "2026-12-14",
    "hora": "12:23:57",
-   "lugar": "64 km al O de Cobquecura",
-   "profundidad": "19 km",
-   "magnitud": 3.2,
+   "lugar": "63 km al O de Cobquecura",
+   "profundidad": "29 km",
+   "magnitud": 3.3,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397609.html",
    "lat": -36.18,
    "lon": -73.5
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "11:08:39",
-   "lugar": "16 km al SO de Los Vilos",
-   "profundidad": "29 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397603.html",
-   "lat": -32,
-   "lon": -71.65
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "10:35:22",
-   "lugar": "77 km al NO de San Antonio de los Cobres",
-   "profundidad": "198 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397602.html",
-   "lat": -23.84,
-   "lon": -66.94
   }
  ]
 }
