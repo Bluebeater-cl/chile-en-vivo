@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-14T06:24:39.277Z",
+ "actualizado": "2026-12-14T08:59:26.412Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-14",
  "sismos": [
   {
    "fecha": "2026-12-14",
+   "hora": "04:44:15",
+   "lugar": "20 km al SO de Pichidangui",
+   "profundidad": "32 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397581.html",
+   "lat": -32.24,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "02:48:07",
    "lugar": "39 km al O de Tongoy",
    "profundidad": "17 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397563.html",
    "lat": -21.25,
    "lon": -68.76
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "01:41:16",
-   "lugar": "20 km al N de Quintero",
-   "profundidad": "38 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397561.html",
-   "lat": -32.59,
-   "lon": -71.5
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-14",
+   "hora": "04:44:15",
+   "lugar": "20 km al SO de Pichidangui",
+   "profundidad": "32 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397581.html",
+   "lat": -32.24,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "02:48:07",
    "lugar": "39 km al O de Tongoy",
    "profundidad": "17 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397563.html",
    "lat": -21.25,
    "lon": -68.76
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "01:41:16",
-   "lugar": "20 km al N de Quintero",
-   "profundidad": "38 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397561.html",
-   "lat": -32.59,
-   "lon": -71.5
   }
  ]
 }
