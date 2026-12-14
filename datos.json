@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T20:57:21.010Z",
+  "actualizado": "2026-12-14T21:54:12.097Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,11 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Suprema anula juicio contra médicos de megafraude a Fonasa: juezas viajaron al extranjero con licencia",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Quiroz entrega el balance de su gestión: “Hemos estado ordenando la casa”",
+      "titulo": "Suprema anula juicio de megafraude de licencias falsas por juezas investigadas por mal uso de permiso médico",
       "fuente": "La Tercera"
     },
     {
@@ -69,36 +65,40 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Fin del misterio: Fuerza Aérea revela que viaje de subsecretario Pavez a República Dominicana costó más de $130 millones",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Kast anuncia rebaja de uno de los peajes más caros de Chile en la región de Valparaíso",
+      "titulo": "Más de $130 millones por 16 horas de vuelo: Revelan costo de viaje de Pavez a República Dominicana",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Vivanco rechaza declaración de Migueles y afirma que no se dio cuenta de “los dineros que estaba recibiendo” su expareja",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
-      "fuente": "24horas"
+      "titulo": "La familia Piñera activa una arremetida judicial tras la anulación a su proyecto en Ranco: “Afecta la institucionalidad ambiental”",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Hallan cuerpo en medio de búsqueda de carabinero desaparecido en río de Machalí",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Rusia confirma que habrá alto al fuego en Ucrania por Navidad, Año Nuevo y la Navidad Ortodoxa",
-      "fuente": "BioBioChile"
+      "titulo": "\"Es una tragedia anunciada\": Organizaciones exigen sanciones contra Anglo American tras descargas de Los Bronces",
+      "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Eisenkot anuncia comisión estatal para investigar los ataques de Hamás del 7 de octubre de 2023",
-      "fuente": "DW.com"
+      "titulo": "¿Qué es el \"mata chancho\"? El medicamento que genera preocupación tras homicidio en Bellavista",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "Gobierno acuerda rebaja de 33,5% en peaje de la Autopista Los Andes a cambio de extender la concesión en casi tres años",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Caso Maximiliano Rosas: abogada de la familia solicitará presidio perpetuo calificado para los tres imputados",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Talibanes otra vez en la mira: ahora prohíben a las mujeres participar en las campañas de vacunación contra la polio en Afganistán",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Rusia confirma que habrá alto al fuego en Ucrania por Navidad, Año Nuevo y la Navidad Ortodoxa",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-14T20:57:21.010Z"
+  "completo_actualizado": "2026-12-14T21:54:12.097Z"
 }
