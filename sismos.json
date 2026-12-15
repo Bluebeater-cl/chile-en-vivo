@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-15T19:57:53.268Z",
+ "actualizado": "2026-12-15T21:58:11.318Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-15",
  "sismos": [
   {
    "fecha": "2026-12-15",
+   "hora": "18:21:43",
+   "lugar": "38 km al NE de Calama",
+   "profundidad": "109 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397825.html",
+   "lat": -22.2,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-15",
    "hora": "15:36:36",
    "lugar": "77 km al NO de Tongoy",
    "profundidad": "25 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397797.html",
    "lat": -28.63,
    "lon": -71.2
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "14:12:10",
-   "lugar": "19 km al NO de Quintero",
-   "profundidad": "34 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397794.html",
-   "lat": -32.66,
-   "lon": -71.66
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-15",
+   "hora": "18:21:43",
+   "lugar": "38 km al NE de Calama",
+   "profundidad": "109 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397825.html",
+   "lat": -22.2,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-15",
    "hora": "15:36:36",
    "lugar": "77 km al NO de Tongoy",
    "profundidad": "25 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397797.html",
    "lat": -28.63,
    "lon": -71.2
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "14:12:10",
-   "lugar": "19 km al NO de Quintero",
-   "profundidad": "34 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397794.html",
-   "lat": -32.66,
-   "lon": -71.66
   }
  ]
 }
