@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T15:36:10.031Z",
+  "actualizado": "2026-12-15T17:03:51.453Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,51 +53,51 @@
   ],
   "noticias": [
     {
-      "titulo": "Cámara aprueba dos IFE para cesantes y ministro Quiroz amenaza con llevarlos al TC",
-      "fuente": "El Mostrador"
+      "titulo": "Crisis del empleo: Cámara aprueba IFE para cesantes propuesto por FA-PC y Kast anticipa para próxima semana medidas de corto plazo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast admite errores y fija cuatro compromisos para los últimos 88 días de su primer año de gobierno",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "En medio de tensión por buque Danstar: Milei designa a Jorge O´Reilly como el nuevo embajador de Argentina en Chile",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Romero (REP) acusa a Mirosevic de ser \"el Grinch\" por citar a sesión en día hábil el 24 de diciembre",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Aguas Andinas mantiene seis plantas detenidas por manganeso en el Mapocho y descarta riesgo en la red",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Homicidio frustrado originó indagación que hizo caer a red criminal que utilizaba sindicato minero",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "PDI realiza masivo operativo en Lo Espejo para desbaratar cartel narco: hay al menos 16 detenidos",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Detienen a mujer por matar a su pareja durante discusión en Puente Alto: le arrebató arma y le disparó",
-      "fuente": "BioBioChile"
+      "titulo": "Robinson Romero, el soldador de Lota que controlaba el sindicato minero investigado como organización criminal",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Revelan posible causa de muerte de Katia Schulten, doctora chilena fallecida en Brasil",
       "fuente": "24horas"
     },
     {
+      "titulo": "Paulina Núñez desafía a Vlado Mirosevic y anuncia sesión especial del Senado para el miércoles por reforma migratoria",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Horror en Máfil tras muerte de hombre de 55 años que recibió brutal golpiza: detienen a su nieto menor de edad",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "PDI realiza masivo operativo en Lo Espejo para desbaratar cartel narco: hay al menos 16 detenidos",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Kast reconoce derrumbe de expectativas ciudadanas, realiza autocrítica y busca instalar agenda en medio de caída en encuestas",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Liberan a 50 presos políticos en Caracas tras anuncio de indulto a más de mil personas en Venezuela",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Trump, a los líderes del G20: \"Debo ser sincero, hay algunos a los que no respeto en lo más mínimo\"",
+      "titulo": "Irán anuncia que va a romper el bloqueo naval y da órdenes de atacar a buques de EEUU",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T15:36:10.031Z"
+  "completo_actualizado": "2026-12-15T17:03:51.453Z"
 }
