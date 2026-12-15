@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T07:01:37.216Z",
+  "actualizado": "2026-12-15T09:04:18.380Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
-      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
+      "titulo": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Marcelo Mella: Kast no ha logrado “transformarse de un candidato a un jefe de gobierno”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL",
+      "titulo": "“Si es sin Mirosevic, va a ser sin Mirosevic”: Senadora Núñez anuncia sesión especial para este miércoles por reforma migratoria",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Crisis del empleo: Cámara aprueba IFE para cesantes propuesto por FA-PC y Kast anticipa para próxima semana medidas de corto plazo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Presidente Kast: \"Sé que muchos chilenos están cansados y desilusionados\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "\"Es una tragedia anunciada\": Organizaciones exigen sanciones contra Anglo American tras descargas de Los Bronces",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Kast, un año después de arrasar en Chile con el 58%, rema contra la baja popularidad y una economía estancada",
-      "fuente": "EL PAÍS"
+      "titulo": "Hombre muere tras recibir un disparo en la vía pública en La Cisterna",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Cámara aprueba dos IFE en medio de quiebre oficialista y Quiroz advierte que podría recurrir al TC",
-      "fuente": "BioBioChile"
+      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Hallan cuerpo en medio de búsqueda de carabinero desaparecido en río de Machalí",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Hombre muere tras recibir un disparo en la vía pública en La Cisterna",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Emiten Alerta de Seguridad por falla en algunas sillas de retención infantil: revisa marca y modelo",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Ministra Marín recoge crítica de Luisa Durán a Karamanos por traspaso de fundaciones a ministerios: “No fue una buena idea”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Hora punta tendrá rebaja: así serán los nuevos precios de uno de los peajes más caros de Chile en 2027",
+      "titulo": "Liberan a 50 presos políticos en Caracas tras anuncio de indulto a más de mil personas en Venezuela",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los primeros cambios de Eisenkot al mando de Israel",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Un terremoto de magnitud 5,8 sacudió el noroeste de China y dejó más de 60 muertos bajo la nieve en Gansu",
-      "fuente": "DW.com"
+      "titulo": "Ante los líderes del G20, Trump atribuye a los aranceles un \"auge económico histórico\" en EEUU",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T07:01:37.216Z"
+  "completo_actualizado": "2026-12-15T09:04:18.379Z"
 }
