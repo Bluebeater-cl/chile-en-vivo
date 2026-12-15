@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T03:36:19.194Z",
+  "actualizado": "2026-12-15T05:17:14.572Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -69,19 +69,23 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Crisis del empleo: Cámara aprueba IFE para cesantes propuesto por FA-PC y Kast anticipa para próxima semana medidas de corto plazo",
-      "fuente": "La Tercera"
+      "titulo": "Avanza el reajuste del sector público: la Cámara despacha al Senado el proyecto y aprueba un nuevo IFE para desempleados",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Marcelo Mella: Kast no ha logrado “transformarse de un candidato a un jefe de gobierno”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Homicidio en La Cisterna: hombre muere tras ser baleado en una pierna en plena vía pública",
-      "fuente": "BioBioChile"
+      "titulo": "Hombre muere tras recibir un disparo en la vía pública en La Cisterna",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Detenidos un menor y un adulto por fingir ser policías para robar casa: viajaron desde RM a Araucanía",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Emiten Alerta de Seguridad por falla en algunas sillas de retención infantil: revisa marca y modelo",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "24horas"
     },
     {
-      "titulo": "Hallan cuerpo en medio de búsqueda de carabinero desaparecido en río de Machalí",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "De Alemania a Reino Unido: líderes europeos piden a Putin terminar guerra en Ucrania en inicio del G20",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Los primeros cambios de Eisenkot al mando de Israel",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Un terremoto de magnitud 5,8 sacudió el noroeste de China y dejó más de 60 muertos bajo la nieve en Gansu",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T03:36:19.193Z"
+  "completo_actualizado": "2026-12-15T05:17:14.572Z"
 }
