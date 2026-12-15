@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T09:04:18.380Z",
+  "actualizado": "2026-12-15T10:48:58.250Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,43 +53,43 @@
   ],
   "noticias": [
     {
-      "titulo": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL",
+      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Fracaso total de comisión por caso Cerimedo: se rechazan las tres propuestas de conclusiones",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Avanza el reajuste del sector público: la Cámara despacha al Senado el proyecto y aprueba un nuevo IFE para desempleados",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Marcelo Mella: Kast no ha logrado “transformarse de un candidato a un jefe de gobierno”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "“Si es sin Mirosevic, va a ser sin Mirosevic”: Senadora Núñez anuncia sesión especial para este miércoles por reforma migratoria",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Crisis del empleo: Cámara aprueba IFE para cesantes propuesto por FA-PC y Kast anticipa para próxima semana medidas de corto plazo",
+      "titulo": "Paulina Núñez desafía a Vlado Mirosevic y anuncia sesión especial del Senado para el miércoles por reforma migratoria",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Presidente Kast: \"Sé que muchos chilenos están cansados y desilusionados\"",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "\"Es una tragedia anunciada\": Organizaciones exigen sanciones contra Anglo American tras descargas de Los Bronces",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Hombre muere tras recibir un disparo en la vía pública en La Cisterna",
-      "fuente": "La Tercera"
+      "titulo": "Detienen a mujer por matar a su pareja durante discusión en Puente Alto: le arrebató arma y le disparó",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
-      "fuente": "La Tercera"
+      "titulo": "PDI realiza masivo operativo en Lo Espejo para desbaratar cartel de drogas: hay al menos 16 detenidos",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hallan cuerpo en medio de búsqueda de carabinero desaparecido en río de Machalí",
+      "titulo": "Revelan problema de salud que afectó a Katia Schulten, médica chilena que murió en Brasil",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Ministra Marín recoge crítica de Luisa Durán a Karamanos por traspaso de fundaciones a ministerios: “No fue una buena idea”",
+      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
       "fuente": "La Tercera"
     },
     {
@@ -97,7 +97,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ante los líderes del G20, Trump atribuye a los aranceles un \"auge económico histórico\" en EEUU",
+      "titulo": "Colombia rompe relaciones con Cuba y Nicaragua y da plazo de 24 horas a su personal para dejar el país",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T09:04:18.379Z"
+  "completo_actualizado": "2026-12-15T10:48:58.250Z"
 }
