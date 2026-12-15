@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T00:16:27.463Z",
+  "actualizado": "2026-12-15T02:00:20.980Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,20 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Suprema anula juicio de megafraude de licencias falsas por juezas investigadas por mal uso de permiso médico",
+      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Suprema anula juicio de megafraude de licencias falsas porque juezas del caso viajaron al extranjero con permiso médico",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast interviene en episodio entre Cancillería y Defensa por Campos de Hielo Sur y pide que ministro Barros se repliegue",
+      "titulo": "Caso Firmas: Karina Delfino plantea que senador Castro “debiera dar un paso al costado” de la jefatura de comité",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "20 detenidos y armas incautadas en megaoperativo contra sindicato minero en varias regiones",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Kast anuncia rebaja de uno de los peajes más caros de Chile en la región de Valparaíso",
-      "fuente": "BioBioChile"
+      "titulo": "Reajuste del sector público 2027: qué se vota este lunes y cuándo subirían los sueldos",
+      "fuente": "DUPLOS.CL"
     },
     {
       "titulo": "\"Es una tragedia anunciada\": Organizaciones exigen sanciones contra Anglo American tras descargas de Los Bronces",
@@ -81,24 +81,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Selfie de $133 millones: FACH revela la cuenta del viaje VIP de subsecretario Pavez",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Ministra Marín recoge crítica de Luisa Durán a Karamanos por traspaso de fundaciones a ministerios: “No fue una buena idea”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast admite errores y fija cuatro compromisos para los últimos 88 días de su primer año de gobierno",
+      "titulo": "Gobierno acuerda rebaja de 33,5% en peaje de la Autopista Los Andes a cambio de extender la concesión en casi tres años",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "\"Una tarea de Estado\": canciller Pérez apunta a fortalecer presencia chilena en la Antártica",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "De Alemania a Reino Unido: líderes europeos piden a Putin terminar guerra en Ucrania en inicio del G20",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Rusia confirma que habrá alto al fuego en Ucrania por Navidad, Año Nuevo y la Navidad Ortodoxa",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Los primeros cambios de Eisenkot al mando de Israel",
-      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T00:16:27.463Z"
+  "completo_actualizado": "2026-12-15T02:00:20.980Z"
 }
