@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T22:04:14.801Z",
+  "actualizado": "2026-12-15T23:21:19.225Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,19 +57,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Regalo de fin de año en la Suprema: relatora alista el despacho de más de 60 sentencias por cuadernos de remoción",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Damos la sensación de que no tenemos un plan”: vocero profundiza mea culpa de Kast a un año del triunfo en las urnas",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caso Firmas: la trastienda del acuerdo para la salida de Castro y su reclamo contra Delfino",
+      "titulo": "Fracaso total de comisión Cerimedo: UDI no aprobó informe republicano que desestimaba ataques contra Matthei",
       "fuente": "La Tercera"
     },
     {
@@ -77,28 +73,32 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Trabajadores encaran a Chomali y de Grange: acusan \"falta de respeto\" en hito de Hospital del Salvador",
-      "fuente": "BioBioChile"
+      "titulo": "Misterio y pesar por muerte de una joven doctora chilena en Brasil",
+      "fuente": "Infobae"
     },
     {
-      "titulo": "Horror en Máfil tras muerte de hombre de 55 años que recibió brutal golpiza: detienen a su nieto menor de edad",
-      "fuente": "La Cuarta"
+      "titulo": "Trabajadores encaran a Chomali y de Grange: acusan \"falta de respeto\" en hito de Hospital del Salvador",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Chile y Bélgica oficializan candidatura conjunta para instalar en Valparaíso oficina del acuerdo BBNJ",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tribunal limita diligencias intrusivas de la Fiscalía contra el excírculo de confianza de Leitao en causa por fraude en Peñalolén",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "De la Espriella da ultimátum a embajador cubano y le ordena salir de Colombia \"hasta las 6 PM\"",
+      "titulo": "Vodanovic ficha a reconocido abogado Ciro Colombara para enfrentar querella por el caso Firmas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detenciones sin pruebas y fosas comunes: reportaje revela la cruda realidad en las cárceles de Bukele",
+      "titulo": "Quién es Robinson Romero, el presidente del sindicato minero donde operaba organización criminal",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "El Kremlin acusa \"rechazo total\" de Europa \"a cualquier intención de comprender la postura de Rusia\"",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Trump convierte el G20 de Miami en un reality: roces con China y polémica por su resort",
+      "fuente": "El Mostrador"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T22:04:14.800Z"
+  "completo_actualizado": "2026-12-15T23:21:19.225Z"
 }
