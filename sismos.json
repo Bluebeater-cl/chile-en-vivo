@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-15T14:26:04.485Z",
+ "actualizado": "2026-12-15T15:58:02.484Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-15",
  "sismos": [
   {
    "fecha": "2026-12-15",
-   "hora": "11:20:39",
-   "lugar": "71 km al SO de Ollagüe",
-   "profundidad": "118 km",
-   "magnitud": 2.6,
+   "hora": "12:36:08",
+   "lugar": "40 km al NO de La Serena",
+   "profundidad": "30 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397775.html",
+   "lat": -29.75,
+   "lon": -71.62
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12:23:56",
+   "lugar": "27 km al NO de Navidad",
+   "profundidad": "21 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397773.html",
+   "lat": -33.74,
+   "lon": -71.98
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12:07:27",
+   "lugar": "10 km al NO de San Pedro de Atacama",
+   "profundidad": "86 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397769.html",
+   "lat": -22.84,
+   "lon": -68.25
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "11:20:40",
+   "lugar": "74 km al SO de Ollagüe",
+   "profundidad": "114 km",
+   "magnitud": 2.7,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397761.html",
    "lat": -21.73,
    "lon": -68.67
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "10:17:05",
-   "lugar": "43 km al NO de Parque Fray Jorge",
-   "profundidad": "34 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397753.html",
-   "lat": -30.45,
-   "lon": -72.05
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "09:56:51",
-   "lugar": "49 km al SO de Mina Collahuasi",
-   "profundidad": "96 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397751.html",
-   "lat": -21.04,
-   "lon": -69.07
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "09:04:09",
-   "lugar": "34 km al NE de Pica",
-   "profundidad": "104 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397746.html",
-   "lat": -20.2,
-   "lon": -69.21
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-15",
-   "hora": "11:20:39",
-   "lugar": "71 km al SO de Ollagüe",
-   "profundidad": "118 km",
-   "magnitud": 2.6,
+   "hora": "12:36:08",
+   "lugar": "40 km al NO de La Serena",
+   "profundidad": "30 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397775.html",
+   "lat": -29.75,
+   "lon": -71.62
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12:23:56",
+   "lugar": "27 km al NO de Navidad",
+   "profundidad": "21 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397773.html",
+   "lat": -33.74,
+   "lon": -71.98
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12:07:27",
+   "lugar": "10 km al NO de San Pedro de Atacama",
+   "profundidad": "86 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397769.html",
+   "lat": -22.84,
+   "lon": -68.25
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "11:20:40",
+   "lugar": "74 km al SO de Ollagüe",
+   "profundidad": "114 km",
+   "magnitud": 2.7,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397761.html",
    "lat": -21.73,
    "lon": -68.67
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "10:17:05",
-   "lugar": "43 km al NO de Parque Fray Jorge",
-   "profundidad": "34 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397753.html",
-   "lat": -30.45,
-   "lon": -72.05
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "09:56:51",
-   "lugar": "49 km al SO de Mina Collahuasi",
-   "profundidad": "96 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397751.html",
-   "lat": -21.04,
-   "lon": -69.07
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "09:04:09",
-   "lugar": "34 km al NE de Pica",
-   "profundidad": "104 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397746.html",
-   "lat": -20.2,
-   "lon": -69.21
   }
  ]
 }
