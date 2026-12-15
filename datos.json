@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T13:59:45.340Z",
+  "actualizado": "2026-12-15T15:36:10.031Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,11 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Crisis del empleo: Cámara aprueba IFE para cesantes propuesto por FA-PC y Kast anticipa para próxima semana medidas de corto plazo",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "ClicAM: Kast hace un mea culpa por su gestión y Fiscalía indaga $7 mil millones en sindicato",
+      "titulo": "Cámara aprueba dos IFE para cesantes y ministro Quiroz amenaza con llevarlos al TC",
       "fuente": "El Mostrador"
     },
     {
@@ -65,16 +61,20 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Kast admite errores y fija cuatro compromisos para los últimos 88 días de su primer año de gobierno",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "En medio de tensión por buque Danstar: Milei designa a Jorge O´Reilly como el nuevo embajador de Argentina en Chile",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Diputada republicana critica a Mirosevic por citar en sesión el 24 de diciembre: es día hábil en Chile",
+      "titulo": "Romero (REP) acusa a Mirosevic de ser \"el Grinch\" por citar a sesión en día hábil el 24 de diciembre",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
-      "fuente": "La Tercera"
+      "titulo": "Aguas Andinas mantiene seis plantas detenidas por manganeso en el Mapocho y descarta riesgo en la red",
+      "fuente": "24horas"
     },
     {
       "titulo": "Homicidio frustrado originó indagación que hizo caer a red criminal que utilizaba sindicato minero",
@@ -89,15 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "La odisea de los sobrevivientes del Tara Gas, el buque que el régimen de Irán convirtió en un infierno en el estrecho de Ormuz",
-      "fuente": "Infobae"
+      "titulo": "Revelan posible causa de muerte de Katia Schulten, doctora chilena fallecida en Brasil",
+      "fuente": "24horas"
     },
     {
       "titulo": "Liberan a 50 presos políticos en Caracas tras anuncio de indulto a más de mil personas en Venezuela",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Trump, a los líderes del G20: \"Debo ser sincero, hay algunos a los que no respeto en lo más mínimo\"",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T13:59:45.340Z"
+  "completo_actualizado": "2026-12-15T15:36:10.031Z"
 }
