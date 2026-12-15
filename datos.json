@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T12:12:48.687Z",
+  "actualizado": "2026-12-15T13:59:45.340Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,28 +53,32 @@
   ],
   "noticias": [
     {
-      "titulo": "“Sé que hay muchos chilenos que están desilusionados”: Kast aborda descontento ciudadano a un año de su triunfo y fija el empleo como prioridad",
+      "titulo": "Crisis del empleo: Cámara aprueba IFE para cesantes propuesto por FA-PC y Kast anticipa para próxima semana medidas de corto plazo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "ClicAM: Kast hace un mea culpa por su gestión y Fiscalía indaga $7 mil millones en sindicato",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL",
       "fuente": "La Tercera"
     },
     {
+      "titulo": "En medio de tensión por buque Danstar: Milei designa a Jorge O´Reilly como el nuevo embajador de Argentina en Chile",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Diputada republicana critica a Mirosevic por citar en sesión el 24 de diciembre: es día hábil en Chile",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Estado de perplejidad (...) de hibernación”: la íntima autocrítica de los partidos de oposición en la cita con Bachelet y Boric",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Heraldo Muñoz ve señal \"correcta\" en remociones de embajador y jefe de Fuerza Aérea argentina",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Marcelo Mella: Kast no ha logrado “transformarse de un candidato a un jefe de gobierno”",
-      "fuente": "El Mostrador"
+      "titulo": "Homicidio frustrado originó indagación que hizo caer a red criminal que utilizaba sindicato minero",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "PDI realiza masivo operativo en Lo Espejo para desbaratar cartel narco: hay al menos 16 detenidos",
@@ -85,19 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Revelan problema de salud que sufrió Katia Schulten, la doctora que murió de vacaciones en Brasil",
-      "fuente": "BioBioChile"
+      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Avanza el reajuste del sector público: la Cámara despacha al Senado el proyecto y aprueba un nuevo IFE para desempleados",
-      "fuente": "Diario Financiero"
+      "titulo": "La odisea de los sobrevivientes del Tara Gas, el buque que el régimen de Irán convirtió en un infierno en el estrecho de Ormuz",
+      "fuente": "Infobae"
     },
     {
       "titulo": "Liberan a 50 presos políticos en Caracas tras anuncio de indulto a más de mil personas en Venezuela",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Niño mató a su hija y lo absolvieron por enfermedad mental: Madre lo demanda a él, docentes y Gobierno",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T12:12:48.687Z"
+  "completo_actualizado": "2026-12-15T13:59:45.340Z"
 }
