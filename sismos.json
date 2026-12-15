@@ -1,55 +1,44 @@
 {
- "actualizado": "2026-12-15T02:32:53.406Z",
+ "actualizado": "2026-12-15T04:08:49.735Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-14",
+ "hoy": "2026-12-15",
  "sismos": [
   {
-   "fecha": "2026-12-14",
-   "hora": "22:17:49",
-   "lugar": "54 km al N de Carrizal Bajo",
-   "profundidad": "26 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397683.html",
-   "lat": -27.6,
-   "lon": -71.22
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "20:50:53",
-   "lugar": "20 km al O de Ovalle",
-   "profundidad": "42 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397669.html",
-   "lat": -30.6,
-   "lon": -71.42
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "18:24:22",
-   "lugar": "74 km al SE de Socaire",
-   "profundidad": "231 km",
+   "fecha": "2026-12-15",
+   "hora": "00:54:41",
+   "lugar": "2 km al NO de Huasco",
+   "profundidad": "34 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397659.html",
-   "lat": -24.17,
-   "lon": -67.54
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "18:11:55",
-   "lugar": "17 km al NO de Andacollo",
-   "profundidad": "74 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397658.html",
-   "lat": -30.1,
-   "lon": -71.18
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397691.html",
+   "lat": -28.45,
+   "lon": -71.23
   }
  ],
  "ultimos": [
   {
+   "fecha": "2026-12-15",
+   "hora": "00:54:41",
+   "lugar": "2 km al NO de Huasco",
+   "profundidad": "34 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397691.html",
+   "lat": -28.45,
+   "lon": -71.23
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "23:50:37",
+   "lugar": "38 km al SO de Mina Collahuasi",
+   "profundidad": "137 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397687.html",
+   "lat": -21.12,
+   "lon": -68.85
+  },
+  {
    "fecha": "2026-12-14",
    "hora": "22:17:49",
    "lugar": "54 km al N de Carrizal Bajo",
@@ -70,28 +59,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397669.html",
    "lat": -30.6,
    "lon": -71.42
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "18:24:22",
-   "lugar": "74 km al SE de Socaire",
-   "profundidad": "231 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397659.html",
-   "lat": -24.17,
-   "lon": -67.54
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "18:11:55",
-   "lugar": "17 km al NO de Andacollo",
-   "profundidad": "74 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397658.html",
-   "lat": -30.1,
-   "lon": -71.18
   }
  ]
 }
