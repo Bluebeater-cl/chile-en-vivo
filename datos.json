@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T18:23:59.768Z",
+  "actualizado": "2026-12-15T19:56:01.840Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Crisis del empleo: Cámara aprueba IFE para cesantes propuesto por FA-PC y Kast anticipa para próxima semana medidas de corto plazo",
+      "titulo": "\"Parlamentarismo de facto\": Arenas acusa al Congreso de invadir atribuciones de Kast tras aprobar IFE",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
       "fuente": "La Tercera"
     },
     {
@@ -61,24 +65,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL",
+      "titulo": "Caso Firmas: la trastienda del acuerdo para la salida de Castro y su reclamo contra Delfino",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "En medio de tensión por buque Danstar: Milei designa a Jorge O´Reilly como el nuevo embajador de Argentina en Chile",
+      "titulo": "Tribunal limita diligencias intrusivas de la Fiscalía contra el excírculo de confianza de Leitao en causa por fraude en Peñalolén",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Robinson Romero, el soldador de Lota que controlaba el sindicato minero investigado como organización criminal",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Revelan posible causa de muerte de Katia Schulten, doctora chilena fallecida en Brasil",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
-      "fuente": "La Tercera"
+      "titulo": "Los tentáculos mineros y deportivos del sindicato del crimen",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Trabajadores encaran a Chomali y de Grange: acusan \"falta de respeto\" en hito de Hospital del Salvador",
@@ -89,7 +85,11 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "PDI realiza masivo operativo en Lo Espejo para desbaratar cartel narco: hay al menos 16 detenidos",
+      "titulo": "Misterio y pesar por muerte de una joven doctora chilena en Brasil",
+      "fuente": "Infobae"
+    },
+    {
+      "titulo": "Caravana Coca-Cola llega a Coquimbo este martes: revisa el recorrido y las siguientes paradas",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Irán anuncia que va a romper el bloqueo naval y da órdenes de atacar a buques de EEUU",
-      "fuente": "BioBioChile"
+      "titulo": "Anatomía de los ingresos en Chile: ¿dónde estás tú en la distribución del ingreso?",
+      "fuente": "El Mostrador"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T18:23:59.768Z"
+  "completo_actualizado": "2026-12-15T19:56:01.840Z"
 }
