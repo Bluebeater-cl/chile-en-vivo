@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-14T22:44:07.930Z",
+ "actualizado": "2026-12-15T00:58:30.956Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-14",
  "sismos": [
   {
    "fecha": "2026-12-14",
+   "hora": "20:50:53",
+   "lugar": "20 km al O de Ovalle",
+   "profundidad": "42 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397669.html",
+   "lat": -30.6,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "18:24:22",
    "lugar": "74 km al SE de Socaire",
    "profundidad": "231 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397655.html",
    "lat": -29.49,
    "lon": -71.49
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "17:55:02",
-   "lugar": "9 km al O de Tongoy",
-   "profundidad": "37 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397653.html",
-   "lat": -30.23,
-   "lon": -71.58
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-14",
+   "hora": "20:50:53",
+   "lugar": "20 km al O de Ovalle",
+   "profundidad": "42 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397669.html",
+   "lat": -30.6,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "18:24:22",
    "lugar": "74 km al SE de Socaire",
    "profundidad": "231 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397655.html",
    "lat": -29.49,
    "lon": -71.49
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "17:55:02",
-   "lugar": "9 km al O de Tongoy",
-   "profundidad": "37 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397653.html",
-   "lat": -30.23,
-   "lon": -71.58
   }
  ]
 }
