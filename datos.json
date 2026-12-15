@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T20:58:19.068Z",
+  "actualizado": "2026-12-15T22:04:14.801Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,8 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Aguas Andinas mantiene seis plantas detenidas por manganeso en el Mapocho y descarta riesgo en la red",
-      "fuente": "24horas"
+      "titulo": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Regalo de fin de año en la Suprema: relatora alista el despacho de más de 60 sentencias por cuadernos de remoción",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "“Damos la sensación de que no tenemos un plan”: vocero profundiza mea culpa de Kast a un año del triunfo en las urnas",
@@ -69,16 +73,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tribunal limita diligencias intrusivas de la Fiscalía contra el excírculo de confianza de Leitao en causa por fraude en Peñalolén",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Revelan problema de salud que afectó a Katia Schulten, médica chilena que murió en Brasil",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Osvaldo Andrade: de ministro del Trabajo a abogado del sindicato allanado por crimen organizado",
-      "fuente": "BioBioChile"
+      "titulo": "En la penúltima reunión monetaria de Rosanna Costa, el Banco Central sube la tasa de interés por primera vez en cuatro años",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Trabajadores encaran a Chomali y de Grange: acusan \"falta de respeto\" en hito de Hospital del Salvador",
@@ -89,16 +85,20 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
-      "fuente": "El Mostrador"
+      "titulo": "Chile y Bélgica oficializan candidatura conjunta para instalar en Valparaíso oficina del acuerdo BBNJ",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Tribunal limita diligencias intrusivas de la Fiscalía contra el excírculo de confianza de Leitao en causa por fraude en Peñalolén",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "De la Espriella da ultimátum a embajador cubano y le ordena salir de Colombia \"hasta las 6 PM\"",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Detenciones sin pruebas y fosas comunes: reportaje revela la cruda realidad en las cárceles de Bukele",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
-      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-15T20:58:19.068Z"
+  "completo_actualizado": "2026-12-15T22:04:14.800Z"
 }
