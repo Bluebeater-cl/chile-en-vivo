@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-16T13:26:31.970Z",
+ "actualizado": "2026-12-16T14:59:38.640Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "11:11:17",
+   "lugar": "47 km al SO de Mina Collahuasi",
+   "profundidad": "121 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397929.html",
+   "lat": -21.2,
+   "lon": -68.86
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "10:11:38",
    "lugar": "3 km al NE de Parque Fray Jorge",
    "profundidad": "37 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397915.html",
    "lat": -23.87,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "08:41:23",
-   "lugar": "41 km al O de Castro",
-   "profundidad": "4 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397912.html",
-   "lat": -42.65,
-   "lon": -74.21
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "11:11:17",
+   "lugar": "47 km al SO de Mina Collahuasi",
+   "profundidad": "121 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397929.html",
+   "lat": -21.2,
+   "lon": -68.86
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "10:11:38",
    "lugar": "3 km al NE de Parque Fray Jorge",
    "profundidad": "37 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397915.html",
    "lat": -23.87,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "08:41:23",
-   "lugar": "41 km al O de Castro",
-   "profundidad": "4 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397912.html",
-   "lat": -42.65,
-   "lon": -74.21
   }
  ]
 }
