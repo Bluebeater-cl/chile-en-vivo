@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T13:40:51.588Z",
+  "actualizado": "2026-12-16T14:34:26.176Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,40 +53,40 @@
   ],
   "noticias": [
     {
-      "titulo": "Niño de 11 años y su madre mueren tras caer desde piso 13 en La Granja",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Jean Paul Luksic evoca a su padre: “En la mesa familiar, no recuerdo conversaciones de política, pero sí de negocios”",
+      "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Banco Central confirma recesión para la economía chilena en 2026 y ajusta a la baja crecimiento del 2027",
-      "fuente": "La Tercera"
+      "titulo": "EXCLUSIVO | Cae nuevo líder de Los Pulpos que se escondía en Chile: Así fue su detención en Maipú",
+      "fuente": "Chilevisión"
     },
     {
       "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Banco Central asume un 2026 en recesión y reduce el rango de crecimiento del PIB para el próximo año a 1,75%-2,75%",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Niño de 11 años y su madre mueren tras caer desde piso 13 en La Granja",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "ClicAM: Banco Central sube la tasa, Quiroz frena el IFE y CDE pone la lupa sobre Chadwick",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Robinson Romero, el soldador de Lota que controlaba el sindicato minero investigado como organización criminal",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Detienen en Maipú a \"Óscar Pulpo\", buscado en Perú por liderar organización criminal \"Los Pulpos\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Un adolescente en riesgo vital deja colisión entre auto y camión 3/4 en la RM",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Un detenido deja accidente en Macul: se escondió en una casa por utilizar un auto clonado",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Eduardo Fuenzalida será el primer notario elegido a través del nuevo sistema de Alta Dirección Pública",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Adolescente de 14 años en riesgo vital tras choque en San Miguel: conductor de 17 años escapó",
+      "fuente": "24horas"
     },
     {
       "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T13:40:51.588Z"
+  "completo_actualizado": "2026-12-16T14:34:26.175Z"
 }
