@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T21:07:50.145Z",
+  "actualizado": "2026-12-16T21:43:43.364Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
-      "fuente": "La Tercera"
+      "titulo": "Caso SQM: Corte de Santiago anula juicio que absolvió a Longueira, ME-O y otros seis acusados",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Vuelco en caso SQM: Corte de Apelaciones ordena repetir juicio que absolvió a Pablo Longueria, Patricio Contesse y MEO",
-      "fuente": "CNN Chile"
+      "titulo": "Ministro Arrau sale al paso por llamado a sesión de senador Mirosevic el 24 de diciembre: “Es un día hábil”",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
@@ -85,20 +85,20 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "PDI detiene al líder de Los Pulpos: se encontraba prófugo y escondido en Maipú",
-      "fuente": "La Tercera"
+      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Fiscalía revela cómo operaba la red que exportaba cobre robado a China: movió más de $30 mil millones",
-      "fuente": "BioBioChile"
+      "titulo": "Capturado en Maipú líder de \"Los Pulpos\", mafia peruana con tentáculos en varios países de América",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Cuba indultará a 709 presos antes de Navidad",
       "fuente": "CNN en Español"
     },
     {
-      "titulo": "Cepal: Chile sería el único país de Sudamérica en cerrar 2026 con crecimiento negativo",
-      "fuente": "El Mostrador"
+      "titulo": "Gobierno canadiense pide a la población guardar dinero en efectivo ante aumento de ciberataques con IA",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T21:07:50.145Z"
+  "completo_actualizado": "2026-12-16T21:43:43.363Z"
 }
