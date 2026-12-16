@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-16T19:07:54.685Z",
+ "actualizado": "2026-12-16T19:42:10.087Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "16:23:33",
+   "lugar": "54 km al NE de Los Andes",
+   "profundidad": "105 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397971.html",
+   "lat": -32.42,
+   "lon": -70.3
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "16:07:05",
+   "lugar": "10 km al O de La Serena",
+   "profundidad": "43 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397969.html",
+   "lat": -29.92,
+   "lon": -71.36
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "15:24:26",
    "lugar": "17 km al SE de Canela Baja",
    "profundidad": "47 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397942.html",
    "lat": -24.12,
    "lon": -67.41
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "12:17:23",
-   "lugar": "13 km al SE de Sierra Gorda",
-   "profundidad": "99 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397939.html",
-   "lat": -22.96,
-   "lon": -69.22
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "11:58:38",
-   "lugar": "34 km al SO de Termas del Flaco",
-   "profundidad": "12 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397934.html",
-   "lat": -35.22,
-   "lon": -70.64
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "16:23:33",
+   "lugar": "54 km al NE de Los Andes",
+   "profundidad": "105 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397971.html",
+   "lat": -32.42,
+   "lon": -70.3
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "16:07:05",
+   "lugar": "10 km al O de La Serena",
+   "profundidad": "43 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397969.html",
+   "lat": -29.92,
+   "lon": -71.36
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "15:24:26",
    "lugar": "17 km al SE de Canela Baja",
    "profundidad": "47 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397942.html",
    "lat": -24.12,
    "lon": -67.41
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "12:17:23",
-   "lugar": "13 km al SE de Sierra Gorda",
-   "profundidad": "99 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397939.html",
-   "lat": -22.96,
-   "lon": -69.22
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "11:58:38",
-   "lugar": "34 km al SO de Termas del Flaco",
-   "profundidad": "12 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397934.html",
-   "lat": -35.22,
-   "lon": -70.64
   }
  ]
 }
