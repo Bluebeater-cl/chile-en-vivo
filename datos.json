@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T02:27:06.418Z",
+  "actualizado": "2026-12-16T03:07:16.056Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,19 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Senado aprueba en general proyecto que modifica el Sistema de Admisión Escolar",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "titulo": "Senado aprueba en general proyecto que modifica el Sistema de Admisión Escolar",
       "fuente": "La Tercera"
     },
     {
@@ -73,8 +69,16 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Misterio y pesar por muerte de una joven doctora chilena en Brasil",
       "fuente": "Infobae"
+    },
+    {
+      "titulo": "Homicidio en Renca: hombre muere tras recibir múltiples disparos en la vía pública",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Tribunal Constitucional admite a trámite requerimiento presidencial por 25 glosas del Presupuesto 2027",
@@ -85,20 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Robinson Romero, el soldador de Lota que controlaba el sindicato minero investigado como organización criminal",
+      "titulo": "Kast reconoce derrumbe de expectativas ciudadanas, realiza autocrítica y busca instalar agenda en medio de caída en encuestas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "El Kremlin acusa \"rechazo total\" de Europa \"a cualquier intención de comprender la postura de Rusia\"",
+      "titulo": "Trump presiona a Zelenski para convocar elecciones en Ucrania y defiende su relación con Putin",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
-      "fuente": "La Tercera"
+      "titulo": "Con apoyo y críticas por judicializar la crianza: Cámara despacha proyecto de responsabilidad parental",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T02:27:06.418Z"
+  "completo_actualizado": "2026-12-16T03:07:16.056Z"
 }
