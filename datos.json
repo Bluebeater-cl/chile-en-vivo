@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T22:19:31.376Z",
+  "actualizado": "2026-12-16T22:53:34.576Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,20 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo",
+      "titulo": "Guillermo Ramírez y Diego Schalper: la dupla de Chile Vamos que ingresaría a Economía y Trabajo",
+      "fuente": "El Líbero"
+    },
+    {
+      "titulo": "Corte de Santiago anula juicio del caso SQM y ordena repetir instancia que se extendió casi dos años",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso SQM: Corte de Santiago anula juicio que absolvió a Longueira, ME-O y otros seis acusados",
+      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
+      "titulo": "Quiroz logra contener rebelión oficialista en el Senado para rechazar bonos promovidos por la oposición",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
-      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
@@ -85,12 +85,12 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
-      "fuente": "El Mostrador"
+      "titulo": "A 10 meses de accidente con motorista: sobreseen a Fran Maira tras pago de indemnización",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Sentencian a presidio perpetuo a condenado por robo y asesinato de abogado estadounidense en Santiago",
-      "fuente": "BioBioChile"
+      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Dos cascos azules nepalíes muertos y 12 heridos en ataque israelí \"por error\" en Siria",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T22:19:31.375Z"
+  "completo_actualizado": "2026-12-16T22:53:34.575Z"
 }
