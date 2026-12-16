@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-16T16:12:18.139Z",
+ "actualizado": "2026-12-16T19:07:54.685Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "15:24:26",
+   "lugar": "17 km al SE de Canela Baja",
+   "profundidad": "47 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397963.html",
+   "lat": -31.54,
+   "lon": -71.4
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "12:54:24",
    "lugar": "76 km al SE de Socaire",
    "profundidad": "238 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397934.html",
    "lat": -35.22,
    "lon": -70.64
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "11:11:17",
-   "lugar": "47 km al SO de Mina Collahuasi",
-   "profundidad": "121 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397929.html",
-   "lat": -21.2,
-   "lon": -68.86
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "15:24:26",
+   "lugar": "17 km al SE de Canela Baja",
+   "profundidad": "47 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397963.html",
+   "lat": -31.54,
+   "lon": -71.4
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "12:54:24",
    "lugar": "76 km al SE de Socaire",
    "profundidad": "238 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397934.html",
    "lat": -35.22,
    "lon": -70.64
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "11:11:17",
-   "lugar": "47 km al SO de Mina Collahuasi",
-   "profundidad": "121 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397929.html",
-   "lat": -21.2,
-   "lon": -68.86
   }
  ]
 }
