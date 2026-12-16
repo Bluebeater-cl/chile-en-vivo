@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T09:31:41.356Z",
+  "actualizado": "2026-12-16T10:26:30.447Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,15 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
-      "fuente": "Cooperativa"
+      "titulo": "La inédita memoria universitaria de Andrónico Luksic Abaroa y las revelaciones de su hijo Jean-Paul",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Banco Central sube la Tasa de Política Monetaria ante mayor inflación y retrasa regreso a la meta para mediados de 2028",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "titulo": "Quiroz califica como “una buena noticia” el alza de la Tasa de Política Monetaria y destaca su efecto sobre el tipo de cambio",
       "fuente": "La Tercera"
     },
     {
@@ -69,28 +69,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
-      "fuente": "CNN Chile"
+      "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Misterio y pesar por muerte de una joven doctora chilena en Brasil",
       "fuente": "Infobae"
     },
     {
-      "titulo": "Homicidio en Renca: hombre muere tras recibir múltiples disparos en la vía pública",
+      "titulo": "Violenta noche en feria navideña en San Joaquín termina con delincuente abatido por un carabinero",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tribunal Constitucional admite a trámite requerimiento presidencial por 25 glosas del Presupuesto 2027",
-      "fuente": "BioBioChile"
+      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Trabajadores encaran a Chomali y de Grange: acusan \"falta de respeto\" en hito de Hospital del Salvador",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
-      "fuente": "El Mostrador"
+      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T09:31:41.356Z"
+  "completo_actualizado": "2026-12-16T10:26:30.447Z"
 }
