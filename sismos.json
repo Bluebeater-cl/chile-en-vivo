@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-16T21:26:10.425Z",
+ "actualizado": "2026-12-16T22:00:19.164Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "18:49:04",
+   "lugar": "43 km al N de Calama",
+   "profundidad": "104 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397994.html",
+   "lat": -22.08,
+   "lon": -68.93
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "18:34:14",
+   "lugar": "70 km al SO de Ollagüe",
+   "profundidad": "95 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397991.html",
+   "lat": -21.54,
+   "lon": -68.84
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "18:04:24",
    "lugar": "67 km al SO de Ollagüe",
    "profundidad": "123 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397985.html",
    "lat": -24.11,
    "lon": -67.74
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "17:32:12",
-   "lugar": "69 km al O de San Antonio de los Cobres",
-   "profundidad": "193 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397983.html",
-   "lat": -24.06,
-   "lon": -66.97
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "17:24:52",
-   "lugar": "34 km al S de María Elena",
-   "profundidad": "58 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397981.html",
-   "lat": -22.63,
-   "lon": -69.55
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "18:49:04",
+   "lugar": "43 km al N de Calama",
+   "profundidad": "104 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397994.html",
+   "lat": -22.08,
+   "lon": -68.93
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "18:34:14",
+   "lugar": "70 km al SO de Ollagüe",
+   "profundidad": "95 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397991.html",
+   "lat": -21.54,
+   "lon": -68.84
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "18:04:24",
    "lugar": "67 km al SO de Ollagüe",
    "profundidad": "123 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397985.html",
    "lat": -24.11,
    "lon": -67.74
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "17:32:12",
-   "lugar": "69 km al O de San Antonio de los Cobres",
-   "profundidad": "193 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397983.html",
-   "lat": -24.06,
-   "lon": -66.97
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "17:24:52",
-   "lugar": "34 km al S de María Elena",
-   "profundidad": "58 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397981.html",
-   "lat": -22.63,
-   "lon": -69.55
   }
  ]
 }
