@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-16T15:34:08.288Z",
+ "actualizado": "2026-12-16T16:12:18.139Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "12:54:24",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "238 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397942.html",
+   "lat": -24.12,
+   "lon": -67.41
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "12:17:23",
    "lugar": "13 km al SE de Sierra Gorda",
    "profundidad": "99 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397929.html",
    "lat": -21.2,
    "lon": -68.86
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "10:11:38",
-   "lugar": "3 km al NE de Parque Fray Jorge",
-   "profundidad": "37 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397924.html",
-   "lat": -30.64,
-   "lon": -71.65
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "12:54:24",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "238 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397942.html",
+   "lat": -24.12,
+   "lon": -67.41
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "12:17:23",
    "lugar": "13 km al SE de Sierra Gorda",
    "profundidad": "99 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397929.html",
    "lat": -21.2,
    "lon": -68.86
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "10:11:38",
-   "lugar": "3 km al NE de Parque Fray Jorge",
-   "profundidad": "37 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397924.html",
-   "lat": -30.64,
-   "lon": -71.65
   }
  ]
 }
