@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T19:12:23.323Z",
+  "actualizado": "2026-12-16T19:51:20.286Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,31 +65,31 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
-      "fuente": "La Tercera"
+      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Constanza Hube y Gustavo Sanhueza se bajan de la competencia por la directiva de la UDI",
-      "fuente": "La Tercera"
+      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Gobierno elige al primer notario bajo las nuevas reglas del Servicio Civil tras la reforma que cambió el sistema",
-      "fuente": "La Tercera"
+      "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "PDI detiene al líder de Los Pulpos: se encontraba prófugo y escondido en Maipú",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Allanan Minvu en investigación por fraude al Fisco contra exministro Iván Poduje",
-      "fuente": "Teletrece"
+      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Gobierno elige al primer notario bajo las nuevas reglas del Servicio Civil tras la reforma que cambió el sistema",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Joven utiliza auto de su madre y protagoniza accidente en la RM: amigo de 14 años está en riesgo vital",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Sentencian a presidio perpetuo a condenado por robo y asesinato de abogado estadounidense en Santiago",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T19:12:23.323Z"
+  "completo_actualizado": "2026-12-16T19:51:20.286Z"
 }
