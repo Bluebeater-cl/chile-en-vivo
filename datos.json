@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T07:40:48.545Z",
+  "actualizado": "2026-12-16T08:38:59.454Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,24 +53,24 @@
   ],
   "noticias": [
     {
-      "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Banco Central sube la Tasa de Política Monetaria ante mayor inflación y retrasa regreso a la meta para mediados de 2028",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
-      "fuente": "Diario Financiero"
+      "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Senado aprueba en general proyecto que modifica el Sistema de Admisión Escolar",
-      "fuente": "La Tercera"
+      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Misterio y pesar por muerte de una joven doctora chilena en Brasil",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast reconoce derrumbe de expectativas ciudadanas, realiza autocrítica y busca instalar agenda en medio de caída en encuestas",
-      "fuente": "La Tercera"
+      "titulo": "Trabajadores encaran a Chomali y de Grange: acusan \"falta de respeto\" en hito de Hospital del Salvador",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
-      "fuente": "CNN Chile"
+      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T07:40:48.545Z"
+  "completo_actualizado": "2026-12-16T08:38:59.453Z"
 }
