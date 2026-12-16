@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-16T11:45:34.458Z",
+ "actualizado": "2026-12-16T12:25:36.232Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "09:07:26",
+   "lugar": "87 km al NO de San Antonio de los Cobres",
+   "profundidad": "238 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397915.html",
+   "lat": -23.87,
+   "lon": -67.08
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "08:41:23",
+   "lugar": "41 km al O de Castro",
+   "profundidad": "4 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397912.html",
+   "lat": -42.65,
+   "lon": -74.21
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "08:09:10",
    "lugar": "16 km al O de Alto del Carmen",
    "profundidad": "86 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397907.html",
    "lat": -21.45,
    "lon": -68.57
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "07:07:36",
-   "lugar": "90 km al NE de San Pedro de Atacama",
-   "profundidad": "207 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397904.html",
-   "lat": -22.21,
-   "lon": -67.78
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "06:06:15",
-   "lugar": "76 km al SE de Socaire",
-   "profundidad": "202 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397899.html",
-   "lat": -24.03,
-   "lon": -67.32
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "09:07:26",
+   "lugar": "87 km al NO de San Antonio de los Cobres",
+   "profundidad": "238 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397915.html",
+   "lat": -23.87,
+   "lon": -67.08
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "08:41:23",
+   "lugar": "41 km al O de Castro",
+   "profundidad": "4 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397912.html",
+   "lat": -42.65,
+   "lon": -74.21
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "08:09:10",
    "lugar": "16 km al O de Alto del Carmen",
    "profundidad": "86 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397907.html",
    "lat": -21.45,
    "lon": -68.57
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "07:07:36",
-   "lugar": "90 km al NE de San Pedro de Atacama",
-   "profundidad": "207 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397904.html",
-   "lat": -22.21,
-   "lon": -67.78
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "06:06:15",
-   "lugar": "76 km al SE de Socaire",
-   "profundidad": "202 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397899.html",
-   "lat": -24.03,
-   "lon": -67.32
   }
  ]
 }
