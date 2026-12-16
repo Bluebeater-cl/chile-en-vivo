@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-16T06:00:10.100Z",
+ "actualizado": "2026-12-16T06:54:11.450Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "03:26:56",
+   "lugar": "53 km al SO de Ollagüe",
+   "profundidad": "138 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397884.html",
+   "lat": -21.46,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "02:18:20",
    "lugar": "121 km al O de Tocopilla",
    "profundidad": "52 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397876.html",
    "lat": -23.42,
    "lon": -67.51
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "01:24:48",
-   "lugar": "28 km al SO de Caldera",
-   "profundidad": "37 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397875.html",
-   "lat": -27.21,
-   "lon": -71.06
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "03:26:56",
+   "lugar": "53 km al SO de Ollagüe",
+   "profundidad": "138 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397884.html",
+   "lat": -21.46,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "02:18:20",
    "lugar": "121 km al O de Tocopilla",
    "profundidad": "52 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397876.html",
    "lat": -23.42,
    "lon": -67.51
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "01:24:48",
-   "lugar": "28 km al SO de Caldera",
-   "profundidad": "37 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397875.html",
-   "lat": -27.21,
-   "lon": -71.06
   }
  ]
 }
