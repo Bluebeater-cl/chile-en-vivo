@@ -1,13 +1,24 @@
 {
- "actualizado": "2026-12-16T05:25:44.496Z",
+ "actualizado": "2026-12-16T06:00:10.100Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "02:18:20",
+   "lugar": "121 km al O de Tocopilla",
+   "profundidad": "52 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397880.html",
+   "lat": -21.79,
+   "lon": -71.33
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "02:11:20",
-   "lugar": "36 km al O de Taltal",
-   "profundidad": "26 km",
+   "lugar": "34 km al O de Taltal",
+   "profundidad": "30 km",
    "magnitud": 2.7,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397879.html",
@@ -35,25 +46,25 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397875.html",
    "lat": -27.21,
    "lon": -71.06
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "01:10:53",
-   "lugar": "53 km al SE de Patache",
-   "profundidad": "49 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397873.html",
-   "lat": -21.19,
-   "lon": -69.89
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "02:18:20",
+   "lugar": "121 km al O de Tocopilla",
+   "profundidad": "52 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397880.html",
+   "lat": -21.79,
+   "lon": -71.33
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "02:11:20",
-   "lugar": "36 km al O de Taltal",
-   "profundidad": "26 km",
+   "lugar": "34 km al O de Taltal",
+   "profundidad": "30 km",
    "magnitud": 2.7,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397879.html",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397875.html",
    "lat": -27.21,
    "lon": -71.06
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "01:10:53",
-   "lugar": "53 km al SE de Patache",
-   "profundidad": "49 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397873.html",
-   "lat": -21.19,
-   "lon": -69.89
   }
  ]
 }
