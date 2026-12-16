@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T03:46:43.850Z",
+  "actualizado": "2026-12-16T04:28:17.164Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,16 +57,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
-      "fuente": "BioBioChile"
+      "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Senado aprueba en general proyecto que modifica el Sistema de Admisión Escolar",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Banco Central sorprende y sube tasa de interés en pleno gallito por el IFE para cesantes",
-      "fuente": "El Mostrador"
+      "titulo": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
-      "fuente": "CNN Chile"
+      "titulo": "Kast reconoce derrumbe de expectativas ciudadanas, realiza autocrítica y busca instalar agenda en medio de caída en encuestas",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Trump presiona a Zelenski para convocar elecciones en Ucrania y defiende su relación con Putin",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Con apoyo y críticas por judicializar la crianza: Cámara despacha proyecto de responsabilidad parental",
-      "fuente": "BioBioChile"
+      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T03:46:43.850Z"
+  "completo_actualizado": "2026-12-16T04:28:17.164Z"
 }
