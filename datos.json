@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T21:43:43.364Z",
+  "actualizado": "2026-12-16T22:19:31.376Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,16 +57,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Diputada Pérez dice que apoyo al IFE fue un “téngase presente” al gobierno: “No me perdonaría que haya otro estallido social”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Caso SQM: Corte de Santiago anula juicio que absolvió a Longueira, ME-O y otros seis acusados",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ministro Arrau sale al paso por llamado a sesión de senador Mirosevic el 24 de diciembre: “Es un día hábil”",
-      "fuente": "Teletrece"
+      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
@@ -89,16 +89,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Capturado en Maipú líder de \"Los Pulpos\", mafia peruana con tentáculos en varios países de América",
-      "fuente": "Cooperativa"
+      "titulo": "Sentencian a presidio perpetuo a condenado por robo y asesinato de abogado estadounidense en Santiago",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Dos cascos azules nepalíes muertos y 12 heridos en ataque israelí \"por error\" en Siria",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Cuba indultará a 709 presos antes de Navidad",
       "fuente": "CNN en Español"
-    },
-    {
-      "titulo": "Gobierno canadiense pide a la población guardar dinero en efectivo ante aumento de ciberataques con IA",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T21:43:43.363Z"
+  "completo_actualizado": "2026-12-16T22:19:31.375Z"
 }
