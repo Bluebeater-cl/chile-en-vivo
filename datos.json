@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T11:59:46.997Z",
+  "actualizado": "2026-12-16T12:47:01.222Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,44 +53,44 @@
   ],
   "noticias": [
     {
-      "titulo": "La inédita memoria universitaria de Andrónico Luksic Abaroa y las revelaciones de su hijo Jean-Paul",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Senadores Squella, Balladares y Macaya instan al Presidente Kast a adelantar cambio de gabinete a enero",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
-      "fuente": "BioBioChile"
+      "titulo": "La inédita memoria universitaria de Andrónico Luksic Abaroa y las revelaciones de su hijo Jean-Paul",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Banco Central sorprende y sube tasa de interés en pleno gallito por el IFE para cesantes",
+      "titulo": "Danstar rumbo a Malvinas: canciller aclara que respaldo a Argentina es político y no operativo",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Quiroz califica como “una buena noticia” el alza de la Tasa de Política Monetaria y destaca su efecto sobre el tipo de cambio",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
-      "fuente": "La Tercera"
+      "titulo": "Un adolescente en riesgo vital deja colisión entre auto y camión 3/4 en la RM",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Un detenido deja accidente en Macul: se escondió en una casa por utilizar un auto clonado",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Violenta noche en feria navideña en San Joaquín termina con delincuente abatido por un carabinero",
-      "fuente": "BioBioChile"
+      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
+      "fuente": "CNN Chile"
     },
     {
-      "titulo": "Un adolescente en riesgo vital deja colisión entre auto y camión 3/4 en la RM",
+      "titulo": "Niño de 11 años y su madre mueren tras caer desde piso 13 en La Granja",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "“Sé que hay muchos chilenos que están desilusionados”: Kast aborda descontento ciudadano a un año de su triunfo y fija el empleo como prioridad",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Estados Unidos aplaude el indulto anunciado por Delcy Rodríguez como un “paso importante” hacia la reconciliación",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T11:59:46.997Z"
+  "completo_actualizado": "2026-12-16T12:47:01.221Z"
 }
