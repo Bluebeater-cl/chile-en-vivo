@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T06:37:29.386Z",
+  "actualizado": "2026-12-16T07:40:48.545Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Senado aprueba en general proyecto que modifica el Sistema de Admisión Escolar",
@@ -93,8 +93,8 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Trump presiona a Zelenski para convocar elecciones en Ucrania y defiende su relación con Putin",
-      "fuente": "BioBioChile"
+      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Estados Unidos aplaude el indulto anunciado por Delcy Rodríguez como un “paso importante” hacia la reconciliación",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T06:37:29.386Z"
+  "completo_actualizado": "2026-12-16T07:40:48.545Z"
 }
