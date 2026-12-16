@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T11:17:19.063Z",
+  "actualizado": "2026-12-16T11:59:46.997Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,12 +57,16 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Senadores Squella, Balladares y Macaya instan al Presidente Kast a adelantar cambio de gabinete a enero",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Quiroz califica como “una buena noticia” el alza de la Tasa de Política Monetaria y destaca su efecto sobre el tipo de cambio",
-      "fuente": "La Tercera"
+      "titulo": "Banco Central sorprende y sube tasa de interés en pleno gallito por el IFE para cesantes",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
@@ -73,32 +77,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Misterio y pesar por muerte de una joven doctora chilena en Brasil",
-      "fuente": "Infobae"
+      "titulo": "Un detenido deja accidente en Macul: se escondió en una casa por utilizar un auto clonado",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Violenta noche en feria navideña en San Joaquín termina con delincuente abatido por un carabinero",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Trabajadores encaran a Chomali y de Grange: acusan \"falta de respeto\" en hito de Hospital del Salvador",
+      "titulo": "Un adolescente en riesgo vital deja colisión entre auto y camión 3/4 en la RM",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Homicidio en Renca: hombre muere tras recibir múltiples disparos en la vía pública",
-      "fuente": "BioBioChile"
+      "titulo": "“Sé que hay muchos chilenos que están desilusionados”: Kast aborda descontento ciudadano a un año de su triunfo y fija el empleo como prioridad",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Estados Unidos aplaude el indulto anunciado por Delcy Rodríguez como un “paso importante” hacia la reconciliación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
-      "fuente": "La Tercera"
+      "titulo": "Al menos 11 muertos dejan ataques rusos a Ucrania durante las últimas horas",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T11:17:19.063Z"
+  "completo_actualizado": "2026-12-16T11:59:46.997Z"
 }
