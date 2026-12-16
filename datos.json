@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T22:53:34.576Z",
+  "actualizado": "2026-12-16T23:23:03.373Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,19 +61,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
-      "fuente": "El Mostrador"
+      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Quiroz logra contener rebelión oficialista en el Senado para rechazar bonos promovidos por la oposición",
-      "fuente": "La Tercera"
+      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Constanza Hube y Gustavo Sanhueza se bajan de la competencia por la directiva de la UDI",
+      "titulo": "Diputada Pérez dice que apoyo al IFE fue un “téngase presente” al gobierno: “No me perdonaría que haya otro estallido social”",
       "fuente": "La Tercera"
     },
     {
@@ -85,12 +85,12 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "A 10 meses de accidente con motorista: sobreseen a Fran Maira tras pago de indemnización",
-      "fuente": "BioBioChile"
+      "titulo": "PDI detiene al líder de Los Pulpos: se encontraba prófugo y escondido en Maipú",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
-      "fuente": "El Mostrador"
+      "titulo": "Sentencian a presidio perpetuo a condenado por robo y asesinato de abogado estadounidense en Santiago",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Dos cascos azules nepalíes muertos y 12 heridos en ataque israelí \"por error\" en Siria",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T22:53:34.575Z"
+  "completo_actualizado": "2026-12-16T23:23:03.372Z"
 }
