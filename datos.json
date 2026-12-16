@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T03:07:16.056Z",
+  "actualizado": "2026-12-16T03:46:43.850Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,8 +65,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
-      "fuente": "Diario Financiero"
+      "titulo": "Banco Central sorprende y sube tasa de interés en pleno gallito por el IFE para cesantes",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
@@ -89,8 +89,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast reconoce derrumbe de expectativas ciudadanas, realiza autocrítica y busca instalar agenda en medio de caída en encuestas",
-      "fuente": "La Tercera"
+      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Trump presiona a Zelenski para convocar elecciones en Ucrania y defiende su relación con Putin",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T03:07:16.056Z"
+  "completo_actualizado": "2026-12-16T03:46:43.850Z"
 }
