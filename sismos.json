@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-16T14:59:38.640Z",
+ "actualizado": "2026-12-16T15:34:08.288Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "12:17:23",
+   "lugar": "13 km al SE de Sierra Gorda",
+   "profundidad": "99 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397939.html",
+   "lat": -22.96,
+   "lon": -69.22
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "11:58:38",
+   "lugar": "34 km al SO de Termas del Flaco",
+   "profundidad": "12 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397934.html",
+   "lat": -35.22,
+   "lon": -70.64
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "11:11:17",
    "lugar": "47 km al SO de Mina Collahuasi",
    "profundidad": "121 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397924.html",
    "lat": -30.64,
    "lon": -71.65
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "09:38:42",
-   "lugar": "47 km al O de Ollagüe",
-   "profundidad": "129 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397921.html",
-   "lat": -21.34,
-   "lon": -68.69
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "09:07:26",
-   "lugar": "87 km al NO de San Antonio de los Cobres",
-   "profundidad": "238 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397915.html",
-   "lat": -23.87,
-   "lon": -67.08
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "12:17:23",
+   "lugar": "13 km al SE de Sierra Gorda",
+   "profundidad": "99 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397939.html",
+   "lat": -22.96,
+   "lon": -69.22
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "11:58:38",
+   "lugar": "34 km al SO de Termas del Flaco",
+   "profundidad": "12 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397934.html",
+   "lat": -35.22,
+   "lon": -70.64
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "11:11:17",
    "lugar": "47 km al SO de Mina Collahuasi",
    "profundidad": "121 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397924.html",
    "lat": -30.64,
    "lon": -71.65
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "09:38:42",
-   "lugar": "47 km al O de Ollagüe",
-   "profundidad": "129 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397921.html",
-   "lat": -21.34,
-   "lon": -68.69
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "09:07:26",
-   "lugar": "87 km al NO de San Antonio de los Cobres",
-   "profundidad": "238 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397915.html",
-   "lat": -23.87,
-   "lon": -67.08
   }
  ]
 }
