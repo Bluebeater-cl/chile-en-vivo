@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T10:26:30.447Z",
+  "actualizado": "2026-12-16T11:17:19.063Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -89,15 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
-      "fuente": "La Tercera"
+      "titulo": "Homicidio en Renca: hombre muere tras recibir múltiples disparos en la vía pública",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Estados Unidos aplaude el indulto anunciado por Delcy Rodríguez como un “paso importante” hacia la reconciliación",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
       "fuente": "La Tercera"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T10:26:30.447Z"
+  "completo_actualizado": "2026-12-16T11:17:19.063Z"
 }
