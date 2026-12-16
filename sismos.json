@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-16T04:47:12.651Z",
+ "actualizado": "2026-12-16T05:25:44.496Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
+  {
+   "fecha": "2026-12-16",
+   "hora": "02:11:20",
+   "lugar": "36 km al O de Taltal",
+   "profundidad": "26 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397879.html",
+   "lat": -25.51,
+   "lon": -70.83
+  },
   {
    "fecha": "2026-12-16",
    "hora": "01:36:00",
@@ -40,6 +51,17 @@
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "02:11:20",
+   "lugar": "36 km al O de Taltal",
+   "profundidad": "26 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397879.html",
+   "lat": -25.51,
+   "lon": -70.83
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "01:36:00",
    "lugar": "43 km al NE de Socaire",
    "profundidad": "245 km",
@@ -70,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397873.html",
    "lat": -21.19,
    "lon": -69.89
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "22:57:33",
-   "lugar": "43 km al SO de Mina Collahuasi",
-   "profundidad": "123 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397857.html",
-   "lat": -21.17,
-   "lon": -68.84
   }
  ]
 }
