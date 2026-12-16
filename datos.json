@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T12:47:01.222Z",
+  "actualizado": "2026-12-16T13:40:51.588Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,28 +53,32 @@
   ],
   "noticias": [
     {
-      "titulo": "Senadores Squella, Balladares y Macaya instan al Presidente Kast a adelantar cambio de gabinete a enero",
+      "titulo": "Niño de 11 años y su madre mueren tras caer desde piso 13 en La Granja",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Jean Paul Luksic evoca a su padre: “En la mesa familiar, no recuerdo conversaciones de política, pero sí de negocios”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La inédita memoria universitaria de Andrónico Luksic Abaroa y las revelaciones de su hijo Jean-Paul",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Danstar rumbo a Malvinas: canciller aclara que respaldo a Argentina es político y no operativo",
-      "fuente": "El Mostrador"
+      "titulo": "Banco Central confirma recesión para la economía chilena en 2026 y ajusta a la baja crecimiento del 2027",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Quiroz califica como “una buena noticia” el alza de la Tasa de Política Monetaria y destaca su efecto sobre el tipo de cambio",
+      "titulo": "ClicAM: Banco Central sube la tasa, Quiroz frena el IFE y CDE pone la lupa sobre Chadwick",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Robinson Romero, el soldador de Lota que controlaba el sindicato minero investigado como organización criminal",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
-      "fuente": "La Tercera"
+      "titulo": "Detienen en Maipú a \"Óscar Pulpo\", buscado en Perú por liderar organización criminal \"Los Pulpos\"",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Un adolescente en riesgo vital deja colisión entre auto y camión 3/4 en la RM",
@@ -89,15 +93,11 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Niño de 11 años y su madre mueren tras caer desde piso 13 en La Granja",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Estados Unidos aplaude el indulto anunciado por Delcy Rodríguez como un “paso importante” hacia la reconciliación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Al menos 11 muertos dejan ataques rusos a Ucrania durante las últimas horas",
+      "titulo": "Gobierno canadiense pide a la población guardar dinero en efectivo ante aumento de ciberataques con IA",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T12:47:01.221Z"
+  "completo_actualizado": "2026-12-16T13:40:51.588Z"
 }
