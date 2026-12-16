@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T01:43:55.435Z",
+  "actualizado": "2026-12-16T02:27:06.418Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
       "fuente": "La Tercera"
     },
@@ -61,8 +65,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
-      "fuente": "Cooperativa"
+      "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
@@ -73,8 +77,8 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Paulina Núñez desafía a Vlado Mirosevic y anuncia sesión especial del Senado para el miércoles por reforma migratoria",
-      "fuente": "La Tercera"
+      "titulo": "Tribunal Constitucional admite a trámite requerimiento presidencial por 25 glosas del Presupuesto 2027",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "PDI realiza masivo operativo en Lo Espejo para desbaratar cartel narco: hay al menos 16 detenidos",
@@ -85,12 +89,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presupuesto: TC se abstiene de revisar glosas que amplían uso de recursos de gobiernos regionales",
+      "titulo": "Presidente Kast cierra cónclave con mea culpa y otra promesa contra el desempleo",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Regalo de fin de año en la Suprema: relatora alista el despacho de más de 60 sentencias por cuadernos de remoción",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "El Kremlin acusa \"rechazo total\" de Europa \"a cualquier intención de comprender la postura de Rusia\"",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T01:43:55.435Z"
+  "completo_actualizado": "2026-12-16T02:27:06.418Z"
 }
