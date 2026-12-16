@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T19:51:20.286Z",
+  "actualizado": "2026-12-16T20:27:10.465Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,20 +61,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso SQM: Corte de Santiago anula juicio que absolvió a Longueira, ME-O y otros seis acusados",
-      "fuente": "El Mostrador"
+      "titulo": "Vuelco en caso SQM: Corte de Apelaciones ordena repetir juicio que absolvió a Pablo Longueria, Patricio Contesse y MEO",
+      "fuente": "CNN Chile"
     },
     {
-      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
-      "fuente": "El Mostrador"
+      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Constanza Hube y Gustavo Sanhueza se bajan de la competencia por la directiva de la UDI",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Alerta Roja si se superan los 40°C: Senapred prepara plan de emergencias por 'calor extremo' durante el periodo estival",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "PDI detiene al líder de Los Pulpos: se encontraba prófugo y escondido en Maipú",
@@ -89,15 +93,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Joven utiliza auto de su madre y protagoniza accidente en la RM: amigo de 14 años está en riesgo vital",
-      "fuente": "BioBioChile"
+      "titulo": "Cuba indultará a 709 presos antes de Navidad",
+      "fuente": "CNN en Español"
     },
     {
-      "titulo": "Continúa intercambio entre Ucrania y Rusia con otros 1.004 prisioneros de guerra",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "María Paz Berríos queda segunda en Miss Earth 2026 y logra el mejor resultado chileno en 20 años",
+      "titulo": "\"Esto no es vida\": presidente de Portugal viaja en tren sin avisar y llega con una hora de retraso",
       "fuente": "BioBioChile"
     }
   ],
@@ -578,13 +578,13 @@
     }
   ],
   "enap": {
-    "url": "https://www.enap.cl/files/get/3360",
-    "jueves": "2026-12-03",
+    "url": "https://www.enap.cl/files/get/3377",
+    "jueves": "2026-12-17",
     "variacion": {
-      "93": -33.5,
-      "97": -33.5,
+      "93": 0,
+      "97": 0,
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T19:51:20.286Z"
+  "completo_actualizado": "2026-12-16T20:27:10.465Z"
 }
