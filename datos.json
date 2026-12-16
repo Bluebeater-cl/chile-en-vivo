@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T20:27:10.465Z",
+  "actualizado": "2026-12-16T21:07:50.145Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Vuelco en caso SQM: Corte de Apelaciones ordena repetir juicio que absolvió a Pablo Longueria, Patricio Contesse y MEO",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Vuelco en caso SQM: Corte de Apelaciones ordena repetir juicio que absolvió a Pablo Longueria, Patricio Contesse y MEO",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
@@ -74,6 +74,10 @@
     },
     {
       "titulo": "Constanza Hube y Gustavo Sanhueza se bajan de la competencia por la directiva de la UDI",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Corte de Santiago revoca prisión preventiva de Luis Hermosilla tras acreditar su colaboración en caso Manuel Guerra",
       "fuente": "La Tercera"
     },
     {
@@ -85,20 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Gobierno elige al primer notario bajo las nuevas reglas del Servicio Civil tras la reforma que cambió el sistema",
-      "fuente": "La Tercera"
+      "titulo": "Fiscalía revela cómo operaba la red que exportaba cobre robado a China: movió más de $30 mil millones",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Cuba indultará a 709 presos antes de Navidad",
       "fuente": "CNN en Español"
     },
     {
-      "titulo": "\"Esto no es vida\": presidente de Portugal viaja en tren sin avisar y llega con una hora de retraso",
-      "fuente": "BioBioChile"
+      "titulo": "Cepal: Chile sería el único país de Sudamérica en cerrar 2026 con crecimiento negativo",
+      "fuente": "El Mostrador"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T20:27:10.465Z"
+  "completo_actualizado": "2026-12-16T21:07:50.145Z"
 }
