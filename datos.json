@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T23:23:03.373Z",
+  "actualizado": "2026-12-16T23:57:17.281Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Diputada Pérez dice que apoyo al IFE fue un “téngase presente” al gobierno: “No me perdonaría que haya otro estallido social”",
+      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Madre e hijo de 11 años mueren tras caer desde un piso 13 de edificio en La Granja",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Corte de Santiago revoca prisión preventiva de Luis Hermosilla tras acreditar su colaboración en caso Manuel Guerra",
@@ -85,15 +85,15 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "PDI detiene al líder de Los Pulpos: se encontraba prófugo y escondido en Maipú",
-      "fuente": "La Tercera"
+      "titulo": "Fiscalía revela cómo operaba la red que exportaba cobre robado a China: movió más de $30 mil millones",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Sentencian a presidio perpetuo a condenado por robo y asesinato de abogado estadounidense en Santiago",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Dos cascos azules nepalíes muertos y 12 heridos en ataque israelí \"por error\" en Siria",
+      "titulo": "Cuatro cascos azules muertos y 12 heridos en ataque israelí \"por error\" en Siria",
       "fuente": "DW.com"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T23:23:03.372Z"
+  "completo_actualizado": "2026-12-16T23:57:17.281Z"
 }
