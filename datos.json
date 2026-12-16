@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T14:34:26.176Z",
+  "actualizado": "2026-12-16T15:20:29.160Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
       "fuente": "La Tercera"
     },
@@ -61,32 +65,28 @@
       "fuente": "Chilevisión"
     },
     {
-      "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
-      "fuente": "Cooperativa"
+      "titulo": "Gobierno elige al primer notario bajo las nuevas reglas del Servicio Civil tras la reforma que cambió el sistema",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "EXCLUSIVO | Los informes en que Anglo American reconoce que aumentó descargas al río Mapocho para reparar estanque de planta",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Banco Central asume un 2026 en recesión y reduce el rango de crecimiento del PIB para el próximo año a 1,75%-2,75%",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Niño de 11 años y su madre mueren tras caer desde piso 13 en La Granja",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "ClicAM: Banco Central sube la tasa, Quiroz frena el IFE y CDE pone la lupa sobre Chadwick",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Un detenido deja accidente en Macul: se escondió en una casa por utilizar un auto clonado",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Eduardo Fuenzalida será el primer notario elegido a través del nuevo sistema de Alta Dirección Pública",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Adolescente de 14 años en riesgo vital tras choque en San Miguel: conductor de 17 años escapó",
       "fuente": "24horas"
+    },
+    {
+      "titulo": "EXCLUSIVO | Allanan Minvu en investigación por fraude al Fisco contra exministro Iván Poduje",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
@@ -97,8 +97,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno canadiense pide a la población guardar dinero en efectivo ante aumento de ciberataques con IA",
-      "fuente": "BioBioChile"
+      "titulo": "Nvidia: Jensen Huang admitió en testimonio secreto más relaciones con extranjeras, según NYT",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T14:34:26.175Z"
+  "completo_actualizado": "2026-12-16T15:20:29.160Z"
 }
