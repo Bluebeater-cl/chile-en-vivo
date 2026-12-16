@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T00:32:36.451Z",
+  "actualizado": "2026-12-16T01:43:55.435Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,10 +61,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Regalo de fin de año en la Suprema: relatora alista el despacho de más de 60 sentencias por cuadernos de remoción",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
       "fuente": "Cooperativa"
     },
@@ -77,8 +73,8 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Chile y Bélgica oficializan candidatura conjunta para instalar en Valparaíso oficina del acuerdo BBNJ",
-      "fuente": "BioBioChile"
+      "titulo": "Paulina Núñez desafía a Vlado Mirosevic y anuncia sesión especial del Senado para el miércoles por reforma migratoria",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "PDI realiza masivo operativo en Lo Espejo para desbaratar cartel narco: hay al menos 16 detenidos",
@@ -89,7 +85,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Firmas: la trastienda del acuerdo para la salida de Castro y su reclamo contra Delfino",
+      "titulo": "Presupuesto: TC se abstiene de revisar glosas que amplían uso de recursos de gobiernos regionales",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Regalo de fin de año en la Suprema: relatora alista el despacho de más de 60 sentencias por cuadernos de remoción",
       "fuente": "La Tercera"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detenciones sin pruebas y fosas comunes: reportaje revela la cruda realidad en las cárceles de Bukele",
-      "fuente": "BioBioChile"
+      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: da 24 horas a su personal para abandonar el país",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T00:32:36.451Z"
+  "completo_actualizado": "2026-12-16T01:43:55.435Z"
 }
