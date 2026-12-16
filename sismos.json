@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-16T19:42:10.087Z",
+ "actualizado": "2026-12-16T20:52:08.696Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-16",
  "sismos": [
   {
    "fecha": "2026-12-16",
+   "hora": "17:39:36",
+   "lugar": "60 km al S de Socaire",
+   "profundidad": "216 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397985.html",
+   "lat": -24.11,
+   "lon": -67.74
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "17:32:12",
+   "lugar": "69 km al O de San Antonio de los Cobres",
+   "profundidad": "193 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397983.html",
+   "lat": -24.06,
+   "lon": -66.97
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "17:24:52",
+   "lugar": "34 km al S de María Elena",
+   "profundidad": "58 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397981.html",
+   "lat": -22.63,
+   "lon": -69.55
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "16:23:33",
    "lugar": "54 km al NE de Los Andes",
    "profundidad": "105 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397971.html",
    "lat": -32.42,
    "lon": -70.3
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "16:07:05",
-   "lugar": "10 km al O de La Serena",
-   "profundidad": "43 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397969.html",
-   "lat": -29.92,
-   "lon": -71.36
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "15:24:26",
-   "lugar": "17 km al SE de Canela Baja",
-   "profundidad": "47 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397963.html",
-   "lat": -31.54,
-   "lon": -71.4
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "12:54:24",
-   "lugar": "76 km al SE de Socaire",
-   "profundidad": "238 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397942.html",
-   "lat": -24.12,
-   "lon": -67.41
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-16",
+   "hora": "17:39:36",
+   "lugar": "60 km al S de Socaire",
+   "profundidad": "216 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397985.html",
+   "lat": -24.11,
+   "lon": -67.74
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "17:32:12",
+   "lugar": "69 km al O de San Antonio de los Cobres",
+   "profundidad": "193 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397983.html",
+   "lat": -24.06,
+   "lon": -66.97
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "17:24:52",
+   "lugar": "34 km al S de María Elena",
+   "profundidad": "58 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397981.html",
+   "lat": -22.63,
+   "lon": -69.55
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "16:23:33",
    "lugar": "54 km al NE de Los Andes",
    "profundidad": "105 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397971.html",
    "lat": -32.42,
    "lon": -70.3
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "16:07:05",
-   "lugar": "10 km al O de La Serena",
-   "profundidad": "43 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397969.html",
-   "lat": -29.92,
-   "lon": -71.36
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "15:24:26",
-   "lugar": "17 km al SE de Canela Baja",
-   "profundidad": "47 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397963.html",
-   "lat": -31.54,
-   "lon": -71.4
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "12:54:24",
-   "lugar": "76 km al SE de Socaire",
-   "profundidad": "238 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397942.html",
-   "lat": -24.12,
-   "lon": -67.41
   }
  ]
 }
