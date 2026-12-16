@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T15:20:29.160Z",
+  "actualizado": "2026-12-16T15:59:50.680Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "La reforma migratoria que enfrenta al Gobierno con Mirosevic y tensiona la agenda de seguridad",
+      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
       "fuente": "El Mostrador"
     },
     {
@@ -61,8 +61,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Cae nuevo líder de Los Pulpos que se escondía en Chile: Así fue su detención en Maipú",
-      "fuente": "Chilevisión"
+      "titulo": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Gobierno elige al primer notario bajo las nuevas reglas del Servicio Civil tras la reforma que cambió el sistema",
@@ -77,16 +77,16 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Detienen en Maipú a \"Óscar Pulpo\", buscado en Perú por liderar la organización criminal \"Los Pulpos\"",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Un detenido deja accidente en Macul: se escondió en una casa por utilizar un auto clonado",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Adolescente de 14 años en riesgo vital tras choque en San Miguel: conductor de 17 años escapó",
       "fuente": "24horas"
-    },
-    {
-      "titulo": "EXCLUSIVO | Allanan Minvu en investigación por fraude al Fisco contra exministro Iván Poduje",
-      "fuente": "Teletrece"
     },
     {
       "titulo": "Esval denuncia derribo de tubería de casi tres metros de altura instalada en playa de Maitencillo",
@@ -97,8 +97,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Nvidia: Jensen Huang admitió en testimonio secreto más relaciones con extranjeras, según NYT",
-      "fuente": "DW.com"
+      "titulo": "Cepal proyecta que Chile sería el único país de Sudamérica que cerraría con recesión económica en 2026",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T15:20:29.160Z"
+  "completo_actualizado": "2026-12-16T15:59:50.680Z"
 }
