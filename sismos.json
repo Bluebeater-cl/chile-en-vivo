@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-17T22:54:26.072Z",
+ "actualizado": "2026-12-17T23:18:00.223Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
+   "hora": "20:02:16",
+   "lugar": "34 km al S de Mina La Escondida",
+   "profundidad": "97 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398160.html",
+   "lat": -24.56,
+   "lon": -69.14
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "19:21:51",
    "lugar": "30 km al SE de Quillota",
    "profundidad": "60 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398144.html",
    "lat": -23.99,
    "lon": -67.12
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "16:56:31",
-   "lugar": "33 km al SE de Arica",
-   "profundidad": "55 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398140.html",
-   "lat": -18.67,
-   "lon": -70.09
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
+   "hora": "20:02:16",
+   "lugar": "34 km al S de Mina La Escondida",
+   "profundidad": "97 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398160.html",
+   "lat": -24.56,
+   "lon": -69.14
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "19:21:51",
    "lugar": "30 km al SE de Quillota",
    "profundidad": "60 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398144.html",
    "lat": -23.99,
    "lon": -67.12
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "16:56:31",
-   "lugar": "33 km al SE de Arica",
-   "profundidad": "55 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398140.html",
-   "lat": -18.67,
-   "lon": -70.09
   }
  ]
 }
