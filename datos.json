@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:06:27.280Z",
+  "actualizado": "2026-12-17T12:56:00.191Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
-      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
+      "titulo": "En vivo: Kast recurre al Congreso y nombra a Diego Schalper como ministro del Trabajo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Crisis de empleo: Lo que entregó Kast tras la rebelión de los partidos",
-      "fuente": "Ex-ante"
+      "titulo": "Cambio de gabinete: en medio de inminente salida del ministro Rau, Kast apunta a adelantar proyectos para apoyar reactivación y empleo",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Superintendente Rivas descarta racionamiento en Santiago, aunque no descarta cortes puntuales en “algunos sectores en tres comunas”",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Revés judicial de Longueira e intento de competencia a último minuto empañan la elección de directiva UDI",
-      "fuente": "La Tercera"
+      "titulo": "Confirman incautación de celular a Poduje en medio de allanamientos a Minvu por querella en su contra",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Triunfo legislativo para Quiroz: Senado rechaza admisibilidad de IFE para cesantes y devuelve proyecto de reajuste a la Cámara",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
-      "fuente": "Diario Financiero"
+      "titulo": "Duro IPoM: Banco Central proyecta recesión, inflación del 5% y recorta crecimiento para 2027",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Tres muertos y al menos 25 heridos deja colisión entre bus y camión en el Maule",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
+      "titulo": "Al menos 3 fallecidos y 25 personas lesionadas deja accidente de tránsito en la Ruta 5 Sur en la Región del Maule",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "A tercer trámite reajuste para el sector público",
-      "fuente": "Senado República de Chile"
+      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Exsacerdote expulsado por abusos sexuales hizo millonario negocio con el GORE del Biobío",
-      "fuente": "La Cuarta"
+      "titulo": "Congreso despacha a ley reforma que endurece penas de hasta 15 años para adolescentes",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "\"Será difícil seguir sin ellos\": comunidad de neurodivergencia despide a madre e hijo fallecidos en La Granja",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Venezuela vive segunda noche de liberaciones de presos tras indulto masivo",
       "fuente": "DW.com"
     },
     {
-      "titulo": "¿Las nuevas generaciones en Chile se están volviendo menos inteligentes o más incultas?",
-      "fuente": "BioBioChile"
+      "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T12:06:27.280Z"
+  "completo_actualizado": "2026-12-17T12:56:00.191Z"
 }
