@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T16:03:25.864Z",
+  "actualizado": "2026-12-17T16:45:59.017Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,20 +57,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ministro Rau renuncia y revela \"diferencias de criterio\" sobre políticas económicas y presupuestarias",
-      "fuente": "BioBioChile"
+      "titulo": "Se reagenda el cambio de gabinete para el viernes y Rau confirma su salida del Ministerio del Trabajo",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
-      "fuente": "Teletrece"
+      "titulo": "“Este cambio amarra a CHV y calla a Schalper”: La furia en los chats de la directiva republicana que intentó contener el secretario general Vicente Bruna",
+      "fuente": "The Clinic"
+    },
+    {
+      "titulo": "Por paso de Rincón a Economía: Presidente Kast apuesta por Guillermo Ramírez para Ministerio de Energía",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Cambio de gabinete: en medio de inminente salida del ministro Rau, Kast apunta a adelantar proyectos para apoyar reactivación y empleo",
-      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
@@ -81,24 +85,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Al menos 3 fallecidos y cerca de 25 personas lesionadas deja accidente de tránsito en la Ruta 5 Sur en la Región del Maule",
+      "titulo": "Conductora muere por impacto de rueda que se desprendió de un camión en autopista Vespucio Norte",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "A tercer trámite reajuste para el sector público",
-      "fuente": "Senado República de Chile"
+      "titulo": "Tres fallecidos y al menos 20 heridos deja colisión entre bus de pasajeros y camión en la Ruta 5 Sur",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Canadá y Nueva Zelanda aconsejan guardar dinero en efectivo ante ola de ciberataques",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "¿Las nuevas generaciones en Chile se están volviendo menos inteligentes o más incultas?",
-      "fuente": "BioBioChile"
+      "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T16:03:25.864Z"
+  "completo_actualizado": "2026-12-17T16:45:59.017Z"
 }
