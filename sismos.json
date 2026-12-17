@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-17T22:22:38.038Z",
+ "actualizado": "2026-12-17T22:54:26.072Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
+   "hora": "19:21:51",
+   "lugar": "30 km al SE de Quillota",
+   "profundidad": "60 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398154.html",
+   "lat": -33.07,
+   "lon": -71.03
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "18:59:35",
    "lugar": "70 km al O de San Antonio de los Cobres",
    "profundidad": "192 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398140.html",
    "lat": -18.67,
    "lon": -70.09
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "16:14:40",
-   "lugar": "78 km al SE de Socaire",
-   "profundidad": "225 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398135.html",
-   "lat": -23.93,
-   "lon": -67.22
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
+   "hora": "19:21:51",
+   "lugar": "30 km al SE de Quillota",
+   "profundidad": "60 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398154.html",
+   "lat": -33.07,
+   "lon": -71.03
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "18:59:35",
    "lugar": "70 km al O de San Antonio de los Cobres",
    "profundidad": "192 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398140.html",
    "lat": -18.67,
    "lon": -70.09
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "16:14:40",
-   "lugar": "78 km al SE de Socaire",
-   "profundidad": "225 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398135.html",
-   "lat": -23.93,
-   "lon": -67.22
   }
  ]
 }
