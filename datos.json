@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T22:23:51.866Z",
+  "actualizado": "2026-12-17T22:56:26.412Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,11 +61,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tornado en Puerto Montt provoca daños en viviendas y voladuras de techumbres",
+      "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
+      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
       "fuente": "Teletrece"
     },
     {
@@ -73,8 +73,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
-      "fuente": "La Tercera"
+      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Prisión preventiva para educadora acusada de sedar al menos 9 niños en jardín infantil de Tiltil",
@@ -89,8 +89,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Corte de Santiago anula juicio del caso SQM y ordena repetir instancia que se extendió casi dos años",
-      "fuente": "La Tercera"
+      "titulo": "Corte de Apelaciones acoge recurso de Fiscalía y anula fallo absolutorio del caso SQM",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T22:23:51.866Z"
+  "completo_actualizado": "2026-12-17T22:56:26.412Z"
 }
