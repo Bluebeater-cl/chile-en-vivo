@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T13:48:12.878Z",
+  "actualizado": "2026-12-17T14:33:43.201Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,16 +57,12 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Manganeso en el río Mapocho: advierten que hervir el agua no sirve",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Cambio de gabinete: en medio de inminente salida del ministro Rau, Kast apunta a adelantar proyectos para apoyar reactivación y empleo",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Superintendente Rivas descarta racionamiento en Santiago, aunque no descarta cortes puntuales en “algunos sectores en tres comunas”",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Revés judicial de Longueira e intento de competencia a último minuto empañan la elección de directiva UDI",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Triunfo legislativo para Quiroz: Senado rechaza admisibilidad de IFE para cesantes y devuelve proyecto de reajuste a la Cámara",
@@ -75,6 +71,10 @@
     {
       "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Constanza Hube y Gustavo Sanhueza se bajan de la competencia por la directiva de la UDI",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
@@ -93,12 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "¿Las nuevas generaciones en Chile se están volviendo menos inteligentes o más incultas?",
-      "fuente": "BioBioChile"
+      "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Canadá y Nueva Zelanda aconsejan guardar dinero en efectivo ante ola de ciberataques",
-      "fuente": "Cooperativa"
+      "titulo": "¿Las nuevas generaciones en Chile se están volviendo menos inteligentes o más incultas?",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T13:48:12.878Z"
+  "completo_actualizado": "2026-12-17T14:33:43.201Z"
 }
