@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T10:56:50.327Z",
+  "actualizado": "2026-12-17T11:29:35.819Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,14 +53,6 @@
   ],
   "noticias": [
     {
-      "titulo": "Superintendente Rivas descarta racionamiento en Santiago, aunque no descarta cortes puntuales en “algunos sectores en tres comunas”",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Crisis de empleo: Lo que entregó Kast tras la rebelión de los partidos",
       "fuente": "Ex-ante"
     },
@@ -69,20 +61,24 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "En plena crisis por el Mapocho: Anglo American busca en LinkedIn especialista hídrico para Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
-      "fuente": "BioBioChile"
+      "titulo": "Senado declaró inadmisible el IFE para cesantes",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Guillermo Ramírez y Diego Schalper: la dupla de Chile Vamos que ingresaría a Economía y Trabajo",
+      "fuente": "El Líbero"
     },
     {
       "titulo": "Tres muertos y al menos 20 heridos deja colisión entre bus y camión en el Maule",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
-      "fuente": "Teletrece"
     },
     {
       "titulo": "Golpe a las casas de apuestas en línea: Senado aprueba prohibir su operación y publicidad en el deporte",
@@ -91,6 +87,10 @@
     {
       "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "A tercer trámite reajuste para el sector público",
+      "fuente": "Senado República de Chile"
     },
     {
       "titulo": "Venezuela vive segunda noche de liberaciones de presos tras indulto masivo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T10:56:50.327Z"
+  "completo_actualizado": "2026-12-17T11:29:35.819Z"
 }
