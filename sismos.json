@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-17T11:43:24.281Z",
+ "actualizado": "2026-12-17T12:17:31.564Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
+   "hora": "09:06:45",
+   "lugar": "29 km al SO de La Higuera",
+   "profundidad": "62 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398078.html",
+   "lat": -29.69,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "09:01:45",
+   "lugar": "31 km al NO de El Tabo",
+   "profundidad": "26 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398075.html",
+   "lat": -33.3,
+   "lon": -71.94
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "08:33:43",
    "lugar": "14 km al NE de Baquedano",
    "profundidad": "75 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398063.html",
    "lat": -22.24,
    "lon": -68.84
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "06:48:07",
-   "lugar": "55 km al SO de Ollagüe",
-   "profundidad": "130 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398061.html",
-   "lat": -21.63,
-   "lon": -68.55
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "06:41:10",
-   "lugar": "65 km al SE de Camiña",
-   "profundidad": "106 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398059.html",
-   "lat": -19.8,
-   "lon": -69.09
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
+   "hora": "09:06:45",
+   "lugar": "29 km al SO de La Higuera",
+   "profundidad": "62 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398078.html",
+   "lat": -29.69,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "09:01:45",
+   "lugar": "31 km al NO de El Tabo",
+   "profundidad": "26 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398075.html",
+   "lat": -33.3,
+   "lon": -71.94
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "08:33:43",
    "lugar": "14 km al NE de Baquedano",
    "profundidad": "75 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398063.html",
    "lat": -22.24,
    "lon": -68.84
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "06:48:07",
-   "lugar": "55 km al SO de Ollagüe",
-   "profundidad": "130 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398061.html",
-   "lat": -21.63,
-   "lon": -68.55
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "06:41:10",
-   "lugar": "65 km al SE de Camiña",
-   "profundidad": "106 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398059.html",
-   "lat": -19.8,
-   "lon": -69.09
   }
  ]
 }
