@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T09:28:55.298Z",
+  "actualizado": "2026-12-17T10:15:32.352Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,16 +61,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Quiroz logra contener rebelión oficialista y Senado rechaza bonos promovidos por la oposición",
+      "titulo": "Partido Cristiano se desmarca del IFE para cesantes y afirma que sus diputadas reconocieron que apoyarlo “fue un error”",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Revés judicial de Longueira e intento de competencia a último minuto empañan la elección de directiva UDI",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El perfil de “benefactor” que cultivó el líder del “sindicato armado”",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
@@ -81,16 +81,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Las claves del fallo de la Corte de Santiago que demolió por unanimidad la absolución del caso SQM",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Una venta que terminó con homicidio a balazos en Maipú: prisión preventiva para el \"Chucky\"",
-      "fuente": "BioBioChile"
+      "titulo": "Las claves del fallo de la Corte de Santiago que demolió por unanimidad la absolución del caso SQM",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Corte de Santiago revoca prisión preventiva de Luis Hermosilla tras acreditar su colaboración en caso Manuel Guerra",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Venezuela vive segunda noche de liberaciones de presos tras indulto masivo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T09:28:55.298Z"
+  "completo_actualizado": "2026-12-17T10:15:32.352Z"
 }
