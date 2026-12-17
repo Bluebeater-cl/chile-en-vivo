@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:57:21.662Z",
+  "actualizado": "2026-12-17T20:30:45.925Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,27 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces arriesga clausura: SMA formula cargo gravísimo a Anglo American tras derrame minero",
-      "fuente": "BioBioChile"
+      "titulo": "SMA formula cargo gravísimo contra Anglo American por contaminación del Mapocho y minera arriesga multas por US$ 13,8 millones y hasta la clausura de Los Bronces",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
-      "fuente": "La Tercera"
+      "titulo": "Registran potente tornado en Puerto Montt: Videos muestran voladuras de techos",
+      "fuente": "Chilevisión"
+    },
+    {
+      "titulo": "Se busca diputado: Los nombres que barajan la UDI y RN ante arribo de Ramírez y Schalper al Gobierno",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Acto de contrición: Partido Social Cristiano da marcha atrás tras apoyar el IFE para cesantes",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
+      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
       "fuente": "Teletrece"
     },
     {
@@ -81,12 +81,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Vacantes de Ramírez y Schalper le enredan la recta final de Ley de Reajuste a Quiroz",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T19:57:21.662Z"
+  "completo_actualizado": "2026-12-17T20:30:45.925Z"
 }
