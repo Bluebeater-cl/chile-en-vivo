@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T03:12:24.869Z",
+  "actualizado": "2026-12-17T03:56:05.896Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Diputada Pérez dice que apoyo al IFE fue un “téngase presente” al gobierno: “No me perdonaría que haya otro estallido social”",
+      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "La caída de Fadechi: quiénes integraban y qué rol cumplía la cúpula criminal que lideró el soldador Robinson Romero",
       "fuente": "La Tercera"
     },
     {
@@ -61,20 +65,16 @@
       "fuente": "El Líbero"
     },
     {
-      "titulo": "El perfil de “benefactor” que cultivó el líder del “sindicato armado”",
-      "fuente": "El Mostrador"
+      "titulo": "EXCLUSIVO | Los informes en que Anglo American reconoce que aumentó descargas al río Mapocho para reparar estanque de planta",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
+      "titulo": "\"Intenté ayudarla\": el relato de vecino por muerte de madre e hijo que cayeron de piso 13 en La Granja",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Las claves del fallo de la Corte de Santiago que demolió por unanimidad la absolución del caso SQM",
+      "titulo": "Corte de Santiago revoca prisión preventiva de Luis Hermosilla tras acreditar su colaboración en caso Manuel Guerra",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Madre e hijo de 11 años mueren tras caer desde un piso 13 de edificio en La Granja",
-      "fuente": "Teletrece"
     },
     {
       "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Flores celebra \"golazo de media cancha\" prohibición de casas de apuestas en línea aprobada por Senado",
+      "titulo": "Senado aprueba prohibición de las casas de apuestas en línea en Chile y limita su publicidad",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Fiscalía revela cómo operaba la red que exportaba cobre robado a China: movió más de $30 mil millones",
-      "fuente": "BioBioChile"
+      "titulo": "Caso SQM: Corte de Santiago anula juicio que absolvió a Longueira, ME-O y otros seis acusados",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Cuba indultará a 709 presos antes de Navidad",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T03:12:24.869Z"
+  "completo_actualizado": "2026-12-17T03:56:05.896Z"
 }
