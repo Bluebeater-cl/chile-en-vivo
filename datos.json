@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T16:45:59.017Z",
+  "actualizado": "2026-12-17T17:20:54.177Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,20 +57,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Se reagenda el cambio de gabinete para el viernes y Rau confirma su salida del Ministerio del Trabajo",
-      "fuente": "La Tercera"
+      "titulo": "Ministro Rau renuncia y revela \"diferencias de criterio\" sobre políticas económicas y presupuestarias",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "“Este cambio amarra a CHV y calla a Schalper”: La furia en los chats de la directiva republicana que intentó contener el secretario general Vicente Bruna",
       "fuente": "The Clinic"
     },
     {
-      "titulo": "Por paso de Rincón a Economía: Presidente Kast apuesta por Guillermo Ramírez para Ministerio de Energía",
+      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
-      "fuente": "El Mostrador"
+      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
@@ -89,16 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tres fallecidos y al menos 20 heridos deja colisión entre bus de pasajeros y camión en la Ruta 5 Sur",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Canadá y Nueva Zelanda aconsejan guardar dinero en efectivo ante ola de ciberataques",
-      "fuente": "Cooperativa"
+      "titulo": "Al menos 3 fallecidos y cerca de 25 personas lesionadas deja accidente de tránsito en la Ruta 5 Sur en la Región del Maule",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Gobierno canadiense pide a la población guardar dinero en efectivo ante aumento de ciberataques con IA",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T16:45:59.017Z"
+  "completo_actualizado": "2026-12-17T17:20:54.177Z"
 }
