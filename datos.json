@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T07:55:01.307Z",
+  "actualizado": "2026-12-17T08:40:09.538Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Madre e hijo de 11 años mueren tras caer desde un piso 13 de edificio en La Granja",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Madre e hijo de 11 años mueren tras caer desde un piso 13 de edificio en La Granja",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
@@ -89,8 +89,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
-      "fuente": "Cooperativa"
+      "titulo": "Agrupación de casas de apuestas en línea arremete contra la prohibición aprobada en el Senado",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Nvidia: Jensen Huang admitió en testimonio secreto más relaciones con extranjeras, según NYT",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T07:55:01.307Z"
+  "completo_actualizado": "2026-12-17T08:40:09.538Z"
 }
