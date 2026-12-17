@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T21:11:06.988Z",
+  "actualizado": "2026-12-17T21:52:01.200Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,23 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "SMA formula cargo gravísimo contra Anglo American por contaminación del Mapocho y minera arriesga multas por US$ 13,8 millones y hasta la clausura de Los Bronces",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Registran potente tornado en Puerto Montt: Videos muestran voladuras de techos",
-      "fuente": "Chilevisión"
+      "titulo": "Jaime Mañalich: \"Si no se resuelve el problema del Mapocho, podríamos enfrentar racionamiento\"",
+      "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Se busca diputado: Los nombres que barajan la UDI y RN ante arribo de Ramírez y Schalper al Gobierno",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
+      "titulo": "Tornado en Puerto Montt provoca daños en viviendas y voladuras de techumbres",
       "fuente": "La Tercera"
     },
     {
@@ -77,24 +69,32 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Conductora muere por impacto de rueda que se desprendió de un camión en autopista Vespucio Norte",
+      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
+      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Prisión preventiva para educadora acusada de sedar al menos 9 niños en jardín infantil de Tiltil",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Asesinan a empresario chino en Cerrillos: roban $200 millones y pierden parte del botín",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Vacantes de Ramírez y Schalper le enredan la recta final de Ley de Reajuste a Quiroz",
+      "titulo": "Corte de Santiago anula juicio del caso SQM y ordena repetir instancia que se extendió casi dos años",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Abogado de familia Ojeda: \"Más que simples sicarios, estamos hablando de una maquinaria internacional\"",
-      "fuente": "BioBioChile"
+      "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T21:11:06.988Z"
+  "completo_actualizado": "2026-12-17T21:52:01.200Z"
 }
