@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T04:35:45.287Z",
+  "actualizado": "2026-12-17T05:21:27.678Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,27 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "Guillermo Ramírez y Diego Schalper: la dupla de Chile Vamos que ingresaría a Economía y Trabajo",
-      "fuente": "El Líbero"
-    },
-    {
-      "titulo": "Quiroz logra contener rebelión oficialista y Senado rechaza bonos promovidos por la oposición",
+      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El perfil de “benefactor” que cultivó el líder del “sindicato armado”",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
+      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Madre y su hijo de 11 años mueren tras caer desde el piso 13 de un edificio en La Granja",
-      "fuente": "24horas"
+      "titulo": "La caída de Fadechi: quiénes integraban y qué rol cumplía la cúpula criminal que lideró el soldador Robinson Romero",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Gigante argentino Lucens se queda con los 94 locales de Burger King en Chile tras comprárselos a Alsea",
+      "titulo": "EXCLUSIVO | Los informes en que Anglo American reconoce que aumentó descargas al río Mapocho para reparar estanque de planta",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "\"Intenté ayudarla\": el relato de vecino por muerte de madre e hijo que cayeron de piso 13 en La Granja",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
       "fuente": "Diario Financiero"
     },
     {
@@ -89,15 +89,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Flores celebra \"golazo de media cancha\" prohibición de casas de apuestas en línea aprobada por Senado",
+      "titulo": "Senado aprueba prohibición de las casas de apuestas en línea en Chile y limita su publicidad",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cuba indultará a 709 presos antes de Navidad",
-      "fuente": "CNN en Español"
+      "titulo": "Nvidia: Jensen Huang admitió en testimonio secreto más relaciones con extranjeras, según NYT",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Nvidia: Jensen Huang admitió en testimonio secreto más relaciones con extranjeras, según NYT",
+      "titulo": "Venezuela vive segunda noche de liberaciones de presos tras indulto masivo",
       "fuente": "DW.com"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T04:35:45.287Z"
+  "completo_actualizado": "2026-12-17T05:21:27.678Z"
 }
