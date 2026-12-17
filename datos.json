@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:21:35.784Z",
+  "actualizado": "2026-12-17T16:03:25.864Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,35 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "En vivo: Se reagenda el cambio de gabinete para el viernes y Rau confirma su salida del Ministerio del Trabajo",
+      "titulo": "Manganeso en el río Mapocho: ¿es seguro comer verduras y tomar agua de la llave?",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Manganeso en el río Mapocho: advierten que hervir el agua no sirve",
+      "titulo": "Ministro Rau renuncia y revela \"diferencias de criterio\" sobre políticas económicas y presupuestarias",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
       "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Cambio de gabinete: en medio de inminente salida del ministro Rau, Kast apunta a adelantar proyectos para apoyar reactivación y empleo",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Confirman incautación de celular a Poduje en medio de allanamientos a Minvu por querella en su contra",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Triunfo legislativo para Quiroz: Senado rechaza admisibilidad de IFE para cesantes y devuelve proyecto de reajuste a la Cámara",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Asesinan a empresario chino durante asalto en Cerrillos",
+      "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +81,24 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Al menos 3 fallecidos y cerca de 25 personas lesionadas deja accidente de tránsito en la Ruta 5 Sur en la Región del Maule",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
-      "fuente": "DW.com"
+      "titulo": "A tercer trámite reajuste para el sector público",
+      "fuente": "Senado República de Chile"
     },
     {
       "titulo": "Canadá y Nueva Zelanda aconsejan guardar dinero en efectivo ante ola de ciberataques",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "¿Las nuevas generaciones en Chile se están volviendo menos inteligentes o más incultas?",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T15:21:35.784Z"
+  "completo_actualizado": "2026-12-17T16:03:25.864Z"
 }
