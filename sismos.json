@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-17T20:18:31.315Z",
+ "actualizado": "2026-12-17T20:55:09.314Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
+   "hora": "17:26:33",
+   "lugar": "85 km al O de San Antonio de los Cobres",
+   "profundidad": "189 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398144.html",
+   "lat": -23.99,
+   "lon": -67.12
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "16:56:31",
    "lugar": "33 km al SE de Arica",
    "profundidad": "55 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398133.html",
    "lat": -22.92,
    "lon": -67.04
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "15:49:09",
-   "lugar": "26 km al NO de Iquique",
-   "profundidad": "31 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398131.html",
-   "lat": -20.04,
-   "lon": -70.31
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
+   "hora": "17:26:33",
+   "lugar": "85 km al O de San Antonio de los Cobres",
+   "profundidad": "189 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398144.html",
+   "lat": -23.99,
+   "lon": -67.12
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "16:56:31",
    "lugar": "33 km al SE de Arica",
    "profundidad": "55 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398133.html",
    "lat": -22.92,
    "lon": -67.04
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "15:49:09",
-   "lugar": "26 km al NO de Iquique",
-   "profundidad": "31 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398131.html",
-   "lat": -20.04,
-   "lon": -70.31
   }
  ]
 }
