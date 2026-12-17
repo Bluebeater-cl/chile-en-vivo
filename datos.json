@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:24:09.848Z",
+  "actualizado": "2026-12-17T19:57:21.662Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -69,31 +69,31 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Acto de contrición: Partido Social Cristiano da marcha atrás tras apoyar el IFE para cesantes",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
-      "fuente": "BioBioChile"
+      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Conductora muere por impacto de rueda que se desprendió de un camión en autopista Vespucio Norte",
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Tres fallecidos y al menos 20 heridos deja colisión entre bus de pasajeros y camión en la Ruta 5 Sur",
-      "fuente": "CNN Chile"
+      "titulo": "Vacantes de Ramírez y Schalper le enredan la recta final de Ley de Reajuste a Quiroz",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "CPI emite orden de arresto contra 2 mandos militares venezolanos: estarían involucrados en caso Ojeda",
+      "titulo": "Abogado de familia Ojeda: \"Más que simples sicarios, estamos hablando de una maquinaria internacional\"",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T19:24:09.848Z"
+  "completo_actualizado": "2026-12-17T19:57:21.662Z"
 }
