@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-17T16:00:21.849Z",
+ "actualizado": "2026-12-17T17:18:44.411Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
+   "hora": "13:59:35",
+   "lugar": "57 km al N de Calama",
+   "profundidad": "115 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398114.html",
+   "lat": -21.97,
+   "lon": -68.83
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "12:28:00",
    "lugar": "67 km al N de Camiña",
    "profundidad": "109 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398102.html",
    "lat": -22.7,
    "lon": -68.44
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "11:45:58",
-   "lugar": "73 km al N de Mina La Escondida",
-   "profundidad": "81 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398100.html",
-   "lat": -23.61,
-   "lon": -69.04
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
+   "hora": "13:59:35",
+   "lugar": "57 km al N de Calama",
+   "profundidad": "115 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398114.html",
+   "lat": -21.97,
+   "lon": -68.83
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "12:28:00",
    "lugar": "67 km al N de Camiña",
    "profundidad": "109 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398102.html",
    "lat": -22.7,
    "lon": -68.44
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "11:45:58",
-   "lugar": "73 km al N de Mina La Escondida",
-   "profundidad": "81 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398100.html",
-   "lat": -23.61,
-   "lon": -69.04
   }
  ]
 }
