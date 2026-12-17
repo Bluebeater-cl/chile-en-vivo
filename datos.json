@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T06:07:19.146Z",
+  "actualizado": "2026-12-17T06:59:40.140Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,24 +53,24 @@
   ],
   "noticias": [
     {
-      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
-      "fuente": "La Tercera"
+      "titulo": "Guillermo Ramírez y Diego Schalper: la dupla de Chile Vamos que ingresaría a Economía y Trabajo",
+      "fuente": "El Líbero"
     },
     {
-      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
-      "fuente": "BioBioChile"
+      "titulo": "Quiroz logra contener rebelión oficialista y Senado rechaza bonos promovidos por la oposición",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La caída de Fadechi: quiénes integraban y qué rol cumplía la cúpula criminal que lideró el soldador Robinson Romero",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Los informes en que Anglo American reconoce que aumentó descargas al río Mapocho para reparar estanque de planta",
-      "fuente": "Teletrece"
+      "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Intenté ayudarla\": el relato de vecino por muerte de madre e hijo que cayeron de piso 13 en La Granja",
-      "fuente": "BioBioChile"
+      "titulo": "Madre e hijo de 11 años mueren tras caer desde un piso 13 de edificio en La Granja",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
@@ -89,8 +89,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Flores celebra \"golazo de media cancha\" prohibición de casas de apuestas en línea aprobada por Senado",
-      "fuente": "BioBioChile"
+      "titulo": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Nvidia: Jensen Huang admitió en testimonio secreto más relaciones con extranjeras, según NYT",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T06:07:19.145Z"
+  "completo_actualizado": "2026-12-17T06:59:40.139Z"
 }
