@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-17T13:14:40.922Z",
+ "actualizado": "2026-12-17T14:06:35.195Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
-   "hora": "09:40:40",
-   "lugar": "71 km al E de Socaire",
-   "profundidad": "237 km",
-   "magnitud": 2.8,
+   "hora": "10:51:52",
+   "lugar": "23 km al O de Mina Collahuasi",
+   "profundidad": "103 km",
+   "magnitud": 3.3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398081.html",
-   "lat": -23.5,
-   "lon": -67.2
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398094.html",
+   "lat": -20.86,
+   "lon": -68.88
   },
   {
    "fecha": "2026-12-17",
-   "hora": "09:06:45",
-   "lugar": "29 km al SO de La Higuera",
-   "profundidad": "62 km",
-   "magnitud": 3.5,
+   "hora": "10:34:25",
+   "lugar": "16 km al NE de Camiña",
+   "profundidad": "104 km",
+   "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398078.html",
-   "lat": -29.69,
-   "lon": -71.42
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398089.html",
+   "lat": -19.19,
+   "lon": -69.35
   },
   {
    "fecha": "2026-12-17",
-   "hora": "09:01:45",
-   "lugar": "31 km al NO de El Tabo",
-   "profundidad": "26 km",
-   "magnitud": 3.5,
+   "hora": "10:29:07",
+   "lugar": "75 km al O de San Antonio de los Cobres",
+   "profundidad": "182 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398075.html",
-   "lat": -33.3,
-   "lon": -71.94
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398087.html",
+   "lat": -24.19,
+   "lon": -67.06
   },
   {
    "fecha": "2026-12-17",
-   "hora": "08:33:43",
-   "lugar": "14 km al NE de Baquedano",
-   "profundidad": "75 km",
-   "magnitud": 3.1,
+   "hora": "10:19:51",
+   "lugar": "51 km al N de Chañaral",
+   "profundidad": "47 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398069.html",
-   "lat": -23.25,
-   "lon": -69.75
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398086.html",
+   "lat": -25.9,
+   "lon": -70.72
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
-   "hora": "09:40:40",
-   "lugar": "71 km al E de Socaire",
-   "profundidad": "237 km",
-   "magnitud": 2.8,
+   "hora": "10:51:52",
+   "lugar": "23 km al O de Mina Collahuasi",
+   "profundidad": "103 km",
+   "magnitud": 3.3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398081.html",
-   "lat": -23.5,
-   "lon": -67.2
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398094.html",
+   "lat": -20.86,
+   "lon": -68.88
   },
   {
    "fecha": "2026-12-17",
-   "hora": "09:06:45",
-   "lugar": "29 km al SO de La Higuera",
-   "profundidad": "62 km",
-   "magnitud": 3.5,
+   "hora": "10:34:25",
+   "lugar": "16 km al NE de Camiña",
+   "profundidad": "104 km",
+   "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398078.html",
-   "lat": -29.69,
-   "lon": -71.42
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398089.html",
+   "lat": -19.19,
+   "lon": -69.35
   },
   {
    "fecha": "2026-12-17",
-   "hora": "09:01:45",
-   "lugar": "31 km al NO de El Tabo",
-   "profundidad": "26 km",
-   "magnitud": 3.5,
+   "hora": "10:29:07",
+   "lugar": "75 km al O de San Antonio de los Cobres",
+   "profundidad": "182 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398075.html",
-   "lat": -33.3,
-   "lon": -71.94
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398087.html",
+   "lat": -24.19,
+   "lon": -67.06
   },
   {
    "fecha": "2026-12-17",
-   "hora": "08:33:43",
-   "lugar": "14 km al NE de Baquedano",
-   "profundidad": "75 km",
-   "magnitud": 3.1,
+   "hora": "10:19:51",
+   "lugar": "51 km al N de Chañaral",
+   "profundidad": "47 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398069.html",
-   "lat": -23.25,
-   "lon": -69.75
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398086.html",
+   "lat": -25.9,
+   "lon": -70.72
   }
  ]
 }
