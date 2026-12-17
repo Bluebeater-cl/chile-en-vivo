@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-17T06:26:32.027Z",
+ "actualizado": "2026-12-17T07:30:10.559Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
+   "hora": "03:55:33",
+   "lugar": "5 km al SE de Pica",
+   "profundidad": "116 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398043.html",
+   "lat": -20.52,
+   "lon": -69.29
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "03:30:20",
+   "lugar": "63 km al O de Castro",
+   "profundidad": "20 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398041.html",
+   "lat": -42.46,
+   "lon": -74.53
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "03:26:10",
+   "lugar": "33 km al SE de Arica",
+   "profundidad": "59 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398039.html",
+   "lat": -18.71,
+   "lon": -70.13
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "03:17:00",
    "lugar": "23 km al E de San Fernando",
    "profundidad": "98 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398036.html",
    "lat": -34.51,
    "lon": -70.75
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "02:27:32",
-   "lugar": "36 km al NE de Camiña",
-   "profundidad": "117 km",
-   "magnitud": 4.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398032.html",
-   "lat": -19.16,
-   "lon": -69.12
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "02:14:38",
-   "lugar": "92 km al NO de San Antonio de los Cobres",
-   "profundidad": "221 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398026.html",
-   "lat": -23.51,
-   "lon": -66.77
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "00:38:10",
-   "lugar": "92 km al O de San Antonio de los Cobres",
-   "profundidad": "216 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398019.html",
-   "lat": -24.15,
-   "lon": -67.22
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
+   "hora": "03:55:33",
+   "lugar": "5 km al SE de Pica",
+   "profundidad": "116 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398043.html",
+   "lat": -20.52,
+   "lon": -69.29
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "03:30:20",
+   "lugar": "63 km al O de Castro",
+   "profundidad": "20 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398041.html",
+   "lat": -42.46,
+   "lon": -74.53
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "03:26:10",
+   "lugar": "33 km al SE de Arica",
+   "profundidad": "59 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398039.html",
+   "lat": -18.71,
+   "lon": -70.13
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "03:17:00",
    "lugar": "23 km al E de San Fernando",
    "profundidad": "98 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398036.html",
    "lat": -34.51,
    "lon": -70.75
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "02:27:32",
-   "lugar": "36 km al NE de Camiña",
-   "profundidad": "117 km",
-   "magnitud": 4.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398032.html",
-   "lat": -19.16,
-   "lon": -69.12
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "02:14:38",
-   "lugar": "92 km al NO de San Antonio de los Cobres",
-   "profundidad": "221 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398026.html",
-   "lat": -23.51,
-   "lon": -66.77
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "00:38:10",
-   "lugar": "92 km al O de San Antonio de los Cobres",
-   "profundidad": "216 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398019.html",
-   "lat": -24.15,
-   "lon": -67.22
   }
  ]
 }
