@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T23:25:02.379Z",
+  "actualizado": "2026-12-17T23:54:45.271Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,19 +65,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
-      "fuente": "Teletrece"
+      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
-      "fuente": "BioBioChile"
+      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Prisión preventiva para educadora acusada de sedar al menos 9 niños en jardín infantil de Tiltil",
+      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
       "fuente": "BioBioChile"
     },
     {
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Asesinan a empresario chino en Cerrillos: roban $200 millones y pierden parte del botín",
+      "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Corte de Apelaciones acoge recurso de Fiscalía y anula fallo absolutorio del caso SQM",
-      "fuente": "Universidad de Chile"
+      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T23:25:02.379Z"
+  "completo_actualizado": "2026-12-17T23:54:45.271Z"
 }
