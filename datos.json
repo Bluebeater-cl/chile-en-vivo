@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T21:52:01.200Z",
+  "actualizado": "2026-12-17T22:23:51.866Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Jaime Mañalich: \"Si no se resuelve el problema del Mapocho, podríamos enfrentar racionamiento\"",
       "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Tornado en Puerto Montt provoca daños en viviendas y voladuras de techumbres",
@@ -73,8 +73,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
-      "fuente": "BioBioChile"
+      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Prisión preventiva para educadora acusada de sedar al menos 9 niños en jardín infantil de Tiltil",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T21:52:01.200Z"
+  "completo_actualizado": "2026-12-17T22:23:51.866Z"
 }
