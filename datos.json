@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T14:33:43.201Z",
+  "actualizado": "2026-12-17T15:21:35.784Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "En vivo: Kast recurre al Congreso y nombra a Diego Schalper como ministro del Trabajo",
+      "titulo": "En vivo: Se reagenda el cambio de gabinete para el viernes y Rau confirma su salida del Ministerio del Trabajo",
       "fuente": "La Tercera"
     },
     {
@@ -65,27 +65,11 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Confirman incautación de celular a Poduje en medio de allanamientos a Minvu por querella en su contra",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Triunfo legislativo para Quiroz: Senado rechaza admisibilidad de IFE para cesantes y devuelve proyecto de reajuste a la Cámara",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Constanza Hube y Gustavo Sanhueza se bajan de la competencia por la directiva de la UDI",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Al menos 3 fallecidos y 25 personas lesionadas deja accidente de tránsito en la Ruta 5 Sur en la Región del Maule",
       "fuente": "La Tercera"
     },
     {
@@ -93,12 +77,28 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Asesinan a empresario chino durante asalto en Cerrillos",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Al menos 3 fallecidos y cerca de 25 personas lesionadas deja accidente de tránsito en la Ruta 5 Sur en la Región del Maule",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
       "fuente": "DW.com"
     },
     {
-      "titulo": "¿Las nuevas generaciones en Chile se están volviendo menos inteligentes o más incultas?",
-      "fuente": "BioBioChile"
+      "titulo": "Canadá y Nueva Zelanda aconsejan guardar dinero en efectivo ante ola de ciberataques",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T14:33:43.201Z"
+  "completo_actualizado": "2026-12-17T15:21:35.784Z"
 }
