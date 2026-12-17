@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T23:57:17.281Z",
+  "actualizado": "2026-12-17T00:40:41.769Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,28 +61,24 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
-      "fuente": "La Tercera"
+      "titulo": "Agencia Uno denuncia restricciones a la libertad de prensa en el Senado por foto de Camila Flores",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
+      "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Madre e hijo de 11 años mueren tras caer desde un piso 13 de edificio en La Granja",
-      "fuente": "Teletrece"
     },
     {
       "titulo": "Corte de Santiago revoca prisión preventiva de Luis Hermosilla tras acreditar su colaboración en caso Manuel Guerra",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Alerta Roja si se superan los 40°C: Senapred prepara plan de emergencias por 'calor extremo' durante el periodo estival",
-      "fuente": "Meganoticias"
     },
     {
       "titulo": "Fiscalía revela cómo operaba la red que exportaba cobre robado a China: movió más de $30 mil millones",
@@ -91,6 +87,10 @@
     {
       "titulo": "Sentencian a presidio perpetuo a condenado por robo y asesinato de abogado estadounidense en Santiago",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Alerta Roja si se superan los 40°C: Senapred prepara plan de emergencias por 'calor extremo' durante el periodo estival",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Cuatro cascos azules muertos y 12 heridos en ataque israelí \"por error\" en Siria",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-16T23:57:17.281Z"
+  "completo_actualizado": "2026-12-17T00:40:41.769Z"
 }
