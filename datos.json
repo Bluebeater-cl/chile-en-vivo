@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T01:40:19.011Z",
+  "actualizado": "2026-12-17T02:27:45.784Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,27 +53,35 @@
   ],
   "noticias": [
     {
-      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
-      "fuente": "La Tercera"
+      "titulo": "Guillermo Ramírez y Diego Schalper: la dupla de Chile Vamos que ingresaría a Economía y Trabajo",
+      "fuente": "El Líbero"
     },
     {
-      "titulo": "Quiroz logra contener rebelión oficialista en el Senado para rechazar bonos promovidos por la oposición",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Caso SQM: Corte de Santiago anula juicio que absolvió a Longueira, ME-O y otros seis acusados",
-      "fuente": "El Mostrador"
+      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "El perfil de “benefactor” que cultivó el líder del “sindicato armado”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
-      "fuente": "Diario Financiero"
+      "titulo": "Corte de Santiago anula juicio del caso SQM y ordena repetir instancia que se extendió casi dos años",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
+      "titulo": "EXCLUSIVO | Los informes en que Anglo American reconoce que aumentó descargas al río Mapocho para reparar estanque de planta",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "\"Intenté ayudarla\": el relato de vecino por muerte de madre e hijo que cayeron de piso 13 en La Granja",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Senado aprueba prohibición de las casas de apuestas en línea en Chile y limita su publicidad",
       "fuente": "BioBioChile"
     },
     {
@@ -81,15 +89,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Alerta Roja si se superan los 40°C: Senapred prepara plan de emergencias por 'calor extremo' durante el periodo estival",
-      "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "Senado aprueba prohibición de las casas de apuestas en línea en Chile y limita su publicidad",
+      "titulo": "Fiscalía revela cómo operaba la red que exportaba cobre robado a China: movió más de $30 mil millones",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "CNN en Español"
     },
     {
-      "titulo": "Fracasa nueva votación para el próximo secretario general de la ONU: ¿Qué pasa si no es elegido?",
-      "fuente": "BioBioChile"
+      "titulo": "Nvidia: Jensen Huang admitió en testimonio secreto más relaciones con extranjeras, según NYT",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T01:40:19.011Z"
+  "completo_actualizado": "2026-12-17T02:27:45.783Z"
 }
