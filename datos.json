@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T10:15:32.352Z",
+  "actualizado": "2026-12-17T10:56:50.327Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,16 +53,16 @@
   ],
   "noticias": [
     {
+      "titulo": "Superintendente Rivas descarta racionamiento en Santiago, aunque no descarta cortes puntuales en “algunos sectores en tres comunas”",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Partido Cristiano se desmarca del IFE para cesantes y afirma que sus diputadas reconocieron que apoyarlo “fue un error”",
-      "fuente": "CNN Chile"
+      "titulo": "Crisis de empleo: Lo que entregó Kast tras la rebelión de los partidos",
+      "fuente": "Ex-ante"
     },
     {
       "titulo": "Revés judicial de Longueira e intento de competencia a último minuto empañan la elección de directiva UDI",
@@ -73,23 +73,23 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Tres muertos y al menos 20 heridos deja colisión entre bus y camión en el Maule",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Golpe a las casas de apuestas en línea: Senado aprueba prohibir su operación y publicidad en el deporte",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Las claves del fallo de la Corte de Santiago que demolió por unanimidad la absolución del caso SQM",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Corte de Santiago revoca prisión preventiva de Luis Hermosilla tras acreditar su colaboración en caso Manuel Guerra",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T10:15:32.352Z"
+  "completo_actualizado": "2026-12-17T10:56:50.327Z"
 }
