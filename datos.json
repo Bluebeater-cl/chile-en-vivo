@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T00:40:41.769Z",
+  "actualizado": "2026-12-17T01:40:19.011Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,12 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Guillermo Ramírez y Diego Schalper: la dupla de Chile Vamos que ingresaría a Economía y Trabajo",
-      "fuente": "El Líbero"
+      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte de Santiago anula juicio del caso SQM y ordena repetir instancia que se extendió casi dos años",
+      "titulo": "Quiroz logra contener rebelión oficialista en el Senado para rechazar bonos promovidos por la oposición",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Caso SQM: Corte de Santiago anula juicio que absolvió a Longueira, ME-O y otros seis acusados",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "El perfil de “benefactor” que cultivó el líder del “sindicato armado”",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
@@ -69,36 +77,28 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Agencia Uno denuncia restricciones a la libertad de prensa en el Senado por foto de Camila Flores",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Qué diputados oficialistas votaron a favor del IFE para personas cesantes y quiénes se abstuvieron",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Corte de Santiago revoca prisión preventiva de Luis Hermosilla tras acreditar su colaboración en caso Manuel Guerra",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Fiscalía revela cómo operaba la red que exportaba cobre robado a China: movió más de $30 mil millones",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Sentencian a presidio perpetuo a condenado por robo y asesinato de abogado estadounidense en Santiago",
-      "fuente": "BioBioChile"
+      "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Alerta Roja si se superan los 40°C: Senapred prepara plan de emergencias por 'calor extremo' durante el periodo estival",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Cuatro cascos azules muertos y 12 heridos en ataque israelí \"por error\" en Siria",
-      "fuente": "DW.com"
+      "titulo": "Senado aprueba prohibición de las casas de apuestas en línea en Chile y limita su publicidad",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Cuba indultará a 709 presos antes de Navidad",
       "fuente": "CNN en Español"
+    },
+    {
+      "titulo": "Fracasa nueva votación para el próximo secretario general de la ONU: ¿Qué pasa si no es elegido?",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T00:40:41.769Z"
+  "completo_actualizado": "2026-12-17T01:40:19.011Z"
 }
