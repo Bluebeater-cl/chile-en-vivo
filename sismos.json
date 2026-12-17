@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-17T19:47:31.208Z",
+ "actualizado": "2026-12-17T20:18:31.315Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-17",
  "sismos": [
   {
    "fecha": "2026-12-17",
+   "hora": "16:56:31",
+   "lugar": "33 km al SE de Arica",
+   "profundidad": "55 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398140.html",
+   "lat": -18.67,
+   "lon": -70.09
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "16:14:40",
    "lugar": "78 km al SE de Socaire",
    "profundidad": "225 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398131.html",
    "lat": -20.04,
    "lon": -70.31
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "15:48:15",
-   "lugar": "22 km al O de Petorca",
-   "profundidad": "66 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398132.html",
-   "lat": -32.22,
-   "lon": -71.17
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-17",
+   "hora": "16:56:31",
+   "lugar": "33 km al SE de Arica",
+   "profundidad": "55 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398140.html",
+   "lat": -18.67,
+   "lon": -70.09
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "16:14:40",
    "lugar": "78 km al SE de Socaire",
    "profundidad": "225 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398131.html",
    "lat": -20.04,
    "lon": -70.31
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "15:48:15",
-   "lugar": "22 km al O de Petorca",
-   "profundidad": "66 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398132.html",
-   "lat": -32.22,
-   "lon": -71.17
   }
  ]
 }
