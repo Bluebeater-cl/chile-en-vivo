@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:56:00.191Z",
+  "actualizado": "2026-12-17T13:48:12.878Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,15 +65,23 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Confirman incautación de celular a Poduje en medio de allanamientos a Minvu por querella en su contra",
-      "fuente": "BioBioChile"
+      "titulo": "Revés judicial de Longueira e intento de competencia a último minuto empañan la elección de directiva UDI",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Triunfo legislativo para Quiroz: Senado rechaza admisibilidad de IFE para cesantes y devuelve proyecto de reajuste a la Cámara",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Duro IPoM: Banco Central proyecta recesión, inflación del 5% y recorta crecimiento para 2027",
+      "titulo": "Caso Poduje: Allanan oficinas del Serviu y Minvu en Valparaíso",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
       "fuente": "El Mostrador"
     },
     {
@@ -81,24 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Conductora muere tras ser impactada por rueda de camión que se desprendió en plena autopista Vespucio Norte",
-      "fuente": "Teletrece"
+      "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Congreso despacha a ley reforma que endurece penas de hasta 15 años para adolescentes",
-      "fuente": "El Mostrador"
+      "titulo": "¿Las nuevas generaciones en Chile se están volviendo menos inteligentes o más incultas?",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Será difícil seguir sin ellos\": comunidad de neurodivergencia despide a madre e hijo fallecidos en La Granja",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Venezuela vive segunda noche de liberaciones de presos tras indulto masivo",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
-      "fuente": "DW.com"
+      "titulo": "Canadá y Nueva Zelanda aconsejan guardar dinero en efectivo ante ola de ciberataques",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T12:56:00.191Z"
+  "completo_actualizado": "2026-12-17T13:48:12.878Z"
 }
