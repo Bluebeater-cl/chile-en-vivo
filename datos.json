@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T18:37:46.580Z",
+  "actualizado": "2026-12-17T19:24:09.848Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Tensa sesión: debate por estado de excepción en la Cámara deriva a emplazamientos oficialistas contra el senador Mirosevic",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "EXCLUSIVO | Fiscalía intensifica diligencias sobre Poduje y PDI incauta su celular",
       "fuente": "Teletrece"
     },
     {
       "titulo": "Acto de contrición: Partido Social Cristiano da marcha atrás tras apoyar el IFE para cesantes",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Por paso de Rincón a Economía: Presidente Kast apuesta por Guillermo Ramírez para Ministerio de Energía",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Asesinan a empresario chino en Cerrillos durante asalto para robar $200 millones",
@@ -89,11 +89,11 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Al menos 3 fallecidos y cerca de 25 personas lesionadas deja accidente de tránsito en la Ruta 5 Sur en la Región del Maule",
-      "fuente": "La Tercera"
+      "titulo": "Tres fallecidos y al menos 20 heridos deja colisión entre bus de pasajeros y camión en la Ruta 5 Sur",
+      "fuente": "CNN Chile"
     },
     {
-      "titulo": "Abogado de familia Ojeda: \"Más que simples sicarios, estamos hablando de una maquinaria internacional\"",
+      "titulo": "CPI emite orden de arresto contra 2 mandos militares venezolanos: estarían involucrados en caso Ojeda",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T18:37:46.580Z"
+  "completo_actualizado": "2026-12-17T19:24:09.848Z"
 }
