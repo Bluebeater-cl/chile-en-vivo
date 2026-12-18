@@ -1,53 +1,8 @@
 {
- "actualizado": "2026-12-18T01:56:00.093Z",
+ "actualizado": "2026-12-18T03:18:33.335Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-17",
- "sismos": [
-  {
-   "fecha": "2026-12-17",
-   "hora": "22:50:18",
-   "lugar": "59 km al SO de Patache",
-   "profundidad": "37 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398181.html",
-   "lat": -21.29,
-   "lon": -70.44
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "21:22:13",
-   "lugar": "62 km al NE de Ollagüe",
-   "profundidad": "194 km",
-   "magnitud": 4.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398169.html",
-   "lat": -20.94,
-   "lon": -67.74
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "20:20:03",
-   "lugar": "140 km al NE de Socaire",
-   "profundidad": "221 km",
-   "magnitud": 4.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398163.html",
-   "lat": -22.87,
-   "lon": -66.76
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "20:02:16",
-   "lugar": "34 km al S de Mina La Escondida",
-   "profundidad": "97 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398160.html",
-   "lat": -24.56,
-   "lon": -69.14
-  }
- ],
+ "hoy": "2026-12-18",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-17",
