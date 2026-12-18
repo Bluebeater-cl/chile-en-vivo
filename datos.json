@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T15:19:42.529Z",
+  "actualizado": "2026-12-18T15:57:26.287Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Marcado por ingresos de Schalper y Ramírez: Kast concreta cuarto cambio de gabinete antes de cumplir su primer año de mandato",
+      "titulo": "Kast concreta su cuarto cambio de gabinete en menos de 9 meses de gobierno",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El plan Schalper: la propuesta en materia laboral que presentó esta semana el nuevo ministro del Trabajo",
       "fuente": "La Tercera"
     },
     {
@@ -61,32 +65,28 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El plan Schalper: la propuesta en materia laboral que presentó esta semana el nuevo ministro del Trabajo",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Conexión Kimal-Lo Aguirre cierra financiamiento por US$ 2.095 millones para megalínea que unirá Antofagasta y Santiago",
-      "fuente": "Diario Financiero"
+      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
-      "fuente": "BioBioChile"
+      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Indagan homicidio a tiros en Pudahuel tras hallazgo de cadáver a pasos del Aeropuerto de Santiago",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
-      "fuente": "24horas"
+      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Poduje rechaza imputaciones de querella por caso El Olivar y afirma que entregará a Fiscalía informes que respaldan su actuar",
-      "fuente": "La Tercera"
+      "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
+      "fuente": "24horas"
     },
     {
       "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T15:19:42.529Z"
+  "completo_actualizado": "2026-12-18T15:57:26.287Z"
 }
