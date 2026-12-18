@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T11:29:43.549Z",
+  "actualizado": "2026-12-18T12:08:52.160Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,36 +53,32 @@
   ],
   "noticias": [
     {
-      "titulo": "En vivo: Sigue el cuarto cambio de gabinete del Presidente José Antonio Kast",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
-      "fuente": "Diario Financiero"
+      "titulo": "EN VIVO | Kast concreta su cuarto cambio de gabinete en menos de 9 meses de gobierno",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Alexis Sánchez, fichaje bombástico: “Ha habido acercamientos, nos interesa”",
-      "fuente": "AS Chile"
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Delincuentes matan a tiros a joven que atendía un minimarket en Santiago",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Senado declaró inadmisible el IFE para cesantes",
-      "fuente": "Cooperativa"
+      "titulo": "Conexión Kimal-Lo Aguirre cierra financiamiento por US$ 2.095 millones para megalínea que unirá Antofagasta y Santiago",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "La declaración de jefa jurídica del Serviu de Valparaíso ante Fiscalía por caso Poduje",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Anuncian entrega de bono y tarjeta de materiales a damnificados por arrasador tornado en Puerto Montt",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El Olivar: Fiscalía también pesquisa rol de subsecretaria Aguilar y de exjurídico Jorge Díaz en causa contra Poduje",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
@@ -91,6 +87,10 @@
     {
       "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Sence lanza 76 cursos gratuitos en contabilidad, marketing, IA y más: revisa dónde inscribirse",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T11:29:43.549Z"
+  "completo_actualizado": "2026-12-18T12:08:52.160Z"
 }
