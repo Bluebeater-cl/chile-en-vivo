@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-18T06:00:27.150Z",
+ "actualizado": "2026-12-18T06:55:48.693Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
   {
    "fecha": "2026-12-18",
-   "hora": "02:25:28",
-   "lugar": "47 km al SO de Mina La Escondida",
-   "profundidad": "88 km",
-   "magnitud": 2.6,
+   "hora": "03:46:31",
+   "lugar": "105 km al E de Paposo",
+   "profundidad": "83 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398205.html",
-   "lat": -24.66,
-   "lon": -69.25
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398214.html",
+   "lat": -25.21,
+   "lon": -69.45
   },
   {
    "fecha": "2026-12-18",
-   "hora": "01:55:52",
-   "lugar": "32 km al SO de Baquedano",
-   "profundidad": "66 km",
-   "magnitud": 2.6,
+   "hora": "03:12:33",
+   "lugar": "142 km al E de San Pedro de Atacama",
+   "profundidad": "286 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398200.html",
-   "lat": -23.51,
-   "lon": -70.09
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398209.html",
+   "lat": -22.69,
+   "lon": -66.84
   },
   {
    "fecha": "2026-12-18",
-   "hora": "01:32:27",
-   "lugar": "21 km al SO de Huasco",
-   "profundidad": "30 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398197.html",
-   "lat": -28.61,
-   "lon": -71.36
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "00:29:49",
-   "lugar": "61 km al S de Putre",
+   "hora": "03:06:18",
+   "lugar": "49 km al NE de Calama",
    "profundidad": "110 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398192.html",
-   "lat": -18.73,
-   "lon": -69.67
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398208.html",
+   "lat": -22.1,
+   "lon": -68.67
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "03:02:18",
+   "lugar": "56 km al SO de Ollagüe",
+   "profundidad": "134 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398207.html",
+   "lat": -21.61,
+   "lon": -68.6
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-18",
-   "hora": "02:25:28",
-   "lugar": "47 km al SO de Mina La Escondida",
-   "profundidad": "88 km",
-   "magnitud": 2.6,
+   "hora": "03:46:31",
+   "lugar": "105 km al E de Paposo",
+   "profundidad": "83 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398205.html",
-   "lat": -24.66,
-   "lon": -69.25
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398214.html",
+   "lat": -25.21,
+   "lon": -69.45
   },
   {
    "fecha": "2026-12-18",
-   "hora": "01:55:52",
-   "lugar": "32 km al SO de Baquedano",
-   "profundidad": "66 km",
-   "magnitud": 2.6,
+   "hora": "03:12:33",
+   "lugar": "142 km al E de San Pedro de Atacama",
+   "profundidad": "286 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398200.html",
-   "lat": -23.51,
-   "lon": -70.09
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398209.html",
+   "lat": -22.69,
+   "lon": -66.84
   },
   {
    "fecha": "2026-12-18",
-   "hora": "01:32:27",
-   "lugar": "21 km al SO de Huasco",
-   "profundidad": "30 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398197.html",
-   "lat": -28.61,
-   "lon": -71.36
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "00:29:49",
-   "lugar": "61 km al S de Putre",
+   "hora": "03:06:18",
+   "lugar": "49 km al NE de Calama",
    "profundidad": "110 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398192.html",
-   "lat": -18.73,
-   "lon": -69.67
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398208.html",
+   "lat": -22.1,
+   "lon": -68.67
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "03:02:18",
+   "lugar": "56 km al SO de Ollagüe",
+   "profundidad": "134 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398207.html",
+   "lat": -21.61,
+   "lon": -68.6
   }
  ]
 }
