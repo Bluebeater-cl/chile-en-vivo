@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T10:57:10.608Z",
+  "actualizado": "2026-12-18T11:29:43.549Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
+      "titulo": "En vivo: Sigue el cuarto cambio de gabinete del Presidente José Antonio Kast",
       "fuente": "La Tercera"
     },
     {
@@ -69,16 +69,20 @@
       "fuente": "AS Chile"
     },
     {
-      "titulo": "Tornado deja al menos 37 viviendas con daños y a una persona lesionada en Puerto Montt",
+      "titulo": "Delincuentes matan a tiros a joven que atendía un minimarket en Santiago",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El IPoM y el misterio de una recesión que le pasa factura política a La Moneda",
-      "fuente": "El Mostrador"
+      "titulo": "Senado declaró inadmisible el IFE para cesantes",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
+      "titulo": "Anuncian entrega de bono y tarjeta de materiales a damnificados por arrasador tornado en Puerto Montt",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El Olivar: Fiscalía también pesquisa rol de subsecretaria Aguilar y de exjurídico Jorge Díaz en causa contra Poduje",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
@@ -87,10 +91,6 @@
     {
       "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T10:57:10.608Z"
+  "completo_actualizado": "2026-12-18T11:29:43.549Z"
 }
