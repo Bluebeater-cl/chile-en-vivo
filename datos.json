@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:04:21.912Z",
+  "actualizado": "2026-12-18T03:48:52.565Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,20 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Contaminación del Mapocho: SMA acusa a Anglo American de obstrucción y llevará caso a Fiscalía",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
-      "fuente": "Teletrece"
+      "titulo": "Se reagenda el cambio de gabinete para el viernes y Rau confirma su salida del Ministerio del Trabajo",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Tomás Rau: \"El Presidente ha aceptado mi renuncia, presentada hace semanas\"",
-      "fuente": "Cooperativa"
+      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
@@ -77,7 +73,7 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
+      "titulo": "Luego de 5 horas del tornado y críticas de Alcalde, Senapred declara Alerta Roja para Puerto Montt",
       "fuente": "BioBioChile"
     },
     {
@@ -85,8 +81,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
+      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
@@ -97,7 +97,7 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "No hay veredicto: La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad",
+      "titulo": "Justicia argentina retira tobillera a expresidenta Cristina Fernández y flexibiliza visitas",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T03:04:21.912Z"
+  "completo_actualizado": "2026-12-18T03:48:52.565Z"
 }
