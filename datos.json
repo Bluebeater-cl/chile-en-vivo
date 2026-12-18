@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T22:59:11.776Z",
+  "actualizado": "2026-12-18T23:25:25.593Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros y demanda a Montero, De la Fuente y 11 exfuncionarios de Interior por $ 240 millones",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros y demanda a Montero, De la Fuente y 11 exfuncionarios de Interior por $ 240 millones",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
@@ -73,8 +73,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
+      "titulo": "Ex presidente Boric contrajo matrimonio con Paula Carrasco en íntima ceremonia: provocó inmediatos comentarios en la web",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Familiares de repartidor ejecutaron atraco: Carabineros detiene a ocho personas por falso asalto a furgón con cigarros",
@@ -85,12 +85,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"Una época de crisis\": la disputa entre EEUU y China que amenaza con dejar a la ONU sin líder",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T22:59:11.776Z"
+  "completo_actualizado": "2026-12-18T23:25:25.593Z"
 }
