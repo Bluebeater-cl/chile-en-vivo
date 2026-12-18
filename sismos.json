@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-18T05:24:55.211Z",
+ "actualizado": "2026-12-18T06:00:27.150Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
   {
    "fecha": "2026-12-18",
+   "hora": "02:25:28",
+   "lugar": "47 km al SO de Mina La Escondida",
+   "profundidad": "88 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398205.html",
+   "lat": -24.66,
+   "lon": -69.25
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "01:55:52",
    "lugar": "32 km al SO de Baquedano",
    "profundidad": "66 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398192.html",
    "lat": -18.73,
    "lon": -69.67
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "00:26:03",
-   "lugar": "134 km al NO de Cobquecura",
-   "profundidad": "20 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398191.html",
-   "lat": -35.42,
-   "lon": -73.99
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-18",
+   "hora": "02:25:28",
+   "lugar": "47 km al SO de Mina La Escondida",
+   "profundidad": "88 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398205.html",
+   "lat": -24.66,
+   "lon": -69.25
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "01:55:52",
    "lugar": "32 km al SO de Baquedano",
    "profundidad": "66 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398192.html",
    "lat": -18.73,
    "lon": -69.67
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "00:26:03",
-   "lugar": "134 km al NO de Cobquecura",
-   "profundidad": "20 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398191.html",
-   "lat": -35.42,
-   "lon": -73.99
   }
  ]
 }
