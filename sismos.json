@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-18T14:56:10.683Z",
+ "actualizado": "2026-12-18T15:28:37.329Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
   {
    "fecha": "2026-12-18",
+   "hora": "12:20:21",
+   "lugar": "69 km al SE de Socaire",
+   "profundidad": "223 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398267.html",
+   "lat": -24.06,
+   "lon": -67.44
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "11:24:18",
    "lugar": "45 km al E de Socaire",
    "profundidad": "218 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398260.html",
    "lat": -20.83,
    "lon": -67.91
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "10:45:04",
-   "lugar": "29 km al SE de Arica",
-   "profundidad": "59 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398259.html",
-   "lat": -18.68,
-   "lon": -70.14
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-18",
+   "hora": "12:20:21",
+   "lugar": "69 km al SE de Socaire",
+   "profundidad": "223 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398267.html",
+   "lat": -24.06,
+   "lon": -67.44
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "11:24:18",
    "lugar": "45 km al E de Socaire",
    "profundidad": "218 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398260.html",
    "lat": -20.83,
    "lon": -67.91
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "10:45:04",
-   "lugar": "29 km al SE de Arica",
-   "profundidad": "59 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398259.html",
-   "lat": -18.68,
-   "lon": -70.14
   }
  ]
 }
