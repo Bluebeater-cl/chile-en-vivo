@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T02:19:24.758Z",
+  "actualizado": "2026-12-18T03:04:21.912Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,20 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
-      "fuente": "Cooperativa"
+      "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Contaminación del Mapocho: SMA acusa a Anglo American de obstrucción y llevará caso a Fiscalía",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
-      "fuente": "La Tercera"
+      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Luego de 5 horas del tornado y críticas de Alcalde, Senapred declara Alerta Roja para Puerto Montt",
-      "fuente": "BioBioChile"
+      "titulo": "Tomás Rau: \"El Presidente ha aceptado mi renuncia, presentada hace semanas\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
@@ -77,7 +77,7 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
+      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
       "fuente": "BioBioChile"
     },
     {
@@ -85,7 +85,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
+      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T02:19:24.758Z"
+  "completo_actualizado": "2026-12-18T03:04:21.912Z"
 }
