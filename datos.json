@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T05:19:19.904Z",
+  "actualizado": "2026-12-18T05:59:40.150Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,6 +65,10 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Tornado deja al menos 37 viviendas con daños y a una persona lesionada en Puerto Montt",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Confirman multa por dichos de Sergio Rojas sobre familia Araneda-Vacarezza: empresa deberá pagar millonario monto",
       "fuente": "La Cuarta"
     },
@@ -73,24 +77,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Sence lanza 76 cursos gratuitos en contabilidad, marketing, IA y más: revisa dónde inscribirse",
+      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
-      "fuente": "BioBioChile"
+      "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
+      "fuente": "CNN Chile"
     },
     {
-      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
-      "fuente": "Teletrece"
+      "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T05:19:19.904Z"
+  "completo_actualizado": "2026-12-18T05:59:40.150Z"
 }
