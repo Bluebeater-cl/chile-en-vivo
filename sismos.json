@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-18T04:01:39.278Z",
+ "actualizado": "2026-12-18T04:46:53.657Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
+  {
+   "fecha": "2026-12-18",
+   "hora": "01:32:27",
+   "lugar": "21 km al SO de Huasco",
+   "profundidad": "26 km",
+   "magnitud": 3.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398197.html",
+   "lat": -28.61,
+   "lon": -71.36
+  },
   {
    "fecha": "2026-12-18",
    "hora": "00:29:49",
@@ -27,6 +38,17 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-18",
+   "hora": "01:32:27",
+   "lugar": "21 km al SO de Huasco",
+   "profundidad": "26 km",
+   "magnitud": 3.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398197.html",
+   "lat": -28.61,
+   "lon": -71.36
+  },
   {
    "fecha": "2026-12-18",
    "hora": "00:29:49",
@@ -59,17 +81,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398181.html",
    "lat": -21.29,
    "lon": -70.44
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "21:22:13",
-   "lugar": "62 km al NE de Ollagüe",
-   "profundidad": "194 km",
-   "magnitud": 4.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398169.html",
-   "lat": -20.94,
-   "lon": -67.74
   }
  ]
 }
