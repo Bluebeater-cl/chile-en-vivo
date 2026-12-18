@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T20:13:50.436Z",
+  "actualizado": "2026-12-18T20:51:50.680Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -69,28 +69,28 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Ex presidente Boric contrajo matrimonio con Paula Carrasco en íntima ceremonia: provocó inmediatos comentarios en la web",
-      "fuente": "La Cuarta"
+      "titulo": "El regreso de las tasas altas: las acciones chilenas que pueden sacar ventaja del nuevo escenario",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Padre falleció y vivían solos: la historia de madre que murió con su hijo neurodivergente en La Granja",
-      "fuente": "BioBioChile"
+      "titulo": "Ex presidente Boric contrajo matrimonio con Paula Carrasco en íntima ceremonia: provocó inmediatos comentarios en la web",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Entre 20 y 38 años de cárcel: dictan condena contra responsables por megaincendio en Gran Valparaíso",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cae clan familiar por millonario \"autorrobo\" a camión de cigarros en RM: víctima era hermano de ladrón",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "titulo": "Familiares de repartidor ejecutaron atraco: Carabineros detiene a ocho personas por falso asalto a furgón con cigarros",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "EEUU habría puesto en marcha plan militar de alto nivel para posible operación contra Cuba, según CNN",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T20:13:50.436Z"
+  "completo_actualizado": "2026-12-18T20:51:50.680Z"
 }
