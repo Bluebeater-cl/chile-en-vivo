@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T15:57:26.287Z",
+  "actualizado": "2026-12-18T16:27:15.594Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,7 +57,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El plan Schalper: la propuesta en materia laboral que presentó esta semana el nuevo ministro del Trabajo",
+      "titulo": "Ministro Schalper por meta de desempleo de Quiroz: “Tengo que investigarla bien”",
       "fuente": "La Tercera"
     },
     {
@@ -65,16 +65,16 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "UDI escoge a Pía Margarit como reemplazo de Guillermo Ramírez en la Cámara de Diputados",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
-      "fuente": "La Tercera"
+      "titulo": "Un siglo de McKinsey y tres décadas en Chile",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Indagan homicidio a tiros en Pudahuel tras hallazgo de cadáver a pasos del Aeropuerto de Santiago",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
-      "fuente": "24horas"
+      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
+      "fuente": "ADN Radio"
     },
     {
-      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
-      "fuente": "La Tercera"
+      "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
+      "fuente": "24horas"
     },
     {
       "titulo": "Edmundo González aplaude las órdenes de arresto del TPI contra dos altos cargos militares de Venezuela",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T15:57:26.287Z"
+  "completo_actualizado": "2026-12-18T16:27:15.594Z"
 }
