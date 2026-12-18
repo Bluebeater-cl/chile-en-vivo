@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:48:52.565Z",
+  "actualizado": "2026-12-18T04:31:00.554Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Confirman multa por dichos de Sergio Rojas sobre familia Araneda-Vacarezza: empresa deberá pagar millonario monto",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Luego de 5 horas del tornado y críticas de Alcalde, Senapred declara Alerta Roja para Puerto Montt",
+      "titulo": "Sence lanza 76 cursos gratuitos en contabilidad, marketing, IA y más: revisa dónde inscribirse",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
@@ -85,11 +85,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
-      "fuente": "Teletrece"
+      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
+      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
       "fuente": "BioBioChile"
     },
     {
@@ -97,7 +97,7 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Justicia argentina retira tobillera a expresidenta Cristina Fernández y flexibiliza visitas",
+      "titulo": "No hay veredicto: La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T03:48:52.565Z"
+  "completo_actualizado": "2026-12-18T04:31:00.554Z"
 }
