@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T05:59:40.150Z",
+  "actualizado": "2026-12-18T06:49:31.907Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
       "fuente": "Diario Financiero"
     },
@@ -73,10 +77,6 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "El IPoM y el misterio de una recesión que le pasa factura política a La Moneda",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
       "fuente": "BioBioChile"
     },
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
-      "fuente": "CNN Chile"
+      "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
+      "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "No hay veredicto: La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "No hay veredicto: La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T05:59:40.150Z"
+  "completo_actualizado": "2026-12-18T06:49:31.907Z"
 }
