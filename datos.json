@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T07:48:17.369Z",
+  "actualizado": "2026-12-18T08:32:59.729Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
-      "fuente": "Diario Financiero"
+      "titulo": "Jaime Mañalich: \"Si no se resuelve el problema del Mapocho, podríamos enfrentar racionamiento\"",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
@@ -65,16 +65,20 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Alexis Sánchez, fichaje bombástico: “Ha habido acercamientos, nos interesa”",
       "fuente": "AS Chile"
     },
     {
       "titulo": "Tornado deja al menos 37 viviendas con daños y a una persona lesionada en Puerto Montt",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Acto de contrición: Partido Social Cristiano da marcha atrás tras apoyar el IFE para cesantes",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "El Olivar: Fiscalía también pesquisa rol de subsecretaria Aguilar y de exjurídico Jorge Díaz en causa contra Poduje",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
@@ -87,10 +91,6 @@
     {
       "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "No hay veredicto: La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T07:48:17.369Z"
+  "completo_actualizado": "2026-12-18T08:32:59.729Z"
 }
