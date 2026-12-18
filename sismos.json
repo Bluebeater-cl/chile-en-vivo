@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-18T10:45:38.857Z",
+ "actualizado": "2026-12-18T12:25:09.908Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
   {
    "fecha": "2026-12-18",
+   "hora": "08:52:44",
+   "lugar": "36 km al SE de Pica",
+   "profundidad": "94 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398245.html",
+   "lat": -20.7,
+   "lon": -69.06
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "07:29:22",
    "lugar": "25 km al SE de San Pedro de Atacama",
    "profundidad": "131 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398223.html",
    "lat": -37.9,
    "lon": -73.59
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "03:46:31",
-   "lugar": "105 km al E de Paposo",
-   "profundidad": "83 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398214.html",
-   "lat": -25.21,
-   "lon": -69.45
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-18",
+   "hora": "08:52:44",
+   "lugar": "36 km al SE de Pica",
+   "profundidad": "94 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398245.html",
+   "lat": -20.7,
+   "lon": -69.06
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "07:29:22",
    "lugar": "25 km al SE de San Pedro de Atacama",
    "profundidad": "131 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398223.html",
    "lat": -37.9,
    "lon": -73.59
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "03:46:31",
-   "lugar": "105 km al E de Paposo",
-   "profundidad": "83 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398214.html",
-   "lat": -25.21,
-   "lon": -69.45
   }
  ]
 }
