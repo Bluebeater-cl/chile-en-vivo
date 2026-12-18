@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T17:39:23.219Z",
+  "actualizado": "2026-12-18T18:10:32.847Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,15 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast concreta su cuarto cambio de gabinete en menos de 9 meses de gobierno",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ministro Schalper por meta de desempleo de Quiroz: “Tengo que investigarla bien”",
+      "titulo": "Marcado por ingresos de Schalper y Ramírez: Kast concreta cuarto cambio de gabinete antes de cumplir su primer año de mandato",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "titulo": "Ministro Schalper por meta de desempleo de Quiroz: “Tengo que investigarla bien”",
       "fuente": "La Tercera"
     },
     {
@@ -73,8 +69,20 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Un siglo de McKinsey y tres décadas en Chile",
-      "fuente": "Diario Financiero"
+      "titulo": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros y demanda a Montero, De la Fuente y 11 exfuncionarios de Interior por $ 240 millones",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "UDI escoge a Pía Margarit como reemplazo de Guillermo Ramírez en la Cámara de Diputados",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Vuelco tras millonario asalto a furgón: video confirma “autorrobo” y se descubre que chofer era hermano del delincuente",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Gobierno expulsa a 52 extranjeros en buses y anuncia intensificación de operativos terrestres",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Indagan homicidio a tiros en Pudahuel tras hallazgo de cadáver a pasos del Aeropuerto de Santiago",
@@ -83,14 +91,6 @@
     {
       "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
-      "fuente": "ADN Radio"
     },
     {
       "titulo": "Edmundo González aplaude las órdenes de arresto del TPI contra dos altos cargos militares de Venezuela",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T17:39:23.219Z"
+  "completo_actualizado": "2026-12-18T18:10:32.847Z"
 }
