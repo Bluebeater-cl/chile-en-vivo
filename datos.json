@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T20:51:50.680Z",
+  "actualizado": "2026-12-18T21:24:32.221Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Marcado por ingresos de Schalper y Ramírez: Kast concreta cuarto cambio de gabinete antes de cumplir su primer año de mandato",
+      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
       "fuente": "La Tercera"
     },
     {
@@ -69,12 +69,12 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El regreso de las tasas altas: las acciones chilenas que pueden sacar ventaja del nuevo escenario",
-      "fuente": "Diario Financiero"
+      "titulo": "\"Ella se sentía muy sola\": la historia de la madre y su hijo de 11 años que fallecieron tras caer de piso 13 en La Granja",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Ex presidente Boric contrajo matrimonio con Paula Carrasco en íntima ceremonia: provocó inmediatos comentarios en la web",
-      "fuente": "La Cuarta"
+      "titulo": "Gabriel Boric contrajo matrimonio con Paula Carrasco: \"Estamos contentos, felices y radiantes\"",
+      "fuente": "24horas"
     },
     {
       "titulo": "Entre 20 y 38 años de cárcel: dictan condena contra responsables por megaincendio en Gran Valparaíso",
@@ -85,11 +85,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
-      "fuente": "BioBioChile"
+      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "titulo": "Expulsan del país a 52 extranjeros a través de buses: la mayoría ingresó por pasos no habilitados",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T20:51:50.680Z"
+  "completo_actualizado": "2026-12-18T21:24:32.221Z"
 }
