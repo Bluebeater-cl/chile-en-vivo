@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T04:31:00.554Z",
+  "actualizado": "2026-12-18T05:19:19.904Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,20 +53,24 @@
   ],
   "noticias": [
     {
-      "titulo": "Contaminación del Mapocho: SMA acusa a Anglo American de obstrucción y llevará caso a Fiscalía",
-      "fuente": "El Mostrador"
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Se reagenda el cambio de gabinete para el viernes y Rau confirma su salida del Ministerio del Trabajo",
+      "titulo": "El Olivar: Fiscalía también pesquisa rol de subsecretaria Aguilar y de exjurídico Jorge Díaz en causa contra Poduje",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
-      "fuente": "Teletrece"
+      "titulo": "Tomás Rau: \"El Presidente ha aceptado mi renuncia, presentada hace semanas\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Confirman multa por dichos de Sergio Rojas sobre familia Araneda-Vacarezza: empresa deberá pagar millonario monto",
       "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "El IPoM y el misterio de una recesión que le pasa factura política a La Moneda",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Sence lanza 76 cursos gratuitos en contabilidad, marketing, IA y más: revisa dónde inscribirse",
@@ -77,20 +81,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
-      "fuente": "La Tercera"
+      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
-      "fuente": "BioBioChile"
+      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T04:31:00.554Z"
+  "completo_actualizado": "2026-12-18T05:19:19.904Z"
 }
