@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T08:32:59.729Z",
+  "actualizado": "2026-12-18T09:23:34.739Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,16 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Jaime Mañalich: \"Si no se resuelve el problema del Mapocho, podríamos enfrentar racionamiento\"",
-      "fuente": "Universidad de Chile"
-    },
-    {
       "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Alexis Sánchez, fichaje bombástico: “Ha habido acercamientos, nos interesa”",
@@ -73,32 +77,28 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Acto de contrición: Partido Social Cristiano da marcha atrás tras apoyar el IFE para cesantes",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "El Olivar: Fiscalía también pesquisa rol de subsecretaria Aguilar y de exjurídico Jorge Díaz en causa contra Poduje",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
-      "fuente": "BioBioChile"
+      "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
-      "fuente": "BioBioChile"
+      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "No hay veredicto: La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad",
+      "titulo": "Sence lanza 76 cursos gratuitos en contabilidad, marketing, IA y más: revisa dónde inscribirse",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Milenario ecosistema del sur de Chile y la urgencia de conservar últimos bosques templados del planeta",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T08:32:59.729Z"
+  "completo_actualizado": "2026-12-18T09:23:34.739Z"
 }
