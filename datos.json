@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T13:44:33.115Z",
+  "actualizado": "2026-12-18T14:30:55.237Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,48 +57,48 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
-      "fuente": "BioBioChile"
+      "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Conexión Kimal-Lo Aguirre cierra financiamiento por US$ 2.095 millones para megalínea que unirá Antofagasta y Santiago",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Poduje rechaza imputaciones de querella por caso El Olivar y afirma que entregará a Fiscalía informes que respaldan su actuar",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Delincuentes matan a tiros a joven que atendía un minimarket en Santiago",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
-      "fuente": "El Mostrador"
+      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
       "fuente": "24horas"
     },
     {
-      "titulo": "“Se va a sentir como una ola de calor”: vuelven las altas temperaturas a Santiago este día",
-      "fuente": "La Tercera"
+      "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Neme arrojó “pregunta perversa” a Alejandra Matus y gatilló que ella se definiera por los “dos problemas” dentro del gobierno de Kast",
-      "fuente": "La Cuarta"
+      "titulo": "“Se va a sentir como una ola de calor”: vuelven las altas temperaturas a Santiago este día",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Edmundo González aplaude las órdenes de arresto del TPI contra dos altos cargos militares de Venezuela",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
-      "fuente": "DW.com"
+      "titulo": "Terremoto magnitud 7,2 sacude Japón: SHOA descarta tsunami para las costas de Chile",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T13:44:33.115Z"
+  "completo_actualizado": "2026-12-18T14:30:55.237Z"
 }
