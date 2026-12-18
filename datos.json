@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T14:30:55.237Z",
+  "actualizado": "2026-12-18T15:19:42.529Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,11 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast concreta su cuarto cambio de gabinete en menos de 9 meses de gobierno",
-      "fuente": "BioBioChile"
+      "titulo": "Marcado por ingresos de Schalper y Ramírez: Kast concreta cuarto cambio de gabinete antes de cumplir su primer año de mandato",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El plan Schalper: la propuesta en materia laboral que presentó esta semana el nuevo ministro del Trabajo",
       "fuente": "La Tercera"
     },
     {
@@ -69,27 +73,23 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
-      "fuente": "La Tercera"
+      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Poduje rechaza imputaciones de querella por caso El Olivar y afirma que entregará a Fiscalía informes que respaldan su actuar",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
-      "fuente": "ADN Radio"
+      "titulo": "Indagan homicidio a tiros en Pudahuel tras hallazgo de cadáver a pasos del Aeropuerto de Santiago",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
       "fuente": "24horas"
     },
     {
-      "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
-      "fuente": "El Mostrador"
+      "titulo": "Poduje rechaza imputaciones de querella por caso El Olivar y afirma que entregará a Fiscalía informes que respaldan su actuar",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "“Se va a sentir como una ola de calor”: vuelven las altas temperaturas a Santiago este día",
+      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T14:30:55.237Z"
+  "completo_actualizado": "2026-12-18T15:19:42.529Z"
 }
