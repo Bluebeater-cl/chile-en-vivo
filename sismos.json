@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-18T13:20:40.055Z",
+ "actualizado": "2026-12-18T14:10:39.058Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
   {
    "fecha": "2026-12-18",
-   "hora": "10:05:29",
-   "lugar": "51 km al SO de Mina Collahuasi",
-   "profundidad": "110 km",
+   "hora": "10:58:06",
+   "lugar": "29 km al O de Taltal",
+   "profundidad": "28 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398262.html",
+   "lat": -25.4,
+   "lon": -70.77
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "10:54:00",
+   "lugar": "56 km al NE de Ollagüe",
+   "profundidad": "178 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398260.html",
+   "lat": -20.83,
+   "lon": -67.91
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "10:45:04",
+   "lugar": "29 km al SE de Arica",
+   "profundidad": "59 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398252.html",
-   "lat": -21.06,
-   "lon": -69.08
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398259.html",
+   "lat": -18.68,
+   "lon": -70.14
   },
   {
    "fecha": "2026-12-18",
-   "hora": "09:54:12",
-   "lugar": "27 km al SE de San Pedro de Atacama",
-   "profundidad": "170 km",
-   "magnitud": 3.8,
+   "hora": "10:18:13",
+   "lugar": "49 km al SO de Mina Collahuasi",
+   "profundidad": "118 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398250.html",
-   "lat": -23.07,
-   "lon": -67.99
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "08:52:44",
-   "lugar": "36 km al SE de Pica",
-   "profundidad": "94 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398245.html",
-   "lat": -20.7,
-   "lon": -69.06
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "07:29:22",
-   "lugar": "25 km al SE de San Pedro de Atacama",
-   "profundidad": "131 km",
-   "magnitud": 4.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398240.html",
-   "lat": -23.06,
-   "lon": -68.01
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398258.html",
+   "lat": -21.1,
+   "lon": -69.02
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-18",
-   "hora": "10:05:29",
-   "lugar": "51 km al SO de Mina Collahuasi",
-   "profundidad": "110 km",
+   "hora": "10:58:06",
+   "lugar": "29 km al O de Taltal",
+   "profundidad": "28 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398262.html",
+   "lat": -25.4,
+   "lon": -70.77
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "10:54:00",
+   "lugar": "56 km al NE de Ollagüe",
+   "profundidad": "178 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398260.html",
+   "lat": -20.83,
+   "lon": -67.91
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "10:45:04",
+   "lugar": "29 km al SE de Arica",
+   "profundidad": "59 km",
    "magnitud": 2.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398252.html",
-   "lat": -21.06,
-   "lon": -69.08
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398259.html",
+   "lat": -18.68,
+   "lon": -70.14
   },
   {
    "fecha": "2026-12-18",
-   "hora": "09:54:12",
-   "lugar": "27 km al SE de San Pedro de Atacama",
-   "profundidad": "170 km",
-   "magnitud": 3.8,
+   "hora": "10:18:13",
+   "lugar": "49 km al SO de Mina Collahuasi",
+   "profundidad": "118 km",
+   "magnitud": 2.9,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398250.html",
-   "lat": -23.07,
-   "lon": -67.99
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "08:52:44",
-   "lugar": "36 km al SE de Pica",
-   "profundidad": "94 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398245.html",
-   "lat": -20.7,
-   "lon": -69.06
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "07:29:22",
-   "lugar": "25 km al SE de San Pedro de Atacama",
-   "profundidad": "131 km",
-   "magnitud": 4.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398240.html",
-   "lat": -23.06,
-   "lon": -68.01
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398258.html",
+   "lat": -21.1,
+   "lon": -69.02
   }
  ]
 }
