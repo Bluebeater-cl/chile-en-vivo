@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T23:54:45.271Z",
+  "actualizado": "2026-12-18T00:33:21.926Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,12 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Jaime Mañalich: \"Si no se resuelve el problema del Mapocho, podríamos enfrentar racionamiento\"",
-      "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
-      "fuente": "La Tercera"
+      "titulo": "Kast politiza el gabinete para evita discolaje RN – UDI y ponerle contrapeso a Quiroz",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
@@ -69,7 +65,11 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Por paso de Rincón a Economía: Presidente Kast apuesta por Guillermo Ramírez para Ministerio de Energía",
       "fuente": "La Tercera"
     },
     {
@@ -77,11 +77,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
+      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
+      "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +89,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
-      "fuente": "Teletrece"
+      "titulo": "Hasta 35°C: revisa las zonas de seis regiones que tendrán altas temperaturas este jueves",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-17T23:54:45.271Z"
+  "completo_actualizado": "2026-12-18T00:33:21.926Z"
 }
