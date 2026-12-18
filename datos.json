@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T12:08:52.160Z",
+  "actualizado": "2026-12-18T12:56:50.365Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "EN VIVO | Kast concreta su cuarto cambio de gabinete en menos de 9 meses de gobierno",
+      "titulo": "Kast concreta su cuarto cambio de gabinete en menos de 9 meses de gobierno",
       "fuente": "BioBioChile"
     },
     {
@@ -61,7 +61,11 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Conexión Kimal-Lo Aguirre cierra financiamiento por US$ 2.095 millones para megalínea que unirá Antofagasta y Santiago",
       "fuente": "Diario Financiero"
     },
     {
@@ -69,27 +73,23 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Conexión Kimal-Lo Aguirre cierra financiamiento por US$ 2.095 millones para megalínea que unirá Antofagasta y Santiago",
-      "fuente": "Diario Financiero"
+      "titulo": "Crisis de empleo: Lo que entregó Kast tras la rebelión de los partidos",
+      "fuente": "Ex-ante"
     },
     {
-      "titulo": "La declaración de jefa jurídica del Serviu de Valparaíso ante Fiscalía por caso Poduje",
-      "fuente": "Teletrece"
+      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Anuncian entrega de bono y tarjeta de materiales a damnificados por arrasador tornado en Puerto Montt",
-      "fuente": "BioBioChile"
+      "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Del Congreso al gabinete: los dos votos que podrían complicar a Quiroz",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Sence lanza 76 cursos gratuitos en contabilidad, marketing, IA y más: revisa dónde inscribirse",
+      "titulo": "El emprendimiento de una fiscal de Los Ángeles que abrió una pugna judicial con el SII",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T12:08:52.160Z"
+  "completo_actualizado": "2026-12-18T12:56:50.365Z"
 }
