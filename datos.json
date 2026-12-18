@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T18:10:32.847Z",
+  "actualizado": "2026-12-18T18:54:13.443Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,11 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Marcado por ingresos de Schalper y Ramírez: Kast concreta cuarto cambio de gabinete antes de cumplir su primer año de mandato",
+      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ministro Schalper por meta de desempleo de Quiroz: “Tengo que investigarla bien”",
+      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros y demanda a Montero, De la Fuente y 11 exfuncionarios de Interior por $ 240 millones",
       "fuente": "La Tercera"
     },
     {
@@ -69,16 +77,12 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Contraloría detecta pagos irregulares a Juan Andrés Lagos y otros y demanda a Montero, De la Fuente y 11 exfuncionarios de Interior por $ 240 millones",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "UDI escoge a Pía Margarit como reemplazo de Guillermo Ramírez en la Cámara de Diputados",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Vuelco tras millonario asalto a furgón: video confirma “autorrobo” y se descubre que chofer era hermano del delincuente",
       "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Gobierno expulsa a 52 extranjeros en buses y anuncia intensificación de operativos terrestres",
@@ -89,15 +93,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
+      "titulo": "EEUU habría puesto en marcha plan militar de alto nivel para posible operación contra Cuba, según CNN",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Edmundo González aplaude las órdenes de arresto del TPI contra dos altos cargos militares de Venezuela",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Terremoto magnitud 7,2 sacude Japón: SHOA descarta tsunami para las costas de Chile",
+      "titulo": "Estado Mayor de Rusia acusa a la OTAN de planear despliegue de armas nucleares",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T18:10:32.847Z"
+  "completo_actualizado": "2026-12-18T18:54:13.442Z"
 }
