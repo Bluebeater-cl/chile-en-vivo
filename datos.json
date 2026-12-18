@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T09:23:34.739Z",
+  "actualizado": "2026-12-18T10:10:45.299Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Alexis Sánchez, fichaje bombástico: “Ha habido acercamientos, nos interesa”",
       "fuente": "AS Chile"
     },
     {
       "titulo": "Tornado deja al menos 37 viviendas con daños y a una persona lesionada en Puerto Montt",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El IPoM y el misterio de una recesión que le pasa factura política a La Moneda",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
@@ -89,16 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Sence lanza 76 cursos gratuitos en contabilidad, marketing, IA y más: revisa dónde inscribirse",
-      "fuente": "BioBioChile"
+      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "Milenario ecosistema del sur de Chile y la urgencia de conservar últimos bosques templados del planeta",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T09:23:34.739Z"
+  "completo_actualizado": "2026-12-18T10:10:45.299Z"
 }
