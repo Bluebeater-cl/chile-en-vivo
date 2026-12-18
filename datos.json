@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T00:33:21.926Z",
+  "actualizado": "2026-12-18T01:36:41.634Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,28 +53,28 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast politiza el gabinete para evita discolaje RN – UDI y ponerle contrapeso a Quiroz",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
+      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Jaime Mañalich: \"Si no se resuelve el problema del Mapocho, podríamos enfrentar racionamiento\"",
+      "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Tomás Rau: \"El Presidente ha aceptado mi renuncia, presentada hace semanas\"",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Por paso de Rincón a Economía: Presidente Kast apuesta por Guillermo Ramírez para Ministerio de Energía",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Confirman multa por dichos de Sergio Rojas sobre familia Araneda-Vacarezza: empresa deberá pagar millonario monto",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Corte de Valparaíso define terna para nuevo fiscal regional: decisión queda en manos de Ángel Valencia",
@@ -85,8 +85,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caso SQM: nuevo juicio a Longueira complica a la UDI",
-      "fuente": "El Mostrador"
+      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Hasta 35°C: revisa las zonas de seis regiones que tendrán altas temperaturas este jueves",
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Corte Penal Internacional ordena arrestar a Alexander Granko, el “carnicero de Maduro” vinculado al caso de Ronald Ojeda",
-      "fuente": "La Tercera"
+      "titulo": "No hay veredicto: La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T00:33:21.926Z"
+  "completo_actualizado": "2026-12-18T01:36:41.634Z"
 }
