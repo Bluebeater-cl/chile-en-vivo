@@ -1,13 +1,24 @@
 {
- "actualizado": "2026-12-18T04:46:53.657Z",
+ "actualizado": "2026-12-18T05:24:55.211Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
   {
    "fecha": "2026-12-18",
+   "hora": "01:55:52",
+   "lugar": "32 km al SO de Baquedano",
+   "profundidad": "66 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398200.html",
+   "lat": -23.51,
+   "lon": -70.09
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "01:32:27",
    "lugar": "21 km al SO de Huasco",
-   "profundidad": "26 km",
+   "profundidad": "30 km",
    "magnitud": 3.7,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398197.html",
@@ -40,9 +51,20 @@
  "ultimos": [
   {
    "fecha": "2026-12-18",
+   "hora": "01:55:52",
+   "lugar": "32 km al SO de Baquedano",
+   "profundidad": "66 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398200.html",
+   "lat": -23.51,
+   "lon": -70.09
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "01:32:27",
    "lugar": "21 km al SO de Huasco",
-   "profundidad": "26 km",
+   "profundidad": "30 km",
    "magnitud": 3.7,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398197.html",
@@ -70,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398191.html",
    "lat": -35.42,
    "lon": -73.99
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "22:50:18",
-   "lugar": "59 km al SO de Patache",
-   "profundidad": "37 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398181.html",
-   "lat": -21.29,
-   "lon": -70.44
   }
  ]
 }
