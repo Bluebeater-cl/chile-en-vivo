@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:27:15.594Z",
+  "actualizado": "2026-12-18T17:04:48.542Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
-      "fuente": "Diario Financiero"
+      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "UDI escoge a Pía Margarit como reemplazo de Guillermo Ramírez en la Cámara de Diputados",
-      "fuente": "La Tercera"
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
-      "fuente": "ADN Radio"
-    },
-    {
       "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos",
       "fuente": "24horas"
+    },
+    {
+      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Edmundo González aplaude las órdenes de arresto del TPI contra dos altos cargos militares de Venezuela",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T16:27:15.594Z"
+  "completo_actualizado": "2026-12-18T17:04:48.542Z"
 }
