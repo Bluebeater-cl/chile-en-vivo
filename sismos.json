@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-18T09:21:17.525Z",
+ "actualizado": "2026-12-18T10:45:38.857Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-18",
  "sismos": [
   {
    "fecha": "2026-12-18",
+   "hora": "07:29:22",
+   "lugar": "25 km al SE de San Pedro de Atacama",
+   "profundidad": "131 km",
+   "magnitud": 4.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398240.html",
+   "lat": -23.06,
+   "lon": -68.01
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "07:15:53",
+   "lugar": "45 km al O de Ollagüe",
+   "profundidad": "114 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398235.html",
+   "lat": -21.32,
+   "lon": -68.67
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "05:32:44",
    "lugar": "32 km al S de Lebu",
    "profundidad": "30 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398214.html",
    "lat": -25.21,
    "lon": -69.45
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "03:12:33",
-   "lugar": "142 km al E de San Pedro de Atacama",
-   "profundidad": "286 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398209.html",
-   "lat": -22.69,
-   "lon": -66.84
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "03:06:18",
-   "lugar": "49 km al NE de Calama",
-   "profundidad": "110 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398208.html",
-   "lat": -22.1,
-   "lon": -68.67
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-18",
+   "hora": "07:29:22",
+   "lugar": "25 km al SE de San Pedro de Atacama",
+   "profundidad": "131 km",
+   "magnitud": 4.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398240.html",
+   "lat": -23.06,
+   "lon": -68.01
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "07:15:53",
+   "lugar": "45 km al O de Ollagüe",
+   "profundidad": "114 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398235.html",
+   "lat": -21.32,
+   "lon": -68.67
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "05:32:44",
    "lugar": "32 km al S de Lebu",
    "profundidad": "30 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398214.html",
    "lat": -25.21,
    "lon": -69.45
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "03:12:33",
-   "lugar": "142 km al E de San Pedro de Atacama",
-   "profundidad": "286 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398209.html",
-   "lat": -22.69,
-   "lon": -66.84
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "03:06:18",
-   "lugar": "49 km al NE de Calama",
-   "profundidad": "110 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398208.html",
-   "lat": -22.1,
-   "lon": -68.67
   }
  ]
 }
