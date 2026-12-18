@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T06:49:31.907Z",
+  "actualizado": "2026-12-18T07:48:17.369Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,28 +53,28 @@
   ],
   "noticias": [
     {
-      "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El Olivar: Fiscalía también pesquisa rol de subsecretaria Aguilar y de exjurídico Jorge Díaz en causa contra Poduje",
+      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tomás Rau: \"El Presidente ha aceptado mi renuncia, presentada hace semanas\"",
+      "titulo": "Crimen de empresario chino: Embajada de China activa emergencia consular y pide acelerar investigación",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Alexis Sánchez, fichaje bombástico: “Ha habido acercamientos, nos interesa”",
+      "fuente": "AS Chile"
     },
     {
       "titulo": "Tornado deja al menos 37 viviendas con daños y a una persona lesionada en Puerto Montt",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Confirman multa por dichos de Sergio Rojas sobre familia Araneda-Vacarezza: empresa deberá pagar millonario monto",
-      "fuente": "La Cuarta"
     },
     {
       "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T06:49:31.907Z"
+  "completo_actualizado": "2026-12-18T07:48:17.369Z"
 }
