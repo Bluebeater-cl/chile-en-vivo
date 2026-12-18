@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T01:36:41.634Z",
+  "actualizado": "2026-12-18T02:19:24.758Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,20 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Tornado en Puerto Montt deja tres personas lesionadas y provoca daños en al menos 70 viviendas",
+      "titulo": "Querellante: Iván Poduje arrasó con derechos de las empresas y las personas",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Contaminación del Mapocho: SMA acusa a Anglo American de obstrucción y llevará caso a Fiscalía",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Todos actuamos por miedo\": la declaración de la jefa jurídica del Serviu de Valparaíso ante la Fiscalía por el caso Poduje",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Jaime Mañalich: \"Si no se resuelve el problema del Mapocho, podríamos enfrentar racionamiento\"",
-      "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "Tomás Rau: \"El Presidente ha aceptado mi renuncia, presentada hace semanas\"",
-      "fuente": "Cooperativa"
+      "titulo": "Luego de 5 horas del tornado y críticas de Alcalde, Senapred declara Alerta Roja para Puerto Montt",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Bebés sedados en jardín infantil de Tiltil: parvularia formalizada queda en prisión preventiva",
@@ -81,15 +81,15 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Bolivia y Chile coordinan acciones contra el crimen organizado en La Paz",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Delincuentes que participaron en crimen de empresario chino tuvieron inesperado final",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Hasta 35°C: revisa las zonas de seis regiones que tendrán altas temperaturas este jueves",
+      "titulo": "Con más de 130 expositores: las novedades del Congreso Futuro 2027 y cómo ser parte de forma gratuita",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T01:36:41.634Z"
+  "completo_actualizado": "2026-12-18T02:19:24.758Z"
 }
