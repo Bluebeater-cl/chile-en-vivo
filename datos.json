@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T21:58:11.663Z",
+  "actualizado": "2026-12-18T22:27:15.527Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -69,23 +69,23 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ministro Schalper por meta de desempleo de Quiroz: “Tengo que investigarla bien”",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Ex presidente Boric contrajo matrimonio con Paula Carrasco en íntima ceremonia: provocó inmediatos comentarios en la web",
-      "fuente": "La Cuarta"
-    },
-    {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
       "fuente": "Infobae"
+    },
+    {
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Familiares de repartidor ejecutaron atraco: Carabineros detiene a ocho personas por falso asalto a furgón con cigarros",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Familiares de repartidor ejecutaron atraco: Carabineros detiene a ocho personas por falso asalto a furgón con cigarros",
+      "titulo": "Expulsan del país a 52 extranjeros a través de buses: la mayoría ingresó por pasos no habilitados",
       "fuente": "La Tercera"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
-      "fuente": "DW.com"
+      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T21:58:11.663Z"
+  "completo_actualizado": "2026-12-18T22:27:15.527Z"
 }
