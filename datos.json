@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T19:35:50.550Z",
+  "actualizado": "2026-12-18T20:13:50.436Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
       "fuente": "El Mostrador"
     },
@@ -77,15 +73,15 @@
       "fuente": "La Cuarta"
     },
     {
+      "titulo": "Padre falleció y vivían solos: la historia de madre que murió con su hijo neurodivergente en La Granja",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Entre 20 y 38 años de cárcel: dictan condena contra responsables por megaincendio en Gran Valparaíso",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Vuelco tras millonario asalto a furgón: video confirma “autorrobo” y se descubre que chofer era hermano del delincuente",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
+      "titulo": "Cae clan familiar por millonario \"autorrobo\" a camión de cigarros en RM: víctima era hermano de ladrón",
       "fuente": "BioBioChile"
     },
     {
@@ -93,11 +89,15 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "EEUU habría puesto en marcha plan militar de alto nivel para posible operación contra Cuba, según CNN",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cuatro chilenos detenidos tras violento robo a una joyería en Dinamarca: se llevaron $1.300 millones",
+      "titulo": "La red parlamentaria latinoamericana que se gesta desde Chile contra el Escudo de las Américas",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T19:35:50.550Z"
+  "completo_actualizado": "2026-12-18T20:13:50.436Z"
 }
