@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T08:15:17.567Z",
+  "actualizado": "2026-12-19T08:53:22.205Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,16 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
-      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
@@ -77,27 +77,27 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
+      "titulo": "Detienen a venezolano por secuestro de dos bolivianos en San Bernardo: víctimas escaparon por ventana",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
-      "fuente": "ADN Radio"
+      "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Un persecutor regional y dos cercanos a Perivancich entre la terna para liderar la Fiscalía de Valparaíso",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
+      "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
+      "fuente": "Infobae"
     },
     {
       "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
+      "titulo": "Con 98 votos a 1 en el Senado, el Congreso anula el veto de Trump a la ley de archivos Epstein",
       "fuente": "DW.com"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T08:15:17.567Z"
+  "completo_actualizado": "2026-12-19T08:53:22.205Z"
 }
