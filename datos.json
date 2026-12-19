@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T05:58:40.682Z",
+  "actualizado": "2026-12-19T06:41:25.354Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete: \"No hacemos cambios para cambiar el rumbo, es para ir más rápido\"",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T05:58:40.682Z"
+  "completo_actualizado": "2026-12-19T06:41:25.354Z"
 }
