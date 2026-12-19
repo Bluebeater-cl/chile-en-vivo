@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T14:58:36.678Z",
+  "actualizado": "2026-12-19T15:27:04.263Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Schalper asume entre sus primeros desafíos \"el temor al flagelo de la inteligencia artificial\"",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -97,7 +97,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
+      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T14:58:36.678Z"
+  "completo_actualizado": "2026-12-19T15:27:04.263Z"
 }
