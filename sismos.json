@@ -1,9 +1,32 @@
 {
- "actualizado": "2026-12-19T03:06:42.272Z",
+ "actualizado": "2026-12-19T03:41:34.620Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
- "sismos": [],
+ "sismos": [
+  {
+   "fecha": "2026-12-19",
+   "hora": "00:11:33",
+   "lugar": "134 km al O de Constitución",
+   "profundidad": "10 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398364.html",
+   "lat": -35.1,
+   "lon": -73.86
+  }
+ ],
  "ultimos": [
+  {
+   "fecha": "2026-12-19",
+   "hora": "00:11:33",
+   "lugar": "134 km al O de Constitución",
+   "profundidad": "10 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398364.html",
+   "lat": -35.1,
+   "lon": -73.86
+  },
   {
    "fecha": "2026-12-18",
    "hora": "23:59:19",
@@ -36,17 +59,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398349.html",
    "lat": -33.51,
    "lon": -70.96
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "21:17:52",
-   "lugar": "83 km al E de Socaire",
-   "profundidad": "235 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398343.html",
-   "lat": -23.88,
-   "lon": -67.14
   }
  ]
 }
