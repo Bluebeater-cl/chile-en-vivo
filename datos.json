@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T04:16:40.135Z",
+  "actualizado": "2026-12-19T04:55:21.301Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
       "fuente": "La Tercera"
     },
     {
@@ -61,20 +61,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
-      "fuente": "La Tercera"
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete: \"No hacemos cambios para cambiar el rumbo, es para ir más rápido\"",
-      "fuente": "Diario Financiero"
+      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Hasta 38 años de cárcel: condenan a siete funcionarios de Bomberos y Conaf por megaincendio de Valparaíso 2024",
-      "fuente": "La Tercera"
+      "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+      "fuente": "BBC"
     },
     {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Un persecutor regional y dos cercanos a Perivancich entre la terna para liderar la Fiscalía de Valparaíso",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Donald Trump advierte que algo \"muy dramático\" sucederá en Cuba en dos años o antes",
-      "fuente": "BioBioChile"
+      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
-      "fuente": "DW.com"
+      "titulo": "Reportan que Estados Unidos inició una planificación militar de alto nivel para una posible operación en Cuba",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "\"Una época de crisis\": la disputa entre EEUU y China que amenaza con dejar a la ONU sin líder",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T04:16:40.135Z"
+  "completo_actualizado": "2026-12-19T04:55:21.301Z"
 }
