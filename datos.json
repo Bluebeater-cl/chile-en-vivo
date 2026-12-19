@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T20:49:17.802Z",
+  "actualizado": "2026-12-19T21:14:59.203Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,15 +57,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
-      "fuente": "La Tercera"
+      "titulo": "RN define a reemplazo de Schalper en la Cámara: se trata del exconvencional Ruggero Cozzi",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ministro Schalper: \"lo único que da estabilidad en el tiempo es que las personas encuentren trabajo\"",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ministro Schalper: \"lo único que da estabilidad en el tiempo es que las personas encuentren trabajo\"",
+      "titulo": "Bus impactó contra paradero: un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
       "fuente": "BioBioChile"
     },
     {
@@ -73,20 +77,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Bus impactó contra caseta: un muerto y al menos 12 heridos tras colisión múltiple en Ruta Lo Orozco",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Continúa combate aéreo y terrestre de incendio forestal en La Cruz: emergencia está contenida",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
-      "fuente": "Ejército de Chile"
+      "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
+      "fuente": "Infobae"
     },
     {
-      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
-      "fuente": "La Tercera"
+      "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
+      "fuente": "Ejército de Chile"
     },
     {
       "titulo": "Jeringas, muestras de sangre y peces muertos en el río Tinguiririca: empresario Juan Sutil sale en defensa de Miguel Littin tras denuncia de contaminación",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T20:49:17.801Z"
+  "completo_actualizado": "2026-12-19T21:14:59.203Z"
 }
