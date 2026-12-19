@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T13:28:55.319Z",
+ "actualizado": "2026-12-19T14:22:16.128Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "10:54:16",
+   "lugar": "54 km al NE de San Pedro de Atacama",
+   "profundidad": "164 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398423.html",
+   "lat": -22.5,
+   "lon": -67.95
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "09:50:37",
    "lugar": "11 km al NO de Chañaral",
    "profundidad": "70 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398406.html",
    "lat": -20.49,
    "lon": -69.07
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "04:31:47",
-   "lugar": "7 km al SE de Caleta El Cobre",
-   "profundidad": "56 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398396.html",
-   "lat": -24.29,
-   "lon": -70.47
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "10:54:16",
+   "lugar": "54 km al NE de San Pedro de Atacama",
+   "profundidad": "164 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398423.html",
+   "lat": -22.5,
+   "lon": -67.95
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "09:50:37",
    "lugar": "11 km al NO de Chañaral",
    "profundidad": "70 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398406.html",
    "lat": -20.49,
    "lon": -69.07
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "04:31:47",
-   "lugar": "7 km al SE de Caleta El Cobre",
-   "profundidad": "56 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398396.html",
-   "lat": -24.29,
-   "lon": -70.47
   }
  ]
 }
