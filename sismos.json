@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T17:14:04.596Z",
+ "actualizado": "2026-12-19T18:01:31.479Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "14:39:15",
+   "lugar": "28 km al SE de Arica",
+   "profundidad": "60 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398463.html",
+   "lat": -18.67,
+   "lon": -70.14
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "13:58:48",
    "lugar": "65 km al SO de Mina Collahuasi",
    "profundidad": "111 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398446.html",
    "lat": -25.55,
    "lon": -68.17
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "12:19:28",
-   "lugar": "38 km al SO de Visviri",
-   "profundidad": "145 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398441.html",
-   "lat": -17.78,
-   "lon": -69.78
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "14:39:15",
+   "lugar": "28 km al SE de Arica",
+   "profundidad": "60 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398463.html",
+   "lat": -18.67,
+   "lon": -70.14
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "13:58:48",
    "lugar": "65 km al SO de Mina Collahuasi",
    "profundidad": "111 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398446.html",
    "lat": -25.55,
    "lon": -68.17
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "12:19:28",
-   "lugar": "38 km al SO de Visviri",
-   "profundidad": "145 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398441.html",
-   "lat": -17.78,
-   "lon": -69.78
   }
  ]
 }
