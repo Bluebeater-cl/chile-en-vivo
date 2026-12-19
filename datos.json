@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T10:36:46.762Z",
+  "actualizado": "2026-12-19T11:05:17.845Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,11 +61,7 @@
       "fuente": "24horas"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
+      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
       "fuente": "La Tercera"
     },
     {
@@ -73,32 +69,36 @@
       "fuente": "BBC"
     },
     {
+      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Trump advirtió que algo \"muy dramático\" ocurrirá en Cuba y anunció nuevas sanciones contra La Habana",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Detienen a venezolano por secuestro de dos bolivianos en San Bernardo: víctimas escaparon por ventana",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
-      "fuente": "BioBioChile"
+      "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Un persecutor regional y dos cercanos a Perivancich entre la terna para liderar la Fiscalía de Valparaíso",
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
       "fuente": "Infobae"
     },
     {
-      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+      "titulo": "Del escenario global al terreno: las crisis humanitarias del año en 15 fotografías hechas por MSF",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Con 98 votos a 1 en el Senado, el Congreso anula el veto de Trump a la ley de archivos Epstein",
-      "fuente": "DW.com"
+      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T10:36:46.762Z"
+  "completo_actualizado": "2026-12-19T11:05:17.845Z"
 }
