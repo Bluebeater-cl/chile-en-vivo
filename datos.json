@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T20:13:40.352Z",
+  "actualizado": "2026-12-19T20:49:17.802Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,31 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "Nuevo derrame al Mapocho: SMA da giro y pide paralizar Los Bronces de Anglo American",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Schalper dice que los $550 mil millones anunciados por Kast para enfrentar el desempleo irán a un fondo",
+      "titulo": "SMA ordena paralizar por 10 días la faena Los Bronces tras nuevo derrame: Anglo American acata medida “de manera inmediata”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Guillermo Ramírez ya tiene reemplazo en la Cámara y RN aún no decide el de Schalper",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
-      "fuente": "Ejército de Chile"
-    },
-    {
-      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
+      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Bus impactó contra paradero: un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
+      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Ministro Schalper: \"lo único que da estabilidad en el tiempo es que las personas encuentren trabajo\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "¿En qué quedamos? Schalper matiza anuncio de Kast de $550 mil millones para subsidios al empleo",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Bus impactó contra caseta: un muerto y al menos 12 heridos tras colisión múltiple en Ruta Lo Orozco",
       "fuente": "BioBioChile"
     },
     {
@@ -85,7 +81,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Dos turistas extranjeros son detenidos por encender cocinillas en Torres del Paine",
+      "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
+      "fuente": "Ejército de Chile"
+    },
+    {
+      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
       "fuente": "La Tercera"
     },
     {
@@ -93,11 +93,11 @@
       "fuente": "The Clinic"
     },
     {
-      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
-      "fuente": "BioBioChile"
+      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
+      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T20:13:40.352Z"
+  "completo_actualizado": "2026-12-19T20:49:17.801Z"
 }
