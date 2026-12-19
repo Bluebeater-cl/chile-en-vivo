@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T19:16:31.942Z",
+ "actualizado": "2026-12-19T19:44:58.785Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "16:30:19",
+   "lugar": "106 km al SE de Ollagüe",
+   "profundidad": "195 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398482.html",
+   "lat": -22.02,
+   "lon": -67.69
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "15:55:15",
    "lugar": "29 km al SO de Canela Baja",
    "profundidad": "30 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398463.html",
    "lat": -18.67,
    "lon": -70.14
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "14:23:09",
-   "lugar": "43 km al S de Huasco",
-   "profundidad": "48 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398457.html",
-   "lat": -28.83,
-   "lon": -71.34
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "16:30:19",
+   "lugar": "106 km al SE de Ollagüe",
+   "profundidad": "195 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398482.html",
+   "lat": -22.02,
+   "lon": -67.69
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "15:55:15",
    "lugar": "29 km al SO de Canela Baja",
    "profundidad": "30 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398463.html",
    "lat": -18.67,
    "lon": -70.14
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "14:23:09",
-   "lugar": "43 km al S de Huasco",
-   "profundidad": "48 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398457.html",
-   "lat": -28.83,
-   "lon": -71.34
   }
  ]
 }
