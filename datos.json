@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T07:33:46.115Z",
+  "actualizado": "2026-12-19T08:15:17.567Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
+      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
-      "fuente": "La Tercera"
+      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
@@ -85,12 +85,12 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Tornado de Puerto Montt es recategorizado como EF1 con vientos entre 138 y 177 km/h",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Un persecutor regional y dos cercanos a Perivancich entre la terna para liderar la Fiscalía de Valparaíso",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T07:33:46.115Z"
+  "completo_actualizado": "2026-12-19T08:15:17.567Z"
 }
