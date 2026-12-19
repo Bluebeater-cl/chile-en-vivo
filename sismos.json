@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T16:47:33.915Z",
+ "actualizado": "2026-12-19T17:14:04.596Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "13:58:48",
+   "lugar": "65 km al SO de Mina Collahuasi",
+   "profundidad": "111 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398452.html",
+   "lat": -21.29,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "13:34:15",
    "lugar": "30 km al NE de El Salvador",
    "profundidad": "112 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398441.html",
    "lat": -17.78,
    "lon": -69.78
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "12:16:35",
-   "lugar": "79 km al SE de Socaire",
-   "profundidad": "199 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398440.html",
-   "lat": -24.12,
-   "lon": -67.37
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "13:58:48",
+   "lugar": "65 km al SO de Mina Collahuasi",
+   "profundidad": "111 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398452.html",
+   "lat": -21.29,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "13:34:15",
    "lugar": "30 km al NE de El Salvador",
    "profundidad": "112 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398441.html",
    "lat": -17.78,
    "lon": -69.78
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "12:16:35",
-   "lugar": "79 km al SE de Socaire",
-   "profundidad": "199 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398440.html",
-   "lat": -24.12,
-   "lon": -67.37
   }
  ]
 }
