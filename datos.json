@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T11:05:17.845Z",
+  "actualizado": "2026-12-19T11:36:08.491Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "BBC"
     },
     {
-      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Trump advirtió que algo \"muy dramático\" ocurrirá en Cuba y anunció nuevas sanciones contra La Habana",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T11:05:17.845Z"
+  "completo_actualizado": "2026-12-19T11:36:08.491Z"
 }
