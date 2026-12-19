@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-19T05:57:04.051Z",
+ "actualizado": "2026-12-19T07:21:52.486Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "04:10:21",
+   "lugar": "40 km al NO de San Pedro de Atacama",
+   "profundidad": "113 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398393.html",
+   "lat": -22.68,
+   "lon": -68.5
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "03:57:50",
+   "lugar": "33 km al SE de Calama",
+   "profundidad": "101 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398390.html",
+   "lat": -22.68,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "02:45:46",
    "lugar": "73 km al SO de Ollagüe",
    "profundidad": "128 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398377.html",
    "lat": -23.02,
    "lon": -67.89
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "01:02:54",
-   "lugar": "46 km al SO de Mina Collahuasi",
-   "profundidad": "111 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398368.html",
-   "lat": -21.04,
-   "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "00:41:23",
-   "lugar": "182 km al O de Patache",
-   "profundidad": "10 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398366.html",
-   "lat": -21.43,
-   "lon": -71.83
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "04:10:21",
+   "lugar": "40 km al NO de San Pedro de Atacama",
+   "profundidad": "113 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398393.html",
+   "lat": -22.68,
+   "lon": -68.5
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "03:57:50",
+   "lugar": "33 km al SE de Calama",
+   "profundidad": "101 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398390.html",
+   "lat": -22.68,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "02:45:46",
    "lugar": "73 km al SO de Ollagüe",
    "profundidad": "128 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398377.html",
    "lat": -23.02,
    "lon": -67.89
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "01:02:54",
-   "lugar": "46 km al SO de Mina Collahuasi",
-   "profundidad": "111 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398368.html",
-   "lat": -21.04,
-   "lon": -69.03
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "00:41:23",
-   "lugar": "182 km al O de Patache",
-   "profundidad": "10 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398366.html",
-   "lat": -21.43,
-   "lon": -71.83
   }
  ]
 }
