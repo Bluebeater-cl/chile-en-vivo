@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T21:14:59.203Z",
+  "actualizado": "2026-12-19T21:45:31.647Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -69,16 +69,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Bus impactó contra paradero: un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
+      "titulo": "Bus impactó contra caseta: un muerto y al menos 12 heridos tras colisión múltiple en Ruta Lo Orozco",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "¿En qué quedamos? Schalper matiza anuncio de Kast de $550 mil millones para subsidios al empleo",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Continúa combate aéreo y terrestre de incendio forestal en La Cruz: emergencia está contenida",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
@@ -89,16 +85,20 @@
       "fuente": "Ejército de Chile"
     },
     {
+      "titulo": "Continúa combate aéreo y terrestre de incendio forestal en La Cruz: emergencia está contenida",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Jeringas, muestras de sangre y peces muertos en el río Tinguiririca: empresario Juan Sutil sale en defensa de Miguel Littin tras denuncia de contaminación",
       "fuente": "The Clinic"
     },
     {
-      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
-      "fuente": "La Tercera"
+      "titulo": "Las 2 opciones que Eisenkot planea dar a Hamás",
+      "fuente": "Enlace Judío"
     },
     {
-      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
-      "fuente": "BioBioChile"
+      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T21:14:59.203Z"
+  "completo_actualizado": "2026-12-19T21:45:31.647Z"
 }
