@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:12:37.769Z",
+  "actualizado": "2026-12-19T22:45:46.090Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
-      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
       "fuente": "Ejército de Chile"
+    },
+    {
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T22:12:37.769Z"
+  "completo_actualizado": "2026-12-19T22:45:46.090Z"
 }
