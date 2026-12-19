@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T20:39:11.524Z",
+ "actualizado": "2026-12-19T22:42:48.097Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "19:09:51",
+   "lugar": "6 km al NO de Antuco",
+   "profundidad": "129 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398508.html",
+   "lat": -37.29,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "17:14:09",
    "lugar": "62 km al E de Socaire",
    "profundidad": "239 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html",
    "lat": -21.79,
    "lon": -68.75
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "16:38:27",
-   "lugar": "92 km al O de Parque Fray Jorge",
-   "profundidad": "10 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398485.html",
-   "lat": -31,
-   "lon": -72.56
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "19:09:51",
+   "lugar": "6 km al NO de Antuco",
+   "profundidad": "129 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398508.html",
+   "lat": -37.29,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "17:14:09",
    "lugar": "62 km al E de Socaire",
    "profundidad": "239 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html",
    "lat": -21.79,
    "lon": -68.75
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "16:38:27",
-   "lugar": "92 km al O de Parque Fray Jorge",
-   "profundidad": "10 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398485.html",
-   "lat": -31,
-   "lon": -72.56
   }
  ]
 }
