@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:11:45.280Z",
+  "actualizado": "2026-12-19T23:42:44.827Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -85,8 +85,12 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "¿En qué quedamos? Schalper matiza anuncio de Kast de $550 mil millones para subsidios al empleo",
-      "fuente": "El Mostrador"
+      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Autoridades cifran en 73.000 los participantes en las manifestaciones en Francia",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Hamás acusa a Eisenkot de despreciar acuerdo de alto el fuego y exige cumplir primera fase",
@@ -95,10 +99,6 @@
     {
       "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T23:11:45.280Z"
+  "completo_actualizado": "2026-12-19T23:42:44.827Z"
 }
