@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T04:55:21.301Z",
+  "actualizado": "2026-12-19T05:25:43.097Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
+      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
       "fuente": "La Tercera"
     },
     {
@@ -61,12 +61,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
-      "fuente": "Diario Financiero"
+      "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
-      "fuente": "EL PAÍS"
+      "titulo": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete: \"No hacemos cambios para cambiar el rumbo, es para ir más rápido\"",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T04:55:21.301Z"
+  "completo_actualizado": "2026-12-19T05:25:43.097Z"
 }
