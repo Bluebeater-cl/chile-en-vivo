@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-19T04:20:54.665Z",
+ "actualizado": "2026-12-19T05:57:04.051Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "02:45:46",
+   "lugar": "73 km al SO de Ollagüe",
+   "profundidad": "128 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398379.html",
+   "lat": -21.81,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "02:26:36",
+   "lugar": "34 km al E de San Pedro de Atacama",
+   "profundidad": "113 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398377.html",
+   "lat": -23.02,
+   "lon": -67.89
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "01:02:54",
    "lugar": "46 km al SO de Mina Collahuasi",
    "profundidad": "111 km",
@@ -24,22 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398366.html",
    "lat": -21.43,
    "lon": -71.83
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "00:11:33",
-   "lugar": "134 km al O de Constitución",
-   "profundidad": "10 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398364.html",
-   "lat": -35.1,
-   "lon": -73.86
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "02:45:46",
+   "lugar": "73 km al SO de Ollagüe",
+   "profundidad": "128 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398379.html",
+   "lat": -21.81,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "02:26:36",
+   "lugar": "34 km al E de San Pedro de Atacama",
+   "profundidad": "113 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398377.html",
+   "lat": -23.02,
+   "lon": -67.89
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "01:02:54",
    "lugar": "46 km al SO de Mina Collahuasi",
    "profundidad": "111 km",
@@ -59,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398366.html",
    "lat": -21.43,
    "lon": -71.83
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "00:11:33",
-   "lugar": "134 km al O de Constitución",
-   "profundidad": "10 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398364.html",
-   "lat": -35.1,
-   "lon": -73.86
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "23:59:19",
-   "lugar": "25 km al E de Vichuquén",
-   "profundidad": "47 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398360.html",
-   "lat": -34.8,
-   "lon": -71.74
   }
  ]
 }
