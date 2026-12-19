@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T12:05:26.116Z",
+  "actualizado": "2026-12-19T12:47:41.583Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
-      "fuente": "La Tercera"
+      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete: \"No hacemos cambios para cambiar el rumbo, es para ir más rápido\"",
-      "fuente": "Diario Financiero"
+      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -77,7 +77,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "titulo": "La rebelión contra Poduje en el Serviu: cronología de las acusaciones en su contra",
       "fuente": "El Mostrador"
     },
     {
@@ -85,15 +85,15 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Poduje rechaza imputaciones de querella por caso El Olivar y afirma que entregará a Fiscalía informes que respaldan su actuar",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Hombre muere baleado mientras atendía local comercial en Santiago: delincuentes habrían huido sin sustraer especies",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Del escenario global al terreno: las crisis humanitarias del año en 15 fotografías hechas por MSF",
+      "titulo": "\"Habían niños que no reconocían a sus padres\": Formalizan a parvularia acusada de drogar a seis menores con quetiapina en un jardín de Tiltil",
+      "fuente": "The Clinic"
+    },
+    {
+      "titulo": "Inés veía lo peor de Meta para que tú no lo vieras: terminó en tragedia y su familia busca justicia",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T12:05:26.116Z"
+  "completo_actualizado": "2026-12-19T12:47:41.583Z"
 }
