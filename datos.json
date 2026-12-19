@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T19:16:19.870Z",
+  "actualizado": "2026-12-19T19:47:44.950Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Schalper dice que los $550 mil millones anunciados por Kast para enfrentar el desempleo irán a un fondo",
       "fuente": "La Tercera"
     },
@@ -77,6 +73,10 @@
       "fuente": "Ejército de Chile"
     },
     {
+      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Bus impactó contra paradero: un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
       "fuente": "BioBioChile"
     },
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
+      "titulo": "Dos turistas extranjeros son detenidos por encender cocinillas en Torres del Paine",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
-      "fuente": "BBC"
-    },
-    {
-      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
-      "fuente": "La Tercera"
+      "titulo": "Jeringas, muestras de sangre y peces muertos en el río Tinguiririca: empresario Juan Sutil sale en defensa de Miguel Littin tras denuncia de contaminación",
+      "fuente": "The Clinic"
     },
     {
       "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T19:16:19.870Z"
+  "completo_actualizado": "2026-12-19T19:47:44.950Z"
 }
