@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T13:26:41.403Z",
+  "actualizado": "2026-12-19T13:58:59.036Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,16 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Nuevo derrame de material peligroso de Anglo American afecta a un afluente del río Mapocho",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "titulo": "Reportan nuevo derrame de Anglo American hacia el río San Francisco en Lo Barnechea: Sernageomin adelanta fiscalización",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -85,19 +85,19 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Hombre muere baleado mientras atendía local comercial en Santiago: delincuentes habrían huido sin sustraer especies",
-      "fuente": "Teletrece"
+      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Habían niños que no reconocían a sus padres\": Formalizan a parvularia acusada de drogar a seis menores con quetiapina en un jardín de Tiltil",
-      "fuente": "The Clinic"
+      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Inés veía lo peor de Meta para que tú no lo vieras: terminó en tragedia y su familia busca justicia",
+      "titulo": "Tus hijos quizá usan chatbots como confidentes, y no lo sabes: así lo muestra perturbadora campaña",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T13:26:41.403Z"
+  "completo_actualizado": "2026-12-19T13:58:59.036Z"
 }
