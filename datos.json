@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T06:41:25.354Z",
+  "actualizado": "2026-12-19T07:33:46.115Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,11 +57,11 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete: \"No hacemos cambios para cambiar el rumbo, es para ir más rápido\"",
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
       "fuente": "Diario Financiero"
     },
     {
@@ -85,20 +85,20 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
-      "fuente": "Infobae"
+      "titulo": "Tornado de Puerto Montt es recategorizado como EF1 con vientos entre 138 y 177 km/h",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Un persecutor regional y dos cercanos a Perivancich entre la terna para liderar la Fiscalía de Valparaíso",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Una época de crisis\": la disputa entre EEUU y China que amenaza con dejar a la ONU sin líder",
+      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
-      "fuente": "BioBioChile"
+      "titulo": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T06:41:25.354Z"
+  "completo_actualizado": "2026-12-19T07:33:46.115Z"
 }
