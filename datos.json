@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T02:18:20.678Z",
+  "actualizado": "2026-12-19T02:59:07.277Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete: \"No hacemos cambios para cambiar el rumbo, es para ir más rápido\"",
       "fuente": "Diario Financiero"
     },
     {
       "titulo": "Hasta 38 años de cárcel: condenan a siete funcionarios de Bomberos y Conaf por megaincendio de Valparaíso 2024",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Trump advirtió que algo \"muy dramático\" ocurrirá en Cuba y anunció nuevas sanciones contra La Habana",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Atacama: prevén temperaturas de hasta 35 °C",
       "fuente": "NOSTÁLGICA cl"
     },
     {
-      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
+      "titulo": "Donald Trump advierte que algo \"muy dramático\" sucederá en Cuba en dos años o antes",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T02:18:20.678Z"
+  "completo_actualizado": "2026-12-19T02:59:07.277Z"
 }
