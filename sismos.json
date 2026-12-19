@@ -1,8 +1,30 @@
 {
- "actualizado": "2026-12-19T15:17:03.701Z",
+ "actualizado": "2026-12-19T15:45:00.108Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
+  {
+   "fecha": "2026-12-19",
+   "hora": "12:19:28",
+   "lugar": "38 km al SO de Visviri",
+   "profundidad": "145 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398441.html",
+   "lat": -17.78,
+   "lon": -69.78
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "12:16:35",
+   "lugar": "79 km al SE de Socaire",
+   "profundidad": "199 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398440.html",
+   "lat": -24.12,
+   "lon": -67.37
+  },
   {
    "fecha": "2026-12-19",
    "hora": "11:57:55",
@@ -23,34 +45,34 @@
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398431.html",
    "lat": -32.25,
-   "lon": -71.68
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "11:41:28",
-   "lugar": "129 km al NO de Constitución",
-   "profundidad": "44 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398435.html",
-   "lat": -34.73,
-   "lon": -73.63
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "11:38:21",
-   "lugar": "20 km al SO de Pichidangui",
-   "profundidad": "31 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398429.html",
-   "lat": -32.26,
    "lon": -71.68
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "12:19:28",
+   "lugar": "38 km al SO de Visviri",
+   "profundidad": "145 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398441.html",
+   "lat": -17.78,
+   "lon": -69.78
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "12:16:35",
+   "lugar": "79 km al SE de Socaire",
+   "profundidad": "199 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398440.html",
+   "lat": -24.12,
+   "lon": -67.37
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "11:57:55",
    "lugar": "14 km al SO de Pichidangui",
    "profundidad": "37 km",
@@ -69,28 +91,6 @@
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398431.html",
    "lat": -32.25,
-   "lon": -71.68
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "11:41:28",
-   "lugar": "129 km al NO de Constitución",
-   "profundidad": "44 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398435.html",
-   "lat": -34.73,
-   "lon": -73.63
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "11:38:21",
-   "lugar": "20 km al SO de Pichidangui",
-   "profundidad": "31 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398429.html",
-   "lat": -32.26,
    "lon": -71.68
   }
  ]
