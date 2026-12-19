@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T11:43:14.340Z",
+ "actualizado": "2026-12-19T13:28:55.319Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "09:50:37",
+   "lugar": "11 km al NO de Chañaral",
+   "profundidad": "70 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398420.html",
+   "lat": -26.26,
+   "lon": -70.68
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "08:15:08",
    "lugar": "29 km al SE de Arica",
    "profundidad": "60 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398396.html",
    "lat": -24.29,
    "lon": -70.47
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "04:10:21",
-   "lugar": "40 km al NO de San Pedro de Atacama",
-   "profundidad": "113 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398393.html",
-   "lat": -22.68,
-   "lon": -68.5
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "09:50:37",
+   "lugar": "11 km al NO de Chañaral",
+   "profundidad": "70 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398420.html",
+   "lat": -26.26,
+   "lon": -70.68
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "08:15:08",
    "lugar": "29 km al SE de Arica",
    "profundidad": "60 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398396.html",
    "lat": -24.29,
    "lon": -70.47
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "04:10:21",
-   "lugar": "40 km al NO de San Pedro de Atacama",
-   "profundidad": "113 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398393.html",
-   "lat": -22.68,
-   "lon": -68.5
   }
  ]
 }
