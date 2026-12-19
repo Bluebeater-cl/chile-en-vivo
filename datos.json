@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T18:01:01.833Z",
+  "actualizado": "2026-12-19T18:33:53.676Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,47 +57,47 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
+      "titulo": "Schalper afirma que los $550 mil millones anunciados por Kast para enfrentar el desempleo irán a un fondo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "UDI escoge a Pía Margarit como reemplazo de Guillermo Ramírez en la Cámara Baja: ¿Quién es?",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Schalper asume entre sus primeros desafíos \"el temor al flagelo de la inteligencia artificial\"",
-      "fuente": "Cooperativa"
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Bus impactó contra paradero: un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Continúa combate aéreo y terrestre de incendio forestal en La Cruz: emergencia está contenida",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
       "fuente": "BBC"
     },
     {
-      "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Bus impactó contra paradero: Un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Solsticio de verano: ¿cuándo cambia la estación e Chile y por qué será el día más largo del año?",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Seis lesionados tras colisión frontal en Ruta del Itata: auto quedó destruido tras impacto con micro",
+      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Reportan que Estados Unidos inició una planificación militar de alto nivel para una posible operación en Cuba",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
+      "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T18:01:01.833Z"
+  "completo_actualizado": "2026-12-19T18:33:53.676Z"
 }
