@@ -1,56 +1,22 @@
 {
- "actualizado": "2026-12-19T02:28:40.275Z",
+ "actualizado": "2026-12-19T03:06:42.272Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-18",
- "sismos": [
-  {
-   "fecha": "2026-12-18",
-   "hora": "23:08:01",
-   "lugar": "93 km al NE de Socaire",
-   "profundidad": "237 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398356.html",
-   "lat": -23.17,
-   "lon": -67.1
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "22:27:29",
-   "lugar": "29 km al O de Santiago",
-   "profundidad": "57 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398349.html",
-   "lat": -33.51,
-   "lon": -70.96
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "21:17:52",
-   "lugar": "83 km al E de Socaire",
-   "profundidad": "235 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398343.html",
-   "lat": -23.88,
-   "lon": -67.14
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "20:58:00",
-   "lugar": "34 km al SO de Curicó",
-   "profundidad": "76 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398342.html",
-   "lat": -35.12,
-   "lon": -71.57
-  }
- ],
+ "hoy": "2026-12-19",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-18",
+   "hora": "23:59:19",
+   "lugar": "25 km al E de Vichuquén",
+   "profundidad": "47 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398360.html",
+   "lat": -34.8,
+   "lon": -71.74
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "23:08:01",
    "lugar": "93 km al NE de Socaire",
    "profundidad": "237 km",
@@ -81,17 +47,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398343.html",
    "lat": -23.88,
    "lon": -67.14
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "20:58:00",
-   "lugar": "34 km al SO de Curicó",
-   "profundidad": "76 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398342.html",
-   "lat": -35.12,
-   "lon": -71.57
   }
  ]
 }
