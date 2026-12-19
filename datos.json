@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T17:02:10.285Z",
+  "actualizado": "2026-12-19T17:32:14.308Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,16 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Nuevo derrame de Anglo American al río San Francisco: SMA pide autorización judicial para paralizar Los Bronces",
+      "titulo": "Nuevo derrame al Mapocho: SMA da giro y pide paralizar Los Bronces de Anglo American",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
+      "titulo": "Schalper asume entre sus primeros desafíos \"el temor al flagelo de la inteligencia artificial\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -77,20 +77,20 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Solsticio de verano: ¿cuándo cambia la estación e Chile y por qué será el día más largo del año?",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Seis lesionados tras colisión frontal en Ruta del Itata: auto quedó destruido tras impacto con micro",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Podría dar hasta $100 mil: Presidente Kast anuncia nuevo bono por hijo",
-      "fuente": "24horas"
+      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
       "fuente": "Infobae"
-    },
-    {
-      "titulo": "La rebelión contra Poduje en el Serviu: Cronología de las presiones para modificar informes técnicos",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Reportan que Estados Unidos inició una planificación militar de alto nivel para una posible operación en Cuba",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T17:02:10.284Z"
+  "completo_actualizado": "2026-12-19T17:32:14.307Z"
 }
