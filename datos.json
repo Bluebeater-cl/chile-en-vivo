@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:45:46.090Z",
+  "actualizado": "2026-12-19T23:11:45.280Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Ministro Schalper: \"lo único que da estabilidad en el tiempo es que las personas encuentren trabajo\"",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Bus impactó contra caseta: un muerto y al menos 12 heridos tras colisión múltiple en Ruta Lo Orozco",
       "fuente": "BioBioChile"
     },
@@ -73,31 +77,27 @@
       "fuente": "Ejército de Chile"
     },
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
+      "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
       "fuente": "Infobae"
     },
     {
-      "titulo": "Continúa combate aéreo y terrestre de incendio forestal en La Cruz: emergencia está contenida",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "¿En qué quedamos? Schalper matiza anuncio de Kast de $550 mil millones para subsidios al empleo",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Las 2 opciones que Eisenkot planea dar a Hamás",
-      "fuente": "Enlace Judío"
+      "titulo": "Hamás acusa a Eisenkot de despreciar acuerdo de alto el fuego y exige cumplir primera fase",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cientos de manifestantes pro-Netanyahu acorralan en su casa al presidente del parlamento de Israel",
+      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T22:45:46.090Z"
+  "completo_actualizado": "2026-12-19T23:11:45.280Z"
 }
