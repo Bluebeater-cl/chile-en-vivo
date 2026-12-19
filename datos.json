@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T14:27:31.848Z",
+  "actualizado": "2026-12-19T14:58:36.678Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,16 +65,20 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Schalper asume entre sus primeros desafíos \"el temor al flagelo de la inteligencia artificial\"",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
       "fuente": "BBC"
     },
     {
-      "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
-      "fuente": "BioBioChile"
+      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Trump advirtió que algo \"muy dramático\" ocurrirá en Cuba y anunció nuevas sanciones contra La Habana",
-      "fuente": "Cooperativa"
+      "titulo": "Continúa combate aéreo y terrestre de incendio forestal en La Cruz: emergencia está contenida",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "La rebelión contra Poduje en el Serviu: Cronología de las presiones para modificar informes técnicos",
@@ -89,15 +93,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Estaba atendiendo un almacén: asesinan a joven de 23 años en Santiago Centro",
-      "fuente": "ADN Radio"
+      "titulo": "Reportan que Estados Unidos inició una planificación militar de alto nivel para una posible operación en Cuba",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El restaurante de Inglaterra donde aprendieron a cocinar como chilenos sin serlo",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T14:27:31.847Z"
+  "completo_actualizado": "2026-12-19T14:58:36.678Z"
 }
