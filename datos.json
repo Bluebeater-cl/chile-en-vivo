@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T02:59:07.277Z",
+  "actualizado": "2026-12-19T03:35:15.096Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,10 +53,6 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
       "fuente": "La Tercera"
     },
@@ -65,23 +61,27 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Kast anuncia proyecto de nuevo bono por hijo de hasta $100 mil en caso de padres cesantes",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: SMA formula cargos a Anglo American por obstaculizar fiscalización, pero minera insiste que informó a tiempo",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Kast reordena equipo económico y suma a Schalper y Ramírez en cuarto ajuste de gabinete: \"No hacemos cambios para cambiar el rumbo, es para ir más rápido\"",
-      "fuente": "Diario Financiero"
+      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Hasta 38 años de cárcel: condenan a siete funcionarios de Bomberos y Conaf por megaincendio de Valparaíso 2024",
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Trump advirtió que algo \"muy dramático\" ocurrirá en Cuba y anunció nuevas sanciones contra La Habana",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
       "fuente": "Infobae"
     },
     {
-      "titulo": "Alerta Roja en La Cruz por incendio forestal descontrolado que amenaza viviendas: se ordenó evacuación",
+      "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Atacama: prevén temperaturas de hasta 35 °C",
-      "fuente": "NOSTÁLGICA cl"
-    },
-    {
-      "titulo": "Donald Trump advierte que algo \"muy dramático\" sucederá en Cuba en dos años o antes",
-      "fuente": "BioBioChile"
+      "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T02:59:07.277Z"
+  "completo_actualizado": "2026-12-19T03:35:15.096Z"
 }
