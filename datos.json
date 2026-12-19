@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T12:47:41.583Z",
+  "actualizado": "2026-12-19T13:26:41.403Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "Nuevo derrame de material peligroso de Anglo American afecta a un afluente del río Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
       "fuente": "La Tercera"
     },
@@ -61,23 +65,19 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
       "fuente": "BBC"
-    },
-    {
-      "titulo": "Trump advirtió que algo \"muy dramático\" ocurrirá en Cuba y anunció nuevas sanciones contra La Habana",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "Alerta Roja en La Cruz: incendio forestal deja 4 estructuras dañadas y obliga a decretar evacuación",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La rebelión contra Poduje en el Serviu: cronología de las acusaciones en su contra",
+      "titulo": "Trump advirtió que algo \"muy dramático\" ocurrirá en Cuba y anunció nuevas sanciones contra La Habana",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "La rebelión contra Poduje en el Serviu: Cronología de las presiones para modificar informes técnicos",
       "fuente": "El Mostrador"
     },
     {
@@ -93,11 +93,11 @@
       "fuente": "The Clinic"
     },
     {
-      "titulo": "Inés veía lo peor de Meta para que tú no lo vieras: terminó en tragedia y su familia busca justicia",
+      "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+      "titulo": "Inés veía lo peor de Meta para que tú no lo vieras: terminó en tragedia y su familia busca justicia",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T12:47:41.583Z"
+  "completo_actualizado": "2026-12-19T13:26:41.403Z"
 }
