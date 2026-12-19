@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T07:21:52.486Z",
+ "actualizado": "2026-12-19T08:02:14.638Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "04:31:47",
+   "lugar": "7 km al SE de Caleta El Cobre",
+   "profundidad": "56 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398396.html",
+   "lat": -24.29,
+   "lon": -70.47
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "04:10:21",
    "lugar": "40 km al NO de San Pedro de Atacama",
    "profundidad": "113 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398379.html",
    "lat": -21.81,
    "lon": -68.58
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "02:26:36",
-   "lugar": "34 km al E de San Pedro de Atacama",
-   "profundidad": "113 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398377.html",
-   "lat": -23.02,
-   "lon": -67.89
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "04:31:47",
+   "lugar": "7 km al SE de Caleta El Cobre",
+   "profundidad": "56 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398396.html",
+   "lat": -24.29,
+   "lon": -70.47
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "04:10:21",
    "lugar": "40 km al NO de San Pedro de Atacama",
    "profundidad": "113 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398379.html",
    "lat": -21.81,
    "lon": -68.58
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "02:26:36",
-   "lugar": "34 km al E de San Pedro de Atacama",
-   "profundidad": "113 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398377.html",
-   "lat": -23.02,
-   "lon": -67.89
   }
  ]
 }
