@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T23:33:11.653Z",
+ "actualizado": "2026-12-19T23:55:51.905Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "20:31:34",
+   "lugar": "47 km al SO de Ollagüe",
+   "profundidad": "129 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398517.html",
+   "lat": -21.55,
+   "lon": -68.54
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "20:13:06",
    "lugar": "18 km al SO de Pichidangui",
    "profundidad": "29 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398490.html",
    "lat": -23.74,
    "lon": -67.3
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "17:06:08",
-   "lugar": "62 km al NE de Alto del Carmen",
-   "profundidad": "103 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398489.html",
-   "lat": -28.43,
-   "lon": -69.97
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "20:31:34",
+   "lugar": "47 km al SO de Ollagüe",
+   "profundidad": "129 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398517.html",
+   "lat": -21.55,
+   "lon": -68.54
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "20:13:06",
    "lugar": "18 km al SO de Pichidangui",
    "profundidad": "29 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398490.html",
    "lat": -23.74,
    "lon": -67.3
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "17:06:08",
-   "lugar": "62 km al NE de Alto del Carmen",
-   "profundidad": "103 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398489.html",
-   "lat": -28.43,
-   "lon": -69.97
   }
  ]
 }
