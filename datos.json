@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T17:32:14.308Z",
+  "actualizado": "2026-12-19T18:01:01.833Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "UDI escoge a Pía Margarit como reemplazo de Guillermo Ramírez en la Cámara Baja: ¿Quién es?",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "Schalper asume entre sus primeros desafíos \"el temor al flagelo de la inteligencia artificial\"",
       "fuente": "Cooperativa"
     },
@@ -73,31 +77,27 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
-      "fuente": "La Tercera"
+      "titulo": "Bus impactó contra paradero: Un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Solsticio de verano: ¿cuándo cambia la estación e Chile y por qué será el día más largo del año?",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Seis lesionados tras colisión frontal en Ruta del Itata: auto quedó destruido tras impacto con micro",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
+      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
-      "fuente": "Infobae"
+      "titulo": "Seis lesionados tras colisión frontal en Ruta del Itata: auto quedó destruido tras impacto con micro",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Reportan que Estados Unidos inició una planificación militar de alto nivel para una posible operación en Cuba",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tus hijos quizá usan chatbots como confidentes, y no lo sabes: así lo muestra perturbadora campaña",
+      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T17:32:14.307Z"
+  "completo_actualizado": "2026-12-19T18:01:01.833Z"
 }
