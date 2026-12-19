@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T18:33:53.676Z",
+  "actualizado": "2026-12-19T19:16:19.870Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Schalper afirma que los $550 mil millones anunciados por Kast para enfrentar el desempleo irán a un fondo",
+      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
-      "fuente": "EL PAÍS"
+      "titulo": "Schalper dice que los $550 mil millones anunciados por Kast para enfrentar el desempleo irán a un fondo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "UDI escoge a Pía Margarit como reemplazo de Guillermo Ramírez en la Cámara Baja: ¿Quién es?",
@@ -73,8 +73,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
-      "fuente": "La Tercera"
+      "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
+      "fuente": "Ejército de Chile"
     },
     {
       "titulo": "Bus impactó contra paradero: un muerto y al menos 4 heridos tras colisión frontal en Ruta Lo Orozco",
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
-      "fuente": "BBC"
-    },
-    {
       "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
-      "fuente": "BioBioChile"
+      "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+      "fuente": "BBC"
     },
     {
-      "titulo": "Entre lágrimas y largas pausas: así pidió perdón Luigi Mangione a la familia del hombre que asesinó",
+      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T18:33:53.676Z"
+  "completo_actualizado": "2026-12-19T19:16:19.870Z"
 }
