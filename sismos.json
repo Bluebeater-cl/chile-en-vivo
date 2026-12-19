@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-19T22:42:48.097Z",
+ "actualizado": "2026-12-19T23:33:11.653Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "20:13:06",
+   "lugar": "18 km al SO de Pichidangui",
+   "profundidad": "29 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398514.html",
+   "lat": -32.26,
+   "lon": -71.66
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "19:09:51",
    "lugar": "6 km al NO de Antuco",
    "profundidad": "129 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398489.html",
    "lat": -28.43,
    "lon": -69.97
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "17:01:31",
-   "lugar": "78 km al N de Calama",
-   "profundidad": "107 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html",
-   "lat": -21.79,
-   "lon": -68.75
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "20:13:06",
+   "lugar": "18 km al SO de Pichidangui",
+   "profundidad": "29 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398514.html",
+   "lat": -32.26,
+   "lon": -71.66
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "19:09:51",
    "lugar": "6 km al NO de Antuco",
    "profundidad": "129 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398489.html",
    "lat": -28.43,
    "lon": -69.97
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "17:01:31",
-   "lugar": "78 km al N de Calama",
-   "profundidad": "107 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html",
-   "lat": -21.79,
-   "lon": -68.75
   }
  ]
 }
