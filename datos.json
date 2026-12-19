@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T09:27:33.387Z",
+  "actualizado": "2026-12-19T10:00:48.699Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Llegada de Schalper al gabinete propina golpe al Partido Republicano y fuerza a Kast a negar un “cambio de rumbo”",
+      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
       "fuente": "La Tercera"
     },
     {
@@ -61,8 +61,8 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
+      "titulo": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "De militante DC a ministra de Bachelet y ahora de Kast: el poder de Ximena Rincón y su viraje a la derecha",
@@ -89,8 +89,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
-      "fuente": "Infobae"
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T09:27:33.387Z"
+  "completo_actualizado": "2026-12-19T10:00:48.699Z"
 }
