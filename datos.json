@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T23:54:46.130Z",
+  "actualizado": "2026-12-19T00:32:40.965Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -65,6 +65,10 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Un tornado arrasó con más de 80 casas en el sur de Chile: hay tres heridos",
       "fuente": "Infobae"
     },
@@ -73,32 +77,28 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "¿Primeros choques con Quiroz? Schalper evita asumir meta de desempleo y Kast ordena más recursos",
-      "fuente": "El Mostrador"
+      "titulo": "Expulsan del país a 52 extranjeros a través de buses: la mayoría ingresó por pasos no habilitados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Familiares de repartidor ejecutaron atraco: Carabineros detiene a ocho personas por falso asalto a furgón con cigarros",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Expulsan del país a 52 extranjeros a través de buses: la mayoría ingresó por pasos no habilitados",
-      "fuente": "La Tercera"
+      "titulo": "Recuperan 39 vehículos robados en Chile y trasladados a Bolivia: dueños viajaron a recuperarlos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Se le abonó tiempo que estuvo detenido en Argentina: Agustín O’Ryan ingresa a cumplir condena por violación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Minvu busca acelerar 385 proyectos para impulsar el empleo y reactivar el sector de la construcción",
+      "titulo": "EEUU habría puesto en marcha plan militar de alto nivel para posible operación contra Cuba, según CNN",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Una época de crisis\": la disputa entre EEUU y China que amenaza con dejar a la ONU sin líder",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Condenan a Luigi Mangione a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
-      "fuente": "BioBioChile"
+      "titulo": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-18T23:54:46.130Z"
+  "completo_actualizado": "2026-12-19T00:32:40.965Z"
 }
