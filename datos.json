@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T22:01:58.519Z",
+  "actualizado": "2026-12-20T22:48:04.852Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Orrego califica derrames de Anglo American como “un crimen de lesa humanidad” y apunta al Gobierno",
-      "fuente": "El Mostrador"
+      "titulo": "SNA pide a Anglo American asumir su responsabilidad ante emergencia agrícola por el Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Senador Juan Luis Castro y caso Firmas: “Yo hice uso en su minuto de un instrumento legítimo”",
@@ -73,20 +77,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Dueño de joyería enfrentó a tres encapuchados y frustró asalto en pleno centro de Viña del Mar",
+      "titulo": "Meteorología emite aviso por posible formación de nubes con características tornádicas en cuatro regiones del sur",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Femicidio en Coyhaique: hombre apuñaló a su pareja, se enfrentó a carabineros y terminó baleado",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Investigan robo con violación contra adulto mayor en Viña del Mar: imputado se dio a la fuga",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "A días del tornado en Puerto Montt: emiten aviso por posible formación de nubes tornádicas en el sur",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Femicidio en Coyhaique: hombre apuñaló a su pareja, se enfrentó a carabineros y terminó baleado",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T22:01:58.519Z"
+  "completo_actualizado": "2026-12-20T22:48:04.851Z"
 }
