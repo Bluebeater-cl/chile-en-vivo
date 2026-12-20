@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T02:14:53.857Z",
-  "semanal_actualizado": "2026-12-14T02:44:03.124Z",
+  "actualizado": "2026-12-20T02:55:21.040Z",
+  "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
       "id": "poblacion",
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "SMA ordena paralizar por 10 días la faena Los Bronces tras nuevo derrame: Anglo American acata medida “de manera inmediata”",
-      "fuente": "La Tercera"
+      "titulo": "Aguas Andinas descarta afectación del agua potable tras nuevo derrame tóxico de Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
@@ -69,8 +69,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ministro Schalper: \"lo único que da estabilidad en el tiempo es que las personas encuentren trabajo\"",
-      "fuente": "BioBioChile"
+      "titulo": "Tras pacto con Taiwán, China exige a Japón que \"deje de cruzar la línea\" y cese sus desafíos",
+      "fuente": "DW.com"
     },
     {
       "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
@@ -89,32 +89,32 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Solsticio de verano: ¿cuándo cambia la estación en Chile y por qué será el día más largo del año?",
+      "titulo": "BBC destaca aniquilación de los selk’nam de Tierra del Fuego y la lucha para reconocer que aun existen",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Demócratas dicen que Gobierno de EE.UU. avaló venta de armas a Israel por más de USD 6 mil millones",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Autoridades cifran en 73.000 los participantes en las manifestaciones en Francia",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Tras pacto con Taiwán, China exige a Japón que \"deje de cruzar la línea\" y cese sus desafíos",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
     "1": {
       "comida": [
         {
-          "nombre": "Mercado Centenario",
-          "detalle": "cocina y Viveres"
+          "nombre": "Nomadesert",
+          "detalle": "café · Eleuterio Ramirez"
         },
         {
-          "nombre": "Monorganiko",
-          "detalle": "helados, pasteles"
+          "nombre": "Pampa Pizza",
+          "detalle": "pizzas"
         },
         {
-          "nombre": "Muselina",
-          "detalle": "café"
+          "nombre": "Parrilla el Asador",
+          "detalle": "argentina"
         }
       ],
       "bencina": {
@@ -133,16 +133,16 @@
     "2": {
       "comida": [
         {
-          "nombre": "Boa Brasa",
-          "detalle": "hamburguesas, parrilla"
+          "nombre": "El Nuevo Arriero",
+          "detalle": "cocina peruana · Avenida Bernardo O'Higgins"
         },
         {
-          "nombre": "Donde Mauro",
-          "detalle": "cocina peruana · Galleguillos Lorca"
+          "nombre": "El Tata",
+          "detalle": "hamburguesas, hot dog · Talca"
         },
         {
-          "nombre": "El Horno de Barro",
-          "detalle": "cocina regional · Orella"
+          "nombre": "Fuente De Soda El Maná",
+          "detalle": "hamburguesas, hot dog · Galleguillos Lorca"
         }
       ],
       "bencina": {
@@ -161,16 +161,16 @@
     "3": {
       "comida": [
         {
-          "nombre": "Il Giardino",
-          "detalle": "italiana · Rancagua"
+          "nombre": "Okasama",
+          "detalle": "japonesa · Bernardo O'Higgins"
         },
         {
-          "nombre": "Liberata Emporio",
-          "detalle": "cocina regional · Atacama"
+          "nombre": "Sabor peruano",
+          "detalle": "cocina peruana"
         },
         {
-          "nombre": "Luz",
-          "detalle": "internacional · Los Carrera"
+          "nombre": "Silvy George",
+          "detalle": "café, cocina regional · Maipú"
         }
       ],
       "bencina": {
@@ -189,16 +189,16 @@
     "4": {
       "comida": [
         {
-          "nombre": "El Bandito",
-          "detalle": "cocina local"
+          "nombre": "La Parrilla de Don Humberto",
+          "detalle": "parrilla · Libertador Bernardo O'Higgins"
         },
         {
-          "nombre": "Hug Cocina y Color",
-          "detalle": "japonesa, pescados y mariscos"
+          "nombre": "Los Balcones de Ruth",
+          "detalle": "cocina regional · José Ignacio Cienfuegos"
         },
         {
-          "nombre": "Kcomo Express",
-          "detalle": "cocina local"
+          "nombre": "Solo Brasas",
+          "detalle": "parrilla"
         }
       ],
       "bencina": {
@@ -217,16 +217,16 @@
     "5": {
       "comida": [
         {
-          "nombre": "Café del Pintor",
-          "detalle": "cocina regional · Urriola"
+          "nombre": "Café Restaurant Mito",
+          "detalle": "cocina local, pescados y mariscos"
         },
         {
-          "nombre": "Café Journal",
-          "detalle": "café, cocina local · Cochrane"
+          "nombre": "Casino Donde Juanita",
+          "detalle": "cocina local · Melgarejo"
         },
         {
-          "nombre": "Café Peru",
-          "detalle": "sándwiches, pizzas"
+          "nombre": "Casino Sarita",
+          "detalle": "cocina local · Melgarejo"
         }
       ],
       "bencina": {
@@ -245,16 +245,16 @@
     "6": {
       "comida": [
         {
-          "nombre": "Comedor popular",
-          "detalle": "noodles, cocina regional · Oficiales Gamero"
+          "nombre": "Avenida 64",
+          "detalle": "hamburguesas, fish and chips · Paseo Peatonal"
         },
         {
-          "nombre": "El Viejo Rancagua",
-          "detalle": "cocina local · Paseo Peatonal del Estado"
+          "nombre": "Café Campos",
+          "detalle": "breakfast, café · Teniente José y Manuel Camp"
         },
         {
-          "nombre": "Feroz",
-          "detalle": "parrilla, salad"
+          "nombre": "Casino del MOP",
+          "detalle": "cocina local"
         }
       ],
       "bencina": {
@@ -273,16 +273,16 @@
     "7": {
       "comida": [
         {
-          "nombre": "Mozzafiato",
-          "detalle": "café, helados · Avenida Colín"
+          "nombre": "Cafetería Riquíssimo",
+          "detalle": "cocina regional · 2 Oriente"
         },
         {
-          "nombre": "Napoles",
-          "detalle": "pizzas"
+          "nombre": "El Chilote",
+          "detalle": "fish and chips, pescados y mariscos · Avenida"
         },
         {
-          "nombre": "Rossini",
-          "detalle": "sándwiches · 1 Norte"
+          "nombre": "Estrella Oriental",
+          "detalle": "china · Calle 2 Norte"
         }
       ],
       "bencina": {
@@ -301,16 +301,16 @@
     "8": {
       "comida": [
         {
-          "nombre": "Fina Estampa",
-          "detalle": "cocina peruana"
+          "nombre": "Pizzería Gass",
+          "detalle": "pizzas, breakfast · Orompello"
         },
         {
-          "nombre": "La Parrilla.com",
-          "detalle": "cocina regional · Bandera"
+          "nombre": "Rincón Marino",
+          "detalle": "pescados y mariscos · Colo Colo"
         },
         {
-          "nombre": "La picá de Pedro",
-          "detalle": "cocina regional, parrilla · Rengo"
+          "nombre": "Faro Belén",
+          "detalle": "pescados y mariscos · Manuel Bulnes"
         }
       ],
       "bencina": {
@@ -329,16 +329,16 @@
     "9": {
       "comida": [
         {
-          "nombre": "Hotel Bayern",
-          "detalle": "cocina regional · Arturo Prat"
+          "nombre": "La comida municipal",
+          "detalle": "cocina local"
         },
         {
-          "nombre": "Imperio Peruano",
+          "nombre": "La Pampa",
+          "detalle": "parrilla"
+        },
+        {
+          "nombre": "Mistura Limeña",
           "detalle": "cocina peruana"
-        },
-        {
-          "nombre": "La campesina",
-          "detalle": "breakfast, parrilla · Miraflores"
         }
       ],
       "bencina": {
@@ -357,16 +357,16 @@
     "10": {
       "comida": [
         {
-          "nombre": "Cocinería Rossy",
-          "detalle": "pescados, cocina regional"
+          "nombre": "Recomiendo Cortes",
+          "detalle": "parrilla · Guillermo Gallardo"
         },
         {
-          "nombre": "El Fogón de Pepe",
-          "detalle": "parrilla · Rengifo"
+          "nombre": "Sabor Peruano",
+          "detalle": "cocina peruana, pescados · Baquedano"
         },
         {
-          "nombre": "La Picá del Capitán",
-          "detalle": "cocina local · Constitución"
+          "nombre": "Betta's",
+          "detalle": "pescados y mariscos, cocina regional · Avenid"
         }
       ],
       "bencina": {
@@ -385,16 +385,16 @@
     "11": {
       "comida": [
         {
-          "nombre": "Fogón Patagón",
-          "detalle": "cocina local · 21 de Mayo"
+          "nombre": "La consentida",
+          "detalle": "cocina local · Arturo Prat"
         },
         {
-          "nombre": "Fogón Puesto Viejo",
-          "detalle": "parrilla, parrilla · Arturo Prat"
+          "nombre": "Lito Restaurant",
+          "detalle": "pescados y mariscos, friture · Lautaro"
         },
         {
-          "nombre": "Kalu",
-          "detalle": "parrilla"
+          "nombre": "Pachamamate Casa de Eventos",
+          "detalle": "cocina regional · Almendros"
         }
       ],
       "bencina": {
@@ -413,16 +413,16 @@
     "12": {
       "comida": [
         {
-          "nombre": "Donde Mariano",
+          "nombre": "Hotel Savoy",
+          "detalle": "cocina regional · José Menéndez"
+        },
+        {
+          "nombre": "Jekus",
           "detalle": "cocina regional"
         },
         {
-          "nombre": "El \"Mercado Chilote\"",
-          "detalle": "cocina regional"
-        },
-        {
-          "nombre": "El Mercado",
-          "detalle": "cocina local · Mejicana"
+          "nombre": "La Esquina Del Sandwich",
+          "detalle": "sándwiches, cocina local · Avenida España"
         }
       ],
       "bencina": {
@@ -441,16 +441,16 @@
     "13": {
       "comida": [
         {
-          "nombre": "Paraiso Marino II",
-          "detalle": "cocina peruana · Avenida Almirante Blanco Enc"
-        },
-        {
-          "nombre": "Portada del Sol Restaurant Peruano",
-          "detalle": "cocina peruana · Avenida Santa Rosa"
-        },
-        {
-          "nombre": "Rancho",
+          "nombre": "Casino Central",
           "detalle": "cocina regional"
+        },
+        {
+          "nombre": "Chen Lon",
+          "detalle": "china, cocina regional"
+        },
+        {
+          "nombre": "Chilenazo",
+          "detalle": "parrilla · Libertad"
         }
       ],
       "bencina": {
@@ -469,16 +469,16 @@
     "14": {
       "comida": [
         {
-          "nombre": "El Rey del Marisco",
-          "detalle": "pescados, pescados y mariscos"
+          "nombre": "La Parrilla de Thor",
+          "detalle": "parrilla · Avenida Arturo Prat"
         },
         {
-          "nombre": "Entre Mar y Tierra",
-          "detalle": "cocina regional, pescados y mariscos · Carlos"
+          "nombre": "La Última Frontera",
+          "detalle": "sándwiches, cocina regional · Los Tilos"
         },
         {
-          "nombre": "Fogón del Leñador",
-          "detalle": "cocina regional, parrilla · Avenida Los Roble"
+          "nombre": "La Valdiviana",
+          "detalle": "cocina regional · Errázuriz"
         }
       ],
       "bencina": {
@@ -497,16 +497,16 @@
     "15": {
       "comida": [
         {
-          "nombre": "El Ganguita",
-          "detalle": "cocina regional"
-        },
-        {
-          "nombre": "Jaimito",
+          "nombre": "Nuevo Horizonte",
           "detalle": "cocina peruana"
         },
         {
-          "nombre": "Mata-Rangi",
-          "detalle": "pescados, pescados y mariscos"
+          "nombre": "Pantoja",
+          "detalle": "cocina regional"
+        },
+        {
+          "nombre": "Rayú",
+          "detalle": "cocina regional"
         }
       ],
       "bencina": {
@@ -525,16 +525,16 @@
     "16": {
       "comida": [
         {
-          "nombre": "Bangó",
-          "detalle": "pizzas · Avenida Paul Harris"
+          "nombre": "El Talquino",
+          "detalle": "hot dog · Avenida Argentina"
         },
         {
-          "nombre": "Café Alma Ata",
-          "detalle": "café, breakfast · Arauco"
+          "nombre": "Ficus Restaurant",
+          "detalle": "parrilla · Rosas"
         },
         {
-          "nombre": "Café Antonjitos",
-          "detalle": "café"
+          "nombre": "Kuranepe",
+          "detalle": "pescados y mariscos"
         }
       ],
       "bencina": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T02:14:53.856Z"
+  "completo_actualizado": "2026-12-20T02:55:21.040Z"
 }
