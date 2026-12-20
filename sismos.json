@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-20T10:06:49.711Z",
+ "actualizado": "2026-12-20T11:01:31.846Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-20",
  "sismos": [
   {
    "fecha": "2026-12-20",
+   "hora": "07:48:47",
+   "lugar": "68 km al SO de Punta de Choros",
+   "profundidad": "25 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398600.html",
+   "lat": -29.7,
+   "lon": -71.94
+  },
+  {
+   "fecha": "2026-12-20",
    "hora": "06:38:50",
    "lugar": "17 km al S de Carrizal Bajo",
    "profundidad": "39 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398573.html",
    "lat": -21.13,
    "lon": -69.01
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "02:41:20",
-   "lugar": "7 km al NO de Pichidangui",
-   "profundidad": "60 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398561.html",
-   "lat": -32.08,
-   "lon": -71.57
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-20",
+   "hora": "07:48:47",
+   "lugar": "68 km al SO de Punta de Choros",
+   "profundidad": "25 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398600.html",
+   "lat": -29.7,
+   "lon": -71.94
+  },
+  {
+   "fecha": "2026-12-20",
    "hora": "06:38:50",
    "lugar": "17 km al S de Carrizal Bajo",
    "profundidad": "39 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398573.html",
    "lat": -21.13,
    "lon": -69.01
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "02:41:20",
-   "lugar": "7 km al NO de Pichidangui",
-   "profundidad": "60 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398561.html",
-   "lat": -32.08,
-   "lon": -71.57
   }
  ]
 }
