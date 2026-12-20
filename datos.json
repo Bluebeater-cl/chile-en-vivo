@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T05:58:03.221Z",
+  "actualizado": "2026-12-20T06:42:04.782Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno decreta emergencia agrícola y cursa tercer sumario sanitario a Los Bronces por derrames",
+      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
-      "fuente": "El Mostrador"
+      "titulo": "Kast decreta la alerta sanitaria en Santiago por un derrame en el río Mapocho de “extrema gravedad”",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -69,12 +69,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tras su viaje a Venezuela: La Roja sub 20 citó a Gedeón Díaz",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Tras su viaje a Venezuela: La Roja sub 20 citó a Gedeón Díaz",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
@@ -89,8 +89,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
-      "fuente": "La Tercera"
+      "titulo": "Dirigente deportivo y padre de familia: quién era la víctima fatal del choque múltiple en Lo Orozco",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Cientos de manifestantes pro-Netanyahu acorralan en su casa al presidente del parlamento de Israel",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T05:58:03.221Z"
+  "completo_actualizado": "2026-12-20T06:42:04.782Z"
 }
