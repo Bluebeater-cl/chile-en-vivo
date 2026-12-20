@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-20T01:47:07.423Z",
+ "actualizado": "2026-12-20T02:19:56.731Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-19",
  "sismos": [
   {
    "fecha": "2026-12-19",
+   "hora": "23:13:01",
+   "lugar": "27 km al O de Socaire",
+   "profundidad": "119 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398538.html",
+   "lat": -23.67,
+   "lon": -68.14
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "23:08:33",
+   "lugar": "71 km al O de San Antonio de los Cobres",
+   "profundidad": "188 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398536.html",
+   "lat": -24.19,
+   "lon": -67.02
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "22:39:39",
    "lugar": "57 km al SO de Ollagüe",
    "profundidad": "135 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398525.html",
    "lat": -32.99,
    "lon": -70.31
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "20:31:34",
-   "lugar": "47 km al SO de Ollagüe",
-   "profundidad": "129 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398517.html",
-   "lat": -21.55,
-   "lon": -68.54
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "20:13:06",
-   "lugar": "18 km al SO de Pichidangui",
-   "profundidad": "29 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398514.html",
-   "lat": -32.26,
-   "lon": -71.66
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-19",
+   "hora": "23:13:01",
+   "lugar": "27 km al O de Socaire",
+   "profundidad": "119 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398538.html",
+   "lat": -23.67,
+   "lon": -68.14
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "23:08:33",
+   "lugar": "71 km al O de San Antonio de los Cobres",
+   "profundidad": "188 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398536.html",
+   "lat": -24.19,
+   "lon": -67.02
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "22:39:39",
    "lugar": "57 km al SO de Ollagüe",
    "profundidad": "135 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398525.html",
    "lat": -32.99,
    "lon": -70.31
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "20:31:34",
-   "lugar": "47 km al SO de Ollagüe",
-   "profundidad": "129 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398517.html",
-   "lat": -21.55,
-   "lon": -68.54
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "20:13:06",
-   "lugar": "18 km al SO de Pichidangui",
-   "profundidad": "29 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398514.html",
-   "lat": -32.26,
-   "lon": -71.66
   }
  ]
 }
