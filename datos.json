@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T10:37:13.212Z",
+  "actualizado": "2026-12-20T11:05:25.072Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno decreta emergencia agrícola y cursa tercer sumario sanitario a Los Bronces por derrames",
+      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
-      "fuente": "El Mostrador"
+      "titulo": "Kast decreta la alerta sanitaria en Santiago por un derrame en el río Mapocho de “extrema gravedad”",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -77,11 +77,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Dirigente deportivo y padre de familia: quién era la víctima fatal del choque múltiple en Lo Orozco",
+      "titulo": "Exjefe de la PDI de Cañete sufre tercer atentado incendiario: ya le han quemado siete viviendas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
+      "titulo": "Dirigente deportivo y padre de familia: quién era la víctima fatal del choque múltiple en Lo Orozco",
       "fuente": "BioBioChile"
     },
     {
@@ -89,7 +89,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Solsticio de verano: ¿cuándo cambia la estación en Chile y por qué será el día más largo del año?",
+      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T10:37:13.212Z"
+  "completo_actualizado": "2026-12-20T11:05:25.072Z"
 }
