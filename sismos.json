@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-20T04:09:30.514Z",
+ "actualizado": "2026-12-20T05:46:09.550Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-20",
  "sismos": [
+  {
+   "fecha": "2026-12-20",
+   "hora": "02:09:13",
+   "lugar": "93 km al NE de Socaire",
+   "profundidad": "235 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398559.html",
+   "lat": -23.12,
+   "lon": -67.14
+  },
   {
    "fecha": "2026-12-20",
    "hora": "00:19:26",
@@ -16,6 +27,17 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-20",
+   "hora": "02:09:13",
+   "lugar": "93 km al NE de Socaire",
+   "profundidad": "235 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398559.html",
+   "lat": -23.12,
+   "lon": -67.14
+  },
   {
    "fecha": "2026-12-20",
    "hora": "00:19:26",
@@ -48,17 +70,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398542.html",
    "lat": -22.08,
    "lon": -68.6
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "23:17:19",
-   "lugar": "25 km al SO de Tacna",
-   "profundidad": "70 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398540.html",
-   "lat": -18.19,
-   "lon": -70.41
   }
  ]
 }
