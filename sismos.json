@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-20T05:46:09.550Z",
+ "actualizado": "2026-12-20T06:15:43.315Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-20",
  "sismos": [
+  {
+   "fecha": "2026-12-20",
+   "hora": "02:41:20",
+   "lugar": "7 km al NO de Pichidangui",
+   "profundidad": "60 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398561.html",
+   "lat": -32.08,
+   "lon": -71.57
+  },
   {
    "fecha": "2026-12-20",
    "hora": "02:09:13",
@@ -27,6 +38,17 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-20",
+   "hora": "02:41:20",
+   "lugar": "7 km al NO de Pichidangui",
+   "profundidad": "60 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398561.html",
+   "lat": -32.08,
+   "lon": -71.57
+  },
   {
    "fecha": "2026-12-20",
    "hora": "02:09:13",
@@ -59,17 +81,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398545.html",
    "lat": -22.21,
    "lon": -68.73
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "23:39:28",
-   "lugar": "55 km al NE de Calama",
-   "profundidad": "115 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398542.html",
-   "lat": -22.08,
-   "lon": -68.6
   }
  ]
 }
