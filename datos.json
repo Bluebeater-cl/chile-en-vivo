@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T06:42:04.782Z",
+  "actualizado": "2026-12-20T07:36:42.460Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast decreta la alerta sanitaria en Santiago por un derrame en el río Mapocho de “extrema gravedad”",
-      "fuente": "EL PAÍS"
+      "titulo": "Anglo American reconoce que no ha logrado contener derrame en Los Bronces y ofrece disculpas por la emergencia",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -71,10 +71,6 @@
     {
       "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Tras su viaje a Venezuela: La Roja sub 20 citó a Gedeón Díaz",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
@@ -93,11 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "RN designa a Ruggero Cozzi para reemplazar a Diego Schalper en la Cámara de Diputados",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Cientos de manifestantes pro-Netanyahu acorralan en su casa al presidente del parlamento de Israel",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Autoridades cifran en 73.000 los participantes en las manifestaciones en Francia",
+      "titulo": "Acuerdo económico entre Japón y Taiwán genera tensión en China: exigen a Tokio no \"cruzar la línea\"",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T06:42:04.782Z"
+  "completo_actualizado": "2026-12-20T07:36:42.459Z"
 }
