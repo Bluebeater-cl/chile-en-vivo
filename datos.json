@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T00:05:53.904Z",
+  "actualizado": "2026-12-20T00:56:27.414Z",
   "semanal_actualizado": "2026-12-14T02:44:03.124Z",
   "cifras": [
     {
@@ -57,18 +57,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "RN define a reemplazo de Schalper en la Cámara: se trata del exconvencional Ruggero Cozzi",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ministro Schalper: \"lo único que da estabilidad en el tiempo es que las personas encuentren trabajo\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Bus impactó contra caseta: un muerto y al menos 12 heridos tras colisión múltiple en Ruta Lo Orozco",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
       "fuente": "El Mostrador"
     },
@@ -77,7 +65,23 @@
       "fuente": "Ejército de Chile"
     },
     {
+      "titulo": "Venezuela ridiculizó a La Roja por Gedeón Díaz: publicó fotos minutos después de ser citado por Chile",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
       "fuente": "La Tercera"
     },
     {
@@ -85,20 +89,16 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Autoridades cifran en 73.000 los participantes en las manifestaciones en Francia",
+      "titulo": "Ministro Schalper: \"lo único que da estabilidad en el tiempo es que las personas encuentren trabajo\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hamás acusa a Eisenkot de despreciar acuerdo de alto el fuego y exige cumplir primera fase",
+      "titulo": "Acuerdo económico entre Japón y Taiwán genera tensión en China: exigen a Tokio no \"cruzar la línea\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
-      "fuente": "La Tercera"
+      "titulo": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-19T23:42:44.827Z"
+  "completo_actualizado": "2026-12-20T00:56:27.414Z"
 }
