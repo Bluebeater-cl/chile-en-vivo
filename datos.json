@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T07:36:42.460Z",
+  "actualizado": "2026-12-20T08:19:12.890Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
+      "titulo": "Gobierno decreta emergencia agrícola y cursa tercer sumario sanitario a Los Bronces por derrames",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Anglo American reconoce que no ha logrado contener derrame en Los Bronces y ofrece disculpas por la emergencia",
-      "fuente": "La Tercera"
+      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -77,11 +77,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Schalper inicia acercamientos con el oficialismo y llama a la unidad en medio de crisis laboral",
+      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
+      "titulo": "Schalper inicia acercamientos con el oficialismo y llama a la unidad en medio de crisis laboral",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T07:36:42.459Z"
+  "completo_actualizado": "2026-12-20T08:19:12.890Z"
 }
