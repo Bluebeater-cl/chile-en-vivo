@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-20T03:29:01.316Z",
+ "actualizado": "2026-12-20T04:09:30.514Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-20",
  "sismos": [
   {
    "fecha": "2026-12-20",
-   "hora": "00:19:27",
-   "lugar": "81 km al O de San Antonio de los Cobres",
-   "profundidad": "202 km",
+   "hora": "00:19:26",
+   "lugar": "75 km al O de San Antonio de los Cobres",
+   "profundidad": "215 km",
    "magnitud": 4.1,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398549.html",
@@ -18,9 +18,9 @@
  "ultimos": [
   {
    "fecha": "2026-12-20",
-   "hora": "00:19:27",
-   "lugar": "81 km al O de San Antonio de los Cobres",
-   "profundidad": "202 km",
+   "hora": "00:19:26",
+   "lugar": "75 km al O de San Antonio de los Cobres",
+   "profundidad": "215 km",
    "magnitud": 4.1,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398549.html",
