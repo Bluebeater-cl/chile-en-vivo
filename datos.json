@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T11:05:25.072Z",
+  "actualizado": "2026-12-20T11:36:20.318Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,20 +65,16 @@
       "fuente": "Ejército de Chile"
     },
     {
+      "titulo": "Exjefe de la PDI de Cañete sufre tercer atentado incendiario: ya le han quemado siete viviendas",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
       "fuente": "La Tercera"
     },
     {
       "titulo": "La Habana refuerza sus defensas ante posible operación militar de Washington y el aumento de sus vuelos de reconocimiento",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Exjefe de la PDI de Cañete sufre tercer atentado incendiario: ya le han quemado siete viviendas",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Dirigente deportivo y padre de familia: quién era la víctima fatal del choque múltiple en Lo Orozco",
@@ -91,6 +87,10 @@
     {
       "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Cientos de manifestantes pro-Netanyahu acorralan en su casa al presidente del parlamento de Israel",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T11:05:25.072Z"
+  "completo_actualizado": "2026-12-20T11:36:20.318Z"
 }
