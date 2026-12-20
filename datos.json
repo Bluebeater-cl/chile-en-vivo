@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T17:36:16.188Z",
+  "actualizado": "2026-12-20T18:18:57.374Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,15 +65,19 @@
       "fuente": "Ejército de Chile"
     },
     {
+      "titulo": "La quiebra de la aerolínea noruega que salpicó a un grupo de empresarios chilenos",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "\"¿En Malvinas se habla inglés o español?\": Chileno descoloca a streamer argentino en acalorado debate",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SII irrumpe en caso hermanos Hites: pide a Pamela y Marcos Hites que declaren el impuesto a la herencia",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Exjefe PDI dueño de cabañas incendiadas en Cañete acusa \"abandono del Estado y del Gobierno\"",
+      "titulo": "A días del tornado en Puerto Montt: emiten aviso por posible formación de nubes tornádicas en el sur",
       "fuente": "BioBioChile"
     },
     {
@@ -81,24 +85,20 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Reducidas a cenizas: así quedaron las cabañas de exjefe de la PDI que sufrieron ataque en Cañete",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Femicidio en Coyhaique: hombre apuñaló a su pareja, se enfrentó a carabineros y terminó baleado",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Caso SQM: Longueira anuncia recurso de amparo y acusa persecución tras anulación de su absolución",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
-      "fuente": "ADN Radio"
     },
     {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
       "fuente": "BBC"
     },
     {
-      "titulo": "Ataque con más de 200 drones y misiles obliga a suspender otra vez el tráfico en el puente de Crimea",
-      "fuente": "DW.com"
+      "titulo": "Un experto tecnológico iraní murió en una explosión cerca de Teherán: la prensa estatal sostiene que fue un atentado",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T17:36:16.188Z"
+  "completo_actualizado": "2026-12-20T18:18:57.374Z"
 }
