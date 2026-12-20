@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T16:44:12.093Z",
+  "actualizado": "2026-12-20T17:36:16.188Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Manouchehri presenta denuncia penal contra Anglo American por contaminación del río Mapocho",
+      "titulo": "\"Es un crimen de lesa humanidad\": Orrego arremete contra Anglo American por contaminación del Mapocho",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "La crisis de desempleo desarma el plan de Kast y golpea a Quiroz",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
@@ -73,11 +69,19 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "SII irrumpe en caso hermanos Hites: pide a Pamela y Marcos Hites que declaren el impuesto a la herencia",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Exjefe PDI dueño de cabañas incendiadas en Cañete acusa \"abandono del Estado y del Gobierno\"",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "“No te crie con miedo a la ciudad ni a su gente y no me arrepiento”: Padre de Maximiliano Rosas despide a su hijo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Exjefe PDI dueño de cabañas incendiadas en Cañete acusa \"abandono del Estado y del Gobierno\"",
+      "titulo": "Femicidio en Coyhaique: hombre apuñaló a su pareja, se enfrentó a carabineros y terminó baleado",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Valparaíso: hombre sufrió violación tras ser golpeado en la cabeza en plena vía pública",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
       "fuente": "BBC"
     },
     {
-      "titulo": "Un experto tecnológico iraní murió en una explosión cerca de Teherán: la prensa estatal sostiene que fue un atentado",
-      "fuente": "Infobae"
+      "titulo": "Ataque con más de 200 drones y misiles obliga a suspender otra vez el tráfico en el puente de Crimea",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T16:44:12.092Z"
+  "completo_actualizado": "2026-12-20T17:36:16.188Z"
 }
