@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-20T20:25:52.581Z",
+ "actualizado": "2026-12-20T21:56:26.016Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-20",
  "sismos": [
   {
    "fecha": "2026-12-20",
+   "hora": "18:50:54",
+   "lugar": "67 km al N de Calama",
+   "profundidad": "120 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398689.html",
+   "lat": -21.88,
+   "lon": -68.76
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "18:34:27",
+   "lugar": "38 km al SO de María Elena",
+   "profundidad": "60 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398687.html",
+   "lat": -22.62,
+   "lon": -69.88
+  },
+  {
+   "fecha": "2026-12-20",
    "hora": "16:39:55",
    "lugar": "54 km al SE de Mina La Escondida",
    "profundidad": "103 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398669.html",
    "lat": -33.84,
    "lon": -71.02
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "16:13:49",
-   "lugar": "28 km al NE de Antuco",
-   "profundidad": "120 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398668.html",
-   "lat": -37.18,
-   "lon": -71.41
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "15:44:14",
-   "lugar": "27 km al O de Combarbalá",
-   "profundidad": "64 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398664.html",
-   "lat": -31.17,
-   "lon": -71.29
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-20",
+   "hora": "18:50:54",
+   "lugar": "67 km al N de Calama",
+   "profundidad": "120 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398689.html",
+   "lat": -21.88,
+   "lon": -68.76
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "18:34:27",
+   "lugar": "38 km al SO de María Elena",
+   "profundidad": "60 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398687.html",
+   "lat": -22.62,
+   "lon": -69.88
+  },
+  {
+   "fecha": "2026-12-20",
    "hora": "16:39:55",
    "lugar": "54 km al SE de Mina La Escondida",
    "profundidad": "103 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398669.html",
    "lat": -33.84,
    "lon": -71.02
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "16:13:49",
-   "lugar": "28 km al NE de Antuco",
-   "profundidad": "120 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398668.html",
-   "lat": -37.18,
-   "lon": -71.41
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "15:44:14",
-   "lugar": "27 km al O de Combarbalá",
-   "profundidad": "64 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398664.html",
-   "lat": -31.17,
-   "lon": -71.29
   }
  ]
 }
