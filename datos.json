@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T21:19:22.898Z",
+  "actualizado": "2026-12-20T22:01:58.519Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Dueño de joyería enfrentó a tres encapuchados y frustró asalto en pleno centro de Viña del Mar",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Dueño de joyería enfrentó a tres encapuchados y frustró asalto en pleno centro de Viña del Mar",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Investigan robo con violación contra adulto mayor en Viña del Mar: imputado se dio a la fuga",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T21:19:22.898Z"
+  "completo_actualizado": "2026-12-20T22:01:58.519Z"
 }
