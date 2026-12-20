@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T13:42:26.108Z",
+  "actualizado": "2026-12-20T14:33:25.165Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,8 +61,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
-      "fuente": "El Mostrador"
+      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Los números rojos del intocable Quiroz",
@@ -77,19 +77,19 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Exjefe de la PDI de Cañete sufre tercer atentado incendiario: ya le han quemado siete viviendas",
+      "titulo": "Reducidas a cenizas: así quedaron las cabañas de exjefe de la PDI que sufrieron ataque en Cañete",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Caso SQM: Longueira anuncia recurso de amparo y acusa persecución tras anulación de su absolución",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Schalper inicia acercamientos con el oficialismo y llama a la unidad en medio de crisis laboral",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T13:42:26.107Z"
+  "completo_actualizado": "2026-12-20T14:33:25.165Z"
 }
