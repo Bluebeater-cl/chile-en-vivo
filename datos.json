@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T04:54:05.561Z",
+  "actualizado": "2026-12-20T05:25:40.153Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
-      "fuente": "El Mostrador"
+      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -69,12 +69,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Venezuela ridiculizó a La Roja por Gedeón Díaz: publicó fotos minutos después de ser citado por Chile",
-      "fuente": "BioBioChile"
+      "titulo": "Tras su viaje a Venezuela: La Roja sub 20 citó a Gedeón Díaz",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
-      "fuente": "La Tercera"
+      "titulo": "Schalper inicia acercamientos con el oficialismo y llama a la unidad en medio de crisis laboral",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
@@ -85,12 +85,12 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Schalper inicia acercamientos con el oficialismo y llama a la unidad en medio de crisis laboral",
+      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
-      "fuente": "BioBioChile"
+      "titulo": "RN designa a Ruggero Cozzi para reemplazar a Diego Schalper en la Cámara de Diputados",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Cientos de manifestantes pro-Netanyahu acorralan en su casa al presidente del parlamento de Israel",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T04:54:05.561Z"
+  "completo_actualizado": "2026-12-20T05:25:40.153Z"
 }
