@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T14:33:25.165Z",
+  "actualizado": "2026-12-20T15:17:23.203Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,20 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "La crisis de desempleo desarma el plan de Kast y golpea a Quiroz",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "\"Es un agua segura\": Salud descarta contaminación del agua potable en RM tras derrame en Río Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
-      "fuente": "BioBioChile"
+      "titulo": "La crisis de desempleo desarma el plan de Kast y golpea a Quiroz",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Los números rojos del intocable Quiroz",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Secuestro en San Bernardo: dos víctimas logran escapar por una ventana y detienen a sospechoso armado",
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
-      "fuente": "La Tercera"
+      "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+      "fuente": "BBC"
     },
     {
       "titulo": "Marco Rubio dice que cambio que EE.UU. busca en Cuba \"tomará tiempo\" y no sucederá en un solo evento",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
-      "fuente": "BBC"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T14:33:25.165Z"
+  "completo_actualizado": "2026-12-20T15:17:23.203Z"
 }
