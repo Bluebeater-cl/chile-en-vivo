@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T22:48:04.852Z",
+  "actualizado": "2026-12-20T23:22:47.831Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "SNA pide a Anglo American asumir su responsabilidad ante emergencia agrícola por el Mapocho",
-      "fuente": "BioBioChile"
+      "titulo": "Orrego califica derrames de Anglo American como “un crimen de lesa humanidad” y apunta al Gobierno",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
@@ -93,12 +93,12 @@
       "fuente": "Ejército de Chile"
     },
     {
-      "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
-      "fuente": "La Tercera"
+      "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+      "fuente": "BBC"
     },
     {
-      "titulo": "Ejecutan en la horca a cuatro hombres condenados por violar a niños en un colegio en Egipto",
-      "fuente": "BioBioChile"
+      "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T22:48:04.851Z"
+  "completo_actualizado": "2026-12-20T23:22:47.830Z"
 }
