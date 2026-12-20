@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-20T14:25:13.936Z",
+ "actualizado": "2026-12-20T17:21:04.708Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-20",
  "sismos": [
   {
    "fecha": "2026-12-20",
-   "hora": "10:46:52",
-   "lugar": "82 km al NE de Socaire",
-   "profundidad": "220 km",
-   "magnitud": 2.9,
+   "hora": "14:05:00",
+   "lugar": "45 km al SO de Mina Collahuasi",
+   "profundidad": "112 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398615.html",
-   "lat": -23.27,
-   "lon": -67.17
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398645.html",
+   "lat": -21.05,
+   "lon": -69.03
   },
   {
    "fecha": "2026-12-20",
-   "hora": "10:29:18",
-   "lugar": "63 km al SE de Socaire",
-   "profundidad": "204 km",
-   "magnitud": 3.5,
+   "hora": "13:36:03",
+   "lugar": "85 km al SE de Socaire",
+   "profundidad": "214 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398613.html",
-   "lat": -23.92,
-   "lon": -67.38
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398639.html",
+   "lat": -24.09,
+   "lon": -67.25
   },
   {
    "fecha": "2026-12-20",
-   "hora": "10:16:08",
-   "lugar": "46 km al SO de Ollagüe",
-   "profundidad": "131 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398611.html",
-   "lat": -21.53,
-   "lon": -68.55
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "09:10:08",
-   "lugar": "64 km al NE de Quillagua",
+   "hora": "13:04:35",
+   "lugar": "43 km al S de Mina Collahuasi",
    "profundidad": "116 km",
-   "magnitud": 3.4,
+   "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398608.html",
-   "lat": -21.3,
-   "lon": -69.05
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398635.html",
+   "lat": -21.21,
+   "lon": -68.68
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "12:28:43",
+   "lugar": "21 km al O de El Tabo",
+   "profundidad": "21 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398631.html",
+   "lat": -33.53,
+   "lon": -71.88
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-20",
-   "hora": "10:46:52",
-   "lugar": "82 km al NE de Socaire",
-   "profundidad": "220 km",
-   "magnitud": 2.9,
+   "hora": "14:05:00",
+   "lugar": "45 km al SO de Mina Collahuasi",
+   "profundidad": "112 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398615.html",
-   "lat": -23.27,
-   "lon": -67.17
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398645.html",
+   "lat": -21.05,
+   "lon": -69.03
   },
   {
    "fecha": "2026-12-20",
-   "hora": "10:29:18",
-   "lugar": "63 km al SE de Socaire",
-   "profundidad": "204 km",
-   "magnitud": 3.5,
+   "hora": "13:36:03",
+   "lugar": "85 km al SE de Socaire",
+   "profundidad": "214 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398613.html",
-   "lat": -23.92,
-   "lon": -67.38
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398639.html",
+   "lat": -24.09,
+   "lon": -67.25
   },
   {
    "fecha": "2026-12-20",
-   "hora": "10:16:08",
-   "lugar": "46 km al SO de Ollagüe",
-   "profundidad": "131 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398611.html",
-   "lat": -21.53,
-   "lon": -68.55
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "09:10:08",
-   "lugar": "64 km al NE de Quillagua",
+   "hora": "13:04:35",
+   "lugar": "43 km al S de Mina Collahuasi",
    "profundidad": "116 km",
-   "magnitud": 3.4,
+   "magnitud": 2.8,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398608.html",
-   "lat": -21.3,
-   "lon": -69.05
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398635.html",
+   "lat": -21.21,
+   "lon": -68.68
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "12:28:43",
+   "lugar": "21 km al O de El Tabo",
+   "profundidad": "21 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398631.html",
+   "lat": -33.53,
+   "lon": -71.88
   }
  ]
 }
