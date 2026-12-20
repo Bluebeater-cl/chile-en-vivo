@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T15:53:45.342Z",
+  "actualizado": "2026-12-20T16:44:12.093Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "\"Es un agua segura\": Salud descarta contaminación del agua potable en RM tras derrame en Río Mapocho",
+      "titulo": "Manouchehri presenta denuncia penal contra Anglo American por contaminación del río Mapocho",
       "fuente": "BioBioChile"
     },
     {
@@ -65,19 +65,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los números rojos del intocable Quiroz",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
       "fuente": "Ejército de Chile"
+    },
+    {
+      "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "“No te crie con miedo a la ciudad ni a su gente y no me arrepiento”: Padre de Maximiliano Rosas despide a su hijo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Reducidas a cenizas: así quedaron las cabañas de exjefe de la PDI que sufrieron ataque en Cañete",
+      "titulo": "Exjefe PDI dueño de cabañas incendiadas en Cañete acusa \"abandono del Estado y del Gobierno\"",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Marco Rubio dice que cambio que EE.UU. busca en Cuba \"tomará tiempo\" y no sucederá en un solo evento",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
       "fuente": "BBC"
+    },
+    {
+      "titulo": "Un experto tecnológico iraní murió en una explosión cerca de Teherán: la prensa estatal sostiene que fue un atentado",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T15:53:45.342Z"
+  "completo_actualizado": "2026-12-20T16:44:12.092Z"
 }
