@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T03:29:58.572Z",
+  "actualizado": "2026-12-20T04:13:52.409Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Aguas Andinas descarta afectación del agua potable tras nuevo derrame tóxico de Anglo American",
-      "fuente": "BioBioChile"
+      "titulo": "Anglo American reconoce que no ha logrado contener derrame en Los Bronces y ofrece disculpas por la emergencia",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Kast cede en su diseño original y reconfigura el equilibrio político de su gabinete",
@@ -65,20 +65,16 @@
       "fuente": "Ejército de Chile"
     },
     {
+      "titulo": "Detienen a chofer de Uber por violación en La Reina: registra antecedentes por femicidio frustrado",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Venezuela ridiculizó a La Roja por Gedeón Díaz: publicó fotos minutos después de ser citado por Chile",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Schalper inicia acercamientos con el oficialismo y llama a la unidad en medio de crisis laboral",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Tras pacto con Taiwán, China exige a Japón que \"deje de cruzar la línea\" y cese sus desafíos",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
@@ -89,15 +85,19 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "“No te crie con miedo a la ciudad\": La dolorosa despedida del padre de Maximiliano Rosas a su hijo",
+      "titulo": "Dirigente deportivo y padre de familia: quién era la víctima fatal del choque múltiple en Lo Orozco",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Demócratas dicen que Gobierno de EE.UU. avaló venta de armas a Israel por más de USD 6 mil millones",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Autoridades cifran en 73.000 los participantes en las manifestaciones en Francia",
+      "titulo": "Cientos de manifestantes pro-Netanyahu acorralan en su casa al presidente del parlamento de Israel",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T03:29:58.572Z"
+  "completo_actualizado": "2026-12-20T04:13:52.409Z"
 }
