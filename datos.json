@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T12:09:33.277Z",
+  "actualizado": "2026-12-21T13:05:30.638Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,51 +53,51 @@
   ],
   "noticias": [
     {
-      "titulo": "CEO de Anglo American por crisis en Los Bronces: “Nuestra prioridad es detener las descargas”",
+      "titulo": "CEO de Anglo American: \"Hacemos todo lo posible para abordar\" la crisis por derrame minero",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Chile avanza en la fabricación de drones y Defensa alista política para impulsar el desarrollo nacional",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "“Nos secuestraron, nos estaban matando, nos ahogaban”: grave denuncia de familia contra guardias de Mallplaza Norte",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
       "fuente": "elciudadano.com"
     },
     {
-      "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
-      "fuente": "Ejército de Chile"
+      "titulo": "Pepe Auth: “El poder de Quiroz se ha debilitado básicamente porque sus pronósticos no han resultado hasta ahora”",
+      "fuente": "Ex-ante"
     },
     {
       "titulo": "“Hoy no tiene gracia”: Amaro Gómez-Pablos comparte video de Kast y deja la grande al abordar emergencia en el Mapocho",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Capturaron a chofer de aplicación investigado por violación en La Reina",
-      "fuente": "Cooperativa"
+      "titulo": "“Eso se va a romper”: la preocupante advertencia de Pangal Andrade para Santiago tras emergencia en el Mapocho",
+      "fuente": "La Cuarta"
     },
     {
-      "titulo": "Investigan robo con violación contra adulto mayor en Viña del Mar: imputado se dio a la fuga",
-      "fuente": "La Tercera"
+      "titulo": "El norte recibiría el verano entre truenos: prevén probables tormentas eléctricas en tres regiones",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "La “intifada” de Netanyahu contra el gobierno de Eisenkot",
-      "fuente": "La Tercera"
+      "titulo": "Cómo viajar a Argentina en auto desde Chile: documentos, permisos y requisitos para 2027",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "El Niño en Ecuador: suben a 85 los fallecidos y más de 150 mil personas han quedado damnificadas",
+      "titulo": "Ucrania estimó que Rusia ya sufrió cerca de 1,7 millones de bajas desde 2022, con un ritmo récord en noviembre",
+      "fuente": "Infobae"
+    },
+    {
+      "titulo": "Trump anuncia entrega de informe por presunto fraude electoral que \"desclasificará en su momento\"",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T12:09:33.277Z"
+  "completo_actualizado": "2026-12-21T13:05:30.638Z"
 }
