@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T22:03:51.693Z",
+  "actualizado": "2026-12-21T22:43:35.258Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,16 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Insólito: ejecutivo de Anglo American deja plantado al ministro de Minería en medio de emergencia en Los Bronces y crece la molestia del gobierno con la empresa",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El reordenamiento de La Moneda frente a Los Bronces: Mas toma el control de la vocería tras el traspié en Senapred",
-      "fuente": "La Tercera"
+      "titulo": "Quiroz y paralización de Los Bronces por contaminación del Río Mapocho: “Generará caídas en la producción de diciembre y enero, y espero que recuerden esto cuando salga el Imacec”",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Bochorno del Gobierno: ministros enmudecen ante pregunta por derrames de Anglo American al Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
@@ -77,6 +77,10 @@
       "fuente": "elciudadano.com"
     },
     {
+      "titulo": "ANEF cuestiona recorte de recursos para fiscalización ambiental en medio de la crisis en río Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Gobierno declara zona afectada por catástrofe a 19 comunas del norte por impacto de El Niño en pesca",
       "fuente": "BioBioChile"
     },
@@ -87,10 +91,6 @@
     {
       "titulo": "Navidad lejos de la costa: emiten aviso de marejadas anormales para 11 regiones desde el miércoles",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T22:03:51.693Z"
+  "completo_actualizado": "2026-12-21T22:43:35.258Z"
 }
