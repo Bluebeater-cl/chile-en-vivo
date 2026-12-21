@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T23:22:47.831Z",
+  "actualizado": "2026-12-21T00:02:43.747Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,15 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Orrego califica derrames de Anglo American como “un crimen de lesa humanidad” y apunta al Gobierno",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
+      "titulo": "Mas califica de “gravísima” crisis por derrame en Los Bronces: “Salimos preocupados porque vemos poco avance”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Senador Juan Luis Castro y caso Firmas: “Yo hice uso en su minuto de un instrumento legítimo”",
+      "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
       "fuente": "La Tercera"
     },
     {
@@ -69,12 +65,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Schalper abre flancos: apunta a las 40 horas y Ley Karin y se desmarca de la meta de desempleo",
+      "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
-      "fuente": "El Mostrador"
+      "titulo": "Con su \"revisar las 40 horas\", Schalper ya partió mal, opina Solari",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Meteorología emite aviso por posible formación de nubes con características tornádicas en cuatro regiones del sur",
@@ -93,12 +93,12 @@
       "fuente": "Ejército de Chile"
     },
     {
-      "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
-      "fuente": "BBC"
+      "titulo": "Eisenkot: \"No cederemos ante la violencia\" tras protestas con 43 policías heridos en Tel Aviv",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
-      "fuente": "La Tercera"
+      "titulo": "Ejecutan en la horca a cuatro hombres condenados por violar a niños en un colegio en Egipto",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-20T23:22:47.830Z"
+  "completo_actualizado": "2026-12-21T00:02:43.746Z"
 }
