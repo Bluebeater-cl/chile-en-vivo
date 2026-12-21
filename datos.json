@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T13:05:30.638Z",
+  "actualizado": "2026-12-21T14:04:09.505Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "CEO de Anglo American: \"Hacemos todo lo posible para abordar\" la crisis por derrame minero",
-      "fuente": "BioBioChile"
+      "titulo": "Ministra Rincón reconoce que paralización de Los Bronces “va a impactar en los datos del PIB” y la calcula en US$ 80 millones",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Chile avanza en la fabricación de drones y Defensa alista política para impulsar el desarrollo nacional",
@@ -65,36 +65,36 @@
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "“Nos secuestraron, nos estaban matando, nos ahogaban”: grave denuncia de familia contra guardias de Mallplaza Norte",
-      "fuente": "La Cuarta"
+      "titulo": "\"Nos ahogaban con agua, nos estaban matando\": Familia relata brutal agresión que sufrieron de guardias de centro comercial",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
       "fuente": "elciudadano.com"
     },
     {
-      "titulo": "Pepe Auth: “El poder de Quiroz se ha debilitado básicamente porque sus pronósticos no han resultado hasta ahora”",
-      "fuente": "Ex-ante"
+      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Longueira recurrirá de amparo a la Suprema por SQM y peligra su carrera a directiva de la UDI",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "“Hoy no tiene gracia”: Amaro Gómez-Pablos comparte video de Kast y deja la grande al abordar emergencia en el Mapocho",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "“Eso se va a romper”: la preocupante advertencia de Pangal Andrade para Santiago tras emergencia en el Mapocho",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "El norte recibiría el verano entre truenos: prevén probables tormentas eléctricas en tres regiones",
+      "titulo": "Hoteles, tratamientos y ropa exclusiva: los presuntos gastos personales de Monsalve con dinero fiscal",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cómo viajar a Argentina en auto desde Chile: documentos, permisos y requisitos para 2027",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Ucrania estimó que Rusia ya sufrió cerca de 1,7 millones de bajas desde 2022, con un ritmo récord en noviembre",
-      "fuente": "Infobae"
+      "titulo": "Ucrania cifra en casi 1,7 millones las bajas rusas desde el inicio de la guerra en 2022",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Trump anuncia entrega de informe por presunto fraude electoral que \"desclasificará en su momento\"",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T13:05:30.638Z"
+  "completo_actualizado": "2026-12-21T14:04:09.505Z"
 }
