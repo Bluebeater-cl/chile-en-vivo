@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-21T14:26:48.120Z",
+ "actualizado": "2026-12-21T15:57:26.457Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
   {
    "fecha": "2026-12-21",
+   "hora": "12:44:52",
+   "lugar": "45 km al SO de Huasco",
+   "profundidad": "45 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398821.html",
+   "lat": -28.79,
+   "lon": -71.49
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "10:45:05",
    "lugar": "53 km al O de Lebu",
    "profundidad": "24 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398800.html",
    "lat": -33.68,
    "lon": -72.07
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:40:30",
-   "lugar": "65 km al N de Calama",
-   "profundidad": "130 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398797.html",
-   "lat": -21.91,
-   "lon": -68.74
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-21",
+   "hora": "12:44:52",
+   "lugar": "45 km al SO de Huasco",
+   "profundidad": "45 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398821.html",
+   "lat": -28.79,
+   "lon": -71.49
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "10:45:05",
    "lugar": "53 km al O de Lebu",
    "profundidad": "24 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398800.html",
    "lat": -33.68,
    "lon": -72.07
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:40:30",
-   "lugar": "65 km al N de Calama",
-   "profundidad": "130 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398797.html",
-   "lat": -21.91,
-   "lon": -68.74
   }
  ]
 }
