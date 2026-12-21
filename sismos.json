@@ -1,97 +1,97 @@
 {
- "actualizado": "2026-12-21T12:36:27.900Z",
+ "actualizado": "2026-12-21T13:38:52.816Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
   {
    "fecha": "2026-12-21",
-   "hora": "09:30:57",
+   "hora": "10:07:00",
+   "lugar": "38 km al NO de Navidad",
+   "profundidad": "19 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398800.html",
+   "lat": -33.68,
+   "lon": -72.07
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:40:30",
+   "lugar": "65 km al N de Calama",
+   "profundidad": "130 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398797.html",
+   "lat": -21.91,
+   "lon": -68.74
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:34:59",
    "lugar": "33 km al NO de Toltén",
-   "profundidad": "24 km",
+   "profundidad": "22 km",
    "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398796.html",
+   "lat": -39.02,
+   "lon": -73.48
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:30:57",
+   "lugar": "34 km al NO de Toltén",
+   "profundidad": "26 km",
+   "magnitud": 3.9,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398794.html",
    "lat": -39.01,
    "lon": -73.47
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:28:12",
-   "lugar": "84 km al NE de Socaire",
-   "profundidad": "268 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398791.html",
-   "lat": -23.08,
-   "lon": -67.29
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:19:40",
-   "lugar": "2 km al SO de Tirúa",
-   "profundidad": "26 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398786.html",
-   "lat": -38.36,
-   "lon": -73.5
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:13:29",
-   "lugar": "32 km al NE de María Elena",
-   "profundidad": "87 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398784.html",
-   "lat": -22.14,
-   "lon": -69.44
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-21",
-   "hora": "09:30:57",
+   "hora": "10:07:00",
+   "lugar": "38 km al NO de Navidad",
+   "profundidad": "19 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398800.html",
+   "lat": -33.68,
+   "lon": -72.07
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:40:30",
+   "lugar": "65 km al N de Calama",
+   "profundidad": "130 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398797.html",
+   "lat": -21.91,
+   "lon": -68.74
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:34:59",
    "lugar": "33 km al NO de Toltén",
-   "profundidad": "24 km",
+   "profundidad": "22 km",
    "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398796.html",
+   "lat": -39.02,
+   "lon": -73.48
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:30:57",
+   "lugar": "34 km al NO de Toltén",
+   "profundidad": "26 km",
+   "magnitud": 3.9,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398794.html",
    "lat": -39.01,
    "lon": -73.47
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:28:12",
-   "lugar": "84 km al NE de Socaire",
-   "profundidad": "268 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398791.html",
-   "lat": -23.08,
-   "lon": -67.29
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:19:40",
-   "lugar": "2 km al SO de Tirúa",
-   "profundidad": "26 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398786.html",
-   "lat": -38.36,
-   "lon": -73.5
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:13:29",
-   "lugar": "32 km al NE de María Elena",
-   "profundidad": "87 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398784.html",
-   "lat": -22.14,
-   "lon": -69.44
   }
  ]
 }
