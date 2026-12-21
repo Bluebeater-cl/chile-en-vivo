@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T03:25:46.559Z",
+  "actualizado": "2026-12-21T04:23:06.295Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
-      "fuente": "La Tercera"
+      "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
@@ -69,24 +69,24 @@
       "fuente": "elciudadano.com"
     },
     {
-      "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Con su \"revisar las 40 horas\", Schalper ya partió mal, opina Solari",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Calor intenso: las regiones que tendrán las temperaturas más altas este fin de semana, según el pronóstico",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Investigan robo con violación contra adulto mayor en Viña del Mar: imputado se dio a la fuga",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Alertan por altas temperaturas extremas de hasta 37 °C que afectarían a 5 regiones este lunes",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
       "fuente": "Ejército de Chile"
+    },
+    {
+      "titulo": "Hija del presidente Kast se tituló de Medicina: mandatario asistió a la ceremonia",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Codelco Andina bajo fuego: autoridades supieron ocho horas después de nuevo incidente en el río Blanco",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T03:25:46.559Z"
+  "completo_actualizado": "2026-12-21T04:23:06.295Z"
 }
