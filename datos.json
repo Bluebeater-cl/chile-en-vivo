@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T11:25:23.011Z",
+  "actualizado": "2026-12-21T12:09:33.277Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Alcalde de Talagante advierte pérdida total de siembras por contaminación del Mapocho: \"Es Chernóbil\"",
-      "fuente": "BioBioChile"
+      "titulo": "CEO de Anglo American por crisis en Los Bronces: “Nuestra prioridad es detener las descargas”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "“Nos secuestraron, nos estaban matando, nos ahogaban”: grave denuncia de familia contra guardias de Mallplaza Norte",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
@@ -65,20 +69,20 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
       "fuente": "elciudadano.com"
     },
     {
-      "titulo": "“Hoy no tiene gracia”: Amaro Gómez-Pablos comparte video de Kast y deja la grande al abordar emergencia en el Mapocho",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Con su \"revisar las 40 horas\", Schalper ya partió mal, opina Solari",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
       "fuente": "Ejército de Chile"
+    },
+    {
+      "titulo": "“Hoy no tiene gracia”: Amaro Gómez-Pablos comparte video de Kast y deja la grande al abordar emergencia en el Mapocho",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Capturaron a chofer de aplicación investigado por violación en La Reina",
@@ -89,16 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Alertan por altas temperaturas extremas de hasta 37 °C que afectarían a 5 regiones este lunes",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "La “intifada” de Netanyahu contra el gobierno de Eisenkot",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "El Niño en Ecuador: suben a 85 los fallecidos y más de 150 mil personas han quedado damnificadas",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T11:25:23.011Z"
+  "completo_actualizado": "2026-12-21T12:09:33.277Z"
 }
