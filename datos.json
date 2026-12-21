@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T20:04:40.706Z",
+  "actualizado": "2026-12-21T20:44:01.137Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,11 +61,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El fallo del TC que resuena en la UDI: Longueira tiene sus derechos políticos al día pese a estar acusado en el caso SQM",
+      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
+      "titulo": "El fallo del TC que resuena en la UDI: Longueira tiene sus derechos políticos al día pese a estar acusado en el caso SQM",
       "fuente": "La Tercera"
     },
     {
@@ -77,20 +77,20 @@
       "fuente": "elciudadano.com"
     },
     {
-      "titulo": "Gobierno declara zona afectada por catástrofe a 19 comunas del norte por impacto de El Niño en pesca",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Navidad lejos de la costa: emiten aviso de marejadas anormales para 11 regiones desde el miércoles",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "ClicAM: crisis por Los Bronces llega al Congreso y Gobierno presenta plan de empleo",
-      "fuente": "El Mostrador"
+      "titulo": "Gobierno declara zona afectada por catástrofe a 19 comunas del norte por impacto de El Niño en pesca",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "El bono de Kast: presidente presenta proyecto que entregaría hasta $100 mil por hijo a padres cesantes",
-      "fuente": "BioBioChile"
+      "titulo": "Presidente Kast firmó proyecto de bono extraordinario para la niñez",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T20:04:40.706Z"
+  "completo_actualizado": "2026-12-21T20:44:01.137Z"
 }
