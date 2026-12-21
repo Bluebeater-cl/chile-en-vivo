@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T02:31:08.442Z",
+  "actualizado": "2026-12-21T03:25:46.559Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,20 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: Anglo American sostiene que descargas disminuyeron, pero “espera llevarlas a cero prontamente”",
+      "titulo": "Alcalde de Talagante advierte pérdida total de siembras por contaminación del Mapocho: \"Es Chernóbil\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Bachelet hace autocrítica al progresismo y advierte: “Las derechas ganan jugando con el miedo”",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
-      "fuente": "elciudadano.com"
     },
     {
       "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
+      "fuente": "elciudadano.com"
     },
     {
       "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
@@ -81,10 +81,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Meteorología emite aviso por posible formación de nubes con características tornádicas en cuatro regiones del sur",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Alertan por altas temperaturas extremas de hasta 37 °C que afectarían a 5 regiones este lunes",
       "fuente": "BioBioChile"
     },
@@ -93,8 +89,12 @@
       "fuente": "Ejército de Chile"
     },
     {
-      "titulo": "Eisenkot: \"No cederemos ante la violencia\" tras protestas con 43 policías heridos en Tel Aviv",
-      "fuente": "DW.com"
+      "titulo": "Codelco Andina bajo fuego: autoridades supieron ocho horas después de nuevo incidente en el río Blanco",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Eisenkot dice que no cederá ante la violencia tras protestas que han dejado a 43 policías heridos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T02:31:08.442Z"
+  "completo_actualizado": "2026-12-21T03:25:46.559Z"
 }
