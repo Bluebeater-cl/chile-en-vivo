@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T00:02:43.747Z",
+  "actualizado": "2026-12-21T01:29:56.819Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Mas califica de “gravísima” crisis por derrame en Los Bronces: “Salimos preocupados porque vemos poco avance”",
+      "titulo": "Los Bronces: Anglo American sostiene que descargas disminuyeron, pero “espera llevarlas a cero prontamente”",
       "fuente": "La Tercera"
     },
     {
@@ -61,12 +61,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Criteria: decepción con el gobierno de Kast llega al 59% y el 60% cree que improvisa en empleo",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Con su \"revisar las 40 horas\", Schalper ya partió mal, opina Solari",
@@ -77,20 +77,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Meteorología emite aviso por posible formación de nubes con características tornádicas en cuatro regiones del sur",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Femicidio en Coyhaique: hombre apuñaló a su pareja, se enfrentó a carabineros y terminó baleado",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Investigan robo con violación contra adulto mayor en Viña del Mar: imputado se dio a la fuga",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
       "fuente": "Ejército de Chile"
+    },
+    {
+      "titulo": "Alertan por altas temperaturas extremas de hasta 37 °C que afectarían a 5 regiones este lunes",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Capturaron a chofer de aplicación investigado por violación en La Reina",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Eisenkot: \"No cederemos ante la violencia\" tras protestas con 43 policías heridos en Tel Aviv",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T00:02:43.746Z"
+  "completo_actualizado": "2026-12-21T01:29:56.819Z"
 }
