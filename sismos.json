@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-21T13:38:52.816Z",
+ "actualizado": "2026-12-21T14:26:48.120Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
   {
    "fecha": "2026-12-21",
+   "hora": "10:45:05",
+   "lugar": "53 km al O de Lebu",
+   "profundidad": "24 km",
+   "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398808.html",
+   "lat": -37.43,
+   "lon": -74.22
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "10:35:12",
+   "lugar": "44 km al O de Lebu",
+   "profundidad": "29 km",
+   "magnitud": 4.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398805.html",
+   "lat": -37.45,
+   "lon": -74.11
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "10:07:00",
    "lugar": "38 km al NO de Navidad",
    "profundidad": "19 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398797.html",
    "lat": -21.91,
    "lon": -68.74
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:34:59",
-   "lugar": "33 km al NO de Toltén",
-   "profundidad": "22 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398796.html",
-   "lat": -39.02,
-   "lon": -73.48
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:30:57",
-   "lugar": "34 km al NO de Toltén",
-   "profundidad": "26 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398794.html",
-   "lat": -39.01,
-   "lon": -73.47
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-21",
+   "hora": "10:45:05",
+   "lugar": "53 km al O de Lebu",
+   "profundidad": "24 km",
+   "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398808.html",
+   "lat": -37.43,
+   "lon": -74.22
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "10:35:12",
+   "lugar": "44 km al O de Lebu",
+   "profundidad": "29 km",
+   "magnitud": 4.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398805.html",
+   "lat": -37.45,
+   "lon": -74.11
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "10:07:00",
    "lugar": "38 km al NO de Navidad",
    "profundidad": "19 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398797.html",
    "lat": -21.91,
    "lon": -68.74
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:34:59",
-   "lugar": "33 km al NO de Toltén",
-   "profundidad": "22 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398796.html",
-   "lat": -39.02,
-   "lon": -73.48
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "09:30:57",
-   "lugar": "34 km al NO de Toltén",
-   "profundidad": "26 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398794.html",
-   "lat": -39.01,
-   "lon": -73.47
   }
  ]
 }
