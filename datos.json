@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T17:13:13.469Z",
+  "actualizado": "2026-12-21T17:55:33.117Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,6 +57,14 @@
       "fuente": "CNN Chile"
     },
     {
+      "titulo": "Quiroz explica por qué hay más recursos para combatir el desempleo justo después de la salida de Rau",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Longueira anuncia recurso de amparo tras anulación de absolución en caso SQM y acusa persecución penal",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
       "fuente": "EL PAÍS"
     },
@@ -69,36 +77,28 @@
       "fuente": "elciudadano.com"
     },
     {
-      "titulo": "\"Nos ahogaban con agua, nos estaban matando\": Familia relata brutal agresión que sufrieron de guardias de centro comercial",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Longueira anuncia recurso de amparo tras anulación de absolución en caso SQM y acusa persecución penal",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "La razón que llevó a la Corte Suprema a anular condena a cabo de la Armada por consumo de drogas",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "\"Nos ahogaban con agua, nos estaban matando\": Familia relata brutal agresión que sufrieron de guardias de centro comercial",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "“¡Mándenme un Whatsapp desde el segundo! ¡Me da lo mismo!“: Gonzalo Ramírez se harta y lanza dura crítica en vivo a Kast",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "“Eso se va a romper”: la preocupante advertencia de Pangal Andrade para Santiago tras emergencia en el Mapocho",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "China pide a Estados Unidos el fin “inmediato” de las amenazas de “uso de la fuerza” y las sanciones “ilegales” contra Cuba",
-      "fuente": "La Tercera"
+      "titulo": "UTEM sancionó por acoso sexual a exministro de Bienes Nacionales de Bachelet, Víctor Osorio",
+      "fuente": "- CIPER Chile"
     },
     {
       "titulo": "Ministro francés entra a la Franja de Gaza: ningún alto funcionario extranjero lo hacía desde 2023",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "China pide a Estados Unidos el fin “inmediato” de las amenazas de “uso de la fuerza” y las sanciones “ilegales” contra Cuba",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T17:13:13.469Z"
+  "completo_actualizado": "2026-12-21T17:55:33.117Z"
 }
