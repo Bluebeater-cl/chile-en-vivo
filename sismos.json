@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-21T04:32:29.445Z",
+ "actualizado": "2026-12-21T05:33:30.437Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
+  {
+   "fecha": "2026-12-21",
+   "hora": "01:15:37",
+   "lugar": "36 km al SE de Calama",
+   "profundidad": "89 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398734.html",
+   "lat": -22.73,
+   "lon": -68.71
+  },
   {
    "fecha": "2026-12-21",
    "hora": "00:59:44",
@@ -16,6 +27,17 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-21",
+   "hora": "01:15:37",
+   "lugar": "36 km al SE de Calama",
+   "profundidad": "89 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398734.html",
+   "lat": -22.73,
+   "lon": -68.71
+  },
   {
    "fecha": "2026-12-21",
    "hora": "00:59:44",
@@ -48,17 +70,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398705.html",
    "lat": -21.56,
    "lon": -68.53
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "19:55:35",
-   "lugar": "10 km al NE de Antofagasta",
-   "profundidad": "48 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398700.html",
-   "lat": -23.57,
-   "lon": -70.34
   }
  ]
 }
