@@ -1,8 +1,30 @@
 {
- "actualizado": "2026-12-21T05:33:30.437Z",
+ "actualizado": "2026-12-21T06:29:44.195Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
+  {
+   "fecha": "2026-12-21",
+   "hora": "02:49:19",
+   "lugar": "100 km al NO de Uyuni",
+   "profundidad": "286 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398741.html",
+   "lat": -19.77,
+   "lon": -67.44
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "01:51:14",
+   "lugar": "70 km al E de Socaire",
+   "profundidad": "219 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398736.html",
+   "lat": -23.59,
+   "lon": -67.2
+  },
   {
    "fecha": "2026-12-21",
    "hora": "01:15:37",
@@ -29,6 +51,28 @@
  "ultimos": [
   {
    "fecha": "2026-12-21",
+   "hora": "02:49:19",
+   "lugar": "100 km al NO de Uyuni",
+   "profundidad": "286 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398741.html",
+   "lat": -19.77,
+   "lon": -67.44
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "01:51:14",
+   "lugar": "70 km al E de Socaire",
+   "profundidad": "219 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398736.html",
+   "lat": -23.59,
+   "lon": -67.2
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "01:15:37",
    "lugar": "36 km al SE de Calama",
    "profundidad": "89 km",
@@ -48,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398731.html",
    "lat": -21.62,
    "lon": -68.58
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "21:42:55",
-   "lugar": "37 km al O de Calama",
-   "profundidad": "89 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398710.html",
-   "lat": -22.34,
-   "lon": -69.26
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "21:23:08",
-   "lugar": "47 km al SO de Ollagüe",
-   "profundidad": "136 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398705.html",
-   "lat": -21.56,
-   "lon": -68.53
   }
  ]
 }
