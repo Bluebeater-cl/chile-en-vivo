@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T14:04:09.505Z",
+  "actualizado": "2026-12-21T14:55:41.911Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,20 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Ministra Rincón reconoce que paralización de Los Bronces “va a impactar en los datos del PIB” y la calcula en US$ 80 millones",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Chile avanza en la fabricación de drones y Defensa alista política para impulsar el desarrollo nacional",
-      "fuente": "La Tercera"
+      "titulo": "\"No es una buena noticia\": Quiroz proyecta impacto económico por paralización de minera Los Bronces",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "\"Nos ahogaban con agua, nos estaban matando\": Familia relata brutal agresión que sufrieron de guardias de centro comercial",
-      "fuente": "Teletrece"
+      "titulo": "¿Ministerio del Trabajo en el comité político? El debate que se abrió en el oficialismo y despierta resistencia republicana",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
@@ -77,28 +73,32 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "\"Nos ahogaban con agua, nos estaban matando\": Familia relata brutal agresión que sufrieron de guardias de centro comercial",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Longueira recurrirá de amparo a la Suprema por SQM y peligra su carrera a directiva de la UDI",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "\"Esto no va a terminar bien\": Kaiser arremete contra el Gobierno tras nuevo cambio de gabinete",
+      "titulo": "La razón que llevó a la Corte Suprema a anular condena a cabo de la Armada por consumo de drogas",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "“Hoy no tiene gracia”: Amaro Gómez-Pablos comparte video de Kast y deja la grande al abordar emergencia en el Mapocho",
-      "fuente": "La Cuarta"
     },
     {
       "titulo": "Hoteles, tratamientos y ropa exclusiva: los presuntos gastos personales de Monsalve con dinero fiscal",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "“¡Mándenme un Whatsapp desde el segundo! ¡Me da lo mismo!“: Gonzalo Ramírez se harta y lanza dura crítica en vivo a Kast",
+      "fuente": "La Cuarta"
+    },
+    {
       "titulo": "Ucrania cifra en casi 1,7 millones las bajas rusas desde el inicio de la guerra en 2022",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Trump anuncia entrega de informe por presunto fraude electoral que \"desclasificará en su momento\"",
-      "fuente": "BioBioChile"
+      "titulo": "La “intifada” de Netanyahu contra el gobierno de Eisenkot",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T14:04:09.505Z"
+  "completo_actualizado": "2026-12-21T14:55:41.911Z"
 }
