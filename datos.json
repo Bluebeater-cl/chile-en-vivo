@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T17:55:33.117Z",
+  "actualizado": "2026-12-21T18:32:14.343Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Quiroz y paralización de Los Bronces por contaminación del Río Mapocho: “Generará caídas en la producción de diciembre y enero, y espero que recuerden esto cuando salga el Imacec”",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Quiroz explica por qué hay más recursos para combatir el desempleo justo después de la salida de Rau",
-      "fuente": "BioBioChile"
+      "titulo": "Insólito: ejecutivo de Anglo American deja plantado al ministro de Minería en medio de emergencia en Los Bronces y crece la molestia del gobierno con la empresa",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Longueira anuncia recurso de amparo tras anulación de absolución en caso SQM y acusa persecución penal",
@@ -77,28 +73,32 @@
       "fuente": "elciudadano.com"
     },
     {
-      "titulo": "La razón que llevó a la Corte Suprema a anular condena a cabo de la Armada por consumo de drogas",
+      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Navidad lejos de la costa: emiten aviso de marejadas anormales para 11 regiones desde el miércoles",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Nos ahogaban con agua, nos estaban matando\": Familia relata brutal agresión que sufrieron de guardias de centro comercial",
-      "fuente": "Teletrece"
+      "titulo": "ClicAM: crisis por Los Bronces llega al Congreso y Gobierno presenta plan de empleo",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "“¡Mándenme un Whatsapp desde el segundo! ¡Me da lo mismo!“: Gonzalo Ramírez se harta y lanza dura crítica en vivo a Kast",
-      "fuente": "La Cuarta"
+      "titulo": "El bono de Kast: presidente presenta proyecto que entregaría hasta $100 mil por hijo a padres cesantes",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "UTEM sancionó por acoso sexual a exministro de Bienes Nacionales de Bachelet, Víctor Osorio",
-      "fuente": "- CIPER Chile"
+      "titulo": "La razón que llevó a la Corte Suprema a anular condena a cabo de la Armada por consumo de drogas",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ministro francés entra a la Franja de Gaza: ningún alto funcionario extranjero lo hacía desde 2023",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "China pide a Estados Unidos el fin “inmediato” de las amenazas de “uso de la fuerza” y las sanciones “ilegales” contra Cuba",
-      "fuente": "La Tercera"
+      "titulo": "Ucrania cifra en casi 1,7 millones las bajas rusas desde el inicio de la guerra en 2022",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T17:55:33.117Z"
+  "completo_actualizado": "2026-12-21T18:32:14.342Z"
 }
