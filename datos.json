@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T22:43:35.258Z",
+  "actualizado": "2026-12-21T23:19:21.735Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Quiroz y paralización de Los Bronces por contaminación del Río Mapocho: “Generará caídas en la producción de diciembre y enero, y espero que recuerden esto cuando salga el Imacec”",
-      "fuente": "CNN Chile"
+      "titulo": "Insólito: ejecutivo de Anglo American deja plantado al ministro de Minería en medio de emergencia en Los Bronces y crece la molestia del gobierno con la empresa",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
@@ -69,12 +69,12 @@
       "fuente": "EL PAÍS"
     },
     {
-      "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
-      "fuente": "Teletrece"
+      "titulo": "Y en el mismo vaso: autoridades se viralizan por particular demostración en vivo en medio de crisis ambiental",
+      "fuente": "La Cuarta"
     },
     {
-      "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
-      "fuente": "elciudadano.com"
+      "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "ANEF cuestiona recorte de recursos para fiscalización ambiental en medio de la crisis en río Mapocho",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Es apta para consumo\": autoridades beben agua de planta Esval en San Antonio y llaman a tranquilidad",
+      "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Navidad lejos de la costa: emiten aviso de marejadas anormales para 11 regiones desde el miércoles",
-      "fuente": "BioBioChile"
+      "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
+      "fuente": "elciudadano.com"
     },
     {
       "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T22:43:35.258Z"
+  "completo_actualizado": "2026-12-21T23:19:21.735Z"
 }
