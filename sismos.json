@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-21T07:52:31.468Z",
+ "actualizado": "2026-12-21T08:44:58.178Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
   {
    "fecha": "2026-12-21",
+   "hora": "05:18:20",
+   "lugar": "77 km al SE de Socaire",
+   "profundidad": "197 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398761.html",
+   "lat": -24.02,
+   "lon": -67.3
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "05:14:39",
+   "lugar": "24 km al NE de Calama",
+   "profundidad": "108 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398760.html",
+   "lat": -22.34,
+   "lon": -68.74
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "03:56:41",
    "lugar": "33 km al SO de Taltal",
    "profundidad": "44 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398745.html",
    "lat": -24,
    "lon": -67.3
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "03:30:55",
-   "lugar": "125 km al O de Tocopilla",
-   "profundidad": "10 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398744.html",
-   "lat": -21.77,
-   "lon": -71.36
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "02:49:19",
-   "lugar": "100 km al NO de Uyuni",
-   "profundidad": "286 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398741.html",
-   "lat": -19.77,
-   "lon": -67.44
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-21",
+   "hora": "05:18:20",
+   "lugar": "77 km al SE de Socaire",
+   "profundidad": "197 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398761.html",
+   "lat": -24.02,
+   "lon": -67.3
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "05:14:39",
+   "lugar": "24 km al NE de Calama",
+   "profundidad": "108 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398760.html",
+   "lat": -22.34,
+   "lon": -68.74
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "03:56:41",
    "lugar": "33 km al SO de Taltal",
    "profundidad": "44 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398745.html",
    "lat": -24,
    "lon": -67.3
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "03:30:55",
-   "lugar": "125 km al O de Tocopilla",
-   "profundidad": "10 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398744.html",
-   "lat": -21.77,
-   "lon": -71.36
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "02:49:19",
-   "lugar": "100 km al NO de Uyuni",
-   "profundidad": "286 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398741.html",
-   "lat": -19.77,
-   "lon": -67.44
   }
  ]
 }
