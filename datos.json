@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T06:24:44.008Z",
+  "actualizado": "2026-12-21T07:51:54.721Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Codelco Andina bajo fuego: autoridades supieron ocho horas después de nuevo incidente en el río Blanco",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Eisenkot dice que no cederá ante la violencia tras protestas que han dejado a 43 policías heridos",
-      "fuente": "BioBioChile"
+      "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Eisenkot dice que no cederá ante la violencia tras protestas que han dejado a 43 policías heridos",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T06:24:44.007Z"
+  "completo_actualizado": "2026-12-21T07:51:54.721Z"
 }
