@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T07:51:54.721Z",
+  "actualizado": "2026-12-21T08:48:59.877Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Hija del presidente Kast se tituló de Medicina: mandatario asistió a la ceremonia",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Con su \"revisar las 40 horas\", Schalper ya partió mal, opina Solari",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
-      "fuente": "elciudadano.com"
+      "titulo": "Capturaron a chofer de aplicación investigado por violación en La Reina",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Ejército de Chile entrega el bastón de mando a la Virgen del Carmen",
@@ -89,15 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Carabineros detiene a conductor de aplicación acusado por una violación en La Reina",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Reinaldo Escobar: “Como nunca antes existe de parte de EE.UU. la intención de dar por terminado este asunto de la dictadura en Cuba”",
-      "fuente": "La Tercera"
+      "titulo": "El día que Kast ordenó el retiro de la norma que regulaba las descargas a los ríos",
+      "fuente": "elciudadano.com"
     },
     {
       "titulo": "Eisenkot dice que no cederá ante la violencia tras protestas que han dejado a 43 policías heridos",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "\"Tengo todo en regla, pero me da miedo\": Doctora Polo confiesa temor a ser detenida por el ICE",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T07:51:54.721Z"
+  "completo_actualizado": "2026-12-21T08:48:59.877Z"
 }
