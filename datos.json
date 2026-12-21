@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T14:55:41.911Z",
+  "actualizado": "2026-12-21T15:38:53.017Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "\"No es una buena noticia\": Quiroz proyecta impacto económico por paralización de minera Los Bronces",
-      "fuente": "BioBioChile"
+      "titulo": "Quiroz y paralización de Los Bronces por contaminación del Río Mapocho: “Generará caídas en la producción de diciembre y enero, y espero que recuerden esto cuando salga el Imacec”",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hoteles, tratamientos y ropa exclusiva: los presuntos gastos personales de Monsalve con dinero fiscal",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "“¡Mándenme un Whatsapp desde el segundo! ¡Me da lo mismo!“: Gonzalo Ramírez se harta y lanza dura crítica en vivo a Kast",
       "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Hoteles, tratamientos y ropa exclusiva: los presuntos gastos personales de Monsalve con dinero fiscal",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ucrania cifra en casi 1,7 millones las bajas rusas desde el inicio de la guerra en 2022",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La “intifada” de Netanyahu contra el gobierno de Eisenkot",
-      "fuente": "La Tercera"
+      "titulo": "Trump anuncia entrega de informe por presunto fraude electoral que \"desclasificará en su momento\"",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-21T14:55:41.911Z"
+  "completo_actualizado": "2026-12-21T15:38:53.017Z"
 }
