@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-21T21:02:58.389Z",
+ "actualizado": "2026-12-21T22:20:29.987Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
   {
    "fecha": "2026-12-21",
+   "hora": "19:07:00",
+   "lugar": "32 km al NO de Tirúa",
+   "profundidad": "30 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398880.html",
+   "lat": -38.2,
+   "lon": -73.81
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "18:47:55",
+   "lugar": "67 km al SE de Socaire",
+   "profundidad": "227 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398877.html",
+   "lat": -23.96,
+   "lon": -67.37
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "17:34:29",
    "lugar": "47 km al SO de Ollagüe",
    "profundidad": "142 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398865.html",
    "lat": -24.05,
    "lon": -67.42
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "15:19:49",
-   "lugar": "6 km al S de Parque Fray Jorge",
-   "profundidad": "28 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398855.html",
-   "lat": -30.72,
-   "lon": -71.68
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "14:35:42",
-   "lugar": "16 km al N de San Pedro de Atacama",
-   "profundidad": "139 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398846.html",
-   "lat": -22.78,
-   "lon": -68.24
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-21",
+   "hora": "19:07:00",
+   "lugar": "32 km al NO de Tirúa",
+   "profundidad": "30 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398880.html",
+   "lat": -38.2,
+   "lon": -73.81
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "18:47:55",
+   "lugar": "67 km al SE de Socaire",
+   "profundidad": "227 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398877.html",
+   "lat": -23.96,
+   "lon": -67.37
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "17:34:29",
    "lugar": "47 km al SO de Ollagüe",
    "profundidad": "142 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398865.html",
    "lat": -24.05,
    "lon": -67.42
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "15:19:49",
-   "lugar": "6 km al S de Parque Fray Jorge",
-   "profundidad": "28 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398855.html",
-   "lat": -30.72,
-   "lon": -71.68
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "14:35:42",
-   "lugar": "16 km al N de San Pedro de Atacama",
-   "profundidad": "139 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398846.html",
-   "lat": -22.78,
-   "lon": -68.24
   }
  ]
 }
