@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T00:34:51.186Z",
+  "actualizado": "2026-12-22T01:43:53.936Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,7 +53,15 @@
   ],
   "noticias": [
     {
-      "titulo": "Alto ejecutivo de Anglo American no llega a reunión con ministro Daniel Mas",
+      "titulo": "Quiroz y paralización de Los Bronces por contaminación del Río Mapocho: “Generará caídas en la producción de diciembre y enero, y espero que recuerden esto cuando salga el Imacec”",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "\"No es reversible\": doctora Herrera explica efectos de exposición prolongada al manganeso tras derrame",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Reajuste del sector público: Cámara propina revés al gobierno y envía IFE por cesantía y capitalización de TVN a mixta",
       "fuente": "La Tercera"
     },
     {
@@ -61,27 +69,15 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Mundaca apunta al Gobierno por derrame en el Mapocho: \"El Presidente decía chao a guías ambientales\"",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Insólito momento: ministros no respondieron durante vocería por qué aún sigue derrame de Anglo American",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Y en el mismo vaso: autoridades se viralizan por particular demostración en vivo en medio de crisis ambiental",
-      "fuente": "La Cuarta"
-    },
-    {
       "titulo": "Roban más de $6 millones en transferencias a víctimas de triple secuestro en RM: imputado quedó preso",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"No es reversible\": doctora Herrera explica efectos de exposición prolongada al manganeso tras derrame",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
+      "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ministro francés entra a la Franja de Gaza: ningún alto funcionario extranjero lo hacía desde 2023",
-      "fuente": "BioBioChile"
+      "titulo": "Lo que anticipan las tres graves crisis mineras mundiales similares a Los Bronces en los últimos años",
+      "fuente": "Ex-ante"
+    },
+    {
+      "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T00:34:51.186Z"
+  "completo_actualizado": "2026-12-22T01:43:53.935Z"
 }
