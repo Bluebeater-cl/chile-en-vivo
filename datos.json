@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T11:09:33.052Z",
+  "actualizado": "2026-12-22T11:50:07.211Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,8 +61,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: cronología de las fallas, riesgos y posibles sanciones",
-      "fuente": "Diario Financiero"
+      "titulo": "Quiroz responde a sus críticos, defiende bencinazo y refrenda repunte 2027: “Chile tiene las mejores perspectivas de inversión en 10 años”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
@@ -73,8 +73,8 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Con uno más y remontada incluida: el Betis de Manuel Pellegrini se derrumba ante Athletic en Bilbao",
-      "fuente": "La Tercera"
+      "titulo": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Discusión por una luz encendida termina con asesinato de joven de 19 años en cité de Lo Espejo",
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips para limitar el acceso de China",
-      "fuente": "Infobae"
+      "titulo": "De la salud al temor colectivo: los riesgos visibles e invisibles del derrame de Los Bronces",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T11:09:33.052Z"
+  "completo_actualizado": "2026-12-22T11:50:07.211Z"
 }
