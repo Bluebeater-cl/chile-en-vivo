@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T11:50:07.211Z",
+  "actualizado": "2026-12-22T12:30:37.134Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,6 +57,10 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Senado aprueba MK4 y despacha proyecto a la Cámara con debate por operaciones repos para las AFP y costo fiscal",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
       "fuente": "El Mostrador"
     },
@@ -65,23 +69,23 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Daniel Mansuy analiza el cambio de Gabinete y la conducción de Kast: “Tiene que haber un cambio profundo en el modo de ejercer el poder”",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Y en el mismo vaso: autoridades se viralizan por particular demostración en vivo en medio de crisis ambiental",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "Discusión por una luz encendida termina con asesinato de joven de 19 años en cité de Lo Espejo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno declara zona afectada por catástrofe a 19 comunas del norte por impacto de El Niño en pesca",
+      "titulo": "Exembajador no irá a juicio por contrabando de pieles: pagará $9,2 millones y recuperará 14 piezas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "\"Es apta para consumo\": autoridades beben agua de planta Esval en San Antonio y llaman a tranquilidad",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "De la salud al temor colectivo: los riesgos visibles e invisibles del derrame de Los Bronces",
+      "titulo": "Qué es el síndrome respiratorio de Oriente Medio, el nuevo coronavirus que está siendo investigado en China",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
-      "fuente": "BioBioChile"
+      "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T11:50:07.211Z"
+  "completo_actualizado": "2026-12-22T12:30:37.134Z"
 }
