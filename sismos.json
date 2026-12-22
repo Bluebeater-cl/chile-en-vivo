@@ -1,60 +1,26 @@
 {
- "actualizado": "2026-12-22T02:25:54.780Z",
+ "actualizado": "2026-12-22T03:13:56.594Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-21",
- "sismos": [
-  {
-   "fecha": "2026-12-21",
-   "hora": "23:20:41",
-   "lugar": "55 km al O de Toltén",
-   "profundidad": "19 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398903.html",
-   "lat": -38.97,
-   "lon": -73.74
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "22:43:32",
-   "lugar": "31 km al NO de Socaire",
-   "profundidad": "148 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398902.html",
-   "lat": -23.4,
-   "lon": -68.11
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "22:28:13",
-   "lugar": "80 km al SE de Mina Los Pelambres",
-   "profundidad": "104 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398901.html",
-   "lat": -32.23,
-   "lon": -69.89
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "22:08:26",
-   "lugar": "44 km al O de Valparaíso",
-   "profundidad": "26 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398899.html",
-   "lat": -33.1,
-   "lon": -72.08
-  }
- ],
+ "hoy": "2026-12-22",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-21",
+   "hora": "23:32:18",
+   "lugar": "30 km al SE de Pica",
+   "profundidad": "112 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398907.html",
+   "lat": -20.66,
+   "lon": -69.11
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "23:20:41",
-   "lugar": "55 km al O de Toltén",
-   "profundidad": "19 km",
-   "magnitud": 4.3,
+   "lugar": "44 km al NO de Toltén",
+   "profundidad": "36 km",
+   "magnitud": 4.4,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398903.html",
    "lat": -38.97,
@@ -81,17 +47,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398901.html",
    "lat": -32.23,
    "lon": -69.89
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "22:08:26",
-   "lugar": "44 km al O de Valparaíso",
-   "profundidad": "26 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398899.html",
-   "lat": -33.1,
-   "lon": -72.08
   }
  ]
 }
