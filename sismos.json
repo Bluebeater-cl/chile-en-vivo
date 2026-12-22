@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-22T22:29:40.366Z",
+ "actualizado": "2026-12-22T23:37:12.570Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "20:21:57",
+   "lugar": "20 km al E de Mina Los Pelambres",
+   "profundidad": "107 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399043.html",
+   "lat": -31.77,
+   "lon": -70.38
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "20:11:10",
+   "lugar": "26 km al N de Tocopilla",
+   "profundidad": "35 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399039.html",
+   "lat": -21.86,
+   "lon": -70.23
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "19:20:13",
    "lugar": "38 km al NE de Paposo",
    "profundidad": "48 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399036.html",
    "lat": -20.87,
    "lon": -69.2
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:09:55",
-   "lugar": "36 km al N de Mejillones",
-   "profundidad": "20 km",
-   "magnitud": 2.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399034.html",
-   "lat": -22.79,
-   "lon": -70.37
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "17:56:25",
-   "lugar": "122 km al O de Tocopilla",
-   "profundidad": "30 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399026.html",
-   "lat": -21.76,
-   "lon": -71.33
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "20:21:57",
+   "lugar": "20 km al E de Mina Los Pelambres",
+   "profundidad": "107 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399043.html",
+   "lat": -31.77,
+   "lon": -70.38
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "20:11:10",
+   "lugar": "26 km al N de Tocopilla",
+   "profundidad": "35 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399039.html",
+   "lat": -21.86,
+   "lon": -70.23
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "19:20:13",
    "lugar": "38 km al NE de Paposo",
    "profundidad": "48 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399036.html",
    "lat": -20.87,
    "lon": -69.2
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:09:55",
-   "lugar": "36 km al N de Mejillones",
-   "profundidad": "20 km",
-   "magnitud": 2.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399034.html",
-   "lat": -22.79,
-   "lon": -70.37
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "17:56:25",
-   "lugar": "122 km al O de Tocopilla",
-   "profundidad": "30 km",
-   "magnitud": 4.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399026.html",
-   "lat": -21.76,
-   "lon": -71.33
   }
  ]
 }
