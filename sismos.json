@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-21T22:58:07.824Z",
+ "actualizado": "2026-12-22T01:32:55.939Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-21",
  "sismos": [
   {
    "fecha": "2026-12-21",
+   "hora": "22:08:26",
+   "lugar": "44 km al O de Valparaíso",
+   "profundidad": "26 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398899.html",
+   "lat": -33.1,
+   "lon": -72.08
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "21:14:37",
+   "lugar": "85 km al SE de Socaire",
+   "profundidad": "202 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398892.html",
+   "lat": -24.04,
+   "lon": -67.22
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "21:05:03",
+   "lugar": "8 km al NO de Calama",
+   "profundidad": "106 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398889.html",
+   "lat": -22.42,
+   "lon": -68.98
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "19:33:50",
    "lugar": "23 km al O de Ollagüe",
    "profundidad": "136 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398884.html",
    "lat": -21.2,
    "lon": -68.48
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "19:07:00",
-   "lugar": "32 km al NO de Tirúa",
-   "profundidad": "30 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398880.html",
-   "lat": -38.2,
-   "lon": -73.81
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "18:47:55",
-   "lugar": "67 km al SE de Socaire",
-   "profundidad": "227 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398877.html",
-   "lat": -23.96,
-   "lon": -67.37
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "17:34:29",
-   "lugar": "47 km al SO de Ollagüe",
-   "profundidad": "142 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398870.html",
-   "lat": -21.54,
-   "lon": -68.56
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-21",
+   "hora": "22:08:26",
+   "lugar": "44 km al O de Valparaíso",
+   "profundidad": "26 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398899.html",
+   "lat": -33.1,
+   "lon": -72.08
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "21:14:37",
+   "lugar": "85 km al SE de Socaire",
+   "profundidad": "202 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398892.html",
+   "lat": -24.04,
+   "lon": -67.22
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "21:05:03",
+   "lugar": "8 km al NO de Calama",
+   "profundidad": "106 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398889.html",
+   "lat": -22.42,
+   "lon": -68.98
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "19:33:50",
    "lugar": "23 km al O de Ollagüe",
    "profundidad": "136 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398884.html",
    "lat": -21.2,
    "lon": -68.48
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "19:07:00",
-   "lugar": "32 km al NO de Tirúa",
-   "profundidad": "30 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398880.html",
-   "lat": -38.2,
-   "lon": -73.81
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "18:47:55",
-   "lugar": "67 km al SE de Socaire",
-   "profundidad": "227 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398877.html",
-   "lat": -23.96,
-   "lon": -67.37
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "17:34:29",
-   "lugar": "47 km al SO de Ollagüe",
-   "profundidad": "142 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398870.html",
-   "lat": -21.54,
-   "lon": -68.56
   }
  ]
 }
