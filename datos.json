@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T05:54:25.109Z",
+  "actualizado": "2026-12-22T06:44:20.345Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Gobierno declara zona afectada por catástrofe a 19 comunas del norte por impacto de El Niño en pesca",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Lo que anticipan las tres graves crisis mineras mundiales similares a Los Bronces en los últimos años",
       "fuente": "Ex-ante"
     },
     {
-      "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
-      "fuente": "BioBioChile"
+      "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T05:54:25.109Z"
+  "completo_actualizado": "2026-12-22T06:44:20.345Z"
 }
