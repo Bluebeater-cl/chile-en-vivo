@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T01:43:53.936Z",
+  "actualizado": "2026-12-22T02:32:58.495Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,11 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Quiroz y paralización de Los Bronces por contaminación del Río Mapocho: “Generará caídas en la producción de diciembre y enero, y espero que recuerden esto cuando salga el Imacec”",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "\"No es reversible\": doctora Herrera explica efectos de exposición prolongada al manganeso tras derrame",
+      "titulo": "VIDEOS | Manifestantes llegan a oficinas de Anglo American en Las Condes por crisis del río Mapocho",
       "fuente": "BioBioChile"
     },
     {
@@ -69,12 +65,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
+      "titulo": "Mundaca apunta al Gobierno por derrame en el Mapocho: \"El Presidente decía chao a guías ambientales\"",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Mundaca apunta al Gobierno por derrame en el Mapocho: \"El Presidente decía chao a guías ambientales\"",
-      "fuente": "Cooperativa"
+      "titulo": "Y en el mismo vaso: autoridades se viralizan por particular demostración en vivo en medio de crisis ambiental",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Roban más de $6 millones en transferencias a víctimas de triple secuestro en RM: imputado quedó preso",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T01:43:53.935Z"
+  "completo_actualizado": "2026-12-22T02:32:58.495Z"
 }
