@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-22T07:37:36.232Z",
+ "actualizado": "2026-12-22T11:18:19.222Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "04:09:38",
+   "lugar": "13 km al O de Rancagua",
+   "profundidad": "85 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398941.html",
+   "lat": -34.18,
+   "lon": -70.88
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "04:06:04",
+   "lugar": "68 km al NE de San Pedro de Atacama",
+   "profundidad": "190 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398939.html",
+   "lat": -22.36,
+   "lon": -67.93
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "03:24:07",
    "lugar": "70 km al E de Socaire",
    "profundidad": "247 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398933.html",
    "lat": -38.98,
    "lon": -73.46
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "02:42:47",
-   "lugar": "42 km al NO de Toltén",
-   "profundidad": "34 km",
-   "magnitud": 4.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398928.html",
-   "lat": -38.95,
-   "lon": -73.56
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "01:39:41",
-   "lugar": "25 km al SO de Pica",
-   "profundidad": "57 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398924.html",
-   "lat": -20.65,
-   "lon": -69.5
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "04:09:38",
+   "lugar": "13 km al O de Rancagua",
+   "profundidad": "85 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398941.html",
+   "lat": -34.18,
+   "lon": -70.88
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "04:06:04",
+   "lugar": "68 km al NE de San Pedro de Atacama",
+   "profundidad": "190 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398939.html",
+   "lat": -22.36,
+   "lon": -67.93
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "03:24:07",
    "lugar": "70 km al E de Socaire",
    "profundidad": "247 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398933.html",
    "lat": -38.98,
    "lon": -73.46
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "02:42:47",
-   "lugar": "42 km al NO de Toltén",
-   "profundidad": "34 km",
-   "magnitud": 4.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398928.html",
-   "lat": -38.95,
-   "lon": -73.56
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "01:39:41",
-   "lugar": "25 km al SO de Pica",
-   "profundidad": "57 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398924.html",
-   "lat": -20.65,
-   "lon": -69.5
   }
  ]
 }
