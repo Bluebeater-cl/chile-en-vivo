@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-22T04:40:48.800Z",
+ "actualizado": "2026-12-22T05:30:29.164Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "01:39:41",
+   "lugar": "25 km al SO de Pica",
+   "profundidad": "57 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398924.html",
+   "lat": -20.65,
+   "lon": -69.5
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "01:06:08",
    "lugar": "26 km al SE de Los Andes",
    "profundidad": "97 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398915.html",
    "lat": -20.83,
    "lon": -67.73
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "00:26:22",
-   "lugar": "43 km al SO de Mina Collahuasi",
-   "profundidad": "125 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398913.html",
-   "lat": -21.17,
-   "lon": -68.86
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "01:39:41",
+   "lugar": "25 km al SO de Pica",
+   "profundidad": "57 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398924.html",
+   "lat": -20.65,
+   "lon": -69.5
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "01:06:08",
    "lugar": "26 km al SE de Los Andes",
    "profundidad": "97 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398915.html",
    "lat": -20.83,
    "lon": -67.73
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "00:26:22",
-   "lugar": "43 km al SO de Mina Collahuasi",
-   "profundidad": "125 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398913.html",
-   "lat": -21.17,
-   "lon": -68.86
   }
  ]
 }
