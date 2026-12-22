@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-22T18:00:40.495Z",
+ "actualizado": "2026-12-22T19:35:21.783Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "16:09:52",
+   "lugar": "35 km al NO de Toltén",
+   "profundidad": "29 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399011.html",
+   "lat": -38.96,
+   "lon": -73.46
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "15:58:35",
+   "lugar": "39 km al NO de Toltén",
+   "profundidad": "25 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399009.html",
+   "lat": -38.95,
+   "lon": -73.5
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "14:08:18",
    "lugar": "28 km al O de Mina Collahuasi",
    "profundidad": "101 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398983.html",
    "lat": -23.07,
    "lon": -69.86
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "13:07:07",
-   "lugar": "83 km al SE de Socaire",
-   "profundidad": "211 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398981.html",
-   "lat": -24.01,
-   "lon": -67.35
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "11:28:58",
-   "lugar": "25 km al SO de Pichidangui",
-   "profundidad": "32 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398973.html",
-   "lat": -32.24,
-   "lon": -71.76
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "16:09:52",
+   "lugar": "35 km al NO de Toltén",
+   "profundidad": "29 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399011.html",
+   "lat": -38.96,
+   "lon": -73.46
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "15:58:35",
+   "lugar": "39 km al NO de Toltén",
+   "profundidad": "25 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399009.html",
+   "lat": -38.95,
+   "lon": -73.5
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "14:08:18",
    "lugar": "28 km al O de Mina Collahuasi",
    "profundidad": "101 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398983.html",
    "lat": -23.07,
    "lon": -69.86
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "13:07:07",
-   "lugar": "83 km al SE de Socaire",
-   "profundidad": "211 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398981.html",
-   "lat": -24.01,
-   "lon": -67.35
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "11:28:58",
-   "lugar": "25 km al SO de Pichidangui",
-   "profundidad": "32 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398973.html",
-   "lat": -32.24,
-   "lon": -71.76
   }
  ]
 }
