@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:01:11.253Z",
+  "actualizado": "2026-12-22T20:40:05.600Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -69,11 +69,11 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Arenas falla en su primera prueba legislativa: no logra alinear al oficialismo para salvar los recursos a TVN",
+      "titulo": "¿Verdadero, falso o impreciso? Fact Checking a la crisis ambiental en el río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La histórica lucha de Santiago por el agua limpia del río Mapocho entre basura, pestes y animales muertos",
+      "titulo": "Arenas falla en su primera prueba legislativa: no logra alinear al oficialismo para salvar los recursos a TVN",
       "fuente": "La Tercera"
     },
     {
@@ -89,15 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Investigan ataque incendiario en Mulchén: encapuchados armados queman camión cargado con madera",
-      "fuente": "BioBioChile"
+      "titulo": "Presidente Kast nombra a César Rodríguez Rojas como nuevo subsecretario de Vivienda",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente de Paraguay alerta que el país está al borde de una catástrofe por El Niño: van 26 muertos",
+      "titulo": "\"Los Tres Chiflados\": demócratas acusan a Trump y sus asesores de planear intervención militar en Cuba",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T20:01:11.253Z"
+  "completo_actualizado": "2026-12-22T20:40:05.600Z"
 }
