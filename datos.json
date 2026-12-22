@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T02:32:58.495Z",
+  "actualizado": "2026-12-22T03:25:24.041Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,15 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "VIDEOS | Manifestantes llegan a oficinas de Anglo American en Las Condes por crisis del río Mapocho",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Reajuste del sector público: Cámara propina revés al gobierno y envía IFE por cesantía y capitalización de TVN a mixta",
+      "titulo": "El CEO global de Anglo American, Duncan Wanblad, viaja a Chile por crisis ambiental en el río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Licencias médicas de diputados opositores le dan una mano a Quiroz para sacar Ley de Reajuste sin bonos de cesantía",
+      "titulo": "Reajuste del sector público: Cámara propina revés al gobierno y envía IFE por cesantía y capitalización de TVN a mixta",
       "fuente": "La Tercera"
     },
     {
@@ -77,16 +73,20 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Roban más de $6 millones en transferencias a víctimas de triple secuestro en RM: imputado quedó preso",
-      "fuente": "BioBioChile"
+      "titulo": "La explicación de la ministra Toledo sobre el incómodo silencio durante vocería por Los Bronces",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "ANEF cuestiona recorte de recursos para fiscalización ambiental en medio de la crisis en río Mapocho",
+      "titulo": "Roban más de $6 millones en transferencias a víctimas de triple secuestro en RM: imputado quedó preso",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Meteorología emite aviso por posible formación de nubes con características tornádicas en cuatro regiones del sur",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "\"No es reversible\": doctora Herrera explica efectos de exposición prolongada al manganeso tras derrame",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T02:32:58.495Z"
+  "completo_actualizado": "2026-12-22T03:25:24.041Z"
 }
