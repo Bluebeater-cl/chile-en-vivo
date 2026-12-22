@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T10:24:17.016Z",
+  "actualizado": "2026-12-22T11:09:33.052Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,11 +61,11 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
-      "fuente": "La Tercera"
+      "titulo": "Los Bronces: cronología de las fallas, riesgos y posibles sanciones",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Pese a ausencias opositoras, Quiroz no logra derribar bonos de cesantía incluidos en Ley de Reajuste",
+      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
       "fuente": "La Tercera"
     },
     {
@@ -73,11 +73,11 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
-      "fuente": "EL PAÍS"
+      "titulo": "Con uno más y remontada incluida: el Betis de Manuel Pellegrini se derrumba ante Athletic en Bilbao",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
+      "titulo": "Discusión por una luz encendida termina con asesinato de joven de 19 años en cité de Lo Espejo",
       "fuente": "BioBioChile"
     },
     {
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: cronología de las fallas, riesgos y posibles sanciones",
-      "fuente": "Diario Financiero"
+      "titulo": "El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips para limitar el acceso de China",
+      "fuente": "Infobae"
     },
     {
       "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T10:24:17.015Z"
+  "completo_actualizado": "2026-12-22T11:09:33.052Z"
 }
