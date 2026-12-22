@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-22T03:58:28.744Z",
+ "actualizado": "2026-12-22T04:40:48.800Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "01:06:08",
+   "lugar": "26 km al SE de Los Andes",
+   "profundidad": "97 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398920.html",
+   "lat": -32.97,
+   "lon": -70.37
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "00:40:27",
    "lugar": "25 km al S de Parque Fray Jorge",
    "profundidad": "63 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398913.html",
    "lat": -21.17,
    "lon": -68.86
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "00:11:14",
-   "lugar": "78 km al SE de Socaire",
-   "profundidad": "209 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398912.html",
-   "lat": -24.11,
-   "lon": -67.37
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "01:06:08",
+   "lugar": "26 km al SE de Los Andes",
+   "profundidad": "97 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398920.html",
+   "lat": -32.97,
+   "lon": -70.37
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "00:40:27",
    "lugar": "25 km al S de Parque Fray Jorge",
    "profundidad": "63 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398913.html",
    "lat": -21.17,
    "lon": -68.86
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "00:11:14",
-   "lugar": "78 km al SE de Socaire",
-   "profundidad": "209 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398912.html",
-   "lat": -24.11,
-   "lon": -67.37
   }
  ]
 }
