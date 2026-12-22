@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:16:48.791Z",
+  "actualizado": "2026-12-22T19:14:41.282Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,10 +61,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Senado propinó revés al Ejecutivo y rechazó eliminar impuesto del 4% a créditos en el exterior",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Colmed por crisis del Mapocho: No hay seguridad sobre las hortalizas que vamos a consumir",
       "fuente": "Cooperativa"
     },
@@ -73,11 +69,23 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Senado aprueba MK4 y despacha proyecto a la Cámara con debate por operaciones repos para las AFP y costo fiscal",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "¿Verdadero, falso o impreciso? Fact Checking a la crisis ambiental en el río Mapocho",
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Fiscalía crea equipo especializado en delitos ambientales: su primera tarea es desastre de Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Carabinero balea a un hombre en auto robado durante fiscalización en Cerro Navia: hay dos detenidos",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Chile firma acuerdo con la ESA para instalar una antena gigante del espacio profundo en La Silla",
       "fuente": "BioBioChile"
     },
     {
@@ -85,20 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Agricultor mostró diferencias en cultivo de cebollines al ser regados con agua contaminada y limpia",
-      "fuente": "Teletrece"
+      "titulo": "Deslizamiento de tierra en Perú: aumentan a 23 los fallecidos",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Buses de la Justicia realizan más de 6.600 atenciones gratuitas en 216 comunas de todo el país",
-      "fuente": "w w w . p j u d . c l"
-    },
-    {
-      "titulo": "El médico Leopoldo Luque recibe la pena más alta: la justicia argentina dicta condenas por la muerte de Diego Maradona",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
-      "fuente": "DW.com"
+      "titulo": "Maradona: condenan a largas penas de prisión a 6 miembros del equipo médico del astro argentino por su muerte en 2020",
+      "fuente": "BBC"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T18:16:48.791Z"
+  "completo_actualizado": "2026-12-22T19:14:41.282Z"
 }
