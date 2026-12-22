@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T12:30:37.134Z",
+  "actualizado": "2026-12-22T13:39:43.666Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -69,12 +69,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Daniel Mansuy analiza el cambio de Gabinete y la conducción de Kast: “Tiene que haber un cambio profundo en el modo de ejercer el poder”",
-      "fuente": "CNN Chile"
+      "titulo": "ClicAM: crisis del Mapocho sigue sin control y Gobierno sufre reveses en el Congreso",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Investigan ataque incendiario en Mulchén: encapuchados armados queman camión cargado con madera",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Discusión por una luz encendida termina con asesinato de joven de 19 años en cité de Lo Espejo",
@@ -89,16 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
-      "fuente": "La Tercera"
+      "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Qué es el síndrome respiratorio de Oriente Medio, el nuevo coronavirus que está siendo investigado en China",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T12:30:37.134Z"
+  "completo_actualizado": "2026-12-22T13:39:43.666Z"
 }
