@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T16:04:09.137Z",
+  "actualizado": "2026-12-22T16:54:17.508Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,27 +53,31 @@
   ],
   "noticias": [
     {
-      "titulo": "Corte de San Miguel declara admisible recurso contra Anglo American y decidirá eventual cierre de faenas mineras de Los Bronces",
-      "fuente": "La Tercera"
+      "titulo": "Arriesgan 10 años de cárcel: CDE se querella contra CEO de Los Bronces y gerenta de Medio Ambiente de Anglo American",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "De ceremonias religiosas a una gira al norte: la agenda de Kast en pleno desastre ambiental",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Presidente Kast nombra a César Rodríguez Rojas como nuevo subsecretario de Vivienda",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Senado aprueba MK4 y despacha proyecto a la Cámara con debate por operaciones repos para las AFP y costo fiscal",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
-      "fuente": "El Mostrador"
+      "titulo": "Colmed por crisis del Mapocho: No hay seguridad sobre las hortalizas que vamos a consumir",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "El otro Los Bronces y la confusión que abrió proyecto aprobado por Boric",
+      "titulo": "Senado aprueba MK4 y despacha proyecto a la Cámara con debate por operaciones repos para las AFP y costo fiscal",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Carabinero balea a un hombre en auto robado durante fiscalización en Cerro Navia: hay dos detenidos",
       "fuente": "BioBioChile"
     },
     {
@@ -89,16 +93,12 @@
       "fuente": "w w w . p j u d . c l"
     },
     {
-      "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
+      "titulo": "El médico Leopoldo Luque recibe la pena más alta: la justicia argentina dicta condenas por la muerte de Diego Maradona",
       "fuente": "La Tercera"
     },
     {
       "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "Qué es el síndrome respiratorio de Oriente Medio, el nuevo coronavirus que está siendo investigado en China",
-      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T16:04:09.137Z"
+  "completo_actualizado": "2026-12-22T16:54:17.508Z"
 }
