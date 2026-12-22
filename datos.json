@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T14:28:18.821Z",
+  "actualizado": "2026-12-22T15:16:46.488Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,7 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "El CEO global de Anglo American, Duncan Wanblad, viaja a Chile por crisis ambiental en el río Mapocho",
+      "titulo": "Desastre en Lo Barnechea: Anglo American vertió 241 millones de litros de solución industrial al río",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Presidente Kast nombra a César Rodríguez Rojas como nuevo subsecretario de Vivienda",
       "fuente": "La Tercera"
     },
     {
@@ -61,20 +65,16 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Presidente Kast nombra a César Rodríguez Rojas como nuevo subsecretario de Vivienda",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Lo que dijo y lo que no mencionó Quiroz en su primera aparición tras cambio de gabinete",
-      "fuente": "Ex-ante"
+      "titulo": "La explicación de la ministra Toledo sobre el incómodo silencio durante vocería por Los Bronces",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Y en el mismo vaso: autoridades se viralizan por particular demostración en vivo en medio de crisis ambiental",
-      "fuente": "La Cuarta"
+      "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Investigan ataque incendiario en Mulchén: encapuchados armados queman camión cargado con madera",
@@ -85,8 +85,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Schalper sale a aclarar sus dichos sobre 40 horas: mantendrá plazos pero busca flexibilizar jornadas",
-      "fuente": "BioBioChile"
+      "titulo": "Buses de la Justicia realizan más de 6.600 atenciones gratuitas en 216 comunas de todo el país",
+      "fuente": "w w w . p j u d . c l"
     },
     {
       "titulo": "Exembajador no irá a juicio por contrabando de pieles: pagará $9,2 millones y recuperará 14 piezas",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T14:28:18.821Z"
+  "completo_actualizado": "2026-12-22T15:16:46.487Z"
 }
