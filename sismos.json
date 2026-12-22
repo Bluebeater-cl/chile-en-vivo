@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-22T11:18:19.222Z",
+ "actualizado": "2026-12-22T11:57:18.013Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "08:22:23",
+   "lugar": "12 km al SE de Huasco",
+   "profundidad": "49 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398957.html",
+   "lat": -28.56,
+   "lon": -71.16
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "04:09:38",
    "lugar": "13 km al O de Rancagua",
    "profundidad": "85 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398934.html",
    "lat": -23.62,
    "lon": -67.21
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "02:59:53",
-   "lugar": "33 km al NO de Toltén",
-   "profundidad": "28 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398933.html",
-   "lat": -38.98,
-   "lon": -73.46
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "08:22:23",
+   "lugar": "12 km al SE de Huasco",
+   "profundidad": "49 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398957.html",
+   "lat": -28.56,
+   "lon": -71.16
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "04:09:38",
    "lugar": "13 km al O de Rancagua",
    "profundidad": "85 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398934.html",
    "lat": -23.62,
    "lon": -67.21
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "02:59:53",
-   "lugar": "33 km al NO de Toltén",
-   "profundidad": "28 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398933.html",
-   "lat": -38.98,
-   "lon": -73.46
   }
  ]
 }
