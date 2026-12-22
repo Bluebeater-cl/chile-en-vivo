@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T06:44:20.345Z",
+  "actualizado": "2026-12-22T07:51:40.470Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -73,12 +73,8 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "La explicación de la ministra Toledo sobre el incómodo silencio durante vocería por Los Bronces",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Meteorología emite aviso por posible formación de nubes con características tornádicas en cuatro regiones del sur",
-      "fuente": "La Tercera"
+      "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
+      "fuente": "EL PAÍS"
     },
     {
       "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
@@ -93,12 +89,16 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Lo que anticipan las tres graves crisis mineras mundiales similares a Los Bronces en los últimos años",
-      "fuente": "Ex-ante"
+      "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T06:44:20.345Z"
+  "completo_actualizado": "2026-12-22T07:51:40.469Z"
 }
