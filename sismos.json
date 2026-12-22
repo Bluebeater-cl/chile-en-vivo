@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-22T21:24:57.011Z",
+ "actualizado": "2026-12-22T22:29:40.366Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "19:20:13",
+   "lugar": "38 km al NE de Paposo",
+   "profundidad": "48 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399038.html",
+   "lat": -24.86,
+   "lon": -70.13
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "19:14:04",
+   "lugar": "44 km al S de Pica",
+   "profundidad": "110 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399036.html",
+   "lat": -20.87,
+   "lon": -69.2
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "19:09:55",
+   "lugar": "36 km al N de Mejillones",
+   "profundidad": "20 km",
+   "magnitud": 2.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399034.html",
+   "lat": -22.79,
+   "lon": -70.37
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "17:56:25",
    "lugar": "122 km al O de Tocopilla",
    "profundidad": "30 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399026.html",
    "lat": -21.76,
    "lon": -71.33
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "16:09:52",
-   "lugar": "35 km al NO de Toltén",
-   "profundidad": "29 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399011.html",
-   "lat": -38.96,
-   "lon": -73.46
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "15:58:35",
-   "lugar": "39 km al NO de Toltén",
-   "profundidad": "25 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399009.html",
-   "lat": -38.95,
-   "lon": -73.5
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "14:08:18",
-   "lugar": "28 km al O de Mina Collahuasi",
-   "profundidad": "101 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398990.html",
-   "lat": -20.76,
-   "lon": -68.92
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "19:20:13",
+   "lugar": "38 km al NE de Paposo",
+   "profundidad": "48 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399038.html",
+   "lat": -24.86,
+   "lon": -70.13
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "19:14:04",
+   "lugar": "44 km al S de Pica",
+   "profundidad": "110 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399036.html",
+   "lat": -20.87,
+   "lon": -69.2
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "19:09:55",
+   "lugar": "36 km al N de Mejillones",
+   "profundidad": "20 km",
+   "magnitud": 2.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399034.html",
+   "lat": -22.79,
+   "lon": -70.37
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "17:56:25",
    "lugar": "122 km al O de Tocopilla",
    "profundidad": "30 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399026.html",
    "lat": -21.76,
    "lon": -71.33
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "16:09:52",
-   "lugar": "35 km al NO de Toltén",
-   "profundidad": "29 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399011.html",
-   "lat": -38.96,
-   "lon": -73.46
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "15:58:35",
-   "lugar": "39 km al NO de Toltén",
-   "profundidad": "25 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399009.html",
-   "lat": -38.95,
-   "lon": -73.5
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "14:08:18",
-   "lugar": "28 km al O de Mina Collahuasi",
-   "profundidad": "101 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398990.html",
-   "lat": -20.76,
-   "lon": -68.92
   }
  ]
 }
