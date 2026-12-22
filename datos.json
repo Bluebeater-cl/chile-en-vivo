@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:40:05.600Z",
+  "actualizado": "2026-12-22T21:17:08.565Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,12 +61,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación por parte de la Cámara de Diputados",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Colmed por crisis del Mapocho: No hay seguridad sobre las hortalizas que vamos a consumir",
-      "fuente": "Cooperativa"
+      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "¿Verdadero, falso o impreciso? Fact Checking a la crisis ambiental en el río Mapocho",
@@ -77,8 +73,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Carabinero balea a un hombre en auto robado durante fiscalización en Cerro Navia: hay dos detenidos",
-      "fuente": "BioBioChile"
+      "titulo": "ClicAM: crisis del Mapocho sigue sin control y Gobierno sufre reveses en el Congreso",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Fiscalía crea equipo especializado en delitos ambientales: su primera tarea es desastre de Los Bronces",
@@ -89,11 +85,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast nombra a César Rodríguez Rojas como nuevo subsecretario de Vivienda",
-      "fuente": "La Tercera"
+      "titulo": "Investigan ataque incendiario en Mulchén: encapuchados armados queman camión cargado con madera",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Operación Acero Inoxidable: la infiltración del Mossad para ejecutar a un coronel nazi en Las Condes",
+      "titulo": "Pese a nuevo juicio por caso SQM: Tribunal Supremo de la UDI ratifica candidatura de Pablo Longueira",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Aumentan a 23 los fallecidos en un nuevo deslizamiento de tierra al sur de Perú",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T20:40:05.600Z"
+  "completo_actualizado": "2026-12-22T21:17:08.565Z"
 }
