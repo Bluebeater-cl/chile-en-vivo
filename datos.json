@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T21:53:54.849Z",
+  "actualizado": "2026-12-22T22:28:45.547Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,44 +53,44 @@
   ],
   "noticias": [
     {
-      "titulo": "Arriesgan hasta 10 años de cárcel: CDE se querella contra CEO de Los Bronces y gerenta de Medio Ambiente de Anglo American",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Contaminación en el río Mapocho: las tensiones internas del gobierno por el manejo de la crisis",
+      "titulo": "Los Bronces: Ministro Campos confirma que cultivos sí fueron regados con agua contaminada, pero no a niveles perjudiciales para la salud",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Imágenes de peces muertos en el río Mapocho motivan despliegue de autoridades ambientales",
-      "fuente": "ADN Radio"
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Colmed por crisis del Mapocho: No hay seguridad sobre las hortalizas que vamos a consumir",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "¿Verdadero, falso o impreciso? Fact Checking a la crisis ambiental en el río Mapocho",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
-      "fuente": "BioBioChile"
+      "titulo": "Arenas logra acuerdo para inyectar recursos a TVN: US$ 12 millones ahora, a cambio de presentar reforma al canal en 2027",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Arenas falla en su primera prueba legislativa: no logra alinear al oficialismo para salvar los recursos a TVN",
-      "fuente": "La Tercera"
+      "titulo": "Fiscalía cita a declarar como imputado al CEO de Anglo American por crisis ambiental en el río Mapocho",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"No vamos a sacar a la venta nada\": la tajante decisión de agricultor ante desastre de Los Bronces",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Gobierno fiscaliza a más de mil extranjeros en Chile: 179 detenidos y 36 expulsiones notificadas",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Chile firma acuerdo con la ESA para instalar una antena gigante del espacio profundo en La Silla",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Fiscalía crea equipo especializado en delitos ambientales: su primera tarea es desastre de Los Bronces",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El extenso currículum de César Rodríguez que se puso bajo la lupa antes de confirmarlo como subsecretario de Vivienda",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Aumentan a 23 los fallecidos en un nuevo deslizamiento de tierra al sur de Perú",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T21:53:54.849Z"
+  "completo_actualizado": "2026-12-22T22:28:45.547Z"
 }
