@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-22T11:57:18.013Z",
+ "actualizado": "2026-12-22T13:38:54.649Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "10:10:56",
+   "lugar": "33 km al O de Socaire",
+   "profundidad": "116 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398966.html",
+   "lat": -23.59,
+   "lon": -68.21
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "09:38:46",
+   "lugar": "33 km al NE de Pica",
+   "profundidad": "97 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398963.html",
+   "lat": -20.33,
+   "lon": -69.07
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "08:22:23",
    "lugar": "12 km al SE de Huasco",
    "profundidad": "49 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398941.html",
    "lat": -34.18,
    "lon": -70.88
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "04:06:04",
-   "lugar": "68 km al NE de San Pedro de Atacama",
-   "profundidad": "190 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398939.html",
-   "lat": -22.36,
-   "lon": -67.93
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "03:24:07",
-   "lugar": "70 km al E de Socaire",
-   "profundidad": "247 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398934.html",
-   "lat": -23.62,
-   "lon": -67.21
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "10:10:56",
+   "lugar": "33 km al O de Socaire",
+   "profundidad": "116 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398966.html",
+   "lat": -23.59,
+   "lon": -68.21
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "09:38:46",
+   "lugar": "33 km al NE de Pica",
+   "profundidad": "97 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398963.html",
+   "lat": -20.33,
+   "lon": -69.07
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "08:22:23",
    "lugar": "12 km al SE de Huasco",
    "profundidad": "49 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398941.html",
    "lat": -34.18,
    "lon": -70.88
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "04:06:04",
-   "lugar": "68 km al NE de San Pedro de Atacama",
-   "profundidad": "190 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398939.html",
-   "lat": -22.36,
-   "lon": -67.93
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "03:24:07",
-   "lugar": "70 km al E de Socaire",
-   "profundidad": "247 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398934.html",
-   "lat": -23.62,
-   "lon": -67.21
   }
  ]
 }
