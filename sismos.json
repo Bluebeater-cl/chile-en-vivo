@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-22T19:35:21.783Z",
+ "actualizado": "2026-12-22T21:24:57.011Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "17:56:25",
+   "lugar": "122 km al O de Tocopilla",
+   "profundidad": "30 km",
+   "magnitud": 4.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399026.html",
+   "lat": -21.76,
+   "lon": -71.33
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "16:09:52",
    "lugar": "35 km al NO de Toltén",
    "profundidad": "29 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398990.html",
    "lat": -20.76,
    "lon": -68.92
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "13:31:29",
-   "lugar": "29 km al N de Baquedano",
-   "profundidad": "42 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398983.html",
-   "lat": -23.07,
-   "lon": -69.86
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "17:56:25",
+   "lugar": "122 km al O de Tocopilla",
+   "profundidad": "30 km",
+   "magnitud": 4.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399026.html",
+   "lat": -21.76,
+   "lon": -71.33
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "16:09:52",
    "lugar": "35 km al NO de Toltén",
    "profundidad": "29 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398990.html",
    "lat": -20.76,
    "lon": -68.92
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "13:31:29",
-   "lugar": "29 km al N de Baquedano",
-   "profundidad": "42 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398983.html",
-   "lat": -23.07,
-   "lon": -69.86
   }
  ]
 }
