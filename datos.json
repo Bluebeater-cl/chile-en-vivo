@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T03:25:24.041Z",
+  "actualizado": "2026-12-22T04:17:01.811Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "El CEO global de Anglo American, Duncan Wanblad, viaja a Chile por crisis ambiental en el río Mapocho",
-      "fuente": "La Tercera"
+      "titulo": "Quiroz y paralización de Los Bronces por contaminación del Río Mapocho: “Generará caídas en la producción de diciembre y enero, y espero que recuerden esto cuando salga el Imacec”",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Reajuste del sector público: Cámara propina revés al gobierno y envía IFE por cesantía y capitalización de TVN a mixta",
@@ -85,20 +85,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "\"No es reversible\": doctora Herrera explica efectos de exposición prolongada al manganeso tras derrame",
+      "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ofensiva de sectores de Chile Vamos para sumar a Schalper al comité político tensiona al oficialismo",
-      "fuente": "BioBioChile"
+      "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Lo que anticipan las tres graves crisis mineras mundiales similares a Los Bronces en los últimos años",
       "fuente": "Ex-ante"
     },
     {
-      "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
-      "fuente": "DW.com"
+      "titulo": "Víctima de caso Pelicot británico revela embarazo por abusos: marido lo atribuyó a vasectomía fallida",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T03:25:24.041Z"
+  "completo_actualizado": "2026-12-22T04:17:01.811Z"
 }
