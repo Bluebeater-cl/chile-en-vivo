@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T08:44:30.073Z",
+  "actualizado": "2026-12-22T09:33:45.919Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Mundaca apunta al Gobierno por derrame en el Mapocho: \"El Presidente decía chao a guías ambientales\"",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Y en el mismo vaso: autoridades se viralizan por particular demostración en vivo en medio de crisis ambiental",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Moreira llama a no utilizar políticamente la contaminación del río Mapocho: “Aquí hay una responsabilidad de la empresa”",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Presidente Kast firmó proyecto de bono extraordinario para la niñez",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "El Consejo de Seguridad propone a la alta funcionaria Catherine Pollard como secretaria general interina",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T08:44:30.073Z"
+  "completo_actualizado": "2026-12-22T09:33:45.919Z"
 }
