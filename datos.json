@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T05:09:37.174Z",
+  "actualizado": "2026-12-22T05:54:25.109Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Mundaca apunta al Gobierno por derrame en el Mapocho: \"El Presidente decía chao a guías ambientales\"",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "El flanco que abrió Diego Schalper en sus primeras horas como ministro del Trabajo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Mundaca apunta al Gobierno por derrame en el Mapocho: \"El Presidente decía chao a guías ambientales\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Y en el mismo vaso: autoridades se viralizan por particular demostración en vivo en medio de crisis ambiental",
@@ -75,10 +75,6 @@
     {
       "titulo": "La explicación de la ministra Toledo sobre el incómodo silencio durante vocería por Los Bronces",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Roban más de $6 millones en transferencias a víctimas de triple secuestro en RM: imputado quedó preso",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Meteorología emite aviso por posible formación de nubes con características tornádicas en cuatro regiones del sur",
@@ -91,6 +87,10 @@
     {
       "titulo": "Nuevo bono anunciado HOY entregará $50 mil por cada hijo: ¿Cuándo se empezaría a pagar el beneficio?",
       "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Gobierno declara zona afectada por catástrofe a 19 comunas del norte por impacto de El Niño en pesca",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Lo que anticipan las tres graves crisis mineras mundiales similares a Los Bronces en los últimos años",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T05:09:37.174Z"
+  "completo_actualizado": "2026-12-22T05:54:25.109Z"
 }
