@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T12:23:46.905Z",
+  "actualizado": "2026-12-23T13:30:51.444Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,16 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Peligro de colapso: tranque de relave de Anglo American llega a su capacidad máxima",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Presidente Kast defiende gestión por crisis ambiental en la RM y advierte a Anglo American: “Tendrá que indemnizar todo perjuicio”",
-      "fuente": "CNN Chile"
+      "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
@@ -77,23 +73,27 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Hombre es asesinado con múltiples disparos tras ataque en población La Orquesta de La Pintana",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
-      "fuente": "Diario Financiero"
+      "titulo": "Horror en feria navideña de Puente Alto: delincuentes fijan atención en valioso objeto y balean a hermanos para robarlo",
+      "fuente": "La Cuarta"
     },
     {
-      "titulo": "Senado aprueba a Juan Andrés Fontaine como nuevo consejero del Banco Central",
+      "titulo": "Hombre es asesinado con múltiples disparos tras ataque en población La Orquesta de La Pintana",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Victoria para Quiroz: Congreso despachó a ley la reforma al mercado de capitales",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Eisenkot elogia a Trump, lo llama \"el mejor amigo de Israel\" y destaca su primera reunión",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "\"Pinochet me visitó muchas veces\": las cintas secretas del burócrata nazi de los camiones de la muerte",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T12:23:46.904Z"
+  "completo_actualizado": "2026-12-23T13:30:51.444Z"
 }
