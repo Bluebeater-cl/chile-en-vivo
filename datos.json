@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T08:33:12.249Z",
+  "actualizado": "2026-12-23T09:24:57.881Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,16 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cámara aprueba petición del PS que exige la renuncia de la ministra de Medio Ambiente por crisis en el Mapocho",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Mueren cisnes, patos y peces en laguna del Club de Golf Los Leones tras contaminación del Mapocho",
-      "fuente": "BioBioChile"
+      "titulo": "Congreso despachó reajuste del sector público con bono infantil y prohibición de casas de apuestas online",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
@@ -77,19 +69,27 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
+      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Comisión mixta despachó reajuste del sector público y el IFE para cesantes sufre nuevo portazo",
-      "fuente": "Cooperativa"
+      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
+      "titulo": "Patricio Fernández: Quiroz “hasta aquí se está teniendo que comer y tragar su ortodoxia neoliberal”",
       "fuente": "El Mostrador"
     },
     {
       "titulo": "Mundaca emplaza a autoridades por derrame minero: \"Dejen de hacer el ridículo y trabajen por la gente\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Daniel Mansuy analiza el cambio de Gabinete y la conducción de Kast: “Tiene que haber un cambio profundo en el modo de ejercer el poder”",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Senado aprueba a Juan Andrés Fontaine como nuevo consejero del Banco Central",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T08:33:12.249Z"
+  "completo_actualizado": "2026-12-23T09:24:57.881Z"
 }
