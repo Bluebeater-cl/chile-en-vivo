@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T03:53:38.148Z",
+  "actualizado": "2026-12-23T04:41:34.158Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,7 +61,7 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Comisión mixta despachó reajuste del sector público y el IFE para cesantes sufre nuevo portazo",
+      "titulo": "Congreso despachó reajuste del sector público con bono infantil y prohibición de casas de apuestas online",
       "fuente": "Cooperativa"
     },
     {
@@ -69,31 +69,31 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Chomali emplaza a especialista por posible riesgo del agua: \"Diga de dónde sacó la evidencia para alertar a la población\"",
-      "fuente": "24horas"
+      "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
+      "titulo": "Desastre de Los Bronces: lobby de Anglo American y amenaza de AC contra Toledo complican al Gobierno",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cámara pide sancionar a Anglo American y salida de Toledo, pero rechaza idea de estatizar del PC y FA",
-      "fuente": "BioBioChile"
+      "titulo": "Victoria para Quiroz: Congreso despachó a ley la reforma al mercado de capitales",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Congreso despacha reajuste del sector público sin IFE: suma mayor cobertura a bono por hijo y otorga US$ 12 millones a TVN",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Fontaine logra romper el veto de casi 30 años y llega al Banco Central con amplio apoyo del Senado",
-      "fuente": "The Clinic"
-    },
-    {
-      "titulo": "Trump acusa a Netanyahu de intentar sabotear al nuevo Gobierno de Israel liderado por Eisenkot",
+      "titulo": "Eisenkot elogia a Trump, lo llama \"el mejor amigo de Israel\" y destaca su primera reunión",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T03:53:38.148Z"
+  "completo_actualizado": "2026-12-23T04:41:34.158Z"
 }
