@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T01:25:01.272Z",
+  "actualizado": "2026-12-23T02:17:26.307Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,20 +57,20 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Congreso despacha reajuste del sector público sin IFE: suma mayor cobertura a bono por hijo y otorga US$ 12 millones a TVN",
-      "fuente": "La Tercera"
+      "titulo": "Comisión mixta despachó reajuste del sector público y el IFE para cesantes sufre nuevo portazo",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
-      "fuente": "Teletrece"
+      "titulo": "Revelan que ministra del Medio Ambiente se reunió con Anglo American días después del primer derrame en el Río Mapocho: Registro de lobby indica que no hablaron sobre la emergencia",
+      "fuente": "CNN Chile"
     },
     {
-      "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
-      "fuente": "El Mostrador"
+      "titulo": "Chomali emplaza a especialista por posible riesgo del agua: \"Diga de dónde sacó la evidencia para alertar a la población\"",
+      "fuente": "24horas"
     },
     {
       "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
@@ -81,15 +81,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Chile firma acuerdo con la ESA para instalar una antena gigante del espacio profundo en La Silla",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Tribunal supremo UDI acepta lista de Alessandri y Longueira y se abre período para impugnarla",
       "fuente": "La Tercera"
     },
     {
       "titulo": "Desastre de Los Bronces: lobby de Anglo American y amenaza de AC contra Toledo complican al Gobierno",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Chile firma acuerdo con la ESA para instalar una antena gigante del espacio profundo en La Silla",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T01:25:01.272Z"
+  "completo_actualizado": "2026-12-23T02:17:26.306Z"
 }
