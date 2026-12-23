@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T07:39:51.706Z",
+  "actualizado": "2026-12-23T08:33:12.249Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,24 +61,28 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Senado aprueba reajuste al sector público y proyecto queda listo para convertirse en ley",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
+      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Desastre de Los Bronces: lobby de Anglo American y amenaza de AC contra Toledo complican al Gobierno",
+      "titulo": "Mueren cisnes, patos y peces en laguna del Club de Golf Los Leones tras contaminación del Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Colmed por crisis del Mapocho: No hay seguridad sobre las hortalizas que vamos a consumir",
-      "fuente": "Cooperativa"
+      "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Comisión mixta despachó reajuste del sector público y el IFE para cesantes sufre nuevo portazo",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
@@ -86,10 +90,6 @@
     },
     {
       "titulo": "Mundaca emplaza a autoridades por derrame minero: \"Dejen de hacer el ridículo y trabajen por la gente\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Senado aprueba a Juan Andrés Fontaine como nuevo consejero del Banco Central",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T07:39:51.706Z"
+  "completo_actualizado": "2026-12-23T08:33:12.249Z"
 }
