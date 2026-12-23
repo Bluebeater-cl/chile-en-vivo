@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T21:53:44.335Z",
+  "actualizado": "2026-12-23T22:28:47.258Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -93,12 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la falta de acuerdo sobre el sucesor de Guterres",
-      "fuente": "Infobae"
+      "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Demócratas acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
-      "fuente": "DW.com"
+      "titulo": "La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la falta de acuerdo sobre el sucesor de Guterres",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T21:53:44.335Z"
+  "completo_actualizado": "2026-12-23T22:28:47.258Z"
 }
