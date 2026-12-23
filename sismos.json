@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-23T12:06:24.297Z",
+ "actualizado": "2026-12-23T12:56:15.245Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-23",
  "sismos": [
   {
    "fecha": "2026-12-23",
+   "hora": "09:39:45",
+   "lugar": "76 km al N de Calama",
+   "profundidad": "131 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399124.html",
+   "lat": -21.83,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:06:36",
+   "lugar": "25 km al N de Tirúa",
+   "profundidad": "30 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399119.html",
+   "lat": -38.13,
+   "lon": -73.57
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "08:35:48",
    "lugar": "44 km al SE de San Pedro de Atacama",
    "profundidad": "157 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399112.html",
    "lat": -20.83,
    "lon": -69.08
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "07:45:21",
-   "lugar": "71 km al O de San Antonio de los Cobres",
-   "profundidad": "190 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399105.html",
-   "lat": -24.22,
-   "lon": -67.02
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "07:24:31",
-   "lugar": "65 km al SE de Socaire",
-   "profundidad": "201 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399102.html",
-   "lat": -24.09,
-   "lon": -67.55
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-23",
+   "hora": "09:39:45",
+   "lugar": "76 km al N de Calama",
+   "profundidad": "131 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399124.html",
+   "lat": -21.83,
+   "lon": -68.69
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:06:36",
+   "lugar": "25 km al N de Tirúa",
+   "profundidad": "30 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399119.html",
+   "lat": -38.13,
+   "lon": -73.57
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "08:35:48",
    "lugar": "44 km al SE de San Pedro de Atacama",
    "profundidad": "157 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399112.html",
    "lat": -20.83,
    "lon": -69.08
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "07:45:21",
-   "lugar": "71 km al O de San Antonio de los Cobres",
-   "profundidad": "190 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399105.html",
-   "lat": -24.22,
-   "lon": -67.02
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "07:24:31",
-   "lugar": "65 km al SE de Socaire",
-   "profundidad": "201 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399102.html",
-   "lat": -24.09,
-   "lon": -67.55
   }
  ]
 }
