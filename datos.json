@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T17:36:15.256Z",
+  "actualizado": "2026-12-23T18:20:25.116Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno pide renuncia de presidente del directorio de Enap tras escándalo por representación de CEO de Anglo American",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Gobierno admite que crisis ambiental no está contenida y dependen de infraestructura de Anglo American",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Gobierno pide renuncia de presidente del directorio de Enap tras escándalo por representación de CEO de Anglo American",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Juan Peribonio afirma que el río Mapocho sufrió un “daño irreparable” y que plan de recuperación durará al menos 30 años",
@@ -73,19 +73,11 @@
       "fuente": "BBC"
     },
     {
-      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Horror en feria navideña de Puente Alto: delincuentes fijan atención en valioso objeto y balean a hermanos para robarlo",
-      "fuente": "La Cuarta"
-    },
-    {
       "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Hombre es asesinado con múltiples disparos tras ataque en población La Orquesta de La Pintana",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con el Día del Trabajo",
+      "titulo": "Horror en feria navideña de Puente Alto: delincuentes fijan atención en valioso objeto y balean a hermanos para robarlo",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Tranque Pérez-Caldera: El otro frente de Anglo American que alerta a las autoridades",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "\"Pinochet me visitó muchas veces\": las cintas secretas del burócrata nazi de los camiones de la muerte",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Trump confirma el fin de la ayuda militar y económica a Israel tras reunirse con Eisenkot",
-      "fuente": "CNN Chile"
+      "titulo": "Médico de cabecera de Maradona es condenado a 10 años de prisión por su muerte",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T17:36:15.256Z"
+  "completo_actualizado": "2026-12-23T18:20:25.116Z"
 }
