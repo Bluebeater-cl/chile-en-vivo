@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T20:31:18.809Z",
+  "actualizado": "2026-12-23T21:15:24.873Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,28 +53,32 @@
   ],
   "noticias": [
     {
-      "titulo": "Desastre de Los Bronces cruza fronteras: realizan protesta frente a sede de Anglo American en Londres",
-      "fuente": "BioBioChile"
+      "titulo": "Sernageomin decreta clausura de Los Bronces: ministro Mas dijo que “no se cumplieron los mandatos”",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Kast remueve al presidente de ENAP tras sumarse a la defensa de Anglo American",
-      "fuente": "Diario Financiero"
+      "titulo": "Contraloría inicia procedimiento por intervención de presidente de Enap en defensa de Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Bodegas San Francisco sufre revés judicial y es condenada a pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "fuente": "BBC"
     },
     {
-      "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
-      "fuente": "Teletrece"
+      "titulo": "Fabricante chileno de vidrios logra abrir investigación por dumping contra China, Malasia e Indonesia y advierte riesgo de cierre",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Crisis del Mapocho: Jaime Mañalich pide decretar Estado de Catástrofe y advierte que “lo peor podría estar por ocurrir”",
-      "fuente": "ADN Radio"
+      "titulo": "PDI realiza diligencias en Club de Golf Los Leones tras muerte de animales en plena crisis del Mapocho",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Poduje ficha a abogados de Anglo American por querella en su contra por reconstrucción en Viña del Mar",
@@ -85,12 +89,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tranque Pérez-Caldera: El otro frente de Anglo American que alerta a las autoridades",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "fuente": "La Tercera"
+      "titulo": "Gerente de Aguas Andinas dice que \"no tiene sentido\" juntar o comprar agua ante posible racionamiento",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Demócratas acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T20:31:18.809Z"
+  "completo_actualizado": "2026-12-23T21:15:24.873Z"
 }
