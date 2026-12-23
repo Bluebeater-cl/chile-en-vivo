@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T19:17:28.467Z",
+  "actualizado": "2026-12-23T19:58:59.557Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,31 +53,31 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno anuncia clausura de Los Bronces tras incumplimiento de medidas de seguridad por parte de Anglo American",
-      "fuente": "CNN Chile"
+      "titulo": "Desastre de Los Bronces cruza fronteras: realizan protesta frente a sede de Anglo American en Londres",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast pide la renuncia a presidente de ENAP tras sumarse a la defensa de Anglo American",
-      "fuente": "Diario Financiero"
+      "titulo": "Gobierno pide renuncia de presidente del directorio de Enap tras escándalo por representación de CEO de Anglo American",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "CEO de Anglo American deja Fiscalía Oriente en medio de incidentes: hay al menos una persona detenida",
-      "fuente": "BioBioChile"
+      "titulo": "Una mujer se lanzó sobre su auto: así fue la caótica salida del CEO de Anglo American tras declarar ante la Fiscalía",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Bodegas San Francisco sufre revés judicial y es condenada a pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "fuente": "BBC"
     },
     {
-      "titulo": "Cámara Minera advierte que el río Mapocho demorará \"un par de décadas en volver a la normalidad\"",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
+      "titulo": "Poduje ficha a abogados de Anglo American por querella en su contra por reconstrucción en Viña del Mar",
       "fuente": "BioBioChile"
     },
     {
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tranque Pérez-Caldera: El otro frente de Anglo American que alerta a las autoridades",
-      "fuente": "La Tercera"
+      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Club de Golf Los Leones denuncia muerte de cisnes, patos y peces tras contaminación del río Mapocho",
-      "fuente": "Teletrece"
+      "titulo": "¿Verdadero, falso o impreciso? Fact Checking a la crisis ambiental en el río Mapocho",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con el Día del Trabajo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T19:17:28.467Z"
+  "completo_actualizado": "2026-12-23T19:58:59.557Z"
 }
