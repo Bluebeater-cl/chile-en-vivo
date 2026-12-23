@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-23T21:01:44.642Z",
+ "actualizado": "2026-12-23T21:38:39.330Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-23",
  "sismos": [
   {
    "fecha": "2026-12-23",
-   "hora": "17:55:58",
+   "hora": "17:55:59",
    "lugar": "45 km al N de Mina La Escondida",
-   "profundidad": "91 km",
-   "magnitud": 3.1,
+   "profundidad": "88 km",
+   "magnitud": 3.2,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399198.html",
    "lat": -23.86,
@@ -51,10 +51,10 @@
  "ultimos": [
   {
    "fecha": "2026-12-23",
-   "hora": "17:55:58",
+   "hora": "17:55:59",
    "lugar": "45 km al N de Mina La Escondida",
-   "profundidad": "91 km",
-   "magnitud": 3.1,
+   "profundidad": "88 km",
+   "magnitud": 3.2,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399198.html",
    "lat": -23.86,
