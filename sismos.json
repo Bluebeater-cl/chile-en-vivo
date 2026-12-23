@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-23T22:16:09.250Z",
+ "actualizado": "2026-12-23T22:51:15.327Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-23",
  "sismos": [
   {
    "fecha": "2026-12-23",
+   "hora": "19:17:50",
+   "lugar": "65 km al N de Calama",
+   "profundidad": "117 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399204.html",
+   "lat": -21.9,
+   "lon": -68.77
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "19:00:01",
    "lugar": "41 km al SO de Huasco",
    "profundidad": "24 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399196.html",
    "lat": -21.03,
    "lon": -68.41
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "16:28:50",
-   "lugar": "27 km al SE de San Pedro de Atacama",
-   "profundidad": "173 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399185.html",
-   "lat": -23.09,
-   "lon": -68.01
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-23",
+   "hora": "19:17:50",
+   "lugar": "65 km al N de Calama",
+   "profundidad": "117 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399204.html",
+   "lat": -21.9,
+   "lon": -68.77
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "19:00:01",
    "lugar": "41 km al SO de Huasco",
    "profundidad": "24 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399196.html",
    "lat": -21.03,
    "lon": -68.41
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "16:28:50",
-   "lugar": "27 km al SE de San Pedro de Atacama",
-   "profundidad": "173 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399185.html",
-   "lat": -23.09,
-   "lon": -68.01
   }
  ]
 }
