@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-23T12:56:15.245Z",
+ "actualizado": "2026-12-23T13:47:08.320Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-23",
  "sismos": [
   {
    "fecha": "2026-12-23",
+   "hora": "10:05:26",
+   "lugar": "46 km al N de Mina La Escondida",
+   "profundidad": "92 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399125.html",
+   "lat": -23.86,
+   "lon": -68.94
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "09:39:45",
    "lugar": "76 km al N de Calama",
    "profundidad": "131 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399113.html",
    "lat": -23.13,
    "lon": -67.83
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "08:30:24",
-   "lugar": "44 km al O de Mina Collahuasi",
-   "profundidad": "100 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399112.html",
-   "lat": -20.83,
-   "lon": -69.08
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-23",
+   "hora": "10:05:26",
+   "lugar": "46 km al N de Mina La Escondida",
+   "profundidad": "92 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399125.html",
+   "lat": -23.86,
+   "lon": -68.94
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "09:39:45",
    "lugar": "76 km al N de Calama",
    "profundidad": "131 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399113.html",
    "lat": -23.13,
    "lon": -67.83
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "08:30:24",
-   "lugar": "44 km al O de Mina Collahuasi",
-   "profundidad": "100 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399112.html",
-   "lat": -20.83,
-   "lon": -69.08
   }
  ]
 }
