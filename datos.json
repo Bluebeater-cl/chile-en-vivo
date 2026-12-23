@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T22:28:47.258Z",
+  "actualizado": "2026-12-23T23:08:40.926Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,7 +65,7 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Bodegas San Francisco sufre revés judicial y es condenada a pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
+      "titulo": "Bodegas San Francisco deberá pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
       "fuente": "Diario Financiero"
     },
     {
@@ -93,12 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la falta de acuerdo sobre el sucesor de Guterres",
       "fuente": "Infobae"
+    },
+    {
+      "titulo": "Demócratas acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T22:28:47.258Z"
+  "completo_actualizado": "2026-12-23T23:08:40.926Z"
 }
