@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T16:52:23.766Z",
+  "actualizado": "2026-12-23T17:36:15.256Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno alista salida de presidente del directorio de Enap tras escándalo por representación de Anglo American",
+      "titulo": "Gobierno pide renuncia de presidente del directorio de Enap tras escándalo por representación de CEO de Anglo American",
       "fuente": "CNN Chile"
     },
     {
@@ -69,28 +69,28 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "fuente": "BBC"
+    },
+    {
+      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Horror en feria navideña de Puente Alto: delincuentes fijan atención en valioso objeto y balean a hermanos para robarlo",
       "fuente": "La Cuarta"
     },
     {
+      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Hombre es asesinado con múltiples disparos tras ataque en población La Orquesta de La Pintana",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“Es inconcebible que el Estado chileno no haya tenido esa medición”: Alcadesa Delfino cuestiona capacidad monitoreo del río Mapocho",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Tranque Pérez-Caldera: El otro frente de Anglo American que alerta a las autoridades",
-      "fuente": "La Tercera"
+      "titulo": "Alcaldes de comunas afectadas por contaminación del Mapocho definirán plan de contingencia conjunto",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con el Día del Trabajo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T16:52:23.765Z"
+  "completo_actualizado": "2026-12-23T17:36:15.256Z"
 }
