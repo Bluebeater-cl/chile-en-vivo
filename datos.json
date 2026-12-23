@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T13:30:51.444Z",
+  "actualizado": "2026-12-23T14:27:49.783Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Crisis del Mapocho: Jaime Mañalich pide decretar Estado de Catástrofe y advierte que “lo peor podría estar por ocurrir”",
+      "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
+      "fuente": "BBC"
+    },
+    {
       "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Congreso despachó reajuste del sector público con bono infantil y prohibición de casas de apuestas online",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Horror en feria navideña de Puente Alto: delincuentes fijan atención en valioso objeto y balean a hermanos para robarlo",
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Victoria para Quiroz: Congreso despachó a ley la reforma al mercado de capitales",
-      "fuente": "Cooperativa"
+      "titulo": "Peligro de colapso: tranque de relave de Anglo American llega a su capacidad máxima",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Eisenkot elogia a Trump, lo llama \"el mejor amigo de Israel\" y destaca su primera reunión",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Trump confirma el fin de la ayuda militar y económica a Israel tras reunirse con Eisenkot",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "\"Pinochet me visitó muchas veces\": las cintas secretas del burócrata nazi de los camiones de la muerte",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "¿Y si este año paso la Navidad sola?",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T13:30:51.444Z"
+  "completo_actualizado": "2026-12-23T14:27:49.783Z"
 }
