@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-22T23:37:12.570Z",
+ "actualizado": "2026-12-23T01:59:14.199Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-22",
  "sismos": [
   {
    "fecha": "2026-12-22",
+   "hora": "22:03:10",
+   "lugar": "16 km al NE de Santa Cruz",
+   "profundidad": "61 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399054.html",
+   "lat": -34.51,
+   "lon": -71.3
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "22:01:03",
+   "lugar": "79 km al SE de Socaire",
+   "profundidad": "238 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399053.html",
+   "lat": -23.92,
+   "lon": -67.2
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "20:21:57",
    "lugar": "20 km al E de Mina Los Pelambres",
    "profundidad": "107 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399039.html",
    "lat": -21.86,
    "lon": -70.23
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:20:13",
-   "lugar": "38 km al NE de Paposo",
-   "profundidad": "48 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399038.html",
-   "lat": -24.86,
-   "lon": -70.13
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:14:04",
-   "lugar": "44 km al S de Pica",
-   "profundidad": "110 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399036.html",
-   "lat": -20.87,
-   "lon": -69.2
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-22",
+   "hora": "22:03:10",
+   "lugar": "16 km al NE de Santa Cruz",
+   "profundidad": "61 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399054.html",
+   "lat": -34.51,
+   "lon": -71.3
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "22:01:03",
+   "lugar": "79 km al SE de Socaire",
+   "profundidad": "238 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399053.html",
+   "lat": -23.92,
+   "lon": -67.2
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "20:21:57",
    "lugar": "20 km al E de Mina Los Pelambres",
    "profundidad": "107 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399039.html",
    "lat": -21.86,
    "lon": -70.23
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:20:13",
-   "lugar": "38 km al NE de Paposo",
-   "profundidad": "48 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399038.html",
-   "lat": -24.86,
-   "lon": -70.13
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:14:04",
-   "lugar": "44 km al S de Pica",
-   "profundidad": "110 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399036.html",
-   "lat": -20.87,
-   "lon": -69.2
   }
  ]
 }
