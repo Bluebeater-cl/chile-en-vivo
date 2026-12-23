@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T06:25:28.806Z",
+  "actualizado": "2026-12-23T07:39:51.706Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
-      "fuente": "Diario Financiero"
+      "titulo": "Senado aprueba reajuste al sector público y proyecto queda listo para convertirse en ley",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
-      "fuente": "Teletrece"
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Desastre de Los Bronces: lobby de Anglo American y amenaza de AC contra Toledo complican al Gobierno",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Despachan a Ley reajuste del sector público: incluye bono para la niñez y deja fuera el IFE",
-      "fuente": "24horas"
+      "titulo": "Colmed por crisis del Mapocho: No hay seguridad sobre las hortalizas que vamos a consumir",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T06:25:28.806Z"
+  "completo_actualizado": "2026-12-23T07:39:51.706Z"
 }
