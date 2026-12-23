@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T15:17:59.697Z",
+  "actualizado": "2026-12-23T16:05:39.137Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,20 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno admite que crisis ambiental no está contenida y dependen de infraestructura de Anglo American",
-      "fuente": "BioBioChile"
+      "titulo": "Kast pide la renuncia a presidente de ENAP tras sumarse a la defensa de Anglo American",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Presidente de directorio de ENAP integra la defensa del CEO de Anglo American en declaración judicial",
+      "titulo": "Gobierno admite que crisis ambiental no está contenida y dependen de infraestructura de Anglo American",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Juan Peribonio afirma que el río Mapocho sufrió un “daño irreparable” y que plan de recuperación durará al menos 30 años",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Crisis del Mapocho: Jaime Mañalich pide decretar Estado de Catástrofe y advierte que “lo peor podría estar por ocurrir”",
-      "fuente": "ADN Radio"
     },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -77,6 +73,10 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Club de Golf Los Leones denuncia muerte de cisnes, patos y peces tras contaminación del río Mapocho",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Horror en feria navideña de Puente Alto: delincuentes fijan atención en valioso objeto y balean a hermanos para robarlo",
       "fuente": "La Cuarta"
     },
@@ -85,11 +85,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tranque Pérez-Caldera: El otro frente de Anglo American que alerta a las autoridades",
-      "fuente": "La Tercera"
+      "titulo": "“Es inconcebible que el Estado chileno no haya tenido esa medición”: Alcadesa Delfino cuestiona capacidad monitoreo del río Mapocho",
+      "fuente": "CNN Chile"
     },
     {
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "titulo": "Tranque Pérez-Caldera: El otro frente de Anglo American que alerta a las autoridades",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T15:17:59.697Z"
+  "completo_actualizado": "2026-12-23T16:05:39.137Z"
 }
