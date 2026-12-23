@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T23:40:28.569Z",
+  "actualizado": "2026-12-23T00:12:39.417Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,27 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Los Bronces: Ministro Campos confirma que cultivos sí fueron regados con agua contaminada, pero no a niveles perjudiciales para la salud",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Kast y Daniel Mas: la apuesta ante la crisis del Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Fiscalía cita a declarar como imputado al CEO de Anglo American por crisis ambiental en el río Mapocho",
+      "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Colmed por crisis del Mapocho: No hay seguridad sobre las hortalizas que vamos a consumir",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "¿Verdadero, falso o impreciso? Fact Checking a la crisis ambiental en el río Mapocho",
+      "titulo": "Arenas falla en su primera prueba legislativa: no logra alinear al oficialismo para salvar los recursos a TVN",
       "fuente": "La Tercera"
     },
     {
@@ -85,19 +85,19 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Pese a nuevo juicio por caso SQM: Tribunal Supremo de la UDI ratifica candidatura de Pablo Longueira",
+      "titulo": "\"No vamos a sacar a la venta nada\": la tajante decisión de agricultor ante desastre de Los Bronces",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El extenso currículum de César Rodríguez que se puso bajo la lupa antes de confirmarlo como subsecretario de Vivienda",
+      "titulo": "Tribunal supremo UDI acepta lista de Alessandri y Longueira y se abre período para impugnarla",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Aumentan a 23 los fallecidos en un nuevo deslizamiento de tierra al sur de Perú",
+      "titulo": "Trump acusa a Netanyahu de intentar sabotear al nuevo Gobierno de Israel liderado por Eisenkot",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Los Tres Chiflados\": demócratas acusan a Trump y sus asesores de planear intervención militar en Cuba",
+      "titulo": "Aumentan a 23 los fallecidos en un nuevo deslizamiento de tierra al sur de Perú",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-22T23:40:28.569Z"
+  "completo_actualizado": "2026-12-23T00:12:39.417Z"
 }
