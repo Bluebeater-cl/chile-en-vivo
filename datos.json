@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:08:40.926Z",
+  "actualizado": "2026-12-23T23:43:57.473Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Papelón terminó con asesora rompiendo en llanto: diputada descolocó a todos con “noticia bomba” que resultó ser falsa",
+      "fuente": "La Cuarta"
+    },
+    {
       "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
       "fuente": "El Mostrador"
     },
@@ -73,8 +77,12 @@
       "fuente": "BBC"
     },
     {
-      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos silvestres y peces en laguna abastecida por el río Mapocho",
-      "fuente": "La Tercera"
+      "titulo": "PDI realiza diligencias en Club de Golf Los Leones tras muerte de animales en plena crisis del Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Poduje ficha a abogados de Anglo American por querella en su contra por reconstrucción en Viña del Mar",
@@ -85,19 +93,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Toxicólogo Fernando Torres: “Hoy día ya es urgente que se muestree el río Maipo y el mar”",
-      "fuente": "El Mostrador"
+      "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la falta de acuerdo sobre el sucesor de Guterres",
-      "fuente": "Infobae"
-    },
-    {
-      "titulo": "Demócratas acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
+      "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
       "fuente": "DW.com"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T23:08:40.926Z"
+  "completo_actualizado": "2026-12-23T23:43:57.473Z"
 }
