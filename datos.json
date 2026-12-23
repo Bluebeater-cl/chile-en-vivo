@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T21:15:24.873Z",
+  "actualizado": "2026-12-23T21:53:44.335Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -73,12 +73,8 @@
       "fuente": "BBC"
     },
     {
-      "titulo": "Fabricante chileno de vidrios logra abrir investigación por dumping contra China, Malasia e Indonesia y advierte riesgo de cierre",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "PDI realiza diligencias en Club de Golf Los Leones tras muerte de animales en plena crisis del Mapocho",
-      "fuente": "BioBioChile"
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos silvestres y peces en laguna abastecida por el río Mapocho",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Poduje ficha a abogados de Anglo American por querella en su contra por reconstrucción en Viña del Mar",
@@ -89,16 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gerente de Aguas Andinas dice que \"no tiene sentido\" juntar o comprar agua ante posible racionamiento",
-      "fuente": "BioBioChile"
+      "titulo": "Toxicólogo Fernando Torres: “Hoy día ya es urgente que se muestree el río Maipo y el mar”",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la falta de acuerdo sobre el sucesor de Guterres",
+      "fuente": "Infobae"
     },
     {
       "titulo": "Demócratas acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "Aumentan a 54 los muertos y a 60 los desaparecidos tras deslizamiento de tierra en el sur de Perú",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T21:15:24.873Z"
+  "completo_actualizado": "2026-12-23T21:53:44.335Z"
 }
