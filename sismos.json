@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-23T17:37:00.405Z",
+ "actualizado": "2026-12-23T18:18:05.424Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-23",
  "sismos": [
   {
    "fecha": "2026-12-23",
+   "hora": "15:09:20",
+   "lugar": "29 km al O de Ollagüe",
+   "profundidad": "133 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399173.html",
+   "lat": -21.19,
+   "lon": -68.53
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "14:35:47",
+   "lugar": "32 km al O de La Serena",
+   "profundidad": "28 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399167.html",
+   "lat": -29.82,
+   "lon": -71.57
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "13:53:17",
    "lugar": "60 km al SE de Sierra Gorda",
    "profundidad": "92 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399156.html",
    "lat": -21.03,
    "lon": -68.53
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "13:32:16",
-   "lugar": "19 km al O de Linares",
-   "profundidad": "67 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399159.html",
-   "lat": -35.77,
-   "lon": -71.79
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "13:28:50",
-   "lugar": "32 km al NO de Mina Collahuasi",
-   "profundidad": "92 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399154.html",
-   "lat": -20.67,
-   "lon": -68.91
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-23",
+   "hora": "15:09:20",
+   "lugar": "29 km al O de Ollagüe",
+   "profundidad": "133 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399173.html",
+   "lat": -21.19,
+   "lon": -68.53
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "14:35:47",
+   "lugar": "32 km al O de La Serena",
+   "profundidad": "28 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399167.html",
+   "lat": -29.82,
+   "lon": -71.57
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "13:53:17",
    "lugar": "60 km al SE de Sierra Gorda",
    "profundidad": "92 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399156.html",
    "lat": -21.03,
    "lon": -68.53
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "13:32:16",
-   "lugar": "19 km al O de Linares",
-   "profundidad": "67 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399159.html",
-   "lat": -35.77,
-   "lon": -71.79
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "13:28:50",
-   "lugar": "32 km al NO de Mina Collahuasi",
-   "profundidad": "92 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399154.html",
-   "lat": -20.67,
-   "lon": -68.91
   }
  ]
 }
