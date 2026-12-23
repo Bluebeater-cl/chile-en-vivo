@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T14:27:49.783Z",
+  "actualizado": "2026-12-23T15:17:59.697Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,16 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: Ministro Campos confirma que cultivos sí fueron regados con agua contaminada, pero no a niveles perjudiciales para la salud",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno admite que crisis ambiental no está contenida y dependen de infraestructura de Anglo American",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
-      "fuente": "Diario Financiero"
+      "titulo": "Presidente de directorio de ENAP integra la defensa del CEO de Anglo American en declaración judicial",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Juan Peribonio afirma que el río Mapocho sufrió un “daño irreparable” y que plan de recuperación durará al menos 30 años",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Crisis del Mapocho: Jaime Mañalich pide decretar Estado de Catástrofe y advierte que “lo peor podría estar por ocurrir”",
@@ -73,10 +77,6 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Congreso despachó reajuste del sector público con bono infantil y prohibición de casas de apuestas online",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Horror en feria navideña de Puente Alto: delincuentes fijan atención en valioso objeto y balean a hermanos para robarlo",
       "fuente": "La Cuarta"
     },
@@ -85,8 +85,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Peligro de colapso: tranque de relave de Anglo American llega a su capacidad máxima",
-      "fuente": "El Mostrador"
+      "titulo": "Tranque Pérez-Caldera: El otro frente de Anglo American que alerta a las autoridades",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T14:27:49.783Z"
+  "completo_actualizado": "2026-12-23T15:17:59.697Z"
 }
