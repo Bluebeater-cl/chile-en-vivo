@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T10:59:58.857Z",
+  "actualizado": "2026-12-23T11:40:20.049Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
-      "fuente": "Diario Financiero"
+      "titulo": "Peligro de colapso: tranque de relave de Anglo American llega a su capacidad máxima",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
@@ -73,24 +73,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
+      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Hombre es asesinado con múltiples disparos tras ataque en población La Orquesta de La Pintana",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Contaminación del Río Mapocho: Club de Golf Los Leones de Las Condes reporta muerte de cisnes, patos y peces",
       "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Patricio Fernández: Quiroz “hasta aquí se está teniendo que comer y tragar su ortodoxia neoliberal”",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Con apoyo oficialista: Cámara pide a Kast la renuncia de la ministra Toledo por crisis ambiental",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Mundaca emplaza a autoridades por derrame minero: \"Dejen de hacer el ridículo y trabajen por la gente\"",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Eisenkot elogia a Trump, lo llama \"el mejor amigo de Israel\" y destaca su primera reunión",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T10:59:58.857Z"
+  "completo_actualizado": "2026-12-23T11:40:20.048Z"
 }
