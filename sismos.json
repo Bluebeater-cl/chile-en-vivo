@@ -1,8 +1,41 @@
 {
- "actualizado": "2026-12-24T05:32:23.985Z",
+ "actualizado": "2026-12-24T07:37:31.319Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
+  {
+   "fecha": "2026-12-24",
+   "hora": "04:01:30",
+   "lugar": "32 km al SO de Punta de Choros",
+   "profundidad": "38 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399262.html",
+   "lat": -29.4,
+   "lon": -71.75
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "03:52:24",
+   "lugar": "145 km al O de Tirúa",
+   "profundidad": "10 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399260.html",
+   "lat": -38.53,
+   "lon": -75.14
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "03:40:15",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "218 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399259.html",
+   "lat": -23.99,
+   "lon": -67.28
+  },
   {
    "fecha": "2026-12-24",
    "hora": "01:39:21",
@@ -18,6 +51,39 @@
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "04:01:30",
+   "lugar": "32 km al SO de Punta de Choros",
+   "profundidad": "38 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399262.html",
+   "lat": -29.4,
+   "lon": -71.75
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "03:52:24",
+   "lugar": "145 km al O de Tirúa",
+   "profundidad": "10 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399260.html",
+   "lat": -38.53,
+   "lon": -75.14
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "03:40:15",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "218 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399259.html",
+   "lat": -23.99,
+   "lon": -67.28
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "01:39:21",
    "lugar": "62 km al SO de Ollagüe",
    "profundidad": "135 km",
@@ -26,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399245.html",
    "lat": -21.7,
    "lon": -68.55
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "23:47:43",
-   "lugar": "28 km al O de Canela Baja",
-   "profundidad": "31 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399233.html",
-   "lat": -31.31,
-   "lon": -71.73
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "23:45:18",
-   "lugar": "58 km al O de Socaire",
-   "profundidad": "136 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399232.html",
-   "lat": -23.73,
-   "lon": -68.44
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "23:17:35",
-   "lugar": "87 km al NO de San Antonio de los Cobres",
-   "profundidad": "207 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399228.html",
-   "lat": -23.77,
-   "lon": -67.02
   }
  ]
 }
