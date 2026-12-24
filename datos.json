@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T01:29:13.793Z",
+  "actualizado": "2026-12-24T02:22:43.479Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Sernageomin decreta clausura de Los Bronces: ministro Mas dijo que “no se cumplieron los mandatos”",
+      "titulo": "Escala presión sobre Anglo por contingencia ambiental y autoridad técnica ordena clausura temporal de Los Bronces",
       "fuente": "Diario Financiero"
     },
     {
@@ -65,24 +65,24 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Bodegas San Francisco sufre revés judicial y es condenada a pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Crisis del Mapocho: alcaldesa de Las Condes emplaza al Gobierno tras muerte de aves y peces",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "fuente": "BBC"
     },
     {
-      "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
-      "fuente": "Cooperativa"
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos silvestres y peces en laguna abastecida por el río Mapocho",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Presidente Kast y críticas por manejo de crisis sanitaria: “Están preocupados pero por mucho tiempo no estuvieron ocupados\"",
+      "fuente": "24horas"
     },
     {
       "titulo": "Poduje ficha a abogados de Anglo American por querella en su contra por reconstrucción en Viña del Mar",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T01:29:13.793Z"
+  "completo_actualizado": "2026-12-24T02:22:43.479Z"
 }
