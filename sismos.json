@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-24T19:44:00.930Z",
+ "actualizado": "2026-12-24T20:21:45.677Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
+   "hora": "16:45:53",
+   "lugar": "42 km al N de Baquedano",
+   "profundidad": "53 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html",
+   "lat": -22.97,
+   "lon": -69.91
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "16:39:12",
+   "lugar": "49 km al NE de Pica",
+   "profundidad": "111 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399333.html",
+   "lat": -20.2,
+   "lon": -68.97
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "16:25:46",
    "lugar": "33 km al SO de Mejillones",
    "profundidad": "20 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399309.html",
    "lat": -21.27,
    "lon": -68.86
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "11:41:50",
-   "lugar": "35 km al E de Talca",
-   "profundidad": "93 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html",
-   "lat": -35.52,
-   "lon": -71.28
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "08:37:30",
-   "lugar": "30 km al SE de Camiña",
-   "profundidad": "100 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399288.html",
-   "lat": -19.54,
-   "lon": -69.27
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "16:45:53",
+   "lugar": "42 km al N de Baquedano",
+   "profundidad": "53 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html",
+   "lat": -22.97,
+   "lon": -69.91
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "16:39:12",
+   "lugar": "49 km al NE de Pica",
+   "profundidad": "111 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399333.html",
+   "lat": -20.2,
+   "lon": -68.97
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "16:25:46",
    "lugar": "33 km al SO de Mejillones",
    "profundidad": "20 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399309.html",
    "lat": -21.27,
    "lon": -68.86
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "11:41:50",
-   "lugar": "35 km al E de Talca",
-   "profundidad": "93 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html",
-   "lat": -35.52,
-   "lon": -71.28
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "08:37:30",
-   "lugar": "30 km al SE de Camiña",
-   "profundidad": "100 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399288.html",
-   "lat": -19.54,
-   "lon": -69.27
   }
  ]
 }
