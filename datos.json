@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T22:22:39.440Z",
+  "actualizado": "2026-12-24T23:05:47.496Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,11 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Escala presión sobre Anglo por contingencia ambiental y autoridad técnica ordena clausura temporal de Los Bronces",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Ministro Mas anuncia reapertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
+      "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado",
       "fuente": "BioBioChile"
     },
     {
@@ -69,24 +65,28 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno solicitará no comercializar lechugas regadas con aguas del río Mapocho tras detectar niveles elevados de cobre",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Gobierno no analizó a animales muertos en Club de Golf Los Leones porque \"ya estaban enterrados\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El verano se toma una pausa: DMC advierte por probables tormentas eléctricas en cuatro regiones",
-      "fuente": "BioBioChile"
+      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
-      "fuente": "Cooperativa"
+      "titulo": "El verano se toma una pausa: DMC advierte por probables tormentas eléctricas en cuatro regiones",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Los nueve meses de Manuel Guerra en la cárcel y su apuesta para dejar Capitán Yáber antes de Navidad",
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Alud en los Andes de Perú deja al menos 54 muertos y 60 desaparecidos",
-      "fuente": "CNN Chile"
+      "titulo": "Por qué escaló tanto el conflicto entre Estados Unidos y Cuba: qué escenarios se abren si Trump cumple sus amenazas",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T22:22:39.440Z"
+  "completo_actualizado": "2026-12-24T23:05:47.496Z"
 }
