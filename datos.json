@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T08:39:48.578Z",
+  "actualizado": "2026-12-24T09:29:32.070Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -73,16 +73,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SMA formula cargos contra proyecto Las Salinas en Viña del Mar y firma arriesga multas por más de US$ 10 millones",
-      "fuente": "Diario Financiero"
+      "titulo": "Muga tilda de situación desafiante su conflicto de interés al representar a Anglo American desde Enap",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Colina monitoreará sus cauces ante crisis del Mapocho y alista estudio de calidad del agua",
       "fuente": "Chicureo Hoy"
-    },
-    {
-      "titulo": "Abogado y presidente del directorio de ENAP nombrado por el Presidente Kast se suma a defensa de CEO global de Anglo American en interrogatorio en Fiscalía",
-      "fuente": "CNN Chile"
     },
     {
       "titulo": "Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición",
@@ -93,12 +89,16 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Rau revela que presentó su renuncia \"hace semanas\" y se despide con evidentes dardos a Quiroz",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Zelenski acusa a Rusia de hacer gala de maldad con ataques contra Ucrania antes de tregua",
-      "fuente": "BioBioChile"
+      "titulo": "La Guardia Revolucionaria iraní afirmó que otros dos buques chocaron con minas en el estrecho de Ormuz",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T08:39:48.578Z"
+  "completo_actualizado": "2026-12-24T09:29:32.070Z"
 }
