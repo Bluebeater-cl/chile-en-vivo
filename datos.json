@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T00:19:27.133Z",
+  "actualizado": "2026-12-24T01:29:13.793Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,20 +65,16 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Bodegas San Francisco deberá pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
+      "titulo": "Bodegas San Francisco sufre revés judicial y es condenada a pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "\"Algunos se preguntan dónde está el Presidente\": Kast defendió viaje al norte en pleno desastre de Los Bronces",
-      "fuente": "Cooperativa"
+      "titulo": "Crisis del Mapocho: alcaldesa de Las Condes emplaza al Gobierno tras muerte de aves y peces",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "fuente": "BBC"
-    },
-    {
-      "titulo": "PDI realiza diligencias en Club de Golf Los Leones tras muerte de animales en plena crisis del Mapocho",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
@@ -93,12 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
-      "fuente": "BioBioChile"
+      "titulo": "Colina monitoreará sus cauces ante crisis del Mapocho y alista estudio de calidad del agua",
+      "fuente": "Chicureo Hoy"
     },
     {
-      "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
+      "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -578,13 +578,13 @@
     }
   ],
   "enap": {
-    "url": "https://www.enap.cl/files/get/3377",
-    "jueves": "2026-12-17",
+    "url": "https://www.enap.cl/files/get/3388",
+    "jueves": "2026-12-24",
     "variacion": {
-      "93": 0,
-      "97": 0,
-      "diesel": 0
+      "93": 7.1,
+      "97": 33.5,
+      "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T00:19:27.133Z"
+  "completo_actualizado": "2026-12-24T01:29:13.793Z"
 }
