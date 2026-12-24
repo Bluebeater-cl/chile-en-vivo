@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T10:18:23.660Z",
+  "actualizado": "2026-12-24T11:11:49.471Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,10 +65,6 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Reajuste al sector público: cuánto recibirán los trabajadores estatales en aguinaldos y bonos",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
       "fuente": "La Tercera"
     },
@@ -77,7 +73,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Evacúan Primera Comisaría de Santiago tras entrega de detonadores hallados en Museo Histórico Nacional",
+      "titulo": "Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición",
       "fuente": "BioBioChile"
     },
     {
@@ -85,8 +81,16 @@
       "fuente": "Chicureo Hoy"
     },
     {
-      "titulo": "Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición",
-      "fuente": "BioBioChile"
+      "titulo": "Comisión mixta despachó reajuste del sector público y el IFE para cesantes sufre nuevo portazo",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Rau revela que presentó su renuncia \"hace semanas\" y se despide con evidentes dardos a Quiroz",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "SMA formula cargos contra proyecto Las Salinas en Viña del Mar y firma arriesga multas por más de US$ 10 millones",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
@@ -95,10 +99,6 @@
     {
       "titulo": "La Guardia Revolucionaria iraní afirmó que otros dos buques chocaron con minas en el estrecho de Ormuz",
       "fuente": "Infobae"
-    },
-    {
-      "titulo": "Zelenski acusa a Rusia de hacer gala de maldad con ataques contra Ucrania antes de tregua",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T10:18:23.660Z"
+  "completo_actualizado": "2026-12-24T11:11:49.471Z"
 }
