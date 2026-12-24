@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T05:41:38.585Z",
+  "actualizado": "2026-12-24T06:34:57.870Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -69,35 +69,35 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
-      "fuente": "BioBioChile"
+      "titulo": "Victoria para Quiroz: Congreso despachó a ley la reforma al mercado de capitales",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Gobierno cede y termina entregando bonos sociales en Ley Reajuste tras presión opositora y accidentada tramitación",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Colina monitoreará sus cauces ante crisis del Mapocho y alista estudio de calidad del agua",
       "fuente": "Chicureo Hoy"
     },
     {
-      "titulo": "Gobierno pide renuncia de presidente del directorio de Enap tras escándalo por representación de CEO de Anglo American",
-      "fuente": "CNN Chile"
+      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
-      "fuente": "DW.com"
+      "titulo": "Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Zelenski acusa a Rusia de hacer gala de maldad con ataques contra Ucrania antes de tregua",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T05:41:38.584Z"
+  "completo_actualizado": "2026-12-24T06:34:57.870Z"
 }
