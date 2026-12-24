@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T21:09:05.407Z",
+  "actualizado": "2026-12-24T21:43:41.669Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,7 +57,11 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
+      "titulo": "Ministro Mas anuncia reapertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
       "fuente": "La Tercera"
     },
     {
@@ -65,11 +69,7 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ministro Mas anuncia reapertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
+      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
       "fuente": "La Tercera"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Tregua Rusia-Ucrania: Putin afirma que \"se está respetando\" el acuerdo de 48 horas",
-      "fuente": "BioBioChile"
+      "titulo": "Alud en los Andes de Perú deja al menos 54 muertos y 60 desaparecidos",
+      "fuente": "CNN Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T21:09:05.407Z"
+  "completo_actualizado": "2026-12-24T21:43:41.669Z"
 }
