@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T19:11:32.271Z",
+  "actualizado": "2026-12-24T19:55:29.639Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,8 +61,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "VIDEO | Con Viejo Pascuero incluido: ciclistas lanzan carbón y rayan casa del ministro Jorge Quiroz",
+      "titulo": "Ministro Mas anuncia reapertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
@@ -71,14 +75,6 @@
     {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "¿Y si Santiago Montt hubiese sido ministro de Minería? Su rol en la tragedia causada por BHP en Brasil",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "'Fui un ángel': Joven rescató a dos mujeres de auto de alta gama que se incendió tras choque en La Florida",
-      "fuente": "Meganoticias"
     },
     {
       "titulo": "SAG toma muestras de laguna abastecida por el Mapocho en Club de Golf Los Leones tras muerte de aves",
@@ -93,11 +89,15 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Tregua Rusia-Ucrania: Putin afirma que \"se está respetando\" el acuerdo de 48 horas",
-      "fuente": "BioBioChile"
+      "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "¿Dónde viene el Viejito Pascuero? Sigue aquí en vivo las ciudades que recorre antes de llegar a Chile",
+      "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Tregua Rusia-Ucrania: Putin afirma que \"se está respetando\" el acuerdo de 48 horas",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T19:11:32.271Z"
+  "completo_actualizado": "2026-12-24T19:55:29.639Z"
 }
