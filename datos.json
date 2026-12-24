@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T21:43:41.669Z",
+  "actualizado": "2026-12-24T22:22:39.440Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
+      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "fuente": "La Tercera"
+      "titulo": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Gobierno no analizó a animales muertos en Club de Golf Los Leones porque \"ya estaban enterrados\"",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Contaminación en el Mapocho: vertidos de mina de Anglo American podrían llegar al mar y la pesca en Chile",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Los nueve meses de Manuel Guerra en la cárcel y su apuesta para dejar Capitán Yáber antes de Navidad",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T21:43:41.669Z"
+  "completo_actualizado": "2026-12-24T22:22:39.440Z"
 }
