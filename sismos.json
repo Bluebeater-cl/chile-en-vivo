@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-24T14:59:57.982Z",
+ "actualizado": "2026-12-24T15:39:59.026Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
    "hora": "11:41:50",
-   "lugar": "36 km al E de Talca",
-   "profundidad": "92 km",
+   "lugar": "35 km al E de Talca",
+   "profundidad": "93 km",
    "magnitud": 3.6,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html",
@@ -52,8 +52,8 @@
   {
    "fecha": "2026-12-24",
    "hora": "11:41:50",
-   "lugar": "36 km al E de Talca",
-   "profundidad": "92 km",
+   "lugar": "35 km al E de Talca",
+   "profundidad": "93 km",
    "magnitud": 3.6,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html",
