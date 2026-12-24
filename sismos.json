@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-24T20:21:45.677Z",
+ "actualizado": "2026-12-24T21:00:39.927Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
+   "hora": "17:40:24",
+   "lugar": "113 km al NE de Socaire",
+   "profundidad": "259 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399339.html",
+   "lat": -23.06,
+   "lon": -66.95
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "16:45:53",
    "lugar": "42 km al N de Baquedano",
    "profundidad": "53 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399331.html",
    "lat": -23.27,
    "lon": -70.72
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "12:41:01",
-   "lugar": "54 km al SO de Mina Collahuasi",
-   "profundidad": "127 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399309.html",
-   "lat": -21.27,
-   "lon": -68.86
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "17:40:24",
+   "lugar": "113 km al NE de Socaire",
+   "profundidad": "259 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399339.html",
+   "lat": -23.06,
+   "lon": -66.95
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "16:45:53",
    "lugar": "42 km al N de Baquedano",
    "profundidad": "53 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399331.html",
    "lat": -23.27,
    "lon": -70.72
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "12:41:01",
-   "lugar": "54 km al SO de Mina Collahuasi",
-   "profundidad": "127 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399309.html",
-   "lat": -21.27,
-   "lon": -68.86
   }
  ]
 }
