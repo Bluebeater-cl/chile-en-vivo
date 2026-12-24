@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T04:56:25.274Z",
+  "actualizado": "2026-12-24T05:41:38.585Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Muga tilda de situación desafiante su conflicto de interés al representar a Anglo American desde Enap",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Mapocho verde: la dimensión de la crisis ambiental por el derrame de metales en el principal río de Santiago",
       "fuente": "BBC"
     },
@@ -69,15 +65,19 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos silvestres y peces en laguna abastecida por el río Mapocho",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Evacúan Primera Comisaría de Santiago tras entrega de detonadores hallados en Museo Histórico Nacional",
+      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Gobierno cede y termina entregando bonos sociales en Ley Reajuste tras presión opositora y accidentada tramitación",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
       "fuente": "BioBioChile"
     },
     {
@@ -85,12 +85,12 @@
       "fuente": "Chicureo Hoy"
     },
     {
-      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
-      "fuente": "BioBioChile"
+      "titulo": "Gobierno pide renuncia de presidente del directorio de Enap tras escándalo por representación de CEO de Anglo American",
+      "fuente": "CNN Chile"
     },
     {
-      "titulo": "Victoria para Quiroz: Congreso despachó a ley la reforma al mercado de capitales",
-      "fuente": "Cooperativa"
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T04:56:25.274Z"
+  "completo_actualizado": "2026-12-24T05:41:38.584Z"
 }
