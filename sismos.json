@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-24T22:52:39.883Z",
+ "actualizado": "2026-12-24T23:26:36.530Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
+   "hora": "19:53:21",
+   "lugar": "38 km al SO de Canela Baja",
+   "profundidad": "24 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399352.html",
+   "lat": -31.62,
+   "lon": -71.77
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "19:13:37",
    "lugar": "52 km al NE de Alto del Carmen",
    "profundidad": "91 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399339.html",
    "lat": -23.06,
    "lon": -66.95
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "16:45:53",
-   "lugar": "42 km al N de Baquedano",
-   "profundidad": "53 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html",
-   "lat": -22.97,
-   "lon": -69.91
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "19:53:21",
+   "lugar": "38 km al SO de Canela Baja",
+   "profundidad": "24 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399352.html",
+   "lat": -31.62,
+   "lon": -71.77
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "19:13:37",
    "lugar": "52 km al NE de Alto del Carmen",
    "profundidad": "91 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399339.html",
    "lat": -23.06,
    "lon": -66.95
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "16:45:53",
-   "lugar": "42 km al N de Baquedano",
-   "profundidad": "53 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html",
-   "lat": -22.97,
-   "lon": -69.91
   }
  ]
 }
