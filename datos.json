@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T16:13:04.158Z",
+  "actualizado": "2026-12-24T17:00:51.264Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,48 +57,48 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Ministro Mas anuncia apertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Reforma al mercado de capitales (MK4): guía para entender cuáles son las nuevas reglas y los plazos de las normas aprobadas",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
-      "fuente": "EL PAÍS"
-    },
-    {
-      "titulo": "¿Y si Santiago Montt hubiese sido ministro de Minería? Su rol en la tragedia causada por BHP en Brasil",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "ClicAM: Gobierno anuncia clausura de Los Bronces y Kast pide la renuncia del presidente de ENAP",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Mujer fue detenida tras choque con incendio en La Florida: manejaba en estado de ebriedad",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "La sesión del 24 llegó: Senado espera a ministros Alvarado y Arrau para avanzar en proyecto policial",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los nueve meses de Manuel Guerra en la cárcel y su apuesta para dejar Capitán Yáber antes de Navidad",
-      "fuente": "La Tercera"
+      "titulo": "Alcalde Luksic irrumpe con directa y drástica petición al Presidente Kast: “La Constitución se lo permite”",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "¿Y si Santiago Montt hubiese sido ministro de Minería? Su rol en la tragedia causada por BHP en Brasil",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Mujer fue detenida tras choque con incendio en La Florida: manejaba en estado de ebriedad",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Contaminación en el Mapocho: vertidos de mina de Anglo American podrían llegar al mar y la pesca en Chile",
       "fuente": "DW.com"
     },
     {
+      "titulo": "Los nueve meses de Manuel Guerra en la cárcel y su apuesta para dejar Capitán Yáber antes de Navidad",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Rusia y Ucrania denuncian violaciones del alto el fuego durante primer día de la tregua navideña",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Partido de fútbol terminó en tragedia: un rayo mató a seis personas y dejó a 16 heridas en Sudáfrica",
-      "fuente": "BioBioChile"
+      "titulo": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
+      "fuente": "BBC"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T16:13:04.158Z"
+  "completo_actualizado": "2026-12-24T17:00:51.264Z"
 }
