@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T11:11:49.471Z",
+  "actualizado": "2026-12-24T11:58:31.148Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,15 +65,19 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Muga tilda de situación desafiante su conflicto de interés al representar a Anglo American desde Enap",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición",
+      "titulo": "\"No son carteros\": la fórmula del Gobierno para devolver a más de 300 carabineros a las calles",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Mujer fue detenida tras choque con incendio en La Florida: manejaba en estado de ebriedad",
       "fuente": "BioBioChile"
     },
     {
@@ -81,16 +85,12 @@
       "fuente": "Chicureo Hoy"
     },
     {
-      "titulo": "Comisión mixta despachó reajuste del sector público y el IFE para cesantes sufre nuevo portazo",
-      "fuente": "Cooperativa"
+      "titulo": "Anglo American admite que calcula al ojo lo que bota al Mapocho: medidor clave falló en la peor semana",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Rau revela que presentó su renuncia \"hace semanas\" y se despide con evidentes dardos a Quiroz",
+      "titulo": "Al límite: así luce desde el aire el tranque Pérez Caldera",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "SMA formula cargos contra proyecto Las Salinas en Viña del Mar y firma arriesga multas por más de US$ 10 millones",
-      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T11:11:49.471Z"
+  "completo_actualizado": "2026-12-24T11:58:31.148Z"
 }
