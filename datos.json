@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T06:34:57.870Z",
+  "actualizado": "2026-12-24T07:46:17.013Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -81,24 +81,24 @@
       "fuente": "Chicureo Hoy"
     },
     {
-      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Contraloría abre investigación contra Cristián Muga tras solicitud de renuncia del Gobierno e intervención en la defensa al CEO de Anglo American",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Inicia primera tregua navideña entre Rusia y Ucrania tras muerte de 17 ucranianos en bombardeos rusos",
+      "titulo": "Zelenski acusa a Rusia de hacer gala de maldad con ataques contra Ucrania antes de tregua",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Zelenski acusa a Rusia de hacer gala de maldad con ataques contra Ucrania antes de tregua",
-      "fuente": "BioBioChile"
+      "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T06:34:57.870Z"
+  "completo_actualizado": "2026-12-24T07:46:17.013Z"
 }
