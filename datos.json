@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T04:06:10.321Z",
+  "actualizado": "2026-12-24T04:56:25.274Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,27 +61,23 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Crisis del Mapocho: alcaldesa de Las Condes emplaza al Gobierno tras muerte de aves y peces",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
+      "titulo": "Mapocho verde: la dimensión de la crisis ambiental por el derrame de metales en el principal río de Santiago",
       "fuente": "BBC"
     },
     {
-      "titulo": "\"Algunos se preguntan dónde está el Presidente\": Kast defendió viaje al norte en pleno desastre de Los Bronces",
-      "fuente": "Cooperativa"
+      "titulo": "SMA formula cargos contra proyecto Las Salinas en Viña del Mar y firma arriesga multas por más de US$ 10 millones",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Otra victoria para Quiroz: Congreso despacha a ley la MK4 que reforma el mercado de capitales",
-      "fuente": "BioBioChile"
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos silvestres y peces en laguna abastecida por el río Mapocho",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Poduje ficha a abogados de Anglo American por querella en su contra por reconstrucción en Viña del Mar",
-      "fuente": "BioBioChile"
+      "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
+      "titulo": "Evacúan Primera Comisaría de Santiago tras entrega de detonadores hallados en Museo Histórico Nacional",
       "fuente": "BioBioChile"
     },
     {
@@ -89,8 +85,12 @@
       "fuente": "Chicureo Hoy"
     },
     {
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "fuente": "La Tercera"
+      "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Victoria para Quiroz: Congreso despachó a ley la reforma al mercado de capitales",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T04:06:10.321Z"
+  "completo_actualizado": "2026-12-24T04:56:25.274Z"
 }
