@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T20:28:16.651Z",
+  "actualizado": "2026-12-24T21:09:05.407Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Ministro Mas anuncia reapertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
       "fuente": "BioBioChile"
     },
@@ -69,15 +73,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SAG toma muestras de laguna abastecida por el Mapocho en Club de Golf Los Leones tras muerte de aves",
+      "titulo": "Gobierno no analizó a animales muertos en Club de Golf Los Leones porque \"ya estaban enterrados\"",
       "fuente": "BioBioChile"
     },
     {
@@ -85,8 +85,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "'Fui un ángel': Joven rescató a dos mujeres de auto de alta gama que se incendió tras choque en La Florida",
-      "fuente": "Meganoticias"
+      "titulo": "Contaminación en el Mapocho: vertidos de mina de Anglo American podrían llegar al mar y la pesca en Chile",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T20:28:16.650Z"
+  "completo_actualizado": "2026-12-24T21:09:05.407Z"
 }
