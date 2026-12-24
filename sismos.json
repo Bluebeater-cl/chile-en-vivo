@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-24T09:21:27.053Z",
+ "actualizado": "2026-12-24T10:11:57.000Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
+  {
+   "fecha": "2026-12-24",
+   "hora": "06:56:49",
+   "lugar": "113 km al NE de San Pedro de Atacama",
+   "profundidad": "202 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399280.html",
+   "lat": -22.07,
+   "lon": -67.59
+  },
   {
    "fecha": "2026-12-24",
    "hora": "05:56:49",
@@ -34,23 +45,23 @@
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399268.html",
    "lat": -19.3,
-   "lon": -70.16
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "04:52:27",
-   "lugar": "15 km al S de Cuya",
-   "profundidad": "52 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399267.html",
-   "lat": -19.29,
    "lon": -70.16
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "06:56:49",
+   "lugar": "113 km al NE de San Pedro de Atacama",
+   "profundidad": "202 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399280.html",
+   "lat": -22.07,
+   "lon": -67.59
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "05:56:49",
    "lugar": "86 km al E de San Pedro de Atacama",
    "profundidad": "290 km",
@@ -80,17 +91,6 @@
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399268.html",
    "lat": -19.3,
-   "lon": -70.16
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "04:52:27",
-   "lugar": "15 km al S de Cuya",
-   "profundidad": "52 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399267.html",
-   "lat": -19.29,
    "lon": -70.16
   }
  ]
