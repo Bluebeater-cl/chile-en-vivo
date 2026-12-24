@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-24T21:00:39.927Z",
+ "actualizado": "2026-12-24T21:37:31.350Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
+   "hora": "18:14:03",
+   "lugar": "25 km al NO de Quintero",
+   "profundidad": "31 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399344.html",
+   "lat": -32.6,
+   "lon": -71.7
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "17:40:24",
    "lugar": "113 km al NE de Socaire",
    "profundidad": "259 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399333.html",
    "lat": -20.2,
    "lon": -68.97
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "16:25:46",
-   "lugar": "33 km al SO de Mejillones",
-   "profundidad": "20 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399331.html",
-   "lat": -23.27,
-   "lon": -70.72
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "18:14:03",
+   "lugar": "25 km al NO de Quintero",
+   "profundidad": "31 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399344.html",
+   "lat": -32.6,
+   "lon": -71.7
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "17:40:24",
    "lugar": "113 km al NE de Socaire",
    "profundidad": "259 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399333.html",
    "lat": -20.2,
    "lon": -68.97
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "16:25:46",
-   "lugar": "33 km al SO de Mejillones",
-   "profundidad": "20 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399331.html",
-   "lat": -23.27,
-   "lon": -70.72
   }
  ]
 }
