@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:43:57.473Z",
+  "actualizado": "2026-12-24T00:19:27.133Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,12 +65,12 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Los 26 días de silencio de Kast frente a la crisis por las aguas contaminadas del Mapocho",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Bodegas San Francisco deberá pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "\"Algunos se preguntan dónde está el Presidente\": Kast defendió viaje al norte en pleno desastre de Los Bronces",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-23T23:43:57.473Z"
+  "completo_actualizado": "2026-12-24T00:19:27.133Z"
 }
