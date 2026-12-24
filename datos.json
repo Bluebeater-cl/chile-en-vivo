@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T17:00:51.264Z",
+  "actualizado": "2026-12-24T17:44:01.150Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,8 +57,12 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Ministro Mas anuncia apertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
+      "titulo": "Ministro Mas anuncia reapertura gradual de bocatomas de riego del Mapocho tras crisis en Los Bronces",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Lo que escondía en bolso lo delató: cae “Viejo Pascuero” que se sumó a protesta de ciclistas frente a la casa de Quiroz",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
@@ -73,11 +77,15 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "¿Y si Santiago Montt hubiese sido ministro de Minería? Su rol en la tragedia causada por BHP en Brasil",
-      "fuente": "Diario Financiero"
+      "titulo": "Mujer fue detenida tras choque con incendio en La Florida: manejaba en estado de ebriedad",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Mujer fue detenida tras choque con incendio en La Florida: manejaba en estado de ebriedad",
+      "titulo": "SAG toma muestras de laguna abastecida por el Mapocho en Club de Golf Los Leones tras muerte de aves",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El verano se toma una pausa: DMC advierte por probables tormentas eléctricas en cuatro regiones",
       "fuente": "BioBioChile"
     },
     {
@@ -85,20 +93,12 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Los nueve meses de Manuel Guerra en la cárcel y su apuesta para dejar Capitán Yáber antes de Navidad",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Dictan cierres preventivos en tres parques de la RM tras derrame en el Mapocho",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Rusia y Ucrania denuncian violaciones del alto el fuego durante primer día de la tregua navideña",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-      "fuente": "BBC"
+      "titulo": "Alud en los Andes de Perú deja al menos 54 muertos y 60 desaparecidos",
+      "fuente": "CNN Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T17:00:51.264Z"
+  "completo_actualizado": "2026-12-24T17:44:01.150Z"
 }
