@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-23T23:24:53.151Z",
+ "actualizado": "2026-12-24T01:31:58.135Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-23",
  "sismos": [
   {
    "fecha": "2026-12-23",
+   "hora": "21:38:35",
+   "lugar": "83 km al NO de San Antonio de los Cobres",
+   "profundidad": "145 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399218.html",
+   "lat": -23.72,
+   "lon": -66.91
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "20:06:33",
    "lugar": "58 km al O de Valparaíso",
    "profundidad": "23 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399205.html",
    "lat": -39.52,
    "lon": -73.69
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "19:17:50",
-   "lugar": "65 km al N de Calama",
-   "profundidad": "117 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399204.html",
-   "lat": -21.9,
-   "lon": -68.77
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-23",
+   "hora": "21:38:35",
+   "lugar": "83 km al NO de San Antonio de los Cobres",
+   "profundidad": "145 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399218.html",
+   "lat": -23.72,
+   "lon": -66.91
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "20:06:33",
    "lugar": "58 km al O de Valparaíso",
    "profundidad": "23 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399205.html",
    "lat": -39.52,
    "lon": -73.69
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "19:17:50",
-   "lugar": "65 km al N de Calama",
-   "profundidad": "117 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399204.html",
-   "lat": -21.9,
-   "lon": -68.77
   }
  ]
 }
