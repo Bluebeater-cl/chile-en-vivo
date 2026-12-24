@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-24T21:37:31.350Z",
+ "actualizado": "2026-12-24T22:52:39.883Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
+   "hora": "19:13:37",
+   "lugar": "52 km al NE de Alto del Carmen",
+   "profundidad": "91 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399348.html",
+   "lat": -28.39,
+   "lon": -70.15
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "18:14:03",
    "lugar": "25 km al NO de Quintero",
    "profundidad": "31 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html",
    "lat": -22.97,
    "lon": -69.91
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "16:39:12",
-   "lugar": "49 km al NE de Pica",
-   "profundidad": "111 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399333.html",
-   "lat": -20.2,
-   "lon": -68.97
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "19:13:37",
+   "lugar": "52 km al NE de Alto del Carmen",
+   "profundidad": "91 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399348.html",
+   "lat": -28.39,
+   "lon": -70.15
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "18:14:03",
    "lugar": "25 km al NO de Quintero",
    "profundidad": "31 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html",
    "lat": -22.97,
    "lon": -69.91
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "16:39:12",
-   "lugar": "49 km al NE de Pica",
-   "profundidad": "111 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399333.html",
-   "lat": -20.2,
-   "lon": -68.97
   }
  ]
 }
