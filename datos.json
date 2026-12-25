@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T13:08:57.386Z",
+  "actualizado": "2026-12-25T13:56:37.801Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,39 +65,39 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Héctor Cossio por tranque Pérez Caldera: “El monstruo que duerme sobre nuestras cabezas”",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
-      "fuente": "BioBioChile"
+      "titulo": "Noche de Navidad termina con homicidio en Colina: Víctima fue atacada por al menos cuatro sujetos",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Senapred ordena evacuar al menos dos sectores en Tocopilla tras activación de quebradas por lluvias",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El verano se toma una pausa: DMC advierte por probables tormentas eléctricas en cuatro regiones",
+      "titulo": "Nubes y lluvias aparecerán por Chile durante la próxima semana: «la Navidad no será tan calurosa»",
+      "fuente": "Meteored Chile"
+    },
+    {
+      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Derrame en el río Mapocho: qué es verdad y qué no sobre la emergencia ambiental que afecta a Santiago",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
-      "fuente": "BioBioChile"
+      "titulo": "“Estoy aprendiendo a vivir con un nuevo cuerpo”: conocida periodista se sometió a operación tras complejo diagnóstico",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El mensaje de Navidad del papa León XIV: \"Que esta paz pueda crecer y difundirse en todo el mundo\"",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T13:08:57.386Z"
+  "completo_actualizado": "2026-12-25T13:56:37.801Z"
 }
