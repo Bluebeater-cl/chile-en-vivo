@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T07:48:34.176Z",
+  "actualizado": "2026-12-25T08:38:46.374Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -77,16 +77,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente Kast llama a “reencontrarnos como chilenos” en mensaje navideño junto a María Pía Adriasola",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "48 millones de toneladas en “condiciones críticas”: la bomba de tiempo detrás del tranque que usó Anglo American para frenar derrames",
       "fuente": "ADN Radio"
     },
     {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Profesor Tomás Rau: exministro retomaría su vida académica tras la renuncia al Gobierno",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T07:48:34.176Z"
+  "completo_actualizado": "2026-12-25T08:38:46.374Z"
 }
