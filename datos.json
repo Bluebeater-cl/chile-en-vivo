@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T18:39:03.208Z",
+  "actualizado": "2026-12-25T19:25:16.782Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,6 +65,10 @@
       "fuente": "CNN Chile"
     },
     {
+      "titulo": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
       "fuente": "El Mostrador"
     },
@@ -73,11 +77,11 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "titulo": "Carabineros reporta 1 muerto y 27 conductores detenidos por manejo tras consumo de alcohol o drogas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tocopilla en Alerta Amarilla por lluvias: reportan 250 personas evacuadas y una ruta interrumpida",
+      "titulo": "Tromba marina se registra en el sector Maule de Coronel",
       "fuente": "BioBioChile"
     },
     {
@@ -89,15 +93,11 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Nubes y lluvias aparecerán por Chile durante la próxima semana: «la Navidad no será tan calurosa»",
-      "fuente": "Meteored Chile"
-    },
-    {
-      "titulo": "China defiende a Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
+      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
+      "titulo": "El mensaje de Navidad del papa León XIV: \"Que esta paz pueda crecer y difundirse en todo el mundo\"",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T18:39:03.208Z"
+  "completo_actualizado": "2026-12-25T19:25:16.782Z"
 }
