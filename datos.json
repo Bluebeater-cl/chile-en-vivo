@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T10:57:48.806Z",
+  "actualizado": "2026-12-25T11:34:24.484Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -81,6 +81,10 @@
       "fuente": "ADN Radio"
     },
     {
+      "titulo": "Ballena muere tras varar en las costas de Ancud",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
       "fuente": "BioBioChile"
     },
@@ -89,16 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
-      "fuente": "Cooperativa"
+      "titulo": "Rusia y Ucrania denuncian violaciones del alto el fuego durante primer día de la tregua navideña",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T10:57:48.806Z"
+  "completo_actualizado": "2026-12-25T11:34:24.484Z"
 }
