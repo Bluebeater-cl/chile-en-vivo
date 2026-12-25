@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T08:38:46.374Z",
+  "actualizado": "2026-12-25T09:25:13.945Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,24 +61,24 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Derrame en el río Mapocho: qué es verdad y qué no sobre la emergencia ambiental que afecta a Santiago",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Derrame en el río Mapocho: qué es verdad y qué no sobre la emergencia ambiental que afecta a Santiago",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
-      "fuente": "BioBioChile"
+      "titulo": "Al límite: así luce desde el aire el tranque Pérez Caldera",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "48 millones de toneladas en “condiciones críticas”: la bomba de tiempo detrás del tranque que usó Anglo American para frenar derrames",
-      "fuente": "ADN Radio"
+      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "La historia del día en que Estados Unidos prohibió la Navidad: medida que duró 22 años",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Navidad 2026: cómo seguir en vivo el recorrido del Viejito Pascuero",
-      "fuente": "24horas"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T08:38:46.374Z"
+  "completo_actualizado": "2026-12-25T09:25:13.945Z"
 }
