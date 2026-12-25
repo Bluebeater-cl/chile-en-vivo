@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T14:39:00.419Z",
+  "actualizado": "2026-12-25T15:24:50.726Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "¿A qué hora cierran los supermercados HOY?: Vea el horario de Jumbo, Lider, Tottus, Unimarc y Santa Isabel",
-      "fuente": "Teletrece"
+      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
@@ -89,15 +89,15 @@
       "fuente": "Meteored Chile"
     },
     {
+      "titulo": "“Estoy aprendiendo a vivir con un nuevo cuerpo”: conocida periodista se sometió a operación tras complejo diagnóstico",
+      "fuente": "La Cuarta"
+    },
+    {
       "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "El mensaje de Navidad del papa León XIV: \"Que esta paz pueda crecer y difundirse en todo el mundo\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T14:39:00.419Z"
+  "completo_actualizado": "2026-12-25T15:24:50.725Z"
 }
