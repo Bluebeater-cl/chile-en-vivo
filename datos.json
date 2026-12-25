@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T19:25:16.782Z",
+  "actualizado": "2026-12-25T19:59:12.805Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -73,11 +73,15 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
-      "fuente": "El Mostrador"
+      "titulo": "Claudio Fariña genera polémica por indirectas a Carla Zunino: \"Qué necesidad ese tipo de comentarios\"",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Carabineros reporta 1 muerto y 27 conductores detenidos por manejo tras consumo de alcohol o drogas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Tocopilla en Alerta Amarilla por lluvias: reportan 250 personas evacuadas y una ruta interrumpida",
       "fuente": "BioBioChile"
     },
     {
@@ -85,19 +89,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
+      "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El mensaje de Navidad del papa León XIV: \"Que esta paz pueda crecer y difundirse en todo el mundo\"",
+      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T19:25:16.782Z"
+  "completo_actualizado": "2026-12-25T19:59:12.805Z"
 }
