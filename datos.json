@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:58:30.365Z",
+  "actualizado": "2026-12-25T18:39:03.208Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,31 +53,35 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
-      "fuente": "BioBioChile"
+      "titulo": "Gobierno ingresa querella por LSE contra Anglo American y acusa a la minera de envenenar las aguas del río Mapocho",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
-      "fuente": "BioBioChile"
+      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
-      "fuente": "El Mostrador"
+      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "¿A qué hora cierran los supermercados HOY?: Vea el horario de Jumbo, Lider, Tottus, Unimarc y Santa Isabel",
-      "fuente": "Teletrece"
+      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Noche de Navidad termina con homicidio en Colina: Víctima fue atacada por al menos cuatro sujetos",
-      "fuente": "Meganoticias"
+      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Tocopilla en Alerta Amarilla por lluvias: reportan 250 personas evacuadas y una ruta interrumpida",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
       "fuente": "BioBioChile"
     },
     {
@@ -89,11 +93,7 @@
       "fuente": "Meteored Chile"
     },
     {
-      "titulo": "Calor extremo deja más de 41°C en Punitaqui y mantiene a la región de Coquimbo en Alerta Roja",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
+      "titulo": "China defiende a Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T17:58:30.365Z"
+  "completo_actualizado": "2026-12-25T18:39:03.208Z"
 }
