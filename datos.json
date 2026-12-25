@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:24:31.302Z",
+  "actualizado": "2026-12-25T17:58:30.365Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,23 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
-      "fuente": "El Mostrador"
+      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
+      "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
       "fuente": "El Mostrador"
     },
     {
@@ -77,11 +73,11 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Tocopilla en Alerta Amarilla por lluvias: reportan 250 personas evacuadas y una ruta interrumpida",
-      "fuente": "BioBioChile"
+      "titulo": "Noche de Navidad termina con homicidio en Colina: Víctima fue atacada por al menos cuatro sujetos",
+      "fuente": "Meganoticias"
     },
     {
-      "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
+      "titulo": "Tocopilla en Alerta Amarilla por lluvias: reportan 250 personas evacuadas y una ruta interrumpida",
       "fuente": "BioBioChile"
     },
     {
@@ -91,6 +87,10 @@
     {
       "titulo": "Nubes y lluvias aparecerán por Chile durante la próxima semana: «la Navidad no será tan calurosa»",
       "fuente": "Meteored Chile"
+    },
+    {
+      "titulo": "Calor extremo deja más de 41°C en Punitaqui y mantiene a la región de Coquimbo en Alerta Roja",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T17:24:31.302Z"
+  "completo_actualizado": "2026-12-25T17:58:30.365Z"
 }
