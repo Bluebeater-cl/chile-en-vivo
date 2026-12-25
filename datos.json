@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:45:45.433Z",
+  "actualizado": "2026-12-25T17:24:31.302Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
-      "fuente": "BioBioChile"
+      "titulo": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
@@ -69,8 +69,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "fuente": "La Tercera"
+      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "¿A qué hora cierran los supermercados HOY?: Vea el horario de Jumbo, Lider, Tottus, Unimarc y Santa Isabel",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Nubes y lluvias aparecerán por Chile durante la próxima semana: «la Navidad no será tan calurosa»",
-      "fuente": "Meteored Chile"
+      "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Calor extremo deja más de 41°C en Punitaqui y mantiene a la región de Coquimbo en Alerta Roja",
-      "fuente": "BioBioChile"
+      "titulo": "Nubes y lluvias aparecerán por Chile durante la próxima semana: «la Navidad no será tan calurosa»",
+      "fuente": "Meteored Chile"
     },
     {
       "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T16:45:45.432Z"
+  "completo_actualizado": "2026-12-25T17:24:31.302Z"
 }
