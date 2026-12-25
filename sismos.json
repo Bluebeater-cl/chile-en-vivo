@@ -1,8 +1,30 @@
 {
- "actualizado": "2026-12-25T04:00:24.516Z",
+ "actualizado": "2026-12-25T04:55:02.690Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
  "sismos": [
+  {
+   "fecha": "2026-12-25",
+   "hora": "01:17:15",
+   "lugar": "48 km al N de Mina La Escondida",
+   "profundidad": "86 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399402.html",
+   "lat": -23.84,
+   "lon": -69.01
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "00:52:32",
+   "lugar": "42 km al SO de Putre",
+   "profundidad": "76 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399400.html",
+   "lat": -18.37,
+   "lon": -69.91
+  },
   {
    "fecha": "2026-12-25",
    "hora": "00:05:08",
@@ -16,6 +38,28 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-25",
+   "hora": "01:17:15",
+   "lugar": "48 km al N de Mina La Escondida",
+   "profundidad": "86 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399402.html",
+   "lat": -23.84,
+   "lon": -69.01
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "00:52:32",
+   "lugar": "42 km al SO de Putre",
+   "profundidad": "76 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399400.html",
+   "lat": -18.37,
+   "lon": -69.91
+  },
   {
    "fecha": "2026-12-25",
    "hora": "00:05:08",
@@ -37,28 +81,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399391.html",
    "lat": -21.53,
    "lon": -69.63
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "23:31:42",
-   "lugar": "32 km al SO de Huasco",
-   "profundidad": "29 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399387.html",
-   "lat": -28.7,
-   "lon": -71.42
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "23:26:26",
-   "lugar": "35 km al SO de Huasco",
-   "profundidad": "26 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399386.html",
-   "lat": -28.71,
-   "lon": -71.46
   }
  ]
 }
