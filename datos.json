@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T23:40:50.488Z",
+  "actualizado": "2026-12-25T00:20:43.250Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,27 +53,27 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado",
-      "fuente": "BioBioChile"
+      "titulo": "Tribunal Ambiental acoge parcialmente medidas del CDE contra Anglo American por derrames en el río Mapocho",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Anglo American: Gobierno pide no comercializar lechugas por presencia de cobre y anuncia querella",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
-      "fuente": "La Tercera"
+      "titulo": "Al límite: así luce desde el aire el tranque Pérez Caldera",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
-      "fuente": "BioBioChile"
+      "titulo": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Derrame en el río Mapocho: qué es verdad y qué no sobre la emergencia ambiental que afecta a Santiago",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
       "fuente": "La Tercera"
     },
     {
@@ -81,16 +81,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "48 millones de toneladas en “condiciones críticas”: la bomba de tiempo detrás del tranque que usó Anglo American para frenar derrames",
-      "fuente": "ADN Radio"
+      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Gobierno no analizó a animales muertos en Club de Golf Los Leones porque \"ya estaban enterrados\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El verano se toma una pausa: DMC advierte por probables tormentas eléctricas en cuatro regiones",
-      "fuente": "BioBioChile"
+      "titulo": "\"Algunos se preguntan dónde está el Presidente\": Kast defendió viaje al norte en pleno desastre de Los Bronces",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-24T23:40:50.488Z"
+  "completo_actualizado": "2026-12-25T00:20:43.250Z"
 }
