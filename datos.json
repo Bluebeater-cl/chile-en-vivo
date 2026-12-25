@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T10:12:07.458Z",
+  "actualizado": "2026-12-25T10:57:48.806Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,7 +61,7 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Derrame en el río Mapocho: qué es verdad y qué no sobre la emergencia ambiental que afecta a Santiago",
+      "titulo": "¿A qué hora cierran los supermercados HOY?: Vea el horario de Jumbo, Lider, Tottus, Unimarc y Santa Isabel",
       "fuente": "Teletrece"
     },
     {
@@ -73,20 +73,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
-      "fuente": "BioBioChile"
+      "titulo": "Derrame en el río Mapocho: qué es verdad y qué no sobre la emergencia ambiental que afecta a Santiago",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "48 millones de toneladas en “condiciones críticas”: la bomba de tiempo detrás del tranque que usó Anglo American para frenar derrames",
       "fuente": "ADN Radio"
     },
     {
+      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Profesor Tomás Rau: exministro retomaría su vida académica tras la renuncia al Gobierno",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
@@ -95,10 +99,6 @@
     {
       "titulo": "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Rusia y Ucrania denuncian violaciones del alto el fuego durante primer día de la tregua navideña",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T10:12:07.458Z"
+  "completo_actualizado": "2026-12-25T10:57:48.806Z"
 }
