@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T12:14:09.015Z",
+  "actualizado": "2026-12-25T13:08:57.386Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Anglo American: Gobierno pide no comercializar lechugas por presencia de cobre y anuncia querella",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
@@ -69,12 +69,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
-      "fuente": "BioBioChile"
+      "titulo": "Héctor Cossio por tranque Pérez Caldera: “El monstruo que duerme sobre nuestras cabezas”",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Al límite: así luce desde el aire el tranque Pérez Caldera",
-      "fuente": "Cooperativa"
+      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
@@ -85,7 +85,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ballena muere tras varar en las costas de Ancud",
+      "titulo": "El verano se toma una pausa: DMC advierte por probables tormentas eléctricas en cuatro regiones",
       "fuente": "BioBioChile"
     },
     {
@@ -97,7 +97,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
+      "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T12:14:09.015Z"
+  "completo_actualizado": "2026-12-25T13:08:57.386Z"
 }
