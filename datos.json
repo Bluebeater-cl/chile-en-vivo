@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T00:20:43.250Z",
+  "actualizado": "2026-12-25T01:35:13.617Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,20 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Tribunal Ambiental acoge parcialmente medidas del CDE contra Anglo American por derrames en el río Mapocho",
-      "fuente": "ADN Radio"
+      "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Anglo American: Gobierno pide no comercializar lechugas por presencia de cobre y anuncia querella",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Al límite: así luce desde el aire el tranque Pérez Caldera",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
-      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Derrame en el río Mapocho: qué es verdad y qué no sobre la emergencia ambiental que afecta a Santiago",
@@ -74,6 +66,14 @@
     },
     {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
       "fuente": "La Tercera"
     },
     {
@@ -89,16 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Algunos se preguntan dónde está el Presidente\": Kast defendió viaje al norte en pleno desastre de Los Bronces",
-      "fuente": "Cooperativa"
+      "titulo": "Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "La Asamblea General ratifica a Catherine Pollard como secretaria general interina de la ONU",
-      "fuente": "DW.com"
+      "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Por qué escaló tanto el conflicto entre Estados Unidos y Cuba: qué escenarios se abren si Trump cumple sus amenazas",
-      "fuente": "Infobae"
+      "titulo": "¿Cuánto le falta para llegar a Chile? Sigue EN VIVO el recorrido del Viejo Pascuero esta Navidad 2026",
+      "fuente": "Teletrece"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T00:20:43.250Z"
+  "completo_actualizado": "2026-12-25T01:35:13.617Z"
 }
