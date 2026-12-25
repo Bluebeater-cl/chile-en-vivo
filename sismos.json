@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-25T01:36:46.967Z",
+ "actualizado": "2026-12-25T02:24:33.676Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
+   "hora": "22:59:25",
+   "lugar": "37 km al N de Pozo Almonte",
+   "profundidad": "71 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399381.html",
+   "lat": -19.92,
+   "lon": -69.81
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "22:45:55",
+   "lugar": "12 km al S de Huasco",
+   "profundidad": "51 km",
+   "magnitud": 3.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399377.html",
+   "lat": -28.57,
+   "lon": -71.26
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "22:42:11",
+   "lugar": "50 km al SE de Putre",
+   "profundidad": "118 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399375.html",
+   "lat": -18.53,
+   "lon": -69.25
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "22:17:51",
    "lugar": "69 km al NE de Mina La Escondida",
    "profundidad": "86 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399373.html",
    "lat": -23.74,
    "lon": -68.7
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "22:07:04",
-   "lugar": "33 km al N de Pica",
-   "profundidad": "95 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399372.html",
-   "lat": -20.2,
-   "lon": -69.27
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "20:40:32",
-   "lugar": "35 km al NO de Tirúa",
-   "profundidad": "31 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399362.html",
-   "lat": -38.11,
-   "lon": -73.76
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "20:29:15",
-   "lugar": "6 km al S de Los Vilos",
-   "profundidad": "37 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399359.html",
-   "lat": -31.96,
-   "lon": -71.51
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-24",
+   "hora": "22:59:25",
+   "lugar": "37 km al N de Pozo Almonte",
+   "profundidad": "71 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399381.html",
+   "lat": -19.92,
+   "lon": -69.81
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "22:45:55",
+   "lugar": "12 km al S de Huasco",
+   "profundidad": "51 km",
+   "magnitud": 3.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399377.html",
+   "lat": -28.57,
+   "lon": -71.26
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "22:42:11",
+   "lugar": "50 km al SE de Putre",
+   "profundidad": "118 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399375.html",
+   "lat": -18.53,
+   "lon": -69.25
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "22:17:51",
    "lugar": "69 km al NE de Mina La Escondida",
    "profundidad": "86 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399373.html",
    "lat": -23.74,
    "lon": -68.7
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "22:07:04",
-   "lugar": "33 km al N de Pica",
-   "profundidad": "95 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399372.html",
-   "lat": -20.2,
-   "lon": -69.27
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "20:40:32",
-   "lugar": "35 km al NO de Tirúa",
-   "profundidad": "31 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399362.html",
-   "lat": -38.11,
-   "lon": -73.76
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "20:29:15",
-   "lugar": "6 km al S de Los Vilos",
-   "profundidad": "37 km",
-   "magnitud": 3.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399359.html",
-   "lat": -31.96,
-   "lon": -71.51
   }
  ]
 }
