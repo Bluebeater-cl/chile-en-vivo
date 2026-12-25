@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T03:15:29.432Z",
+  "actualizado": "2026-12-25T04:07:40.192Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
-      "fuente": "BioBioChile"
+      "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Anglo American: Gobierno pide no comercializar lechugas por presencia de cobre y anuncia querella",
@@ -69,28 +69,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
+      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Navidad 2026: ¿Hasta qué hora abrirán supermercados y malls el 24 de diciembre y qué pasará el 25?",
-      "fuente": "El Mostrador"
+      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"Nunca seamos indiferentes al dolor de otro chileno\": Kast y Adriasola publican mensaje de Navidad",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"",
-      "fuente": "BioBioChile"
+      "titulo": "Conocida casa de apuestas en línea anuncia suspensión temporal de su servicio en Chile",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Gobierno no analizó a animales muertos en Club de Golf Los Leones porque \"ya estaban enterrados\"",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
@@ -99,6 +95,10 @@
     {
       "titulo": "Navidad 2026: cómo seguir en vivo el recorrido del Viejito Pascuero",
       "fuente": "24horas"
+    },
+    {
+      "titulo": "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T03:15:29.432Z"
+  "completo_actualizado": "2026-12-25T04:07:40.192Z"
 }
