@@ -1,97 +1,52 @@
 {
- "actualizado": "2026-12-25T02:24:33.676Z",
+ "actualizado": "2026-12-25T03:12:32.410Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-24",
- "sismos": [
-  {
-   "fecha": "2026-12-24",
-   "hora": "22:59:25",
-   "lugar": "37 km al N de Pozo Almonte",
-   "profundidad": "71 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399381.html",
-   "lat": -19.92,
-   "lon": -69.81
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "22:45:55",
-   "lugar": "12 km al S de Huasco",
-   "profundidad": "51 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399377.html",
-   "lat": -28.57,
-   "lon": -71.26
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "22:42:11",
-   "lugar": "50 km al SE de Putre",
-   "profundidad": "118 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399375.html",
-   "lat": -18.53,
-   "lon": -69.25
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "22:17:51",
-   "lugar": "69 km al NE de Mina La Escondida",
-   "profundidad": "86 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399373.html",
-   "lat": -23.74,
-   "lon": -68.7
-  }
- ],
+ "hoy": "2026-12-25",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-24",
-   "hora": "22:59:25",
-   "lugar": "37 km al N de Pozo Almonte",
-   "profundidad": "71 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399381.html",
-   "lat": -19.92,
-   "lon": -69.81
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "22:45:55",
-   "lugar": "12 km al S de Huasco",
-   "profundidad": "51 km",
+   "hora": "23:53:30",
+   "lugar": "18 km al NO de Quillagua",
+   "profundidad": "21 km",
    "magnitud": 3.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399377.html",
-   "lat": -28.57,
-   "lon": -71.26
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399391.html",
+   "lat": -21.53,
+   "lon": -69.63
   },
   {
    "fecha": "2026-12-24",
-   "hora": "22:42:11",
-   "lugar": "50 km al SE de Putre",
-   "profundidad": "118 km",
-   "magnitud": 3,
+   "hora": "23:31:42",
+   "lugar": "32 km al SO de Huasco",
+   "profundidad": "29 km",
+   "magnitud": 3.2,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399375.html",
-   "lat": -18.53,
-   "lon": -69.25
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399387.html",
+   "lat": -28.7,
+   "lon": -71.42
   },
   {
    "fecha": "2026-12-24",
-   "hora": "22:17:51",
-   "lugar": "69 km al NE de Mina La Escondida",
-   "profundidad": "86 km",
-   "magnitud": 2.8,
+   "hora": "23:26:26",
+   "lugar": "35 km al SO de Huasco",
+   "profundidad": "26 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399373.html",
-   "lat": -23.74,
-   "lon": -68.7
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399386.html",
+   "lat": -28.71,
+   "lon": -71.46
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "23:09:35",
+   "lugar": "88 km al SE de Copiapó",
+   "profundidad": "96 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399383.html",
+   "lat": -27.71,
+   "lon": -69.53
   }
  ]
 }
