@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-25T20:58:43.678Z",
+ "actualizado": "2026-12-25T21:26:57.748Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
  "sismos": [
   {
    "fecha": "2026-12-25",
+   "hora": "17:53:38",
+   "lugar": "89 km al NO de San Antonio de los Cobres",
+   "profundidad": "204 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399523.html",
+   "lat": -23.61,
+   "lon": -66.87
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "17:48:47",
+   "lugar": "69 km al O de El Tabo",
+   "profundidad": "28 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399519.html",
+   "lat": -33.3,
+   "lon": -72.39
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "17:28:04",
    "lugar": "67 km al O de San Antonio de los Cobres",
    "profundidad": "187 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399512.html",
    "lat": -23.23,
    "lon": -67.25
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "16:58:00",
-   "lugar": "10 km al NO de Putre",
-   "profundidad": "128 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399511.html",
-   "lat": -18.16,
-   "lon": -69.64
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "16:47:08",
-   "lugar": "60 km al SO de Ollagüe",
-   "profundidad": "107 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399509.html",
-   "lat": -21.51,
-   "lon": -68.75
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-25",
+   "hora": "17:53:38",
+   "lugar": "89 km al NO de San Antonio de los Cobres",
+   "profundidad": "204 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399523.html",
+   "lat": -23.61,
+   "lon": -66.87
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "17:48:47",
+   "lugar": "69 km al O de El Tabo",
+   "profundidad": "28 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399519.html",
+   "lat": -33.3,
+   "lon": -72.39
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "17:28:04",
    "lugar": "67 km al O de San Antonio de los Cobres",
    "profundidad": "187 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399512.html",
    "lat": -23.23,
    "lon": -67.25
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "16:58:00",
-   "lugar": "10 km al NO de Putre",
-   "profundidad": "128 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399511.html",
-   "lat": -18.16,
-   "lon": -69.64
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "16:47:08",
-   "lugar": "60 km al SO de Ollagüe",
-   "profundidad": "107 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399509.html",
-   "lat": -21.51,
-   "lon": -68.75
   }
  ]
 }
