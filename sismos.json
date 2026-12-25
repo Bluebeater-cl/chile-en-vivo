@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-25T06:28:59.111Z",
+ "actualizado": "2026-12-25T07:39:40.484Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
  "sismos": [
   {
    "fecha": "2026-12-25",
+   "hora": "04:27:51",
+   "lugar": "54 km al SO de Mina Collahuasi",
+   "profundidad": "108 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399417.html",
+   "lat": -21.05,
+   "lon": -69.12
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "04:27:15",
+   "lugar": "50 km al SO de Mina Collahuasi",
+   "profundidad": "120 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399416.html",
+   "lat": -21.15,
+   "lon": -68.99
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "03:33:25",
+   "lugar": "39 km al O de Coronel",
+   "profundidad": "21 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399411.html",
+   "lat": -36.92,
+   "lon": -73.56
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "03:03:08",
    "lugar": "45 km al SO de San Pedro de Atacama",
    "profundidad": "86 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399408.html",
    "lat": -23.12,
    "lon": -68.58
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "02:42:54",
-   "lugar": "34 km al SE de Arica",
-   "profundidad": "52 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399407.html",
-   "lat": -18.72,
-   "lon": -70.13
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "01:17:15",
-   "lugar": "48 km al N de Mina La Escondida",
-   "profundidad": "86 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399402.html",
-   "lat": -23.84,
-   "lon": -69.01
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "00:52:32",
-   "lugar": "42 km al SO de Putre",
-   "profundidad": "76 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399400.html",
-   "lat": -18.37,
-   "lon": -69.91
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-25",
+   "hora": "04:27:51",
+   "lugar": "54 km al SO de Mina Collahuasi",
+   "profundidad": "108 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399417.html",
+   "lat": -21.05,
+   "lon": -69.12
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "04:27:15",
+   "lugar": "50 km al SO de Mina Collahuasi",
+   "profundidad": "120 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399416.html",
+   "lat": -21.15,
+   "lon": -68.99
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "03:33:25",
+   "lugar": "39 km al O de Coronel",
+   "profundidad": "21 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399411.html",
+   "lat": -36.92,
+   "lon": -73.56
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "03:03:08",
    "lugar": "45 km al SO de San Pedro de Atacama",
    "profundidad": "86 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399408.html",
    "lat": -23.12,
    "lon": -68.58
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "02:42:54",
-   "lugar": "34 km al SE de Arica",
-   "profundidad": "52 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399407.html",
-   "lat": -18.72,
-   "lon": -70.13
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "01:17:15",
-   "lugar": "48 km al N de Mina La Escondida",
-   "profundidad": "86 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399402.html",
-   "lat": -23.84,
-   "lon": -69.01
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "00:52:32",
-   "lugar": "42 km al SO de Putre",
-   "profundidad": "76 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399400.html",
-   "lat": -18.37,
-   "lon": -69.91
   }
  ]
 }
