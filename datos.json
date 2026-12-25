@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T21:50:36.798Z",
+  "actualizado": "2026-12-25T22:25:44.278Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,28 +61,24 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
-      "fuente": "CNN Chile"
+      "titulo": "Videos muestran tres trombas marinas en Dichato: Advierten sobre posible formación de nuevos eventos",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Claudio Fariña genera polémica por indirectas a Carla Zunino: \"Qué necesidad ese tipo de comentarios\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Meteorología actualiza aviso por 'altas temperaturas' en sectores de cuatro regiones del país en medio de deshielos",
-      "fuente": "Meganoticias"
+      "titulo": "Y ahora viene el calor intenso: Dirección Meteorológica emite aviso por altas temperaturas en cuatro regiones del país",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Habla el padre de la niña fallecida por desnutrición en Iquique: aseguró que nunca tuvo vacunas ni atención médica",
@@ -99,6 +95,10 @@
     {
       "titulo": "Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por parte de Rusia",
       "fuente": "Infobae"
+    },
+    {
+      "titulo": "Trump afirma que está evaluando si es necesaria una acción militar contra Cuba",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T21:50:36.798Z"
+  "completo_actualizado": "2026-12-25T22:25:44.277Z"
 }
