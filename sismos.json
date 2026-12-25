@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-25T04:55:02.690Z",
+ "actualizado": "2026-12-25T06:28:59.111Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
  "sismos": [
   {
    "fecha": "2026-12-25",
+   "hora": "03:03:08",
+   "lugar": "45 km al SO de San Pedro de Atacama",
+   "profundidad": "86 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399408.html",
+   "lat": -23.12,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "02:42:54",
+   "lugar": "34 km al SE de Arica",
+   "profundidad": "52 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399407.html",
+   "lat": -18.72,
+   "lon": -70.13
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "01:17:15",
    "lugar": "48 km al N de Mina La Escondida",
    "profundidad": "86 km",
@@ -24,22 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399400.html",
    "lat": -18.37,
    "lon": -69.91
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "00:05:08",
-   "lugar": "32 km al O de Valparaíso",
-   "profundidad": "8 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399394.html",
-   "lat": -33.13,
-   "lon": -71.95
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-25",
+   "hora": "03:03:08",
+   "lugar": "45 km al SO de San Pedro de Atacama",
+   "profundidad": "86 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399408.html",
+   "lat": -23.12,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "02:42:54",
+   "lugar": "34 km al SE de Arica",
+   "profundidad": "52 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399407.html",
+   "lat": -18.72,
+   "lon": -70.13
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "01:17:15",
    "lugar": "48 km al N de Mina La Escondida",
    "profundidad": "86 km",
@@ -59,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399400.html",
    "lat": -18.37,
    "lon": -69.91
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "00:05:08",
-   "lugar": "32 km al O de Valparaíso",
-   "profundidad": "8 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399394.html",
-   "lat": -33.13,
-   "lon": -71.95
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "23:53:30",
-   "lugar": "18 km al NO de Quillagua",
-   "profundidad": "21 km",
-   "magnitud": 3.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399391.html",
-   "lat": -21.53,
-   "lon": -69.63
   }
  ]
 }
