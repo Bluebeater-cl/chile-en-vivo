@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T11:34:24.484Z",
+  "actualizado": "2026-12-25T12:14:09.015Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,15 +61,31 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "¿A qué hora cierran los supermercados HOY?: Vea el horario de Jumbo, Lider, Tottus, Unimarc y Santa Isabel",
-      "fuente": "Teletrece"
+      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Al límite: así luce desde el aire el tranque Pérez Caldera",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Senapred ordena evacuar al menos dos sectores en Tocopilla tras activación de quebradas por lluvias",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ballena muere tras varar en las costas de Ancud",
       "fuente": "BioBioChile"
     },
     {
@@ -77,27 +93,11 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "48 millones de toneladas en “condiciones críticas”: la bomba de tiempo detrás del tranque que usó Anglo American para frenar derrames",
-      "fuente": "ADN Radio"
-    },
-    {
-      "titulo": "Ballena muere tras varar en las costas de Ancud",
+      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Presidente de Cuba promete hacer \"un verdadero infierno\" en la isla si es atacada por Estados Unidos",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Rusia y Ucrania denuncian violaciones del alto el fuego durante primer día de la tregua navideña",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T11:34:24.484Z"
+  "completo_actualizado": "2026-12-25T12:14:09.015Z"
 }
