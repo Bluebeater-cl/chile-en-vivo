@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:03:51.193Z",
+  "actualizado": "2026-12-25T16:45:45.433Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -69,23 +69,19 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "¿A qué hora cierran los supermercados HOY?: Vea el horario de Jumbo, Lider, Tottus, Unimarc y Santa Isabel",
-      "fuente": "Teletrece"
+      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Noche de Navidad termina con homicidio en Colina: Víctima fue atacada por al menos cuatro sujetos",
-      "fuente": "Meganoticias"
+      "titulo": "¿A qué hora cierran los supermercados HOY?: Vea el horario de Jumbo, Lider, Tottus, Unimarc y Santa Isabel",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Tocopilla en Alerta Amarilla por lluvias: reportan 250 personas evacuadas y una ruta interrumpida",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Carabineros reporta 1 muerto y 28 conductores detenidos por manejo tras consumo de alcohol o drogas",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Calor extremo deja más de 41°C en Punitaqui y mantiene a la región de Coquimbo en Alerta Roja",
+      "titulo": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
       "fuente": "BioBioChile"
     },
     {
@@ -93,11 +89,15 @@
       "fuente": "Meteored Chile"
     },
     {
+      "titulo": "Calor extremo deja más de 41°C en Punitaqui y mantiene a la región de Coquimbo en Alerta Roja",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El mensaje de Navidad del papa León XIV: \"Que esta paz pueda crecer y difundirse en todo el mundo\"",
+      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T16:03:51.193Z"
+  "completo_actualizado": "2026-12-25T16:45:45.432Z"
 }
