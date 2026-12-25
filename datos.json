@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T19:59:12.805Z",
+  "actualizado": "2026-12-25T20:33:19.965Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,23 +65,19 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Claudio Fariña genera polémica por indirectas a Carla Zunino: \"Qué necesidad ese tipo de comentarios\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Carabineros reporta 1 muerto y 27 conductores detenidos por manejo tras consumo de alcohol o drogas",
-      "fuente": "BioBioChile"
+      "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Tocopilla en Alerta Amarilla por lluvias: reportan 250 personas evacuadas y una ruta interrumpida",
+      "titulo": "Conocida casa de apuestas en línea anuncia suspensión temporal de su servicio en Chile",
+      "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Carabineros reporta 1 muerto y 27 conductores detenidos por manejo tras consumo de alcohol o drogas",
       "fuente": "BioBioChile"
     },
     {
@@ -90,6 +86,10 @@
     },
     {
       "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T19:59:12.805Z"
+  "completo_actualizado": "2026-12-25T20:33:19.965Z"
 }
