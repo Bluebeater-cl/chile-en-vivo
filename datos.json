@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T22:25:44.278Z",
+  "actualizado": "2026-12-25T22:57:57.540Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -73,20 +73,24 @@
       "fuente": "Meganoticias"
     },
     {
+      "titulo": "Claudio Fariña genera polémica por indirectas a Carla Zunino: \"Qué necesidad ese tipo de comentarios\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "En prisión preventiva quedan padres de niña de dos años que murió por desnutrición severa en Iquique",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Y ahora viene el calor intenso: Dirección Meteorológica emite aviso por altas temperaturas en cuatro regiones del país",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Habla el padre de la niña fallecida por desnutrición en Iquique: aseguró que nunca tuvo vacunas ni atención médica",
-      "fuente": "ADN Radio"
-    },
-    {
-      "titulo": "Fragata portuguesa: cuáles son sus características y cómo actuar ante el contacto con una",
+      "titulo": "Meteorología actualiza aviso por 'altas temperaturas' en sectores de cuatro regiones del país en medio de deshielos",
       "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
@@ -95,10 +99,6 @@
     {
       "titulo": "Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por parte de Rusia",
       "fuente": "Infobae"
-    },
-    {
-      "titulo": "Trump afirma que está evaluando si es necesaria una acción militar contra Cuba",
-      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T22:25:44.277Z"
+  "completo_actualizado": "2026-12-25T22:57:57.540Z"
 }
