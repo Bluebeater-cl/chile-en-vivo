@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T20:33:19.965Z",
+  "actualizado": "2026-12-25T21:13:22.441Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,31 +65,27 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Claudio Fariña genera polémica por indirectas a Carla Zunino: \"Qué necesidad ese tipo de comentarios\"",
-      "fuente": "BioBioChile"
+      "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Conocida casa de apuestas en línea anuncia suspensión temporal de su servicio en Chile",
-      "fuente": "ADN Radio"
-    },
-    {
-      "titulo": "Carabineros reporta 1 muerto y 27 conductores detenidos por manejo tras consumo de alcohol o drogas",
+      "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tromba marina se registra en el sector Maule de Coronel",
-      "fuente": "BioBioChile"
+      "titulo": "Fragata portuguesa: cuáles son sus características y cómo actuar ante el contacto con una",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
       "fuente": "BioBioChile"
     },
     {
@@ -98,6 +94,10 @@
     },
     {
       "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El mensaje de Navidad del papa León XIV: \"Que esta paz pueda crecer y difundirse en todo el mundo\"",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T20:33:19.965Z"
+  "completo_actualizado": "2026-12-25T21:13:22.441Z"
 }
