@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T05:48:39.618Z",
+  "actualizado": "2026-12-25T06:40:25.399Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,11 +65,7 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
       "fuente": "BioBioChile"
     },
     {
@@ -77,12 +73,16 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Presidente Kast llama a “reencontrarnos como chilenos” en mensaje navideño junto a María Pía Adriasola",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
-      "fuente": "BioBioChile"
+      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
-      "fuente": "Cooperativa"
+      "titulo": "La historia del día en que Estados Unidos prohibió la Navidad: medida que duró 22 años",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Navidad 2026: cómo seguir en vivo el recorrido del Viejito Pascuero",
-      "fuente": "24horas"
+      "titulo": "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T05:48:39.618Z"
+  "completo_actualizado": "2026-12-25T06:40:25.398Z"
 }
