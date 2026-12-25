@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-24T23:56:23.162Z",
+ "actualizado": "2026-12-25T00:29:43.728Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-24",
  "sismos": [
   {
    "fecha": "2026-12-24",
-   "hora": "20:40:27",
-   "lugar": "45 km al SO de Lebu",
-   "profundidad": "26 km",
-   "magnitud": 3.2,
+   "hora": "20:40:32",
+   "lugar": "35 km al NO de Tirúa",
+   "profundidad": "31 km",
+   "magnitud": 3.3,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399362.html",
    "lat": -38.11,
@@ -51,10 +51,10 @@
  "ultimos": [
   {
    "fecha": "2026-12-24",
-   "hora": "20:40:27",
-   "lugar": "45 km al SO de Lebu",
-   "profundidad": "26 km",
-   "magnitud": 3.2,
+   "hora": "20:40:32",
+   "lugar": "35 km al NO de Tirúa",
+   "profundidad": "31 km",
+   "magnitud": 3.3,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399362.html",
    "lat": -38.11,
