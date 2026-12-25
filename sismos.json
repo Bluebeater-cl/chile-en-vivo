@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-25T21:57:38.430Z",
+ "actualizado": "2026-12-25T22:28:16.528Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
  "sismos": [
   {
    "fecha": "2026-12-25",
+   "hora": "18:49:58",
+   "lugar": "51 km al S de Sierra Gorda",
+   "profundidad": "98 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399534.html",
+   "lat": -23.34,
+   "lon": -69.23
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "18:35:44",
    "lugar": "47 km al NE de El Salvador",
    "profundidad": "99 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399519.html",
    "lat": -33.3,
    "lon": -72.39
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "17:28:04",
-   "lugar": "67 km al O de San Antonio de los Cobres",
-   "profundidad": "187 km",
-   "magnitud": 4.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399515.html",
-   "lat": -24.19,
-   "lon": -66.98
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-25",
+   "hora": "18:49:58",
+   "lugar": "51 km al S de Sierra Gorda",
+   "profundidad": "98 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399534.html",
+   "lat": -23.34,
+   "lon": -69.23
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "18:35:44",
    "lugar": "47 km al NE de El Salvador",
    "profundidad": "99 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399519.html",
    "lat": -33.3,
    "lon": -72.39
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "17:28:04",
-   "lugar": "67 km al O de San Antonio de los Cobres",
-   "profundidad": "187 km",
-   "magnitud": 4.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399515.html",
-   "lat": -24.19,
-   "lon": -66.98
   }
  ]
 }
