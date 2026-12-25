@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T21:13:22.441Z",
+  "actualizado": "2026-12-25T21:50:36.798Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,44 +61,44 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Exministra Aurora Williams por Anglo American: “La confianza está totalmente quebrada”",
-      "fuente": "El Mostrador"
+      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Claudio Fariña genera polémica por indirectas a Carla Zunino: \"Qué necesidad ese tipo de comentarios\"",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Meteorología actualiza aviso por 'altas temperaturas' en sectores de cuatro regiones del país en medio de deshielos",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Habla el padre de la niña fallecida por desnutrición en Iquique: aseguró que nunca tuvo vacunas ni atención médica",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Fragata portuguesa: cuáles son sus características y cómo actuar ante el contacto con una",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Seguiran siendo británicas mientras ustedes quieran\": el mensaje navideño de Reino Unido por Malvinas",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "El mensaje de Navidad del papa León XIV: \"Que esta paz pueda crecer y difundirse en todo el mundo\"",
-      "fuente": "BioBioChile"
+      "titulo": "Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por parte de Rusia",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T21:13:22.441Z"
+  "completo_actualizado": "2026-12-25T21:50:36.798Z"
 }
