@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T01:35:13.617Z",
+  "actualizado": "2026-12-25T02:25:29.372Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
-      "fuente": "Diario Financiero"
+      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Anglo American: Gobierno pide no comercializar lechugas por presencia de cobre y anuncia querella",
@@ -73,8 +73,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
-      "fuente": "La Tercera"
+      "titulo": "Navidad 2026: ¿Hasta qué hora abrirán supermercados y malls el 24 de diciembre y qué pasará el 25?",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "\"Nunca seamos indiferentes al dolor de otro chileno\": Kast y Adriasola publican mensaje de Navidad",
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Cuánto le falta para llegar a Chile? Sigue EN VIVO el recorrido del Viejo Pascuero esta Navidad 2026",
-      "fuente": "Teletrece"
+      "titulo": "¿Dónde viene el Viejito Pascuero? Sigue aquí en vivo las ciudades que recorre antes de llegar a Chile",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T01:35:13.617Z"
+  "completo_actualizado": "2026-12-25T02:25:29.371Z"
 }
