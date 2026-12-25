@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T22:57:57.540Z",
+  "actualizado": "2026-12-25T23:28:40.377Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,19 +57,19 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+      "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
-      "fuente": "Meganoticias"
+      "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Videos muestran tres trombas marinas en Dichato: Advierten sobre posible formación de nuevos eventos",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
       "fuente": "Meganoticias"
     },
     {
@@ -85,8 +85,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Meteorología actualiza aviso por 'altas temperaturas' en sectores de cuatro regiones del país en medio de deshielos",
-      "fuente": "Meganoticias"
+      "titulo": "Y ahora viene el calor intenso: Dirección Meteorológica emite aviso por altas temperaturas en cuatro regiones del país",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T22:57:57.540Z"
+  "completo_actualizado": "2026-12-25T23:28:40.377Z"
 }
