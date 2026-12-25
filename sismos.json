@@ -1,9 +1,32 @@
 {
- "actualizado": "2026-12-25T03:12:32.410Z",
+ "actualizado": "2026-12-25T04:00:24.516Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
- "sismos": [],
+ "sismos": [
+  {
+   "fecha": "2026-12-25",
+   "hora": "00:05:08",
+   "lugar": "32 km al O de Valparaíso",
+   "profundidad": "8 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399394.html",
+   "lat": -33.13,
+   "lon": -71.95
+  }
+ ],
  "ultimos": [
+  {
+   "fecha": "2026-12-25",
+   "hora": "00:05:08",
+   "lugar": "32 km al O de Valparaíso",
+   "profundidad": "8 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399394.html",
+   "lat": -33.13,
+   "lon": -71.95
+  },
   {
    "fecha": "2026-12-24",
    "hora": "23:53:30",
@@ -36,17 +59,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399386.html",
    "lat": -28.71,
    "lon": -71.46
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "23:09:35",
-   "lugar": "88 km al SE de Copiapó",
-   "profundidad": "96 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399383.html",
-   "lat": -27.71,
-   "lon": -69.53
   }
  ]
 }
