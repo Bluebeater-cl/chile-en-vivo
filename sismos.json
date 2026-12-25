@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-25T22:28:16.528Z",
+ "actualizado": "2026-12-25T22:58:06.236Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
  "sismos": [
   {
    "fecha": "2026-12-25",
+   "hora": "19:26:51",
+   "lugar": "78 km al N de El Salvador",
+   "profundidad": "86 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399541.html",
+   "lat": -25.55,
+   "lon": -69.73
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "19:25:03",
+   "lugar": "40 km al SO de Canela Baja",
+   "profundidad": "26 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399540.html",
+   "lat": -31.62,
+   "lon": -71.79
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "18:49:58",
    "lugar": "51 km al S de Sierra Gorda",
    "profundidad": "98 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399533.html",
    "lat": -25.92,
    "lon": -69.32
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "17:53:38",
-   "lugar": "89 km al NO de San Antonio de los Cobres",
-   "profundidad": "204 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399523.html",
-   "lat": -23.61,
-   "lon": -66.87
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "17:48:47",
-   "lugar": "69 km al O de El Tabo",
-   "profundidad": "28 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399519.html",
-   "lat": -33.3,
-   "lon": -72.39
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-25",
+   "hora": "19:26:51",
+   "lugar": "78 km al N de El Salvador",
+   "profundidad": "86 km",
+   "magnitud": 3.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399541.html",
+   "lat": -25.55,
+   "lon": -69.73
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "19:25:03",
+   "lugar": "40 km al SO de Canela Baja",
+   "profundidad": "26 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399540.html",
+   "lat": -31.62,
+   "lon": -71.79
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "18:49:58",
    "lugar": "51 km al S de Sierra Gorda",
    "profundidad": "98 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399533.html",
    "lat": -25.92,
    "lon": -69.32
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "17:53:38",
-   "lugar": "89 km al NO de San Antonio de los Cobres",
-   "profundidad": "204 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399523.html",
-   "lat": -23.61,
-   "lon": -66.87
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "17:48:47",
-   "lugar": "69 km al O de El Tabo",
-   "profundidad": "28 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399519.html",
-   "lat": -33.3,
-   "lon": -72.39
   }
  ]
 }
