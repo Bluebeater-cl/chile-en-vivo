@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T04:07:40.192Z",
+  "actualizado": "2026-12-25T04:59:17.546Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -65,20 +65,20 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"Nunca seamos indiferentes al dolor de otro chileno\": Kast y Adriasola publican mensaje de Navidad",
-      "fuente": "BioBioChile"
+      "titulo": "Presidente Kast llama a “reencontrarnos como chilenos” en mensaje navideño junto a María Pía Adriasola",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Conocida casa de apuestas en línea anuncia suspensión temporal de su servicio en Chile",
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Navidad 2026: cómo seguir en vivo el recorrido del Viejito Pascuero",
-      "fuente": "24horas"
-    },
-    {
       "titulo": "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Navidad 2026: cómo seguir en vivo el recorrido del Viejito Pascuero",
+      "fuente": "24horas"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T04:07:40.192Z"
+  "completo_actualizado": "2026-12-25T04:59:17.546Z"
 }
