@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T04:59:17.546Z",
+  "actualizado": "2026-12-25T05:48:39.618Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
-      "fuente": "Diario Financiero"
+      "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Anglo American: Gobierno pide no comercializar lechugas por presencia de cobre y anuncia querella",
@@ -65,15 +65,15 @@
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
+      "titulo": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
       "fuente": "BioBioChile"
     },
     {
@@ -81,8 +81,8 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Conocida casa de apuestas en línea anuncia suspensión temporal de su servicio en Chile",
-      "fuente": "ADN Radio"
+      "titulo": "Gobierno refuerza ofensiva de Kast contra los \"agoreros\" en medio de tensión por Los Bronces",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T04:59:17.546Z"
+  "completo_actualizado": "2026-12-25T05:48:39.618Z"
 }
