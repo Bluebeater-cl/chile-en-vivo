@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T02:25:29.372Z",
+  "actualizado": "2026-12-25T03:15:29.432Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -81,15 +81,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Gobierno no analizó a animales muertos en Club de Golf Los Leones porque \"ya estaban enterrados\"",
+      "titulo": "Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"",
+      "titulo": "Un monstruo sobre nuestras cabezas: los tranques de Anglo American con “fallas extremas”",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Gobierno no analizó a animales muertos en Club de Golf Los Leones porque \"ya estaban enterrados\"",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "¿Dónde viene el Viejito Pascuero? Sigue aquí en vivo las ciudades que recorre antes de llegar a Chile",
-      "fuente": "BioBioChile"
+      "titulo": "Navidad 2026: cómo seguir en vivo el recorrido del Viejito Pascuero",
+      "fuente": "24horas"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T02:25:29.371Z"
+  "completo_actualizado": "2026-12-25T03:15:29.432Z"
 }
