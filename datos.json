@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T23:28:40.377Z",
+  "actualizado": "2026-12-25T23:58:50.823Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -57,12 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
+      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
       "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Videos muestran tres trombas marinas en Dichato: Advierten sobre posible formación de nuevos eventos",
@@ -73,6 +69,10 @@
       "fuente": "Meganoticias"
     },
     {
+      "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Claudio Fariña genera polémica por indirectas a Carla Zunino: \"Qué necesidad ese tipo de comentarios\"",
       "fuente": "BioBioChile"
     },
@@ -81,12 +81,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Y ahora viene el calor intenso: Dirección Meteorológica emite aviso por altas temperaturas en cuatro regiones del país",
       "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Fragata portuguesa: cuáles son sus características y cómo actuar ante el contacto con una",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por parte de Rusia",
-      "fuente": "Infobae"
+      "titulo": "Expira tregua navideña entre Rusia y Ucrania en medio de denuncias mutuas de violar el alto al fuego",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T23:28:40.377Z"
+  "completo_actualizado": "2026-12-25T23:58:50.823Z"
 }
