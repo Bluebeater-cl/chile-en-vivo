@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-26T01:29:01.496Z",
+ "actualizado": "2026-12-26T02:14:00.404Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-25",
  "sismos": [
   {
    "fecha": "2026-12-25",
+   "hora": "22:54:30",
+   "lugar": "8 km al NE de Rancagua",
+   "profundidad": "103 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399563.html",
+   "lat": -34.13,
+   "lon": -70.66
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "22:42:42",
+   "lugar": "44 km al S de Pica",
+   "profundidad": "112 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399561.html",
+   "lat": -20.87,
+   "lon": -69.2
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "21:59:43",
    "lugar": "68 km al SE de Socaire",
    "profundidad": "233 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399556.html",
    "lat": -28.21,
    "lon": -69.94
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "21:16:47",
-   "lugar": "15 km al SO de Pichidangui",
-   "profundidad": "32 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399553.html",
-   "lat": -32.24,
-   "lon": -71.64
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "19:26:51",
-   "lugar": "78 km al N de El Salvador",
-   "profundidad": "86 km",
-   "magnitud": 3.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399541.html",
-   "lat": -25.55,
-   "lon": -69.73
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-25",
+   "hora": "22:54:30",
+   "lugar": "8 km al NE de Rancagua",
+   "profundidad": "103 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399563.html",
+   "lat": -34.13,
+   "lon": -70.66
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "22:42:42",
+   "lugar": "44 km al S de Pica",
+   "profundidad": "112 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399561.html",
+   "lat": -20.87,
+   "lon": -69.2
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "21:59:43",
    "lugar": "68 km al SE de Socaire",
    "profundidad": "233 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399556.html",
    "lat": -28.21,
    "lon": -69.94
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "21:16:47",
-   "lugar": "15 km al SO de Pichidangui",
-   "profundidad": "32 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399553.html",
-   "lat": -32.24,
-   "lon": -71.64
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "19:26:51",
-   "lugar": "78 km al N de El Salvador",
-   "profundidad": "86 km",
-   "magnitud": 3.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399541.html",
-   "lat": -25.55,
-   "lon": -69.73
   }
  ]
 }
