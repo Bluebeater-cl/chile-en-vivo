@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T20:15:16.048Z",
+  "actualizado": "2026-12-26T20:49:55.821Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,16 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "Mapocho: Gobierno levanta restricción a lechugas y advierte que Los Bronces está lejos de reabrir",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Municipios de Lo Barnechea, Vitacura y Las Condes interponen querella criminal contra Anglo American",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Gobierno reabre bocatomas del Mapocho pero mantiene restricción de venta de lechugas",
+      "fuente": "Universidad de Chile"
+    },
+    {
       "titulo": "Plan interno de Anglo American estima que un colapso del tranque Pérez Caldera llegaría a Santiago en dos a tres horas",
       "fuente": "Interferencia |"
+    },
+    {
+      "titulo": "Fin de semana de Navidad: Carabineros reporta seis fallecidos y 65 detenidos en balance de tránsito",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Despliegan amplio operativo por incendio forestal en Quilpué: región bajo Alerta Temprana Preventiva",
@@ -73,16 +77,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Pulso Ciudadano: Aprobación de Kast cae a mínimo histórico de 17,1% y desaprobación escala al 74,4%",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Sismo 5,0 se registra frente a las costas de Chañaral",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Hombre muere acribillado en plena vía pública mientras caminaba con su pareja y sus tres hijos",
-      "fuente": "24horas"
     },
     {
       "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
@@ -90,6 +86,10 @@
     },
     {
       "titulo": "Declaran Alerta Roja en Marchigüe por incendio forestal que amenaza a sectores poblados",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "A más de 160 km/h y bajo efectos de drogas: seis conductores detenidos durante Navidad en la RM",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T20:15:16.048Z"
+  "completo_actualizado": "2026-12-26T20:49:55.821Z"
 }
