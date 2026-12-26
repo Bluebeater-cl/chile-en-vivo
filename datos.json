@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T19:48:09.470Z",
+  "actualizado": "2026-12-26T20:15:16.048Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Municipios de Lo Barnechea, Vitacura y Las Condes interponen querella criminal contra Anglo American",
-      "fuente": "BioBioChile"
+      "titulo": "Mapocho: Gobierno levanta restricción a lechugas y advierte que Los Bronces está lejos de reabrir",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Anuncian reaperturas de todas las bocatomas del rio Mapocho",
-      "fuente": "Teletrece"
+      "titulo": "Municipios de Lo Barnechea, Vitacura y Las Condes interponen querella criminal contra Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Plan interno de Anglo American estima que un colapso del tranque Pérez Caldera llegaría a Santiago en dos a tres horas",
@@ -89,7 +89,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Carabineros reporta 6 fallecidos, 65 detenidos y 704 infracciones en lo que va del fin de semana largo",
+      "titulo": "Declaran Alerta Roja en Marchigüe por incendio forestal que amenaza a sectores poblados",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T19:48:09.470Z"
+  "completo_actualizado": "2026-12-26T20:15:16.048Z"
 }
