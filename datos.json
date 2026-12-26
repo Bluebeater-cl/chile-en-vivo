@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T23:58:50.823Z",
+  "actualizado": "2026-12-26T00:46:43.082Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,11 +61,11 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Videos muestran tres trombas marinas en Dichato: Advierten sobre posible formación de nuevos eventos",
-      "fuente": "Meganoticias"
+      "titulo": "DGA por mediciones en río Maipo: están dentro de rango histórico y no prueban relación con Los Bronces",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
+      "titulo": "Videos muestran tres trombas marinas en Dichato: Advierten sobre posible formación de nuevos eventos",
       "fuente": "Meganoticias"
     },
     {
@@ -81,15 +81,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Y ahora viene el calor intenso: Dirección Meteorológica emite aviso por altas temperaturas en cuatro regiones del país",
-      "fuente": "La Cuarta"
-    },
-    {
       "titulo": "Fragata portuguesa: cuáles son sus características y cómo actuar ante el contacto con una",
       "fuente": "Meganoticias"
     },
     {
       "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-25T23:58:50.823Z"
+  "completo_actualizado": "2026-12-26T00:46:43.082Z"
 }
