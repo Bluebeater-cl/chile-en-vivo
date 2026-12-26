@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-26T16:06:43.758Z",
+ "actualizado": "2026-12-26T16:38:23.196Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "13:11:33",
+   "lugar": "16 km al O de Petorca",
+   "profundidad": "81 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399633.html",
+   "lat": -32.2,
+   "lon": -71.09
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "12:46:15",
    "lugar": "25 km al O de Ollagüe",
    "profundidad": "132 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399623.html",
    "lat": -20.88,
    "lon": -69.14
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "10:28:26",
-   "lugar": "45 km al O de Fresia",
-   "profundidad": "30 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399619.html",
-   "lat": -41.13,
-   "lon": -73.96
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "13:11:33",
+   "lugar": "16 km al O de Petorca",
+   "profundidad": "81 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399633.html",
+   "lat": -32.2,
+   "lon": -71.09
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "12:46:15",
    "lugar": "25 km al O de Ollagüe",
    "profundidad": "132 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399623.html",
    "lat": -20.88,
    "lon": -69.14
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "10:28:26",
-   "lugar": "45 km al O de Fresia",
-   "profundidad": "30 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399619.html",
-   "lat": -41.13,
-   "lon": -73.96
   }
  ]
 }
