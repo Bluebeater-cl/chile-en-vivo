@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-26T15:08:23.580Z",
+ "actualizado": "2026-12-26T15:37:15.653Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
    "hora": "11:57:32",
-   "lugar": "17 km al NO de Chañaral",
-   "profundidad": "43 km",
-   "magnitud": 5.4,
+   "lugar": "19 km al NO de Chañaral",
+   "profundidad": "44 km",
+   "magnitud": 5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
    "lat": -26.26,
@@ -52,9 +52,9 @@
   {
    "fecha": "2026-12-26",
    "hora": "11:57:32",
-   "lugar": "17 km al NO de Chañaral",
-   "profundidad": "43 km",
-   "magnitud": 5.4,
+   "lugar": "19 km al NO de Chañaral",
+   "profundidad": "44 km",
+   "magnitud": 5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
    "lat": -26.26,
