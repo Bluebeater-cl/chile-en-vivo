@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:11:59.150Z",
+  "actualizado": "2026-12-26T16:51:30.553Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "Interferencia |"
     },
     {
+      "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
+      "fuente": "Meganoticias"
+    },
+    {
       "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
       "fuente": "Universidad de Chile"
     },
     {
       "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
       "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
-      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Sismo de mediana intensidad se registra frente a las costas de Chañaral",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T16:11:59.150Z"
+  "completo_actualizado": "2026-12-26T16:51:30.553Z"
 }
