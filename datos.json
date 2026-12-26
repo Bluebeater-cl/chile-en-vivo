@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:51:30.553Z",
+  "actualizado": "2026-12-26T17:21:55.172Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "SMA pide a Justicia mantener paralización en Los Bronces y advierte posible delito si no cumplen",
+      "titulo": "Emergencia por Los Bronces: ministro Mas confirma que \"se levanta prohibición de venta de lechugas\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Anuncian reaperturas de todas las bocatomas del rio Mapocho",
-      "fuente": "Teletrece"
+      "titulo": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Plan interno de Anglo American estima que un colapso del tranque Pérez Caldera llegaría a Santiago en dos a tres horas",
@@ -77,7 +77,7 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Sismo de mediana intensidad se registra frente a las costas de Chañaral",
+      "titulo": "Sismo 5,0 se registra frente a las costas de Chañaral",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T16:51:30.553Z"
+  "completo_actualizado": "2026-12-26T17:21:55.172Z"
 }
