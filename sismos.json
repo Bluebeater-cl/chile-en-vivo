@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-26T08:25:09.446Z",
+ "actualizado": "2026-12-26T09:01:52.154Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "05:25:44",
+   "lugar": "25 km al S de Antofagasta",
+   "profundidad": "40 km",
+   "magnitud": 4.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399598.html",
+   "lat": -23.87,
+   "lon": -70.36
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "05:04:31",
    "lugar": "102 km al SO de Parque Fray Jorge",
    "profundidad": "9 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399581.html",
    "lat": -22.99,
    "lon": -66.85
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "02:19:23",
-   "lugar": "72 km al NO de Carrizal Bajo",
-   "profundidad": "19 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399579.html",
-   "lat": -27.51,
-   "lon": -71.5
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "05:25:44",
+   "lugar": "25 km al S de Antofagasta",
+   "profundidad": "40 km",
+   "magnitud": 4.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399598.html",
+   "lat": -23.87,
+   "lon": -70.36
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "05:04:31",
    "lugar": "102 km al SO de Parque Fray Jorge",
    "profundidad": "9 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399581.html",
    "lat": -22.99,
    "lon": -66.85
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "02:19:23",
-   "lugar": "72 km al NO de Carrizal Bajo",
-   "profundidad": "19 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399579.html",
-   "lat": -27.51,
-   "lon": -71.5
   }
  ]
 }
