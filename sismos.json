@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-26T09:37:28.303Z",
+ "actualizado": "2026-12-26T11:42:29.035Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "08:28:05",
+   "lugar": "14 km al SE de Pica",
+   "profundidad": "102 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399610.html",
+   "lat": -20.55,
+   "lon": -69.22
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "05:25:44",
    "lugar": "25 km al S de Antofagasta",
    "profundidad": "40 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399587.html",
    "lat": -21.9,
    "lon": -68.72
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "02:41:28",
-   "lugar": "126 km al NE de Socaire",
-   "profundidad": "259 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399581.html",
-   "lat": -22.99,
-   "lon": -66.85
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "08:28:05",
+   "lugar": "14 km al SE de Pica",
+   "profundidad": "102 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399610.html",
+   "lat": -20.55,
+   "lon": -69.22
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "05:25:44",
    "lugar": "25 km al S de Antofagasta",
    "profundidad": "40 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399587.html",
    "lat": -21.9,
    "lon": -68.72
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "02:41:28",
-   "lugar": "126 km al NE de Socaire",
-   "profundidad": "259 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399581.html",
-   "lat": -22.99,
-   "lon": -66.85
   }
  ]
 }
