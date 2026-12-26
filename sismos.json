@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-26T16:38:23.196Z",
+ "actualizado": "2026-12-26T17:36:56.007Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "14:21:51",
+   "lugar": "26 km al NO de Putre",
+   "profundidad": "157 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399643.html",
+   "lat": -18,
+   "lon": -69.68
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "13:11:33",
    "lugar": "16 km al O de Petorca",
    "profundidad": "81 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
    "lat": -26.26,
    "lon": -70.77
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "10:50:15",
-   "lugar": "47 km al SE de Pica",
-   "profundidad": "112 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399623.html",
-   "lat": -20.88,
-   "lon": -69.14
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "14:21:51",
+   "lugar": "26 km al NO de Putre",
+   "profundidad": "157 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399643.html",
+   "lat": -18,
+   "lon": -69.68
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "13:11:33",
    "lugar": "16 km al O de Petorca",
    "profundidad": "81 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
    "lat": -26.26,
    "lon": -70.77
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "10:50:15",
-   "lugar": "47 km al SE de Pica",
-   "profundidad": "112 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399623.html",
-   "lat": -20.88,
-   "lon": -69.14
   }
  ]
 }
