@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T05:25:37.734Z",
+  "actualizado": "2026-12-26T06:05:05.720Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,16 +61,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno anuncia reunión con CEO local de Anglo American para este sábado por emergencia en el Mapocho",
+      "titulo": "El Gobierno de Chile exigirá responsabilidades a Anglo American por los vertidos en el rio Mapocho",
+      "fuente": "Infobae"
+    },
+    {
+      "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
       "fuente": "CNN Chile"
     },
     {
       "titulo": "Controlan incendio forestal en camino Lo Boza en Renca: emergencia motivó declaración de Alerta Roja",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
-      "fuente": "Cooperativa"
     },
     {
       "titulo": "Sence tiene 76 cursos gratuitos en línea y con cupos ilimitados: Requisitos y cómo inscribirte",
@@ -89,8 +89,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Fantasilandia Splash Park abrió en San Bernardo: precios de entradas y principales atracciones",
-      "fuente": "Teletrece"
+      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T05:25:37.734Z"
+  "completo_actualizado": "2026-12-26T06:05:05.720Z"
 }
