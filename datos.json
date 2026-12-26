@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:26:04.941Z",
+  "actualizado": "2026-12-26T19:12:05.027Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "SMA pide a Justicia mantener paralización en Los Bronces y advierte posible delito si no cumplen",
+      "titulo": "Municipios de Lo Barnechea, Vitacura y Las Condes interponen querella criminal contra Anglo American",
       "fuente": "BioBioChile"
     },
     {
@@ -65,31 +65,31 @@
       "fuente": "Interferencia |"
     },
     {
-      "titulo": "Balance carretero por Navidad: Un fallecido y 27 detenidos a nivel nacional",
-      "fuente": "Meganoticias"
-    },
-    {
       "titulo": "Ahora por el río Maipo: Gobernador Mundaca agita las aguas y abre un nuevo flanco para La Moneda",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Pulso Ciudadano: Aprobación de Kast cae a mínimo histórico de 17,1% y desaprobación escala al 74,4%",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Senapred decreta Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Hombre muere acribillado en plena vía pública mientras caminaba con su pareja y sus tres hijos",
-      "fuente": "24horas"
+      "titulo": "Declaran Alerta Roja en Marchigüe por incendio forestal que amenaza a sectores poblados",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Sismo 5,0 se registra frente a las costas de Chañaral",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Detienen a dos menores de 14 años por encerronas en Macul",
-      "fuente": "BioBioChile"
+      "titulo": "Hombre muere acribillado en plena vía pública mientras caminaba con su pareja y sus tres hijos",
+      "fuente": "24horas"
     },
     {
-      "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
+      "titulo": "Detienen a dos menores de 14 años por encerronas en Macul",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T18:26:04.941Z"
+  "completo_actualizado": "2026-12-26T19:12:05.027Z"
 }
