@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T14:01:15.656Z",
+  "actualizado": "2026-12-26T14:37:18.840Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
+      "titulo": "SMA pide a Justicia mantener paralización en Los Bronces y advierte posible delito si no cumplen",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno ingresa querella por LSE contra Anglo American y acusa a la minera de envenenar las aguas del río Mapocho",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno ordena abrir todas las bocatomas tras crisis de Los Bronces: “El agua es absolutamente segura para el riego”",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
@@ -69,8 +69,8 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
-      "fuente": "CNN Chile"
+      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Hombre de 32 años es asesinado a tiros frente a su pareja y sus tres hijos en Puente Alto",
@@ -81,24 +81,24 @@
       "fuente": "Puranoticia"
     },
     {
-      "titulo": "Marejadas y vientos frenan búsqueda de menor (15) desaparecido en el mar en La Serena previo a Navidad",
+      "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caso Hermosilla: se abre arista que permitiría al exfiscal Manuel Guerra dejar la cárcel",
-      "fuente": "BioBioChile"
+      "titulo": "Prisión preventiva para padres de niña de dos años que murió por desnutrición severa en Iquique: pesaba apenas 2 kilos y 400 gramos",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Irán afirma que seis petroleros chocaron contra minas en el estrecho de Ormuz",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Xi Jinping se prepara para su cuarto mandato y ratificó que continuará con las purgas en el partido comunista",
+      "fuente": "Infobae"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T14:01:15.656Z"
+  "completo_actualizado": "2026-12-26T14:37:18.840Z"
 }
