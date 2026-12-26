@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T14:37:18.840Z",
+  "actualizado": "2026-12-26T15:09:33.738Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,15 +65,23 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
-      "fuente": "Universidad de Chile"
-    },
-    {
       "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Hombre de 32 años es asesinado a tiros frente a su pareja y sus tres hijos en Puente Alto",
+      "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+      "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Hombre muere acribillado en plena vía pública mientras caminaba con su pareja y sus tres hijos",
+      "fuente": "24horas"
+    },
+    {
+      "titulo": "A más de 160 km/h y bajo efectos de drogas: seis conductores detenidos durante Navidad en la RM",
       "fuente": "BioBioChile"
     },
     {
@@ -81,16 +89,8 @@
       "fuente": "Puranoticia"
     },
     {
-      "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
+      "titulo": "Caso Hermosilla: se abre arista que permitiría al exfiscal Manuel Guerra dejar la cárcel",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Prisión preventiva para padres de niña de dos años que murió por desnutrición severa en Iquique: pesaba apenas 2 kilos y 400 gramos",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T14:37:18.840Z"
+  "completo_actualizado": "2026-12-26T15:09:33.738Z"
 }
