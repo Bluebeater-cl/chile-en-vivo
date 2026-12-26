@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-26T19:53:45.514Z",
+ "actualizado": "2026-12-26T20:16:03.450Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "17:05:39",
+   "lugar": "41 km al O de Fresia",
+   "profundidad": "27 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399663.html",
+   "lat": -41.13,
+   "lon": -73.91
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "16:17:24",
    "lugar": "71 km al SE de Socaire",
    "profundidad": "205 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399649.html",
    "lat": -21.05,
    "lon": -68.56
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "14:21:51",
-   "lugar": "26 km al NO de Putre",
-   "profundidad": "157 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399643.html",
-   "lat": -18,
-   "lon": -69.68
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "17:05:39",
+   "lugar": "41 km al O de Fresia",
+   "profundidad": "27 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399663.html",
+   "lat": -41.13,
+   "lon": -73.91
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "16:17:24",
    "lugar": "71 km al SE de Socaire",
    "profundidad": "205 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399649.html",
    "lat": -21.05,
    "lon": -68.56
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "14:21:51",
-   "lugar": "26 km al NO de Putre",
-   "profundidad": "157 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399643.html",
-   "lat": -18,
-   "lon": -69.68
   }
  ]
 }
