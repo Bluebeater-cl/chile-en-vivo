@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:01:52.154Z",
+ "actualizado": "2026-12-26T09:37:28.303Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
@@ -16,9 +16,9 @@
   },
   {
    "fecha": "2026-12-26",
-   "hora": "05:04:31",
-   "lugar": "102 km al SO de Parque Fray Jorge",
-   "profundidad": "9 km",
+   "hora": "05:04:32",
+   "lugar": "104 km al SO de Parque Fray Jorge",
+   "profundidad": "20 km",
    "magnitud": 2.5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399596.html",
@@ -62,9 +62,9 @@
   },
   {
    "fecha": "2026-12-26",
-   "hora": "05:04:31",
-   "lugar": "102 km al SO de Parque Fray Jorge",
-   "profundidad": "9 km",
+   "hora": "05:04:32",
+   "lugar": "104 km al SO de Parque Fray Jorge",
+   "profundidad": "20 km",
    "magnitud": 2.5,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399596.html",
