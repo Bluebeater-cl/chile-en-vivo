@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-26T12:57:40.491Z",
+ "actualizado": "2026-12-26T14:09:45.400Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "10:50:15",
+   "lugar": "47 km al SE de Pica",
+   "profundidad": "112 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399623.html",
+   "lat": -20.88,
+   "lon": -69.14
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "10:28:26",
+   "lugar": "45 km al O de Fresia",
+   "profundidad": "30 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399619.html",
+   "lat": -41.13,
+   "lon": -73.96
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "09:10:54",
    "lugar": "44 km al S de Ollagüe",
    "profundidad": "148 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399610.html",
    "lat": -20.55,
    "lon": -69.22
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "05:25:44",
-   "lugar": "25 km al S de Antofagasta",
-   "profundidad": "40 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399598.html",
-   "lat": -23.87,
-   "lon": -70.36
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "05:04:32",
-   "lugar": "104 km al SO de Parque Fray Jorge",
-   "profundidad": "20 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399596.html",
-   "lat": -31.08,
-   "lon": -72.63
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "10:50:15",
+   "lugar": "47 km al SE de Pica",
+   "profundidad": "112 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399623.html",
+   "lat": -20.88,
+   "lon": -69.14
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "10:28:26",
+   "lugar": "45 km al O de Fresia",
+   "profundidad": "30 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399619.html",
+   "lat": -41.13,
+   "lon": -73.96
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "09:10:54",
    "lugar": "44 km al S de Ollagüe",
    "profundidad": "148 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399610.html",
    "lat": -20.55,
    "lon": -69.22
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "05:25:44",
-   "lugar": "25 km al S de Antofagasta",
-   "profundidad": "40 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399598.html",
-   "lat": -23.87,
-   "lon": -70.36
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "05:04:32",
-   "lugar": "104 km al SO de Parque Fray Jorge",
-   "profundidad": "20 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399596.html",
-   "lat": -31.08,
-   "lon": -72.63
   }
  ]
 }
