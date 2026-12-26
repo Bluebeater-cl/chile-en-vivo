@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:21:55.172Z",
+  "actualizado": "2026-12-26T17:55:01.643Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -73,23 +73,23 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Sismo 5,0 se registra frente a las costas de Chañaral",
-      "fuente": "BioBioChile"
+      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Hombre muere acribillado en plena vía pública mientras caminaba con su pareja y sus tres hijos",
       "fuente": "24horas"
     },
     {
+      "titulo": "Sismo 5,0 se registra frente a las costas de Chañaral",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Detienen a dos menores de 14 años por encerronas en Macul",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "A más de 160 km/h y bajo efectos de drogas: seis conductores detenidos durante Navidad en la RM",
+      "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T17:21:55.172Z"
+  "completo_actualizado": "2026-12-26T17:55:01.643Z"
 }
