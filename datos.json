@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T11:21:10.963Z",
+  "actualizado": "2026-12-26T11:57:08.654Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
-      "fuente": "BioBioChile"
+      "titulo": "Gobierno tomó la decisión de abrir todas las bocatomas del Mapocho que permanecían cerradas",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
@@ -69,16 +69,20 @@
       "fuente": "CNN Chile"
     },
     {
+      "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Gobierno suma al mundo académico al combate de la emergencia por el derrame de Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Hombre de 32 años es asesinado a tiros frente a su pareja y sus tres hijos en Puente Alto",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Sence tiene 76 cursos gratuitos en línea y con cupos ilimitados: Requisitos y cómo inscribirte",
       "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "Chilena llegó a España con $400.000: hoy se gana la vida con su propia tienda de ropa usada",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
@@ -87,10 +91,6 @@
     {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T11:21:10.963Z"
+  "completo_actualizado": "2026-12-26T11:57:08.654Z"
 }
