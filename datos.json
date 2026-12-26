@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T06:56:40.433Z",
+  "actualizado": "2026-12-26T07:45:58.870Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "Gobierno ingresa querella por LSE contra Anglo American y acusa a la minera de envenenar las aguas del río Mapocho",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
       "fuente": "BioBioChile"
     },
@@ -61,15 +65,15 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El Gobierno de Chile exigirá responsabilidades a Anglo American por los vertidos en el rio Mapocho",
-      "fuente": "Infobae"
+      "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Controlan incendio forestal en camino Lo Boza en Renca: emergencia motivó declaración de Alerta Roja",
+      "titulo": "Gobierno suma al mundo académico al combate de la emergencia por el derrame de Los Bronces",
       "fuente": "BioBioChile"
     },
     {
@@ -77,11 +81,7 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Iquique: padres quedan en prisión por muerte de niña",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
+      "titulo": "A más de 160 km/h y bajo efectos de drogas: seis conductores detenidos durante Navidad en la RM",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T06:56:40.433Z"
+  "completo_actualizado": "2026-12-26T07:45:58.869Z"
 }
