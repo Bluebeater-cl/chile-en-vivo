@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T00:46:43.082Z",
+  "actualizado": "2026-12-26T01:43:38.218Z",
   "semanal_actualizado": "2026-12-20T02:56:26.388Z",
   "cifras": [
     {
@@ -61,12 +61,8 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "DGA por mediciones en río Maipo: están dentro de rango histórico y no prueban relación con Los Bronces",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Videos muestran tres trombas marinas en Dichato: Advierten sobre posible formación de nuevos eventos",
-      "fuente": "Meganoticias"
+      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
@@ -77,7 +73,15 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "En prisión preventiva quedan padres de niña de dos años que murió por desnutrición severa en Iquique",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
       "fuente": "BioBioChile"
     },
     {
@@ -85,19 +89,15 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Menor está desaparecido tras ingresar al mar en playa Canto de Agua en Coquimbo: rescatan a 3 personas",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
+      "titulo": "Expira tregua navideña entre Rusia y Ucrania en medio de denuncias mutuas de violar el alto al fuego",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Expira tregua navideña entre Rusia y Ucrania en medio de denuncias mutuas de violar el alto al fuego",
+      "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T00:46:43.082Z"
+  "completo_actualizado": "2026-12-26T01:43:38.218Z"
 }
