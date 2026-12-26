@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-26T17:36:56.007Z",
+ "actualizado": "2026-12-26T18:01:45.553Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "14:46:16",
+   "lugar": "27 km al SE de Mina Collahuasi",
+   "profundidad": "137 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399649.html",
+   "lat": -21.05,
+   "lon": -68.56
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "14:21:51",
    "lugar": "26 km al NO de Putre",
    "profundidad": "157 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399629.html",
    "lat": -21.14,
    "lon": -68.48
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "11:57:32",
-   "lugar": "19 km al NO de Chañaral",
-   "profundidad": "44 km",
-   "magnitud": 5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
-   "lat": -26.26,
-   "lon": -70.77
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "14:46:16",
+   "lugar": "27 km al SE de Mina Collahuasi",
+   "profundidad": "137 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399649.html",
+   "lat": -21.05,
+   "lon": -68.56
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "14:21:51",
    "lugar": "26 km al NO de Putre",
    "profundidad": "157 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399629.html",
    "lat": -21.14,
    "lon": -68.48
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "11:57:32",
-   "lugar": "19 km al NO de Chañaral",
-   "profundidad": "44 km",
-   "magnitud": 5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
-   "lat": -26.26,
-   "lon": -70.77
   }
  ]
 }
