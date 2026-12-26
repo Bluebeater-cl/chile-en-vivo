@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T12:34:57.712Z",
+  "actualizado": "2026-12-26T13:24:47.030Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,28 +65,32 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Hombre de 32 años es asesinado a tiros frente a su pareja y sus tres hijos en Puente Alto",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno suma al mundo académico al combate de la emergencia por el derrame de Los Bronces",
+      "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+      "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "DGA cuestiona informes sobre manganeso en el río Maipo: “Se observan discrepancias significativas entre ambos laboratorios”",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Intensas marejadas reciben a visitantes del fin de semana largo en Valparaíso",
+      "fuente": "Puranoticia"
+    },
+    {
+      "titulo": "Caso Hermosilla: se abre arista que permitiría al exfiscal Manuel Guerra dejar la cárcel",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Sence tiene 76 cursos gratuitos en línea y con cupos ilimitados: Requisitos y cómo inscribirte",
-      "fuente": "Meganoticias"
+      "titulo": "Prisión preventiva para padres de niña de dos años que murió por desnutrición severa en Iquique: pesaba apenas 2 kilos y 400 gramos",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
-      "fuente": "El Mostrador"
+      "titulo": "Irán afirma que seis petroleros chocaron contra minas en el estrecho de Ormuz",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
@@ -95,10 +99,6 @@
     {
       "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T12:34:57.712Z"
+  "completo_actualizado": "2026-12-26T13:24:47.030Z"
 }
