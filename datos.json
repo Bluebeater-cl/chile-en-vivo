@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T07:45:58.870Z",
+  "actualizado": "2026-12-26T08:28:01.245Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
@@ -81,10 +81,6 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "A más de 160 km/h y bajo efectos de drogas: seis conductores detenidos durante Navidad en la RM",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
       "fuente": "El Mostrador"
     },
@@ -93,12 +89,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
-      "fuente": "DW.com"
+      "titulo": "Familia de fallecido demanda a hospital por $450 millones tras olvido de pinza en cirugía",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
+      "titulo": "Al menos trece fallecidos tras incendio en residencia de adultos mayores en Brasil",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T07:45:58.869Z"
+  "completo_actualizado": "2026-12-26T08:28:01.245Z"
 }
