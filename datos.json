@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:55:01.643Z",
+  "actualizado": "2026-12-26T18:26:04.941Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Emergencia por Los Bronces: ministro Mas confirma que \"se levanta prohibición de venta de lechugas\"",
+      "titulo": "SMA pide a Justicia mantener paralización en Los Bronces y advierte posible delito si no cumplen",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile",
-      "fuente": "Diario Financiero"
+      "titulo": "Anuncian reaperturas de todas las bocatomas del rio Mapocho",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Plan interno de Anglo American estima que un colapso del tranque Pérez Caldera llegaría a Santiago en dos a tres horas",
@@ -69,12 +69,12 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
-      "fuente": "Universidad de Chile"
+      "titulo": "Ahora por el río Maipo: Gobernador Mundaca agita las aguas y abre un nuevo flanco para La Moneda",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
-      "fuente": "Cooperativa"
+      "titulo": "Senapred decreta Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Hombre muere acribillado en plena vía pública mientras caminaba con su pareja y sus tres hijos",
@@ -93,7 +93,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Irán afirma que seis petroleros chocaron contra minas en el estrecho de Ormuz",
+      "titulo": "Paraguay ordena evacuar ciudad de 7.500 habitantes ante riesgo de quedar aislados por inundaciones",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T17:55:01.643Z"
+  "completo_actualizado": "2026-12-26T18:26:04.941Z"
 }
