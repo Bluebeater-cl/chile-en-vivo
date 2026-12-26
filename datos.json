@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T04:00:02.498Z",
+  "actualizado": "2026-12-26T04:42:12.604Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,48 +53,48 @@
   ],
   "noticias": [
     {
-      "titulo": "Gobierno ingresa querella por LSE contra Anglo American y acusa a la minera de envenenar las aguas del río Mapocho",
+      "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+      "titulo": "Gobierno anuncia reunión con CEO local de Anglo American para este sábado por emergencia en el Mapocho",
       "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Trump afirma que está evaluando si es necesaria una acción militar contra Cuba",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Fantasilandia Splash Park abrió en San Bernardo: precios de entradas y principales atracciones",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Iquique: padres quedan en prisión por muerte de niña",
-      "fuente": "Teletrece"
     },
     {
       "titulo": "Controlan incendio forestal en camino Lo Boza en Renca: emergencia motivó declaración de Alerta Roja",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
+      "titulo": "Contaminación de Los Bronces llegó a Región de Valparaíso: río Maipo registró altos niveles de químicos",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Iquique: padres quedan en prisión por muerte de niña",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Fragata portuguesa: cuáles son sus características y cómo actuar ante el contacto con una",
-      "fuente": "Meganoticias"
+      "titulo": "Familia de Coquimbo demanda a minera Kinross por presunta exposición de su hija a 13 metales pesados",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Rusia retoma los ataques en Ucrania tras fin de la tregua por fiestas: fuertes explosiones en Kiev",
-      "fuente": "BioBioChile"
+      "titulo": "Fantasilandia Splash Park abrió en San Bernardo: precios de entradas y principales atracciones",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T04:00:02.497Z"
+  "completo_actualizado": "2026-12-26T04:42:12.603Z"
 }
