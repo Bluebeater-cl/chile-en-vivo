@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T09:42:29.843Z",
+  "actualizado": "2026-12-26T10:17:06.723Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -81,16 +81,16 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "A más de 160 km/h y bajo efectos de drogas: seis conductores detenidos durante Navidad en la RM",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Los Bronces: los nuevos flancos políticos que abre la crisis del Mapocho al Gobierno de Kast",
       "fuente": "El Mostrador"
     },
     {
       "titulo": "Gobierno no descarta decretar estado de catástrofe por desastre ambiental",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Familia de fallecido demanda a hospital por $450 millones tras olvido de pinza en cirugía",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Al menos trece fallecidos tras incendio en residencia de adultos mayores en Brasil",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T09:42:29.843Z"
+  "completo_actualizado": "2026-12-26T10:17:06.723Z"
 }
