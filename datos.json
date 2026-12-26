@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T19:12:05.027Z",
+  "actualizado": "2026-12-26T19:48:09.470Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,19 +65,15 @@
       "fuente": "Interferencia |"
     },
     {
+      "titulo": "Despliegan amplio operativo por incendio forestal en Quilpué: región bajo Alerta Temprana Preventiva",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Ahora por el río Maipo: Gobernador Mundaca agita las aguas y abre un nuevo flanco para La Moneda",
       "fuente": "El Mostrador"
     },
     {
       "titulo": "Pulso Ciudadano: Aprobación de Kast cae a mínimo histórico de 17,1% y desaprobación escala al 74,4%",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Senapred decreta Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Declaran Alerta Roja en Marchigüe por incendio forestal que amenaza a sectores poblados",
       "fuente": "BioBioChile"
     },
     {
@@ -89,7 +85,11 @@
       "fuente": "24horas"
     },
     {
-      "titulo": "Detienen a dos menores de 14 años por encerronas en Macul",
+      "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Carabineros reporta 6 fallecidos, 65 detenidos y 704 infracciones en lo que va del fin de semana largo",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-26T19:12:05.027Z"
+  "completo_actualizado": "2026-12-26T19:48:09.470Z"
 }
