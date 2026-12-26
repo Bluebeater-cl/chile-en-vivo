@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-26T07:41:17.782Z",
+ "actualizado": "2026-12-26T08:25:09.446Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
+  {
+   "fecha": "2026-12-26",
+   "hora": "05:04:31",
+   "lugar": "102 km al SO de Parque Fray Jorge",
+   "profundidad": "9 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399596.html",
+   "lat": -31.08,
+   "lon": -72.63
+  },
   {
    "fecha": "2026-12-26",
    "hora": "04:15:10",
@@ -40,6 +51,17 @@
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "05:04:31",
+   "lugar": "102 km al SO de Parque Fray Jorge",
+   "profundidad": "9 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399596.html",
+   "lat": -31.08,
+   "lon": -72.63
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "04:15:10",
    "lugar": "67 km al N de Calama",
    "profundidad": "102 km",
@@ -70,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399579.html",
    "lat": -27.51,
    "lon": -71.5
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "22:54:30",
-   "lugar": "8 km al NE de Rancagua",
-   "profundidad": "103 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399563.html",
-   "lat": -34.13,
-   "lon": -70.66
   }
  ]
 }
