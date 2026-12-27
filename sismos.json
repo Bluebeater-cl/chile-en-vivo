@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-27T00:09:59.424Z",
+ "actualizado": "2026-12-27T01:01:33.230Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-26",
  "sismos": [
   {
    "fecha": "2026-12-26",
+   "hora": "21:48:10",
+   "lugar": "31 km al NE de Linares",
+   "profundidad": "102 km",
+   "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399681.html",
+   "lat": -35.7,
+   "lon": -71.3
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "20:41:29",
    "lugar": "36 km al NE de Calama",
    "profundidad": "106 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399666.html",
    "lat": -20.85,
    "lon": -69.27
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "17:05:39",
-   "lugar": "41 km al O de Fresia",
-   "profundidad": "27 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399663.html",
-   "lat": -41.13,
-   "lon": -73.91
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-26",
+   "hora": "21:48:10",
+   "lugar": "31 km al NE de Linares",
+   "profundidad": "102 km",
+   "magnitud": 4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399681.html",
+   "lat": -35.7,
+   "lon": -71.3
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "20:41:29",
    "lugar": "36 km al NE de Calama",
    "profundidad": "106 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399666.html",
    "lat": -20.85,
    "lon": -69.27
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "17:05:39",
-   "lugar": "41 km al O de Fresia",
-   "profundidad": "27 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399663.html",
-   "lat": -41.13,
-   "lon": -73.91
   }
  ]
 }
