@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T23:29:39.121Z",
+  "actualizado": "2026-12-27T23:59:45.230Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -77,28 +77,28 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Sargento segundo murió en violenta colisión frontal en San Javier: su familia quedó gravemente herida",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Alerta por lluvias en el norte: Pronostican hasta 30 mm y tormentas eléctricas en tres regiones",
-      "fuente": "CNN Chile"
+      "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
-      "fuente": "ADN Radio"
+      "titulo": "Dos motociclistas fallecen tras colisión en Antofagasta: conductor de automóvil fue detenido tras arrojar 1,52 gramos de alcohol por litro de sangre",
+      "fuente": "Timeline.cl"
     },
     {
-      "titulo": "Aoun denuncia “violación flagrante” de la soberanía libanesa tras ataque israelí que mató a tres personas",
-      "fuente": "DW.com"
+      "titulo": "Notificado como ocupante ilegal: Armada prohíbe el acceso a piscinas de los Campos Deportivos Llacolén",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "\"El Niño\" deja decenas de muertos en Latinoamérica en medio de fiestas de fin de año",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T23:29:39.121Z"
+  "completo_actualizado": "2026-12-27T23:59:45.230Z"
 }
