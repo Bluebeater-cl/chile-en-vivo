@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-27T11:21:46.039Z",
+ "actualizado": "2026-12-27T12:23:29.683Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "08:52:01",
+   "lugar": "77 km al SE de Socaire",
+   "profundidad": "207 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399744.html",
+   "lat": -24.13,
+   "lon": -67.42
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "07:49:21",
    "lugar": "79 km al NE de Socaire",
    "profundidad": "251 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399733.html",
    "lat": -18.62,
    "lon": -70.98
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "05:36:45",
-   "lugar": "90 km al O de San Antonio de los Cobres",
-   "profundidad": "236 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399723.html",
-   "lat": -24.14,
-   "lon": -67.21
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "08:52:01",
+   "lugar": "77 km al SE de Socaire",
+   "profundidad": "207 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399744.html",
+   "lat": -24.13,
+   "lon": -67.42
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "07:49:21",
    "lugar": "79 km al NE de Socaire",
    "profundidad": "251 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399733.html",
    "lat": -18.62,
    "lon": -70.98
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "05:36:45",
-   "lugar": "90 km al O de San Antonio de los Cobres",
-   "profundidad": "236 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399723.html",
-   "lat": -24.14,
-   "lon": -67.21
   }
  ]
 }
