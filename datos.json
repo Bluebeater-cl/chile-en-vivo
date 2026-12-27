@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T14:05:18.361Z",
+  "actualizado": "2026-12-27T14:37:59.413Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,6 +57,18 @@
       "fuente": "Universidad de Chile"
     },
     {
+      "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "PC y amenazas de EEUU a Cuba: \"Una agresión contra la isla es una agresión contra toda América Latina\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
       "fuente": "Diario Financiero"
     },
@@ -65,39 +77,27 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
-      "fuente": "El Mostrador"
+      "titulo": "Conductor en estado de ebriedad colisiona a motocicleta y deja 3 muertos en Estación Central",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno reabre bocatomas del Mapocho pero mantiene restricción de venta de lechugas",
+      "titulo": "Incendio en una vivienda de Quilicura dejó una persona de 66 años fallecida: Víctima no habría podido salir de la casa",
+      "fuente": "Meganoticias"
+    },
+    {
+      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "\"Mal año para Chile y el Gobierno\": El balance de expertos y de la oposición al 2026 de Kast",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Conductor en estado de ebriedad colisiona a motocicleta y deja 3 fallecidos en Estación Central",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Al igual que en Navidad: sector de Puerto Montt pasaría Año Nuevo sin agua potable tras fallo en bomba",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
-      "fuente": "BioBioChile"
+      "titulo": "Roger Santodomingo: “Nicolás Maduro nunca fue querido y nunca tuvo realmente seguidores propios”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Israel ataca en Monte Líbano al jefe de Estado Mayor de Hizbulá, Bilal Abu Isa",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T14:05:18.361Z"
+  "completo_actualizado": "2026-12-27T14:37:59.413Z"
 }
