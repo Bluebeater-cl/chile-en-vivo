@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-27T17:53:24.753Z",
+ "actualizado": "2026-12-27T19:00:50.489Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "15:32:06",
+   "lugar": "31 km al SO de Canela Baja",
+   "profundidad": "36 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399793.html",
+   "lat": -31.62,
+   "lon": -71.64
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "15:24:48",
+   "lugar": "36 km al NE de Tocopilla",
+   "profundidad": "76 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399786.html",
+   "lat": -21.8,
+   "lon": -70.06
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "14:36:01",
    "lugar": "48 km al SE de Rancagua",
    "profundidad": "120 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399775.html",
    "lat": -21.45,
    "lon": -67.38
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "13:56:18",
-   "lugar": "97 km al NE de Paihuano",
-   "profundidad": "103 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399772.html",
-   "lat": -29.54,
-   "lon": -69.69
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "13:51:17",
-   "lugar": "64 km al O de Ollagüe",
-   "profundidad": "124 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399768.html",
-   "lat": -21.41,
-   "lon": -68.84
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "15:32:06",
+   "lugar": "31 km al SO de Canela Baja",
+   "profundidad": "36 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399793.html",
+   "lat": -31.62,
+   "lon": -71.64
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "15:24:48",
+   "lugar": "36 km al NE de Tocopilla",
+   "profundidad": "76 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399786.html",
+   "lat": -21.8,
+   "lon": -70.06
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "14:36:01",
    "lugar": "48 km al SE de Rancagua",
    "profundidad": "120 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399775.html",
    "lat": -21.45,
    "lon": -67.38
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "13:56:18",
-   "lugar": "97 km al NE de Paihuano",
-   "profundidad": "103 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399772.html",
-   "lat": -29.54,
-   "lon": -69.69
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "13:51:17",
-   "lugar": "64 km al O de Ollagüe",
-   "profundidad": "124 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399768.html",
-   "lat": -21.41,
-   "lon": -68.84
   }
  ]
 }
