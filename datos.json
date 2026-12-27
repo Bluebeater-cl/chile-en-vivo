@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T13:25:48.192Z",
+  "actualizado": "2026-12-27T14:05:18.361Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
-      "fuente": "El Mostrador"
+      "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
@@ -63,6 +63,10 @@
     {
       "titulo": "Elecciones UDI: Hube y Sanhueza presentan recurso para impugnar la lista de Alessandri y Longueira",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Gobierno reabre bocatomas del Mapocho pero mantiene restricción de venta de lechugas",
@@ -87,10 +91,6 @@
     {
       "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Pilar Moraga: \"Es muy lamentable que Quiroz establezca una contradicción entre protección ambiental y desarrollo económico\"",
-      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T13:25:48.192Z"
+  "completo_actualizado": "2026-12-27T14:05:18.361Z"
 }
