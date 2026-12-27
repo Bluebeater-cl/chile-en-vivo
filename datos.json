@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:10:35.672Z",
+  "actualizado": "2026-12-27T15:49:02.424Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -77,8 +77,8 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Conductor en estado de ebriedad colisiona a motocicleta y deja 3 muertos en Estación Central",
-      "fuente": "BioBioChile"
+      "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Incendio en una vivienda de Quilicura dejó una persona de 66 años fallecida: Víctima no habría podido salir de la casa",
@@ -89,8 +89,8 @@
       "fuente": "El Informador Chile"
     },
     {
-      "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
-      "fuente": "CNN Chile"
+      "titulo": "Kaiser pide que \"incluyan en sus oraciones\" a Naveillan, quien se mantiene grave y en coma inducido",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Roger Santodomingo: “Nicolás Maduro nunca fue querido y nunca tuvo realmente seguidores propios”",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T15:10:35.672Z"
+  "completo_actualizado": "2026-12-27T15:49:02.424Z"
 }
