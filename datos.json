@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T21:57:47.893Z",
+  "actualizado": "2026-12-27T22:28:08.948Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,20 +57,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Llamada de Boric a Kast por Los Bronces genera nuevos roces entre oficialismo y oposición",
-      "fuente": "BioBioChile"
+      "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Ministro de Minería y avances en trabajos de emergencia en Los Bronces: 'No podemos cerrar la probabilidad de nuevas descargas'",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
-      "fuente": "Universidad de Chile"
+      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
-      "fuente": "BioBioChile"
+      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
@@ -81,6 +81,10 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Meteorología emite alerta por lluvias en el Norte Grande: también se prevén tormentas eléctricas",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
       "fuente": "ADN Radio"
     },
@@ -89,16 +93,12 @@
       "fuente": "La Discusión"
     },
     {
-      "titulo": "Diputada Gloria Naveillan permanece intubada y en coma inducido en el Hospital del Tórax",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Presidente del Líbano denuncia \"escalada peligrosa\" tras ataques de Israel",
+      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
-      "fuente": "La Tercera"
+      "titulo": "Aoun denuncia “violación flagrante” de la soberanía libanesa tras ataque israelí que mató a tres personas",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T21:57:47.893Z"
+  "completo_actualizado": "2026-12-27T22:28:08.947Z"
 }
