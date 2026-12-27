@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T12:30:47.877Z",
+  "actualizado": "2026-12-27T13:25:48.192Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,6 +57,14 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Elecciones UDI: Hube y Sanhueza presentan recurso para impugnar la lista de Alessandri y Longueira",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Gobierno reabre bocatomas del Mapocho pero mantiene restricción de venta de lechugas",
       "fuente": "Universidad de Chile"
     },
@@ -65,15 +73,7 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Accidente en General Velásquez deja tres fallecidos: conductor manejaba en estado de ebriedad",
-      "fuente": "24horas"
-    },
-    {
-      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Diputada Gloria Naveillan se mantiene hospitalizada de extrema gravedad con coma inducido en la UCI",
+      "titulo": "Conductor en estado de ebriedad colisiona a motocicleta y deja 3 fallecidos en Estación Central",
       "fuente": "BioBioChile"
     },
     {
@@ -81,23 +81,23 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
+      "titulo": "Pilar Moraga: \"Es muy lamentable que Quiroz establezca una contradicción entre protección ambiental y desarrollo económico\"",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Anglo American afirma que tranque Pérez Caldera está estable y que cumple los criterios de seguridad",
+      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Israel ataca en Monte Líbano al jefe de Estado Mayor de Hizbulá, Bilal Abu Isa",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T12:30:47.877Z"
+  "completo_actualizado": "2026-12-27T13:25:48.192Z"
 }
