@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T14:37:59.413Z",
+  "actualizado": "2026-12-27T15:10:35.672Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,28 +53,28 @@
   ],
   "noticias": [
     {
-      "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
-      "fuente": "Universidad de Chile"
+      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
+      "fuente": "Universidad de Chile"
+    },
+    {
       "titulo": "PC y amenazas de EEUU a Cuba: \"Una agresión contra la isla es una agresión contra toda América Latina\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Elecciones UDI: Hube y Sanhueza presentan recurso para impugnar la lista de Alessandri y Longueira",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Tras reapertura de bocatomas del Mapocho: SNA valora la medida, pero advierte que “podría llegar demasiado tarde” para algunos productores",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Conductor en estado de ebriedad colisiona a motocicleta y deja 3 muertos en Estación Central",
@@ -85,8 +85,8 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
-      "fuente": "Universidad de Chile"
+      "titulo": "Subsecretario de Agricultura afirma que hortalizas cultivadas en la Región Metropolitana son “saludables”",
+      "fuente": "El Informador Chile"
     },
     {
       "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T14:37:59.413Z"
+  "completo_actualizado": "2026-12-27T15:10:35.672Z"
 }
