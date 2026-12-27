@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-27T13:17:40.380Z",
+ "actualizado": "2026-12-27T14:56:09.267Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "11:37:08",
+   "lugar": "52 km al SO de Mina Collahuasi",
+   "profundidad": "117 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399754.html",
+   "lat": -21.17,
+   "lon": -68.99
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "09:52:55",
    "lugar": "47 km al SO de Ollagüe",
    "profundidad": "134 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399744.html",
    "lat": -24.13,
    "lon": -67.42
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "07:49:21",
-   "lugar": "79 km al NE de Socaire",
-   "profundidad": "251 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399739.html",
-   "lat": -23.11,
-   "lon": -67.31
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "11:37:08",
+   "lugar": "52 km al SO de Mina Collahuasi",
+   "profundidad": "117 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399754.html",
+   "lat": -21.17,
+   "lon": -68.99
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "09:52:55",
    "lugar": "47 km al SO de Ollagüe",
    "profundidad": "134 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399744.html",
    "lat": -24.13,
    "lon": -67.42
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "07:49:21",
-   "lugar": "79 km al NE de Socaire",
-   "profundidad": "251 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399739.html",
-   "lat": -23.11,
-   "lon": -67.31
   }
  ]
 }
