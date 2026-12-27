@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T08:06:14.971Z",
+  "actualizado": "2026-12-27T08:46:56.129Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -81,12 +81,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Reportan caída de avioneta en cercanías del aeródromo de Rapel: piloto habría fallecido",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
       "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Reportan caída de avioneta en cercanías del aeródromo de Rapel: piloto habría fallecido",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Anglo American afirma que tranque Pérez Caldera está estable y que cumple los criterios de seguridad",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T08:06:14.971Z"
+  "completo_actualizado": "2026-12-27T08:46:56.129Z"
 }
