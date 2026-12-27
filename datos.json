@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T21:23:45.058Z",
+  "actualizado": "2026-12-27T21:57:47.893Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,24 +61,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
-      "fuente": "La Tercera"
+      "titulo": "Ministro de Minería y avances en trabajos de emergencia en Los Bronces: 'No podemos cerrar la probabilidad de nuevas descargas'",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
-      "fuente": "La Discusión"
-    },
-    {
       "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
@@ -89,7 +85,11 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
+      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
+      "fuente": "La Discusión"
+    },
+    {
+      "titulo": "Diputada Gloria Naveillan permanece intubada y en coma inducido en el Hospital del Tórax",
       "fuente": "Teletrece"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "fuente": "DW.com"
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T21:23:45.057Z"
+  "completo_actualizado": "2026-12-27T21:57:47.893Z"
 }
