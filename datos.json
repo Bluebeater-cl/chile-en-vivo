@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T06:16:18.388Z",
+  "actualizado": "2026-12-27T07:17:15.304Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,8 +57,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Preocupación por estado de salud de diputada Gloria Naveillan: permanece internada en la UCI",
-      "fuente": "BioBioChile"
+      "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
@@ -81,7 +81,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Senapred declara Alerta Roja para la comuna de Navidad en O’Higgins por incendio forestal",
+      "titulo": "Al igual que en Navidad: sector de Puerto Montt pasaría Año Nuevo sin agua potable tras fallo en bomba",
       "fuente": "BioBioChile"
     },
     {
@@ -97,7 +97,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Israel ataca en Monte Líbano al jefe de Estado Mayor de Hizbulá, Bilal Abu Isa",
+      "titulo": "Brote de ébola supera los 7.000 muertos en RD del Congo y alcanza un 50% de letalidad",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T06:16:18.388Z"
+  "completo_actualizado": "2026-12-27T07:17:15.304Z"
 }
