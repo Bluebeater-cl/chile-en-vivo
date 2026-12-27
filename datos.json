@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T09:21:16.894Z",
+  "actualizado": "2026-12-27T10:03:33.111Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Gobierno reabre bocatomas del Mapocho pero mantiene restricción de venta de lechugas",
@@ -85,16 +85,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Senapred declara Alerta Roja para la comuna de Navidad en O’Higgins por incendio forestal",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "\"Nuestra democracia está en peligro\": protesta convocada por Netanyahu desata disturbios en Tel Aviv",
+      "titulo": "Senapred declara Alerta Roja para la comuna de Navidad en O’Higgins por incendio forestal",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH",
+      "fuente": "Teletrece"
     },
     {
       "titulo": "Brote de ébola supera los 7.000 muertos en RD del Congo y alcanza un 50% de letalidad",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T09:21:16.894Z"
+  "completo_actualizado": "2026-12-27T10:03:33.111Z"
 }
