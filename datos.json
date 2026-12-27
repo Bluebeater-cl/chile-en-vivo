@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T11:17:17.805Z",
+  "actualizado": "2026-12-27T11:53:14.866Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,10 +53,6 @@
   ],
   "noticias": [
     {
-      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
       "fuente": "El Mostrador"
     },
@@ -65,12 +61,16 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
+      "titulo": "Diputada Gloria Naveillan se mantiene hospitalizada de extrema gravedad con coma inducido en la UCI",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
-      "fuente": "CNN Chile"
+      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La arquitecta chilena que transforma en arte la lana que desechan los pastores de Barcelona",
+      "titulo": "Expertos prevén una leve disminución del desempleo de aquí a marzo gracias a agricultura y turismo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El Mapocho arrastra a Kast al río",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "\"Nuestra democracia está en peligro\": protesta convocada por Netanyahu desata disturbios en Tel Aviv",
+      "titulo": "La arquitecta chilena que transforma en arte la lana que desechan los pastores de Barcelona",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH",
       "fuente": "Teletrece"
+    },
+    {
+      "titulo": "Brote de ébola supera los 7.000 muertos en RD del Congo y alcanza un 50% de letalidad",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T11:17:17.805Z"
+  "completo_actualizado": "2026-12-27T11:53:14.866Z"
 }
