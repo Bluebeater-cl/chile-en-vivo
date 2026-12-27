@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T10:03:33.111Z",
+  "actualizado": "2026-12-27T10:39:03.031Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,10 +53,6 @@
   ],
   "noticias": [
     {
-      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
       "fuente": "El Mostrador"
     },
@@ -67,6 +63,10 @@
     {
       "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
-      "fuente": "Universidad de Chile"
+      "titulo": "La arquitecta chilena que transforma en arte la lana que desechan los pastores de Barcelona",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Senapred declara Alerta Roja para la comuna de Navidad en O’Higgins por incendio forestal",
-      "fuente": "BioBioChile"
+      "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T10:03:33.111Z"
+  "completo_actualizado": "2026-12-27T10:39:03.031Z"
 }
