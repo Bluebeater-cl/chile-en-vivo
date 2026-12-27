@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T16:19:07.458Z",
+  "actualizado": "2026-12-27T16:55:44.276Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,24 +57,24 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
+      "titulo": "Llamada de Boric a Kast por Los Bronces genera nuevos roces entre oficialismo y oposición",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
-      "fuente": "Universidad de Chile"
+      "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "PC y amenazas de EEUU a Cuba: \"Una agresión contra la isla es una agresión contra toda América Latina\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+      "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Tras reapertura de bocatomas del Mapocho: SNA valora la medida, pero advierte que “podría llegar demasiado tarde” para algunos productores",
-      "fuente": "CNN Chile"
+      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
@@ -97,8 +97,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Roger Santodomingo: “Nicolás Maduro nunca fue querido y nunca tuvo realmente seguidores propios”",
-      "fuente": "La Tercera"
+      "titulo": "Israel lanza su primer ataque fuera del sur del Líbano tras nombrar a Gadi Eisenkot: Apunta a un “destacado” miembro de Hizbulá",
+      "fuente": "CNN Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T16:19:07.457Z"
+  "completo_actualizado": "2026-12-27T16:55:44.276Z"
 }
