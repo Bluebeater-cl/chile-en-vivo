@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-27T04:58:36.451Z",
+ "actualizado": "2026-12-27T05:35:19.321Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "02:06:26",
+   "lugar": "87 km al O de San Antonio de los Cobres",
+   "profundidad": "169 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399710.html",
+   "lat": -24.2,
+   "lon": -67.17
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "01:40:47",
    "lugar": "25 km al SO de Putre",
    "profundidad": "93 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399704.html",
    "lat": -23.57,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "00:35:16",
-   "lugar": "4 km al NE de Parque Fray Jorge",
-   "profundidad": "27 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399703.html",
-   "lat": -30.64,
-   "lon": -71.65
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "02:06:26",
+   "lugar": "87 km al O de San Antonio de los Cobres",
+   "profundidad": "169 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399710.html",
+   "lat": -24.2,
+   "lon": -67.17
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "01:40:47",
    "lugar": "25 km al SO de Putre",
    "profundidad": "93 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399704.html",
    "lat": -23.57,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "00:35:16",
-   "lugar": "4 km al NE de Parque Fray Jorge",
-   "profundidad": "27 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399703.html",
-   "lat": -30.64,
-   "lon": -71.65
   }
  ]
 }
