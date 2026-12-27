@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T19:49:39.200Z",
+  "actualizado": "2026-12-27T20:16:17.268Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Llamada de Boric a Kast por Los Bronces genera nuevos roces entre oficialismo y oposición",
-      "fuente": "BioBioChile"
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
-      "fuente": "El Mostrador"
+      "titulo": "Llamada de Boric a Kast por Los Bronces genera nuevos roces entre oficialismo y oposición",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
@@ -69,35 +69,35 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
-      "fuente": "La Discusión"
-    },
-    {
-      "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
-      "fuente": "Teletrece"
-    },
-    {
-      "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
       "fuente": "ADN Radio"
     },
     {
+      "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
+      "fuente": "Teletrece"
+    },
+    {
       "titulo": "Incendio en una vivienda de Quilicura dejó una persona de 66 años fallecida: Víctima no habría podido salir de la casa",
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Israel lanza su primer ataque fuera del sur del Líbano tras nombrar a Gadi Eisenkot: Apunta a un “destacado” miembro de Hizbulá",
-      "fuente": "CNN Chile"
+      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "\"Nuestra democracia está en peligro\": protesta convocada por Netanyahu desata disturbios en Tel Aviv",
+      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T19:49:39.200Z"
+  "completo_actualizado": "2026-12-27T20:16:17.267Z"
 }
