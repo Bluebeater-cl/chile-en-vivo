@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T20:50:58.655Z",
+  "actualizado": "2026-12-27T21:23:45.058Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
-      "fuente": "Universidad de Chile"
+      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
+      "fuente": "La Discusión"
     },
     {
       "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T20:50:58.655Z"
+  "completo_actualizado": "2026-12-27T21:23:45.057Z"
 }
