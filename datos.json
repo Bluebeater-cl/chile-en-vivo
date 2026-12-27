@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T20:16:17.268Z",
+  "actualizado": "2026-12-27T20:50:58.655Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,8 +65,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "PC y amenazas de EEUU a Cuba: \"Una agresión contra la isla es una agresión contra toda América Latina\"",
-      "fuente": "BioBioChile"
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
@@ -77,28 +77,28 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
-      "fuente": "ADN Radio"
+      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
+      "fuente": "ADN Radio"
+    },
+    {
       "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
       "fuente": "Teletrece"
     },
     {
-      "titulo": "Incendio en una vivienda de Quilicura dejó una persona de 66 años fallecida: Víctima no habría podido salir de la casa",
-      "fuente": "Meganoticias"
+      "titulo": "Presidente del Líbano denuncia \"escalada peligrosa\" tras ataques de Israel",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
       "fuente": "DW.com"
-    },
-    {
-      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T20:16:17.267Z"
+  "completo_actualizado": "2026-12-27T20:50:58.655Z"
 }
