@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-27T03:21:45.176Z",
+ "actualizado": "2026-12-27T04:14:36.169Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "00:35:16",
+   "lugar": "4 km al NE de Parque Fray Jorge",
+   "profundidad": "27 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399703.html",
+   "lat": -30.64,
+   "lon": -71.65
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "00:31:48",
+   "lugar": "29 km al O de Valparaíso",
+   "profundidad": "30 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399702.html",
+   "lat": -33.08,
+   "lon": -71.92
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "00:28:22",
+   "lugar": "30 km al SE de Camiña",
+   "profundidad": "108 km",
+   "magnitud": 4.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399699.html",
+   "lat": -19.45,
+   "lon": -69.17
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "00:04:58",
    "lugar": "79 km al NE de Los Andes",
    "profundidad": "123 km",
@@ -13,22 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399697.html",
    "lat": -32.45,
    "lon": -69.89
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "00:00:14",
-   "lugar": "107 km al NE de San Pedro de Atacama",
-   "profundidad": "211 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399696.html",
-   "lat": -22.14,
-   "lon": -67.59
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "00:35:16",
+   "lugar": "4 km al NE de Parque Fray Jorge",
+   "profundidad": "27 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399703.html",
+   "lat": -30.64,
+   "lon": -71.65
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "00:31:48",
+   "lugar": "29 km al O de Valparaíso",
+   "profundidad": "30 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399702.html",
+   "lat": -33.08,
+   "lon": -71.92
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "00:28:22",
+   "lugar": "30 km al SE de Camiña",
+   "profundidad": "108 km",
+   "magnitud": 4.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399699.html",
+   "lat": -19.45,
+   "lon": -69.17
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "00:04:58",
    "lugar": "79 km al NE de Los Andes",
    "profundidad": "123 km",
@@ -37,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399697.html",
    "lat": -32.45,
    "lon": -69.89
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "00:00:14",
-   "lugar": "107 km al NE de San Pedro de Atacama",
-   "profundidad": "211 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399696.html",
-   "lat": -22.14,
-   "lon": -67.59
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "23:58:03",
-   "lugar": "87 km al SE de Socaire",
-   "profundidad": "200 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399695.html",
-   "lat": -24.27,
-   "lon": -67.47
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "23:53:34",
-   "lugar": "68 km al NE de Quillagua",
-   "profundidad": "116 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399694.html",
-   "lat": -21.39,
-   "lon": -68.94
   }
  ]
 }
