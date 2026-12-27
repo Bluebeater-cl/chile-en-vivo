@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T02:22:26.144Z",
+  "actualizado": "2026-12-27T03:14:34.372Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,24 +57,24 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Gobierno responde a propuesta de Boric por emergencia de Los Bronces y cuestiona gestión de su administración",
-      "fuente": "Teletrece"
+      "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Preocupación por estado de salud de diputada Gloria Naveillan: permanece internada en la UCI",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno reabre bocatomas del Mapocho pero mantiene restricción de venta de lechugas",
-      "fuente": "Universidad de Chile"
+      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Guantánamo se prepara ante una eventual acción militar de EE.UU. contra Cuba",
-      "fuente": "La Tercera"
+      "titulo": "Anuncian reaperturas de todas las bocatomas del rio Mapocho",
+      "fuente": "Teletrece"
     },
     {
-      "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
-      "fuente": "Universidad de Chile"
+      "titulo": "Ahora por el río Maipo: Gobernador Mundaca agita las aguas y abre un nuevo flanco para La Moneda",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Senapred declara Alerta Roja para la comuna de Navidad en O’Higgins por incendio forestal",
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Al igual que en Navidad: sector de Puerto Montt pasaría Año Nuevo sin agua potable tras fallo en bomba",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Senapred decreta Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Israel ataca en Monte Líbano al jefe de Estado Mayor de Hizbulá, Bilal Abu Isa",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T02:22:26.144Z"
+  "completo_actualizado": "2026-12-27T03:14:34.371Z"
 }
