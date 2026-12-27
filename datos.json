@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T17:22:56.000Z",
+  "actualizado": "2026-12-27T17:55:45.552Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
@@ -85,12 +85,12 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Subsecretario de Agricultura afirma que hortalizas cultivadas en la Región Metropolitana son “saludables”",
       "fuente": "El Informador Chile"
+    },
+    {
+      "titulo": "Kaiser pide que \"incluyan en sus oraciones\" a Naveillan, quien se mantiene grave y en coma inducido",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T17:22:56.000Z"
+  "completo_actualizado": "2026-12-27T17:55:45.552Z"
 }
