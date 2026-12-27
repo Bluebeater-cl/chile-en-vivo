@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T08:46:56.129Z",
+  "actualizado": "2026-12-27T09:21:16.894Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
-      "fuente": "CNN Chile"
-    },
-    {
       "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
       "fuente": "DW.com"
     },
@@ -73,24 +69,28 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "La aprobación de José Antonio Kast cae al 17,1% en la encuesta Pulso Ciudadano, cinco puntos por debajo del peor momento de Gabriel Boric",
-      "fuente": "EL PAÍS"
-    },
-    {
-      "titulo": "Al igual que en Navidad: sector de Puerto Montt pasaría Año Nuevo sin agua potable tras fallo en bomba",
-      "fuente": "BioBioChile"
+      "titulo": "Partido Nacional Libertario informa que la diputada Gloria Naveillan se encuentra hospitalizada en “grave estado de salud”",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Reportan caída de avioneta en cercanías del aeródromo de Rapel: piloto habría fallecido",
+      "titulo": "Al igual que en Navidad: sector de Puerto Montt pasaría Año Nuevo sin agua potable tras fallo en bomba",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Anglo American afirma que tranque Pérez Caldera está estable y que cumple los criterios de seguridad",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Senapred declara Alerta Roja para la comuna de Navidad en O’Higgins por incendio forestal",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "\"Nuestra democracia está en peligro\": protesta convocada por Netanyahu desata disturbios en Tel Aviv",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T08:46:56.129Z"
+  "completo_actualizado": "2026-12-27T09:21:16.894Z"
 }
