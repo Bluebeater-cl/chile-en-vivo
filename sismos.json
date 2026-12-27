@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-27T09:09:47.040Z",
+ "actualizado": "2026-12-27T10:16:28.727Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "07:06:06",
+   "lugar": "71 km al O de Arica",
+   "profundidad": "10 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399733.html",
+   "lat": -18.62,
+   "lon": -70.98
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "05:36:45",
    "lugar": "90 km al O de San Antonio de los Cobres",
    "profundidad": "236 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399710.html",
    "lat": -24.2,
    "lon": -67.17
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "01:40:47",
-   "lugar": "25 km al SO de Putre",
-   "profundidad": "93 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399709.html",
-   "lat": -18.4,
-   "lon": -69.66
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "07:06:06",
+   "lugar": "71 km al O de Arica",
+   "profundidad": "10 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399733.html",
+   "lat": -18.62,
+   "lon": -70.98
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "05:36:45",
    "lugar": "90 km al O de San Antonio de los Cobres",
    "profundidad": "236 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399710.html",
    "lat": -24.2,
    "lon": -67.17
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "01:40:47",
-   "lugar": "25 km al SO de Putre",
-   "profundidad": "93 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399709.html",
-   "lat": -18.4,
-   "lon": -69.66
   }
  ]
 }
