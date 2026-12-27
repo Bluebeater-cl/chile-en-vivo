@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T22:28:08.948Z",
+  "actualizado": "2026-12-27T23:00:18.459Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,6 +61,14 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "MOP anuncia plan para abordar permanencia de personas en situación de calle en Aeropuerto de Santiago",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
+      "fuente": "DW.com"
+    },
+    {
       "titulo": "Ministro de Minería y avances en trabajos de emergencia en Los Bronces: 'No podemos cerrar la probabilidad de nuevas descargas'",
       "fuente": "Meganoticias"
     },
@@ -69,12 +77,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
-      "fuente": "Universidad de Chile"
-    },
-    {
-      "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
-      "fuente": "Diario Financiero"
+      "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
@@ -89,16 +93,12 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
-      "fuente": "La Discusión"
-    },
-    {
-      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Aoun denuncia “violación flagrante” de la soberanía libanesa tras ataque israelí que mató a tres personas",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T22:28:08.947Z"
+  "completo_actualizado": "2026-12-27T23:00:18.459Z"
 }
