@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-27T20:35:25.657Z",
+ "actualizado": "2026-12-27T21:06:17.237Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "17:53:20",
+   "lugar": "3 km al SE de Parque Fray Jorge",
+   "profundidad": "27 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html",
+   "lat": -30.68,
+   "lon": -71.65
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "17:14:41",
    "lugar": "54 km al SO de Ollagüe",
    "profundidad": "137 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399793.html",
    "lat": -31.62,
    "lon": -71.64
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "15:24:48",
-   "lugar": "36 km al NE de Tocopilla",
-   "profundidad": "76 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399786.html",
-   "lat": -21.8,
-   "lon": -70.06
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "17:53:20",
+   "lugar": "3 km al SE de Parque Fray Jorge",
+   "profundidad": "27 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html",
+   "lat": -30.68,
+   "lon": -71.65
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "17:14:41",
    "lugar": "54 km al SO de Ollagüe",
    "profundidad": "137 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399793.html",
    "lat": -31.62,
    "lon": -71.64
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "15:24:48",
-   "lugar": "36 km al NE de Tocopilla",
-   "profundidad": "76 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399786.html",
-   "lat": -21.8,
-   "lon": -70.06
   }
  ]
 }
