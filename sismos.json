@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-27T17:20:50.647Z",
+ "actualizado": "2026-12-27T17:53:24.753Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "14:36:01",
+   "lugar": "48 km al SE de Rancagua",
+   "profundidad": "120 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399779.html",
+   "lat": -34.49,
+   "lon": -70.39
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "14:11:26",
    "lugar": "94 km al E de Ollagüe",
    "profundidad": "272 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399768.html",
    "lat": -21.41,
    "lon": -68.84
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "12:03:48",
-   "lugar": "5 km al NE de Mina Los Pelambres",
-   "profundidad": "99 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399758.html",
-   "lat": -31.78,
-   "lon": -70.56
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "14:36:01",
+   "lugar": "48 km al SE de Rancagua",
+   "profundidad": "120 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399779.html",
+   "lat": -34.49,
+   "lon": -70.39
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "14:11:26",
    "lugar": "94 km al E de Ollagüe",
    "profundidad": "272 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399768.html",
    "lat": -21.41,
    "lon": -68.84
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "12:03:48",
-   "lugar": "5 km al NE de Mina Los Pelambres",
-   "profundidad": "99 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399758.html",
-   "lat": -31.78,
-   "lon": -70.56
   }
  ]
 }
