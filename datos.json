@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T19:13:47.056Z",
+  "actualizado": "2026-12-27T19:49:39.200Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Llamada de Boric a Kast por Los Bronces genera nuevos roces entre oficialismo y oposición",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
@@ -69,12 +69,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ximena Lincolao: “Yo le dije al Presidente: ‘allá voy a chocar', a mí me desespera la lentitud y la burocracia”",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
+      "fuente": "La Discusión"
     },
     {
       "titulo": "Tres extranjeros que iban en una moto mueren tras chocar contra un auto en Estación Central",
@@ -93,12 +93,12 @@
       "fuente": "Meganoticias"
     },
     {
-      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Israel lanza su primer ataque fuera del sur del Líbano tras nombrar a Gadi Eisenkot: Apunta a un “destacado” miembro de Hizbulá",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "\"Nuestra democracia está en peligro\": protesta convocada por Netanyahu desata disturbios en Tel Aviv",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T19:13:47.056Z"
+  "completo_actualizado": "2026-12-27T19:49:39.200Z"
 }
