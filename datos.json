@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T04:03:56.989Z",
+  "actualizado": "2026-12-27T04:52:25.352Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Al igual que en Navidad: sector de Puerto Montt pasaría Año Nuevo sin agua potable tras fallo en bomba",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
       "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Plan interno de Anglo American estima que un colapso del tranque Pérez Caldera llegaría a Santiago en dos a tres horas",
+      "fuente": "Interferencia |"
     },
     {
       "titulo": "Israel ataca en Monte Líbano al jefe de Estado Mayor de Hizbulá, Bilal Abu Isa",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T04:03:56.989Z"
+  "completo_actualizado": "2026-12-27T04:52:25.352Z"
 }
