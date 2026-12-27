@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:49:02.424Z",
+  "actualizado": "2026-12-27T16:19:07.458Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,8 +69,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Elecciones UDI: Hube y Sanhueza presentan recurso para impugnar la lista de Alessandri y Longueira",
-      "fuente": "La Tercera"
+      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Tras reapertura de bocatomas del Mapocho: SNA valora la medida, pero advierte que “podría llegar demasiado tarde” para algunos productores",
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Roger Santodomingo: “Nicolás Maduro nunca fue querido y nunca tuvo realmente seguidores propios”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Roger Santodomingo: “Nicolás Maduro nunca fue querido y nunca tuvo realmente seguidores propios”",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T15:49:02.424Z"
+  "completo_actualizado": "2026-12-27T16:19:07.457Z"
 }
