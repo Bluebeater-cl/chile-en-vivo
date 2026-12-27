@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T23:00:18.459Z",
+  "actualizado": "2026-12-27T23:29:39.121Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,40 +53,40 @@
   ],
   "noticias": [
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "MOP anuncia plan para abordar permanencia de personas en situación de calle en Aeropuerto de Santiago",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Ministro de Minería y avances en trabajos de emergencia en Los Bronces: 'No podemos cerrar la probabilidad de nuevas descargas'",
-      "fuente": "Meganoticias"
-    },
-    {
-      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
+      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
+      "fuente": "Universidad de Chile"
+    },
+    {
+      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Sargento segundo murió en violenta colisión frontal en San Javier: su familia quedó gravemente herida",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Alerta por lluvias en el norte: Pronostican hasta 30 mm y tormentas eléctricas en tres regiones",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Meteorología emite alerta por lluvias en el Norte Grande: también se prevén tormentas eléctricas",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T23:00:18.459Z"
+  "completo_actualizado": "2026-12-27T23:29:39.121Z"
 }
