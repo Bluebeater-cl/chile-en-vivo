@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-28T22:17:14.849Z",
+ "actualizado": "2026-12-28T23:59:24.798Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "20:47:58",
+   "lugar": "111 km al NE de El Salvador",
+   "profundidad": "104 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399989.html",
+   "lat": -25.42,
+   "lon": -69
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "20:34:21",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "220 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399987.html",
+   "lat": -23.88,
+   "lon": -67.22
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "18:59:36",
    "lugar": "41 km al SO de Mina Collahuasi",
    "profundidad": "113 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399980.html",
    "lat": -23.01,
    "lon": -68.43
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "18:27:29",
-   "lugar": "27 km al NO de Quintero",
-   "profundidad": "35 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399975.html",
-   "lat": -32.59,
-   "lon": -71.72
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "17:51:41",
-   "lugar": "87 km al NO de San Antonio de los Cobres",
-   "profundidad": "240 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399970.html",
-   "lat": -23.87,
-   "lon": -67.08
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "20:47:58",
+   "lugar": "111 km al NE de El Salvador",
+   "profundidad": "104 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399989.html",
+   "lat": -25.42,
+   "lon": -69
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "20:34:21",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "220 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399987.html",
+   "lat": -23.88,
+   "lon": -67.22
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "18:59:36",
    "lugar": "41 km al SO de Mina Collahuasi",
    "profundidad": "113 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399980.html",
    "lat": -23.01,
    "lon": -68.43
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "18:27:29",
-   "lugar": "27 km al NO de Quintero",
-   "profundidad": "35 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399975.html",
-   "lat": -32.59,
-   "lon": -71.72
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "17:51:41",
-   "lugar": "87 km al NO de San Antonio de los Cobres",
-   "profundidad": "240 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399970.html",
-   "lat": -23.87,
-   "lon": -67.08
   }
  ]
 }
