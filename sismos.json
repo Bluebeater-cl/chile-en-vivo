@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-28T17:00:19.900Z",
+ "actualizado": "2026-12-28T18:25:13.642Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "15:10:12",
+   "lugar": "48 km al S de Mina Collahuasi",
+   "profundidad": "123 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399948.html",
+   "lat": -21.24,
+   "lon": -68.77
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "14:43:03",
+   "lugar": "72 km al NE de Calama",
+   "profundidad": "121 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399943.html",
+   "lat": -21.94,
+   "lon": -68.52
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "13:29:33",
    "lugar": "61 km al SO de Ollagüe",
    "profundidad": "124 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399926.html",
    "lat": -21.93,
    "lon": -68.68
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "12:33:17",
-   "lugar": "66 km al O de Mina La Escondida",
-   "profundidad": "82 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html",
-   "lat": -24.09,
-   "lon": -69.68
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "11:35:59",
-   "lugar": "138 km al E de Alto del Carmen",
-   "profundidad": "140 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399917.html",
-   "lat": -28.38,
-   "lon": -69.14
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "15:10:12",
+   "lugar": "48 km al S de Mina Collahuasi",
+   "profundidad": "123 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399948.html",
+   "lat": -21.24,
+   "lon": -68.77
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "14:43:03",
+   "lugar": "72 km al NE de Calama",
+   "profundidad": "121 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399943.html",
+   "lat": -21.94,
+   "lon": -68.52
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "13:29:33",
    "lugar": "61 km al SO de Ollagüe",
    "profundidad": "124 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399926.html",
    "lat": -21.93,
    "lon": -68.68
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "12:33:17",
-   "lugar": "66 km al O de Mina La Escondida",
-   "profundidad": "82 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html",
-   "lat": -24.09,
-   "lon": -69.68
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "11:35:59",
-   "lugar": "138 km al E de Alto del Carmen",
-   "profundidad": "140 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399917.html",
-   "lat": -28.38,
-   "lon": -69.14
   }
  ]
 }
