@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T05:43:14.984Z",
+  "actualizado": "2026-12-28T06:40:25.889Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,16 +57,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Diputado republicano criticó propuesta de Boric por el Mapocho: \"Intenta limpiar su imagen\"",
-      "fuente": "Cooperativa"
+      "titulo": "Marcha autorizada contra Anglo American reúne a cerca de 4.000 personas en la capital",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
@@ -74,6 +66,10 @@
     },
     {
       "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
       "fuente": "La Tercera"
     },
     {
@@ -93,12 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Trump cambia de opinión y dice que no firmará ley de control de las exportaciones de chips",
+      "titulo": "Deshielos permiten que embalse Puclaro alcance el 100% de su capacidad por primera vez desde 2018",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "\"El Niño\" deja decenas de muertos en Latinoamérica en medio de fiestas de fin de año",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Aoun denuncia “violación flagrante” de la soberanía libanesa tras ataque israelí que mató a tres personas",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T05:43:14.984Z"
+  "completo_actualizado": "2026-12-28T06:40:25.889Z"
 }
