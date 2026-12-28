@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T22:03:13.397Z",
+  "actualizado": "2026-12-28T22:45:18.534Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,8 +57,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American reconoce que continúan las filtraciones de soluciones industriales hacia el río Mapocho",
+      "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
@@ -73,32 +77,28 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Golpe en Poder Judicial: Suprema destituye a 18 jueces por viajar mientras estaban con licencia médica",
+      "titulo": "Emiten alerta por temperaturas extremas desde Coquimbo al Ñuble: máximas de hasta 37 °C",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Emiten alerta por temperaturas extremas desde Coquimbo al Ñuble: máximas de hasta 37 °C",
+      "titulo": "Municipio de Temuco ficha a exjefa de Inteligencia de la PDI que fue pasada a retiro en era Steinert",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
+      "fuente": "La Discusión"
     },
     {
       "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Este lunes Valparaíso y Viña del Mar ensayarán lanzamiento de fuegos artificiales: revisa dónde verlos",
-      "fuente": "BioBioChile"
+      "titulo": "Trump asegura que EE.UU. tiene \"la oportunidad de liberar Cuba\" y acusa a La Habana de fabricar drones",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Este jueves vence plazo para acceder a exención del 100% de contribuciones en 2027: conoce el trámite",
+      "titulo": "Kast se ausenta de cita con Trump y en La Moneda preocupa la lectura política que haga Washington",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Gobierno de Argentina se alinea con EEUU y expresa su \"apoyo a la libertad del pueblo cubano\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "“¡Las cosas no funcionan así!“: Neme aterriza a quienes celebran ataque de EEUU a Cuba y desliza crítica al gobierno",
-      "fuente": "La Cuarta"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T22:03:13.397Z"
+  "completo_actualizado": "2026-12-28T22:45:18.534Z"
 }
