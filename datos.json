@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T23:59:45.230Z",
+  "actualizado": "2026-12-28T00:52:37.133Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,10 +53,6 @@
   ],
   "noticias": [
     {
-      "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
       "fuente": "La Tercera"
     },
@@ -65,36 +61,40 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Diputado republicano criticó propuesta de Boric por el Mapocho: \"Intenta limpiar su imagen\"",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ministro de Minería y avances en trabajos de emergencia en Los Bronces: 'No podemos cerrar la probabilidad de nuevas descargas'",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
+      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Grave caso de violencia intrafamiliar en Maipú: mujer queda en riesgo vital tras ser atacada por su esposo",
-      "fuente": "ADN Radio"
+      "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
-      "fuente": "BioBioChile"
+      "titulo": "Alerta por lluvias en el norte: Pronostican hasta 30 mm y tormentas eléctricas en tres regiones",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Dos motociclistas fallecen tras colisión en Antofagasta: conductor de automóvil fue detenido tras arrojar 1,52 gramos de alcohol por litro de sangre",
       "fuente": "Timeline.cl"
     },
     {
-      "titulo": "Notificado como ocupante ilegal: Armada prohíbe el acceso a piscinas de los Campos Deportivos Llacolén",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
-      "fuente": "La Tercera"
+      "titulo": "Aoun denuncia “violación flagrante” de la soberanía libanesa tras ataque israelí que mató a tres personas",
+      "fuente": "DW.com"
     },
     {
       "titulo": "\"El Niño\" deja decenas de muertos en Latinoamérica en medio de fiestas de fin de año",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-27T23:59:45.230Z"
+  "completo_actualizado": "2026-12-28T00:52:37.133Z"
 }
