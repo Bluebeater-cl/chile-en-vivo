@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-28T11:21:43.580Z",
+ "actualizado": "2026-12-28T12:07:37.725Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "08:56:33",
+   "lugar": "22 km al O de Combarbalá",
+   "profundidad": "245 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399891.html",
+   "lat": -31.19,
+   "lon": -71.23
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "07:31:09",
    "lugar": "70 km al E de Socaire",
    "profundidad": "233 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399874.html",
    "lat": -24.11,
    "lon": -67.33
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "06:00:36",
-   "lugar": "70 km al SE de Socaire",
-   "profundidad": "210 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399873.html",
-   "lat": -24.04,
-   "lon": -67.4
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "08:56:33",
+   "lugar": "22 km al O de Combarbalá",
+   "profundidad": "245 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399891.html",
+   "lat": -31.19,
+   "lon": -71.23
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "07:31:09",
    "lugar": "70 km al E de Socaire",
    "profundidad": "233 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399874.html",
    "lat": -24.11,
    "lon": -67.33
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "06:00:36",
-   "lugar": "70 km al SE de Socaire",
-   "profundidad": "210 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399873.html",
-   "lat": -24.04,
-   "lon": -67.4
   }
  ]
 }
