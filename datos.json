@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T01:56:54.111Z",
+  "actualizado": "2026-12-28T02:44:50.669Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -77,11 +77,11 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
+      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
+      "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "\"El Niño\" deja decenas de muertos en Latinoamérica en medio de fiestas de fin de año",
+      "titulo": "Trump cambia de opinión y dice que no firmará ley de control de las exportaciones de chips",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
-      "fuente": "La Tercera"
+      "titulo": "\"El Niño\" deja decenas de muertos en Latinoamérica en medio de fiestas de fin de año",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T01:56:54.111Z"
+  "completo_actualizado": "2026-12-28T02:44:50.669Z"
 }
