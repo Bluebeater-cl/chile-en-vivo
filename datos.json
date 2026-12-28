@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T00:52:37.133Z",
+  "actualizado": "2026-12-28T01:56:54.111Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,52 +53,52 @@
   ],
   "noticias": [
     {
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
+      "titulo": "Kast por crisis del Mapocho: \"Desde el primer día nuestro gobierno ha enfrentado esta crisis\"",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Diputado republicano criticó propuesta de Boric por el Mapocho: \"Intenta limpiar su imagen\"",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ministro de Minería y avances en trabajos de emergencia en Los Bronces: 'No podemos cerrar la probabilidad de nuevas descargas'",
-      "fuente": "Meganoticias"
+      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
+      "fuente": "DW.com"
     },
     {
       "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Alerta por lluvias en el norte: Pronostican hasta 30 mm y tormentas eléctricas en tres regiones",
-      "fuente": "CNN Chile"
+      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Dos motociclistas fallecen tras colisión en Antofagasta: conductor de automóvil fue detenido tras arrojar 1,52 gramos de alcohol por litro de sangre",
       "fuente": "Timeline.cl"
     },
     {
-      "titulo": "Aoun denuncia “violación flagrante” de la soberanía libanesa tras ataque israelí que mató a tres personas",
-      "fuente": "DW.com"
+      "titulo": "Tras días de búsqueda: encuentran sin vida a joven de 15 años que desapareció en el mar en La Serena",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "\"El Niño\" deja decenas de muertos en Latinoamérica en medio de fiestas de fin de año",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T00:52:37.133Z"
+  "completo_actualizado": "2026-12-28T01:56:54.111Z"
 }
