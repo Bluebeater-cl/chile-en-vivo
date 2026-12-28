@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-28T09:44:50.197Z",
+ "actualizado": "2026-12-28T10:32:48.736Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "07:05:16",
+   "lugar": "23 km al E de Sierra Gorda",
+   "profundidad": "96 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399878.html",
+   "lat": -22.93,
+   "lon": -69.1
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "06:10:07",
    "lugar": "81 km al SE de Socaire",
    "profundidad": "207 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399866.html",
    "lat": -25,
    "lon": -69.85
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "04:21:04",
-   "lugar": "26 km al NO de La Serena",
-   "profundidad": "52 km",
-   "magnitud": 4.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399862.html",
-   "lat": -29.76,
-   "lon": -71.47
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "07:05:16",
+   "lugar": "23 km al E de Sierra Gorda",
+   "profundidad": "96 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399878.html",
+   "lat": -22.93,
+   "lon": -69.1
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "06:10:07",
    "lugar": "81 km al SE de Socaire",
    "profundidad": "207 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399866.html",
    "lat": -25,
    "lon": -69.85
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "04:21:04",
-   "lugar": "26 km al NO de La Serena",
-   "profundidad": "52 km",
-   "magnitud": 4.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399862.html",
-   "lat": -29.76,
-   "lon": -71.47
   }
  ]
 }
