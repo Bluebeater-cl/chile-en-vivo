@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-28T21:39:46.140Z",
+ "actualizado": "2026-12-28T22:17:14.849Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "18:59:36",
+   "lugar": "41 km al SO de Mina Collahuasi",
+   "profundidad": "113 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399981.html",
+   "lat": -21.13,
+   "lon": -68.89
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "18:56:25",
+   "lugar": "26 km al O de San Pedro de Atacama",
+   "profundidad": "101 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399980.html",
+   "lat": -23.01,
+   "lon": -68.43
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "18:27:29",
    "lugar": "27 km al NO de Quintero",
    "profundidad": "35 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399970.html",
    "lat": -23.87,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "17:22:21",
-   "lugar": "62 km al S de Mina Collahuasi",
-   "profundidad": "123 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399968.html",
-   "lat": -21.36,
-   "lon": -68.85
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "17:15:03",
-   "lugar": "64 km al NO de Patache",
-   "profundidad": "13 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399967.html",
-   "lat": -20.5,
-   "lon": -70.72
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "18:59:36",
+   "lugar": "41 km al SO de Mina Collahuasi",
+   "profundidad": "113 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399981.html",
+   "lat": -21.13,
+   "lon": -68.89
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "18:56:25",
+   "lugar": "26 km al O de San Pedro de Atacama",
+   "profundidad": "101 km",
+   "magnitud": 2.8,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399980.html",
+   "lat": -23.01,
+   "lon": -68.43
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "18:27:29",
    "lugar": "27 km al NO de Quintero",
    "profundidad": "35 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399970.html",
    "lat": -23.87,
    "lon": -67.08
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "17:22:21",
-   "lugar": "62 km al S de Mina Collahuasi",
-   "profundidad": "123 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399968.html",
-   "lat": -21.36,
-   "lon": -68.85
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "17:15:03",
-   "lugar": "64 km al NO de Patache",
-   "profundidad": "13 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399967.html",
-   "lat": -20.5,
-   "lon": -70.72
   }
  ]
 }
