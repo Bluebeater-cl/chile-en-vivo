@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T08:10:48.842Z",
+  "actualizado": "2026-12-28T09:09:58.216Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,11 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
+      "titulo": "Díaz-Canel ofrece diálogo a EEUU pero advierte que Cuba no teme una guerra",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
+      "titulo": "Kast por crisis del Mapocho: \"Desde el primer día nuestro gobierno ha enfrentado esta crisis\"",
       "fuente": "BioBioChile"
     },
     {
@@ -69,12 +69,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Tras días de búsqueda: encuentran sin vida a joven de 15 años que desapareció en el mar en La Serena",
@@ -89,7 +89,7 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
+      "titulo": "Deshielos permiten que embalse Puclaro alcance el 100% de su capacidad por primera vez desde 2018",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T08:10:48.842Z"
+  "completo_actualizado": "2026-12-28T09:09:58.216Z"
 }
