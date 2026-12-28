@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T10:57:37.785Z",
+  "actualizado": "2026-12-28T11:40:41.302Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,11 +57,15 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Marcha autorizada contra Anglo American reúne a cerca de 4.000 personas en la capital",
+      "titulo": "Kast asegura que enfrentó crisis del Mapocho desde el primer día pese a que demoró 26 días en hablar",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Balean a carabinero en población La Legua Emergencia durante operativo antidrogas en San Joaquín",
       "fuente": "BioBioChile"
     },
     {
@@ -69,15 +73,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Cadem: 89% dice que contaminación del Mapocho 'se podría haber evitado' y un 58% cree que Anglo American 'no se hará responsable'",
-      "fuente": "Meganoticias"
+      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Tras días de búsqueda: encuentran sin vida a joven de 15 años que desapareció en el mar en La Serena",
+      "titulo": "Tres personas muertas deja volcamiento de vehículo que cayó por barranco de 12 metros en Puerto Varas",
       "fuente": "BioBioChile"
     },
     {
@@ -85,19 +85,19 @@
       "fuente": "La Discusión"
     },
     {
-      "titulo": "Una decada más: las concesiones portuarias sin concursos ni sorteos que se adjudicaron los Von Appen",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Ahora por el río Maipo: Gobernador Mundaca agita las aguas y abre un nuevo flanco para La Moneda",
-      "fuente": "El Mostrador"
+      "titulo": "Una decada más: las concesiones portuarias sin concursos ni sorteos que se adjudicaron los Von Appen",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presidente del Líbano denuncia \"escalada peligrosa\" tras ataques de Israel",
+      "titulo": "Israel reporta de 31 policías heridos y 100 detenidos en protestas pro Netanyahu en Tel Aviv",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T10:57:37.785Z"
+  "completo_actualizado": "2026-12-28T11:40:41.301Z"
 }
