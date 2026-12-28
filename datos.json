@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T20:46:42.839Z",
+  "actualizado": "2026-12-28T21:23:50.478Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,27 +57,31 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Anglo American reconoce que continúan las filtraciones de soluciones industriales hacia el río Mapocho",
+      "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Los Bronces: comienza bombeo en Pérez Caldera y extracción podría tardar 70 días",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
-      "fuente": "El Mostrador"
+      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Golpe en Poder Judicial: Suprema destituye a 18 jueces por viajar mientras estaban con licencia médica",
+      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Este jueves vence plazo para acceder a exención del 100% de contribuciones en 2027: conoce el trámite",
+      "titulo": "Parricidio en Temuco: hombre usó tarjetas de su madre y envió mensajes con insultos a carabineros",
       "fuente": "BioBioChile"
     },
     {
@@ -85,12 +89,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
+      "titulo": "Este jueves vence plazo para acceder a exención del 100% de contribuciones en 2027: conoce el trámite",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
-      "fuente": "La Discusión"
     },
     {
       "titulo": "Gobierno de Argentina se alinea con EEUU y expresa su \"apoyo a la libertad del pueblo cubano\"",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T20:46:42.838Z"
+  "completo_actualizado": "2026-12-28T21:23:50.478Z"
 }
