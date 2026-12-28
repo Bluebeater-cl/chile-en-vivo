@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T02:44:50.669Z",
+  "actualizado": "2026-12-28T03:37:58.884Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,31 +53,31 @@
   ],
   "noticias": [
     {
+      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Kast por crisis del Mapocho: \"Desde el primer día nuestro gobierno ha enfrentado esta crisis\"",
+      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Diputado republicano criticó propuesta de Boric por el Mapocho: \"Intenta limpiar su imagen\"",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "fuente": "DW.com"
     },
     {
       "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Declaran Alerta Amarilla por calor intenso en las provincias de San Felipe y Los Andes",
+      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
       "fuente": "BioBioChile"
     },
     {
@@ -85,12 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Dos motociclistas fallecen tras colisión en Antofagasta: conductor de automóvil fue detenido tras arrojar 1,52 gramos de alcohol por litro de sangre",
-      "fuente": "Timeline.cl"
-    },
-    {
       "titulo": "Tras días de búsqueda: encuentran sin vida a joven de 15 años que desapareció en el mar en La Serena",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Pilar Moraga: \"Es muy lamentable que Quiroz establezca una contradicción entre protección ambiental y desarrollo económico\"",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Trump cambia de opinión y dice que no firmará ley de control de las exportaciones de chips",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T02:44:50.669Z"
+  "completo_actualizado": "2026-12-28T03:37:58.884Z"
 }
