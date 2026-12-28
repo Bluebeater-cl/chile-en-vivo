@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T11:40:41.302Z",
+  "actualizado": "2026-12-28T12:32:23.593Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,20 +53,20 @@
   ],
   "noticias": [
     {
-      "titulo": "EE. UU. ataca Cuba y Trump amenaza con una ofensiva más contundente si La Habana responde",
+      "titulo": "Trump anuncia un ataque de Estados Unidos contra Cuba y amenaza con una ofensiva mayor",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Kast asegura que enfrentó crisis del Mapocho desde el primer día pese a que demoró 26 días en hablar",
+      "titulo": "Kast por derrames de Anglo American: \"desde el primer día nuestro gobierno ha enfrentado esta crisis\"",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Balean a carabinero en población La Legua Emergencia durante operativo antidrogas en San Joaquín",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
@@ -77,6 +77,10 @@
       "fuente": "Diario Financiero"
     },
     {
+      "titulo": "Era de confección artesanal: detallan muerte de niño de 13 años tras manipular arma al interior de casa en Lo Espejo",
+      "fuente": "La Cuarta"
+    },
+    {
       "titulo": "Tres personas muertas deja volcamiento de vehículo que cayó por barranco de 12 metros en Puerto Varas",
       "fuente": "BioBioChile"
     },
@@ -85,11 +89,7 @@
       "fuente": "La Discusión"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Una decada más: las concesiones portuarias sin concursos ni sorteos que se adjudicaron los Von Appen",
+      "titulo": "Río Maipo: envían a CDE estudios que mostraron concentraciones de manganeso por sobre norma para riego",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Israel reporta de 31 policías heridos y 100 detenidos en protestas pro Netanyahu en Tel Aviv",
-      "fuente": "BioBioChile"
+      "titulo": "Pekín pide a Washington cesar \"de inmediato\" las amenazas militares y el bloqueo contra Cuba",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T11:40:41.301Z"
+  "completo_actualizado": "2026-12-28T12:32:23.593Z"
 }
