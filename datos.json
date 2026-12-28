@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T06:40:25.889Z",
+  "actualizado": "2026-12-28T08:10:48.842Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Marcha autorizada contra Anglo American reúne a cerca de 4.000 personas en la capital",
+      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "fuente": "DW.com"
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
@@ -85,16 +85,16 @@
       "fuente": "La Discusión"
     },
     {
+      "titulo": "Ahora por el río Maipo: Gobernador Mundaca agita las aguas y abre un nuevo flanco para La Moneda",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Deshielos permiten que embalse Puclaro alcance el 100% de su capacidad por primera vez desde 2018",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "\"El Niño\" deja decenas de muertos en Latinoamérica en medio de fiestas de fin de año",
-      "fuente": "BioBioChile"
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Aoun denuncia “violación flagrante” de la soberanía libanesa tras ataque israelí que mató a tres personas",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T06:40:25.889Z"
+  "completo_actualizado": "2026-12-28T08:10:48.842Z"
 }
