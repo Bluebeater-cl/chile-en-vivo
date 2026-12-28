@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T14:37:33.779Z",
+  "actualizado": "2026-12-28T15:23:29.795Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,20 +53,24 @@
   ],
   "noticias": [
     {
-      "titulo": "Trump anuncia un ataque de Estados Unidos contra Cuba y amenaza con una ofensiva mayor",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
+      "titulo": "Trump anuncia \"ataque de precisión\" contra Cuba y Díaz-Canel advierte que la isla \"responderá con fuerza a cualquier agresión\"",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Balean a carabinero en población La Legua Emergencia durante operativo antidrogas en San Joaquín",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Inmobiliarias apuestan por un 2027 de recuperación, aunque lejos de sus niveles históricos",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
@@ -85,11 +89,7 @@
       "fuente": "La Discusión"
     },
     {
-      "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Cómo El Niño podría cambiar los pescados y mariscos que consumimos: advierten riesgos sanitarios",
+      "titulo": "Conaf registró 545 expulsiones de visitantes en parques, un 20% más que en 2025",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T14:37:33.779Z"
+  "completo_actualizado": "2026-12-28T15:23:29.795Z"
 }
