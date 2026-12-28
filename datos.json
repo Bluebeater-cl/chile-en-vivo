@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T16:17:05.079Z",
+  "actualizado": "2026-12-28T17:08:28.614Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,7 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Donald Trump: Cuba había creado una \"amenaza mortal\" que Estados Unidos no podía tolerar",
+      "titulo": "Trump: Cuba había creado una \"amenaza mortal\" que no podía tolerar",
       "fuente": "DW.com"
     },
     {
@@ -65,16 +65,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: comienza bombeo en Pérez Caldera y extracción podría tardar 70 días",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Inmobiliarias apuestan por un 2027 de recuperación, aunque lejos de sus niveles históricos",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Balean a carabinero en población La Legua Emergencia durante operativo antidrogas en San Joaquín",
@@ -97,7 +97,7 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Cubanos a favor y en contra de ataque de EEUU se manifiestan frente a la embajada en Providencia",
+      "titulo": "Feriado bancario 2026: cuándo es el último día hábil para hacer trámites en tu sucursal",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T16:17:05.079Z"
+  "completo_actualizado": "2026-12-28T17:08:28.614Z"
 }
