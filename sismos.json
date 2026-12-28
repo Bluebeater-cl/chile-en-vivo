@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-28T15:24:17.126Z",
+ "actualizado": "2026-12-28T16:12:36.111Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "12:46:32",
+   "lugar": "65 km al NE de Calama",
+   "profundidad": "102 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399926.html",
+   "lat": -21.93,
+   "lon": -68.68
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "12:33:17",
+   "lugar": "66 km al O de Mina La Escondida",
+   "profundidad": "82 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html",
+   "lat": -24.09,
+   "lon": -69.68
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "11:35:59",
    "lugar": "138 km al E de Alto del Carmen",
    "profundidad": "140 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399911.html",
    "lat": -20.54,
    "lon": -70.68
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "10:26:41",
-   "lugar": "35 km al SE de Pica",
-   "profundidad": "100 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399908.html",
-   "lat": -20.65,
-   "lon": -69.04
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "10:19:42",
-   "lugar": "60 km al NO de Patache",
-   "profundidad": "16 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399906.html",
-   "lat": -20.53,
-   "lon": -70.69
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "12:46:32",
+   "lugar": "65 km al NE de Calama",
+   "profundidad": "102 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399926.html",
+   "lat": -21.93,
+   "lon": -68.68
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "12:33:17",
+   "lugar": "66 km al O de Mina La Escondida",
+   "profundidad": "82 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html",
+   "lat": -24.09,
+   "lon": -69.68
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "11:35:59",
    "lugar": "138 km al E de Alto del Carmen",
    "profundidad": "140 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399911.html",
    "lat": -20.54,
    "lon": -70.68
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "10:26:41",
-   "lugar": "35 km al SE de Pica",
-   "profundidad": "100 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399908.html",
-   "lat": -20.65,
-   "lon": -69.04
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "10:19:42",
-   "lugar": "60 km al NO de Patache",
-   "profundidad": "16 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399906.html",
-   "lat": -20.53,
-   "lon": -70.69
   }
  ]
 }
