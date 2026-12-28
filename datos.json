@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T17:51:34.247Z",
+  "actualizado": "2026-12-28T18:35:41.472Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,19 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Trump: Cuba había creado una \"amenaza mortal\" que no podía tolerar",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "Las razones detrás de la cautela de Kast frente al ataque de Trump a Cuba",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "titulo": "Gobierno de Kast llama a la “prudencia” tras ataque de EEUU a Cuba, pero no condena la ofensiva",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
+      "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
       "fuente": "La Tercera"
     },
     {
@@ -85,20 +85,20 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Este jueves vence plazo para acceder a exención del 100% de contribuciones en 2027: conoce el trámite",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Este lunes Valparaíso y Viña del Mar ensayarán lanzamiento de fuegos artificiales: revisa dónde verlos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "“¡Las cosas no funcionan así!“: Neme aterriza a quienes celebran ataque de EEUU a Cuba y desliza crítica al gobierno",
-      "fuente": "La Cuarta"
+      "titulo": "Este jueves vence plazo para acceder a exención del 100% de contribuciones en 2027: conoce el trámite",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Feriado bancario 2026: cuándo es el último día hábil para hacer trámites en tu sucursal",
-      "fuente": "BioBioChile"
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "“¡Las cosas no funcionan así!“: Neme aterriza a quienes celebran ataque de EEUU a Cuba y desliza crítica al gobierno",
+      "fuente": "La Cuarta"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T17:51:34.247Z"
+  "completo_actualizado": "2026-12-28T18:35:41.471Z"
 }
