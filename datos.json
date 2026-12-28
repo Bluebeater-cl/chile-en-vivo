@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T04:44:25.329Z",
+  "actualizado": "2026-12-28T05:43:14.984Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,31 +57,27 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Diputado republicano criticó propuesta de Boric por el Mapocho: \"Intenta limpiar su imagen\"",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
-      "fuente": "BioBioChile"
+      "titulo": "Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
-      "fuente": "Universidad de Chile"
+      "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
       "fuente": "BioBioChile"
     },
     {
@@ -89,8 +85,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Pilar Moraga: \"Es muy lamentable que Quiroz establezca una contradicción entre protección ambiental y desarrollo económico\"",
-      "fuente": "Universidad de Chile"
+      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
+      "fuente": "La Discusión"
+    },
+    {
+      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Trump cambia de opinión y dice que no firmará ley de control de las exportaciones de chips",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T04:44:25.329Z"
+  "completo_actualizado": "2026-12-28T05:43:14.984Z"
 }
