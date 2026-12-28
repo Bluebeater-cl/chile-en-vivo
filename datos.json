@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T22:45:18.534Z",
+  "actualizado": "2026-12-28T23:26:29.007Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,11 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Las razones detrás de la cautela de Kast frente al ataque de Trump a Cuba",
+      "titulo": "Los Bronces: Anglo American reportó descarga de 86 mil litros de solución ácida al estero San Francisco durante Navidad",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
+      "titulo": "China critica el ataque de EEUU a Cuba y dice que cooperará para defender soberanía de la isla",
       "fuente": "BioBioChile"
     },
     {
@@ -77,16 +77,16 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Ángel Valencia designa a Mario Carrera Guerrero como nuevo fiscal regional de Valparaíso",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Emiten alerta por temperaturas extremas desde Coquimbo al Ñuble: máximas de hasta 37 °C",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Municipio de Temuco ficha a exjefa de Inteligencia de la PDI que fue pasada a retiro en era Steinert",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
-      "fuente": "La Discusión"
     },
     {
       "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T22:45:18.534Z"
+  "completo_actualizado": "2026-12-28T23:26:29.007Z"
 }
