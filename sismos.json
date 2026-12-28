@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-28T08:00:08.510Z",
+ "actualizado": "2026-12-28T09:44:50.197Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "06:10:07",
+   "lugar": "81 km al SE de Socaire",
+   "profundidad": "207 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399874.html",
+   "lat": -24.11,
+   "lon": -67.33
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "06:00:36",
+   "lugar": "70 km al SE de Socaire",
+   "profundidad": "210 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399873.html",
+   "lat": -24.04,
+   "lon": -67.4
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "04:47:51",
    "lugar": "62 km al E de Paposo",
    "profundidad": "81 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399862.html",
    "lat": -29.76,
    "lon": -71.47
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "01:54:18",
-   "lugar": "33 km al SO de Patache",
-   "profundidad": "55 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399853.html",
-   "lat": -21.01,
-   "lon": -70.44
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "01:32:31",
-   "lugar": "25 km al SE de San Pedro de Atacama",
-   "profundidad": "144 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399850.html",
-   "lat": -23.1,
-   "lon": -68.06
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "06:10:07",
+   "lugar": "81 km al SE de Socaire",
+   "profundidad": "207 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399874.html",
+   "lat": -24.11,
+   "lon": -67.33
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "06:00:36",
+   "lugar": "70 km al SE de Socaire",
+   "profundidad": "210 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399873.html",
+   "lat": -24.04,
+   "lon": -67.4
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "04:47:51",
    "lugar": "62 km al E de Paposo",
    "profundidad": "81 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399862.html",
    "lat": -29.76,
    "lon": -71.47
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "01:54:18",
-   "lugar": "33 km al SO de Patache",
-   "profundidad": "55 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399853.html",
-   "lat": -21.01,
-   "lon": -70.44
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "01:32:31",
-   "lugar": "25 km al SE de San Pedro de Atacama",
-   "profundidad": "144 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399850.html",
-   "lat": -23.1,
-   "lon": -68.06
   }
  ]
 }
