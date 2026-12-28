@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-27T23:06:19.196Z",
+ "actualizado": "2026-12-28T02:05:41.521Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-27",
  "sismos": [
   {
    "fecha": "2026-12-27",
+   "hora": "22:47:09",
+   "lugar": "88 km al O de San Antonio de los Cobres",
+   "profundidad": "168 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399830.html",
+   "lat": -24.22,
+   "lon": -67.19
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "22:27:49",
+   "lugar": "25 km al S de Tocopilla",
+   "profundidad": "53 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399829.html",
+   "lat": -22.32,
+   "lon": -70.2
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "19:49:06",
    "lugar": "52 km al SO de Mina Collahuasi",
    "profundidad": "126 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399815.html",
    "lat": -23.33,
    "lon": -68.69
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "17:53:20",
-   "lugar": "3 km al SE de Parque Fray Jorge",
-   "profundidad": "27 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html",
-   "lat": -30.68,
-   "lon": -71.65
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "17:14:41",
-   "lugar": "54 km al SO de Ollagüe",
-   "profundidad": "137 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399804.html",
-   "lat": -21.66,
-   "lon": -68.49
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-27",
+   "hora": "22:47:09",
+   "lugar": "88 km al O de San Antonio de los Cobres",
+   "profundidad": "168 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399830.html",
+   "lat": -24.22,
+   "lon": -67.19
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "22:27:49",
+   "lugar": "25 km al S de Tocopilla",
+   "profundidad": "53 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399829.html",
+   "lat": -22.32,
+   "lon": -70.2
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "19:49:06",
    "lugar": "52 km al SO de Mina Collahuasi",
    "profundidad": "126 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399815.html",
    "lat": -23.33,
    "lon": -68.69
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "17:53:20",
-   "lugar": "3 km al SE de Parque Fray Jorge",
-   "profundidad": "27 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html",
-   "lat": -30.68,
-   "lon": -71.65
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "17:14:41",
-   "lugar": "54 km al SO de Ollagüe",
-   "profundidad": "137 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399804.html",
-   "lat": -21.66,
-   "lon": -68.49
   }
  ]
 }
