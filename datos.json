@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T12:32:23.593Z",
+  "actualizado": "2026-12-28T13:43:35.627Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,11 +53,11 @@
   ],
   "noticias": [
     {
-      "titulo": "Trump anuncia un ataque de Estados Unidos contra Cuba y amenaza con una ofensiva mayor",
-      "fuente": "DW.com"
+      "titulo": "Trump anuncia \"ataque de precisión\" contra Cuba y Díaz-Canel advierte que la isla \"responderá con fuerza a cualquier agresión\"",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Kast por derrames de Anglo American: \"desde el primer día nuestro gobierno ha enfrentado esta crisis\"",
+      "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
       "fuente": "BioBioChile"
     },
     {
@@ -65,7 +65,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
       "fuente": "El Mostrador"
     },
     {
@@ -73,32 +73,32 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Era de confección artesanal: detallan muerte de niño de 13 años tras manipular arma al interior de casa en Lo Espejo",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Tres personas muertas deja volcamiento de vehículo que cayó por barranco de 12 metros en Puerto Varas",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
       "fuente": "La Discusión"
     },
     {
+      "titulo": "Menor de 13 años muere por disparo mientras manipulaba arma de confección artesanal en Lo Espejo",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Río Maipo: envían a CDE estudios que mostraron concentraciones de manganeso por sobre norma para riego",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "China critica el ataque de EEUU a Cuba y dice que cooperará para defender soberanía de la isla",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Pekín pide a Washington cesar \"de inmediato\" las amenazas militares y el bloqueo contra Cuba",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T12:32:23.593Z"
+  "completo_actualizado": "2026-12-28T13:43:35.626Z"
 }
