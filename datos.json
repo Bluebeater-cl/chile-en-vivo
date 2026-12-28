@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T13:43:35.627Z",
+  "actualizado": "2026-12-28T14:37:33.779Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,8 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Trump anuncia \"ataque de precisión\" contra Cuba y Díaz-Canel advierte que la isla \"responderá con fuerza a cualquier agresión\"",
-      "fuente": "Diario Financiero"
+      "titulo": "Trump anuncia un ataque de Estados Unidos contra Cuba y amenaza con una ofensiva mayor",
+      "fuente": "DW.com"
+    },
+    {
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
@@ -65,8 +69,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
-      "fuente": "El Mostrador"
+      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
@@ -81,24 +85,20 @@
       "fuente": "La Discusión"
     },
     {
-      "titulo": "Menor de 13 años muere por disparo mientras manipulaba arma de confección artesanal en Lo Espejo",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Río Maipo: envían a CDE estudios que mostraron concentraciones de manganeso por sobre norma para riego",
+      "titulo": "Cómo El Niño podría cambiar los pescados y mariscos que consumimos: advierten riesgos sanitarios",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Brasil rechaza los ataques de EEUU sobre Cuba y advierte de graves riesgos para la seguridad regional",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "China critica el ataque de EEUU a Cuba y dice que cooperará para defender soberanía de la isla",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
-      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T13:43:35.626Z"
+  "completo_actualizado": "2026-12-28T14:37:33.779Z"
 }
