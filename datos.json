@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T15:23:29.795Z",
+  "actualizado": "2026-12-28T16:17:05.079Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,19 +53,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Trump anuncia \"ataque de precisión\" contra Cuba y Díaz-Canel advierte que la isla \"responderá con fuerza a cualquier agresión\"",
-      "fuente": "Diario Financiero"
+      "titulo": "Donald Trump: Cuba había creado una \"amenaza mortal\" que Estados Unidos no podía tolerar",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
+      "titulo": "De Milei a Sheinbaum: líderes de la región y el mundo reaccionan a ataque de Estados Unidos en Cuba",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "¿Qué contiene la querella contra gerentes de Anglo por derrames al río Mapocho y qué penas arriesgan?",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Balean a carabinero en población La Legua Emergencia durante operativo antidrogas en San Joaquín",
+      "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
       "fuente": "BioBioChile"
     },
     {
@@ -73,31 +73,31 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
-      "fuente": "Cooperativa"
+      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Balean a carabinero en población La Legua Emergencia durante operativo antidrogas en San Joaquín",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-      "fuente": "La Tercera"
+      "titulo": "Gobernador del Ñuble: Con este Gobierno se paralizaron los acuerdos que veníamos impulsando",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
-      "fuente": "La Discusión"
-    },
-    {
-      "titulo": "Conaf registró 545 expulsiones de visitantes en parques, un 20% más que en 2025",
+      "titulo": "Este lunes Valparaíso y Viña del Mar ensayarán lanzamiento de fuegos artificiales: revisa dónde verlos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Brasil rechaza los ataques de EEUU sobre Cuba y advierte de graves riesgos para la seguridad regional",
-      "fuente": "BioBioChile"
+      "titulo": "“¡Las cosas no funcionan así!“: Neme aterriza a quienes celebran ataque de EEUU a Cuba y desliza crítica al gobierno",
+      "fuente": "La Cuarta"
     },
     {
-      "titulo": "China critica el ataque de EEUU a Cuba y dice que cooperará para defender soberanía de la isla",
+      "titulo": "Cubanos a favor y en contra de ataque de EEUU se manifiestan frente a la embajada en Providencia",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T15:23:29.795Z"
+  "completo_actualizado": "2026-12-28T16:17:05.079Z"
 }
