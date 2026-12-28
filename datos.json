@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T03:37:58.884Z",
+  "actualizado": "2026-12-28T04:44:25.329Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,12 +57,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
+      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
-      "fuente": "El Mostrador"
+      "titulo": "Diputado republicano criticó propuesta de Boric por el Mapocho: \"Intenta limpiar su imagen\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
@@ -73,15 +77,11 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
+      "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
+      "titulo": "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-28T03:37:58.884Z"
+  "completo_actualizado": "2026-12-28T04:44:25.329Z"
 }
