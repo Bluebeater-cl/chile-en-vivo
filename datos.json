@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T12:58:50.042Z",
+  "actualizado": "2026-12-29T13:55:21.504Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,40 +53,40 @@
   ],
   "noticias": [
     {
+      "titulo": "SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Autodespidos escalan a nivel récord en el país y las denuncias por Ley Karin siguen al alza",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Estados Unidos lanza ataque contra Cuba en vivo: declaraciones de Trump, heridos, y respuesta internacional",
-      "fuente": "ADN Radio"
+      "titulo": "Trump, bajo presión: crecen las dudas sobre los motivos del ataque a Cuba",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "Tribunal Constitucional rechaza requerimiento de parlamentarios y alcaldes y da luz verde a ordenanza de construcción",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
-      "fuente": "BioBioChile"
+      "titulo": "TC rechaza impugnación contra cambios a normas urbanísticas e industria celebra mayor certeza para reactivar proyectos",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Año Nuevo en la Torre Entel: Conoce los horarios del show y cortes de calle para este 31 de diciembre",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Mujer fue herida de gravedad por perdigones durante protesta ambiental en Santiago",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Gobierno anuncia que buscará clausurar Los Bronces tras incumplimiento de Anglo American de cuatro exigencias",
-      "fuente": "ADN Radio"
+      "titulo": "Fiscalía se refiere a versión que entregó madre de mujer que recibió perdigón en el cuello",
+      "fuente": "Teletrece"
+    },
+    {
+      "titulo": "GOPE acude a Torre Titanium tras evacuación por sobres sospechosos para ejecutivos de Anglo American",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ministro Mas anunció clausura de Los Bronces por incumplimiento de ultimátum sobre medidas de seguridad",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
@@ -97,7 +97,7 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Raúl Castro pidió que su familia lo mate si EEUU intenta capturarlo vivo, según The Telegraph",
+      "titulo": "Estudio identifica la triple amenaza medioambiental que enfrentan ciudades costeras de todo el planeta",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T12:58:50.041Z"
+  "completo_actualizado": "2026-12-29T13:55:21.503Z"
 }
