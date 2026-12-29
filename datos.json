@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T10:33:18.472Z",
+  "actualizado": "2026-12-29T11:26:01.623Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,27 +61,27 @@
       "fuente": "DW.com"
     },
     {
+      "titulo": "TC rechaza impugnación contra cambios a normas urbanísticas e industria celebra mayor certeza para reactivar proyectos",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Los Bronces: Gobierno enfrenta críticas en comisión investigadora y confirma nuevas filtraciones",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
-      "fuente": "La Tercera"
+      "titulo": "Mujer es ingresada a cirugía tras recibir proyectil en el cuello en protesta contra Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
+      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
       "fuente": "BioBioChile"
     },
     {
@@ -89,7 +89,7 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
+      "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
-      "fuente": "La Tercera"
+      "titulo": "El dilema diplomático de Kast tras ataque de Trump a Cuba: de posar juntos a ausentarse de su cumbre",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T10:33:18.472Z"
+  "completo_actualizado": "2026-12-29T11:26:01.623Z"
 }
