@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-29T13:28:16.572Z",
+ "actualizado": "2026-12-29T15:41:20.591Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-29",
  "sismos": [
   {
    "fecha": "2026-12-29",
+   "hora": "12:09:37",
+   "lugar": "78 km al SO de Ollagüe",
+   "profundidad": "128 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400077.html",
+   "lat": -21.78,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "09:42:26",
    "lugar": "78 km al NE de Socaire",
    "profundidad": "250 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400062.html",
    "lat": -21.14,
    "lon": -67.99
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "08:54:12",
-   "lugar": "40 km al NE de Calama",
-   "profundidad": "116 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400059.html",
-   "lat": -22.2,
-   "lon": -68.67
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-29",
+   "hora": "12:09:37",
+   "lugar": "78 km al SO de Ollagüe",
+   "profundidad": "128 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400077.html",
+   "lat": -21.78,
+   "lon": -68.7
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "09:42:26",
    "lugar": "78 km al NE de Socaire",
    "profundidad": "250 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400062.html",
    "lat": -21.14,
    "lon": -67.99
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "08:54:12",
-   "lugar": "40 km al NE de Calama",
-   "profundidad": "116 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400059.html",
-   "lat": -22.2,
-   "lon": -68.67
   }
  ]
 }
