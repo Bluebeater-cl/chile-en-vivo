@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-29T20:10:09.347Z",
+ "actualizado": "2026-12-29T21:25:23.648Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-29",
  "sismos": [
   {
    "fecha": "2026-12-29",
+   "hora": "18:04:03",
+   "lugar": "35 km al O de Ollagüe",
+   "profundidad": "119 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400124.html",
+   "lat": -21.28,
+   "lon": -68.59
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "16:36:37",
    "lugar": "63 km al NO de Patache",
    "profundidad": "15 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400103.html",
    "lat": -24.07,
    "lon": -67.19
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "15:06:09",
-   "lugar": "57 km al NO de Quillagua",
-   "profundidad": "47 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400101.html",
-   "lat": -21.37,
-   "lon": -69.98
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-29",
+   "hora": "18:04:03",
+   "lugar": "35 km al O de Ollagüe",
+   "profundidad": "119 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400124.html",
+   "lat": -21.28,
+   "lon": -68.59
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "16:36:37",
    "lugar": "63 km al NO de Patache",
    "profundidad": "15 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400103.html",
    "lat": -24.07,
    "lon": -67.19
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "15:06:09",
-   "lugar": "57 km al NO de Quillagua",
-   "profundidad": "47 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400101.html",
-   "lat": -21.37,
-   "lon": -69.98
   }
  ]
 }
