@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T21:33:16.909Z",
+  "actualizado": "2026-12-29T22:13:10.245Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,16 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: persisten filtraciones y manganeso sube 49%, pero Mas dice que aumenta “un poquito”",
+      "titulo": "Kast invita a Bachelet y Boric a viajar juntos a la asunción de Lula: expresidente se excusa",
       "fuente": "El Mostrador"
     },
     {
       "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Kast invita a Bachelet y Boric a la asunción de Lula en el avión presidencial: uno ya se excusó",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Estados Unidos lanza ataque contra Cuba en vivo: declaraciones de Trump, heridos, y respuesta internacional",
@@ -73,20 +69,24 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
-      "fuente": "ADN Radio"
+      "titulo": "SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Gobierno exige reforzar tuberías en Los Bronces ante deshielos y Anglo American admite infiltraciones",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "La Corte Suprema chilena removió a 18 jueces que viajaron al extranjero estando con licencia médica",
       "fuente": "Infobae"
     },
     {
-      "titulo": "Gobierno instaló puesto de mando en Los Bronces y descartó nuevos vertimientos tras sobrevuelo",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
-      "fuente": "CNN Chile"
+      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
@@ -97,7 +97,7 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
+      "titulo": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon",
       "fuente": "BioBioChile"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T21:33:16.909Z"
+  "completo_actualizado": "2026-12-29T22:13:10.245Z"
 }
