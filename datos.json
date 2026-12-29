@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T18:28:11.356Z",
+  "actualizado": "2026-12-29T19:26:21.207Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,7 +61,7 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Descartan peligro tras evacuación en Torre Titanium por sobres azules a ejecutivos de Anglo American",
+      "titulo": "Kast invita a Bachelet y Boric a la asunción de Lula en el avión presidencial: uno ya se excusó",
       "fuente": "BioBioChile"
     },
     {
@@ -69,12 +69,16 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Consuelo Raby asume como presidenta interina del directorio de ENAP tras polémica salida de Cristián Muga",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
       "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Quién es Consuelo Raby, la abogada ex Carey y Parque Arauco que liderará Enap tras la polémica salida de Muga",
+      "fuente": "Ex-ante"
+    },
+    {
+      "titulo": "Nuevo sitio del Minsal permitirá revisar datos del río Mapocho en medio de emergencia ambiental",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Gobierno reporta 25 carabineros lesionados, 29 detenidos y un bus quemado tras manifestaciones en Santiago",
@@ -89,16 +93,12 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
-      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T18:28:11.355Z"
+  "completo_actualizado": "2026-12-29T19:26:21.207Z"
 }
