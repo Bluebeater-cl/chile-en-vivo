@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T20:13:51.594Z",
+  "actualizado": "2026-12-29T20:57:24.014Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -77,10 +77,6 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Nuevo sitio del Minsal permitirá revisar datos del río Mapocho en medio de emergencia ambiental",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Gobierno reporta 25 carabineros lesionados, 29 detenidos y un bus quemado tras manifestaciones en Santiago",
       "fuente": "CNN Chile"
     },
@@ -89,12 +85,16 @@
       "fuente": "Infobae"
     },
     {
+      "titulo": "Gobierno instaló puesto de mando en Los Bronces y descartó nuevos vertimientos tras sobrevuelo",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
       "fuente": "CNN Chile"
     },
     {
       "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
-      "fuente": "DW.com"
+      "fuente": "dw.com"
     },
     {
       "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T20:13:51.594Z"
+  "completo_actualizado": "2026-12-29T20:57:24.014Z"
 }
