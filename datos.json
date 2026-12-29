@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T08:50:29.038Z",
+  "actualizado": "2026-12-29T09:42:15.971Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
       "fuente": "BioBioChile"
     },
     {
       "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
@@ -93,12 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
-      "fuente": "La Tercera"
+      "titulo": "Tras atacar Cuba, EEUU pide a sus ciudadanos en la isla mantener “un perfil bajo”",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Trump asegura que EE.UU. tiene \"la oportunidad de liberar Cuba\" y acusa a La Habana de fabricar drones",
-      "fuente": "DW.com"
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T08:50:29.038Z"
+  "completo_actualizado": "2026-12-29T09:42:15.971Z"
 }
