@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T17:49:43.025Z",
+  "actualizado": "2026-12-29T18:28:11.356Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,11 +53,7 @@
   ],
   "noticias": [
     {
-      "titulo": "SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Entre Trump y China: el incómodo equilibrio de Kast tras el ataque a Cuba",
+      "titulo": "Los Bronces: persisten filtraciones y manganeso sube 49%, pero Mas dice que aumenta “un poquito”",
       "fuente": "El Mostrador"
     },
     {
@@ -65,7 +61,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
+      "titulo": "Descartan peligro tras evacuación en Torre Titanium por sobres azules a ejecutivos de Anglo American",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Estados Unidos lanza ataque contra Cuba en vivo: declaraciones de Trump, heridos, y respuesta internacional",
       "fuente": "ADN Radio"
     },
     {
@@ -93,12 +93,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
-      "fuente": "dw.com"
-    },
-    {
       "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T17:49:43.025Z"
+  "completo_actualizado": "2026-12-29T18:28:11.355Z"
 }
