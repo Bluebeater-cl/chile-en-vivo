@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T16:19:42.444Z",
+  "actualizado": "2026-12-29T17:09:04.758Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,24 +61,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Sobres sospechosos dirigidos a ejecutivos de Anglo American obligan a evacuar edificio",
-      "fuente": "Cooperativa"
+      "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
-      "fuente": "CNN Chile"
+      "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
+      "fuente": "ADN Radio"
     },
     {
-      "titulo": "TC rechaza impugnación contra cambios a normas urbanísticas e industria celebra mayor certeza para reactivar proyectos",
+      "titulo": "Consuelo Raby asume como presidenta interina del directorio de ENAP tras polémica salida de Cristián Muga",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Agua limpia que se vuelve ácido y tubería que se rompe a diario: las fallas crónicas de Anglo American",
+      "titulo": "Remezón en el sector público: Gobierno no renueva más de 3 mil funcionarios a contrata para 2027",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Gobierno reporta 25 carabineros lesionados, 29 detenidos y un bus quemado tras manifestaciones en Santiago",
@@ -89,16 +85,20 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
+      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
+      "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
+      "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tras atacar Cuba, EEUU pide a sus ciudadanos en la isla mantener “un perfil bajo”",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Conmoción por inesperada muerte de esposa de reconocido futbolista que brilló en Mundial 2026: generó diversas reacciones",
-      "fuente": "La Cuarta"
+      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
+      "fuente": "dw.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T16:19:42.444Z"
+  "completo_actualizado": "2026-12-29T17:09:04.758Z"
 }
