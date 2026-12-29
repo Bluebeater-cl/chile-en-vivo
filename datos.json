@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T15:29:31.747Z",
+  "actualizado": "2026-12-29T16:19:42.444Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Evacúan a más de 200 personas de la Torre Titanium tras hallazgo de sobre sospechoso en oficinas de Anglo American",
-      "fuente": "ADN Radio"
-    },
-    {
-      "titulo": "Autodespidos escalan a nivel récord en el país y las denuncias por Ley Karin siguen al alza",
-      "fuente": "Diario Financiero"
+      "titulo": "Sobres sospechosos dirigidos a ejecutivos de Anglo American obligan a evacuar edificio",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Escala el conflicto con Ferrero: productores de avellanas denuncian a la firma ante la FNE por presunto abuso de posición dominante",
+      "titulo": "TC rechaza impugnación contra cambios a normas urbanísticas e industria celebra mayor certeza para reactivar proyectos",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Agua limpia que se vuelve ácido y tubería que se rompe a diario: las fallas crónicas de Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
@@ -85,8 +85,8 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Corte Suprema revela nómina de 18 magistrados removidos por viajes al extranjero con licencia médica",
-      "fuente": "El Mostrador"
+      "titulo": "Los 18 jueces removidos por viajar al extranjero con licencia médica",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
@@ -97,8 +97,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Díaz-Canel agradece a Sheinbaum su \"solidaridad y apoyo\" tras el ataque de EEUU a Cuba",
-      "fuente": "BioBioChile"
+      "titulo": "Conmoción por inesperada muerte de esposa de reconocido futbolista que brilló en Mundial 2026: generó diversas reacciones",
+      "fuente": "La Cuarta"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T15:29:31.747Z"
+  "completo_actualizado": "2026-12-29T16:19:42.444Z"
 }
