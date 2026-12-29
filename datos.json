@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T20:57:24.014Z",
+  "actualizado": "2026-12-29T21:33:16.909Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,16 +69,12 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Quién es Consuelo Raby, la abogada ex Carey y Parque Arauco que liderará Enap tras la polémica salida de Muga",
-      "fuente": "Ex-ante"
+      "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
       "fuente": "ADN Radio"
-    },
-    {
-      "titulo": "Gobierno reporta 25 carabineros lesionados, 29 detenidos y un bus quemado tras manifestaciones en Santiago",
-      "fuente": "CNN Chile"
     },
     {
       "titulo": "La Corte Suprema chilena removió a 18 jueces que viajaron al extranjero estando con licencia médica",
@@ -93,8 +89,12 @@
       "fuente": "CNN Chile"
     },
     {
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
-      "fuente": "dw.com"
+      "fuente": "DW.com"
     },
     {
       "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T20:57:24.014Z"
+  "completo_actualizado": "2026-12-29T21:33:16.909Z"
 }
