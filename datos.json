@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T09:42:15.971Z",
+  "actualizado": "2026-12-29T10:33:18.472Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,16 +65,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
-      "fuente": "Diario Financiero"
+      "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T09:42:15.971Z"
+  "completo_actualizado": "2026-12-29T10:33:18.472Z"
 }
