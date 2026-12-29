@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-29T08:33:59.962Z",
+ "actualizado": "2026-12-29T09:26:16.042Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-29",
  "sismos": [
   {
    "fecha": "2026-12-29",
+   "hora": "05:49:50",
+   "lugar": "19 km al NE de Pica",
+   "profundidad": "89 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400044.html",
+   "lat": -20.39,
+   "lon": -69.18
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "05:48:57",
+   "lugar": "56 km al SO de Ollagüe",
+   "profundidad": "144 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400042.html",
+   "lat": -21.63,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "05:27:34",
+   "lugar": "46 km al SO de Mina Collahuasi",
+   "profundidad": "110 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400041.html",
+   "lat": -21.17,
+   "lon": -68.91
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "05:06:35",
    "lugar": "16 km al SE de La Higuera",
    "profundidad": "48 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400039.html",
    "lat": -29.62,
    "lon": -71.09
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "05:04:56",
-   "lugar": "57 km al SE de Socaire",
-   "profundidad": "221 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400040.html",
-   "lat": -24.01,
-   "lon": -67.56
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "04:49:02",
-   "lugar": "3 km al N de Parque Fray Jorge",
-   "profundidad": "31 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400038.html",
-   "lat": -30.63,
-   "lon": -71.69
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "04:33:25",
-   "lugar": "9 km al O de San José de Maipo",
-   "profundidad": "100 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400034.html",
-   "lat": -33.68,
-   "lon": -70.46
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-29",
+   "hora": "05:49:50",
+   "lugar": "19 km al NE de Pica",
+   "profundidad": "89 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400044.html",
+   "lat": -20.39,
+   "lon": -69.18
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "05:48:57",
+   "lugar": "56 km al SO de Ollagüe",
+   "profundidad": "144 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400042.html",
+   "lat": -21.63,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "05:27:34",
+   "lugar": "46 km al SO de Mina Collahuasi",
+   "profundidad": "110 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400041.html",
+   "lat": -21.17,
+   "lon": -68.91
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "05:06:35",
    "lugar": "16 km al SE de La Higuera",
    "profundidad": "48 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400039.html",
    "lat": -29.62,
    "lon": -71.09
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "05:04:56",
-   "lugar": "57 km al SE de Socaire",
-   "profundidad": "221 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400040.html",
-   "lat": -24.01,
-   "lon": -67.56
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "04:49:02",
-   "lugar": "3 km al N de Parque Fray Jorge",
-   "profundidad": "31 km",
-   "magnitud": 4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400038.html",
-   "lat": -30.63,
-   "lon": -71.69
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "04:33:25",
-   "lugar": "9 km al O de San José de Maipo",
-   "profundidad": "100 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400034.html",
-   "lat": -33.68,
-   "lon": -70.46
   }
  ]
 }
