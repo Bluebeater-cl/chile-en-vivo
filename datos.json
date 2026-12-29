@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T23:24:25.664Z",
+  "actualizado": "2026-12-29T23:58:39.171Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -85,20 +85,20 @@
       "fuente": "El Nacional"
     },
     {
-      "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
+      "titulo": "Gobierno reporta 25 carabineros lesionados, 29 detenidos y un bus quemado tras manifestaciones en Santiago",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Raúl Castro pidió que su familia lo mate si EEUU intenta capturarlo vivo, según The Telegraph",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
-      "fuente": "BioBioChile"
+      "titulo": "Lanzó teoría sobre reales intenciones de Trump: la crítica de Iván Moreira al bombardeo de EEUU a Cuba",
+      "fuente": "La Cuarta"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T23:24:25.664Z"
+  "completo_actualizado": "2026-12-29T23:58:39.171Z"
 }
