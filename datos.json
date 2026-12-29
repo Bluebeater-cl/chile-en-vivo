@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T22:50:30.641Z",
+  "actualizado": "2026-12-29T23:24:25.664Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,8 +61,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Estados Unidos lanza ataque contra Cuba en vivo: declaraciones de Trump, heridos, y respuesta internacional",
-      "fuente": "ADN Radio"
+      "titulo": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
+      "fuente": "DW.com"
     },
     {
       "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
@@ -85,20 +85,20 @@
       "fuente": "El Nacional"
     },
     {
-      "titulo": "Ministro Schalper afirma que ya entregó al presidente Kast agenda pro empleo",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
-      "fuente": "DW.com"
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
-      "fuente": "La Cuarta"
+      "titulo": "Raúl Castro pidió que su familia lo mate si EEUU intenta capturarlo vivo, según The Telegraph",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Todas las referencias simbólicas de Max, el nuevo perrito que acompaña al Papa León XIV en el Vaticano",
+      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T22:50:30.641Z"
+  "completo_actualizado": "2026-12-29T23:24:25.664Z"
 }
