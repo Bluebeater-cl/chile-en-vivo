@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T19:26:21.207Z",
+  "actualizado": "2026-12-29T20:13:51.594Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
-      "fuente": "ADN Radio"
-    },
-    {
       "titulo": "Quién es Consuelo Raby, la abogada ex Carey y Parque Arauco que liderará Enap tras la polémica salida de Muga",
       "fuente": "Ex-ante"
+    },
+    {
+      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Nuevo sitio del Minsal permitirá revisar datos del río Mapocho en medio de emergencia ambiental",
@@ -85,8 +85,8 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Los 18 jueces removidos por viajar al extranjero con licencia médica",
-      "fuente": "Cooperativa"
+      "titulo": "La Corte Suprema chilena removió a 18 jueces que viajaron al extranjero estando con licencia médica",
+      "fuente": "Infobae"
     },
     {
       "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T19:26:21.207Z"
+  "completo_actualizado": "2026-12-29T20:13:51.594Z"
 }
