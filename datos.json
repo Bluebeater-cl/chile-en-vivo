@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T01:38:35.044Z",
+  "actualizado": "2026-12-29T03:26:43.461Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,39 +57,39 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces amenaza con convertirse en una crisis de confianza y credibilidad para Kast",
-      "fuente": "El Mostrador"
+      "titulo": "Los Bronces: Ministro Mas anuncia que manganeso bajó de los niveles de emergencia, pero se mantiene la alerta sanitaria y agrícola",
+      "fuente": "Meganoticias"
     },
     {
       "titulo": "EE. UU. ataca Cuba: ¿qué hay detrás de la ofensiva de Trump y qué puede pasar ahora?",
       "fuente": "DW.com"
     },
     {
-      "titulo": "VIDEOS | Manifestantes llegan a Plaza Baquedano por crisis del río Mapocho y ataque de EEUU a Cuba",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: análisis advierte pérdidas para unos 3 mil agricultores y \"estigmatización\" de productos",
+      "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Emiten alerta por temperaturas extremas desde Coquimbo al Ñuble: máximas de hasta 37 °C",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ángel Valencia designa a Mario Carrera como nuevo fiscal regional de Valparaíso",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
+      "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
       "fuente": "BioBioChile"
     },
     {
@@ -97,8 +97,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Analista: Acción de EE.UU. en Cuba es completamente distinta a la captura de Maduro",
-      "fuente": "Cooperativa"
+      "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
+      "fuente": "La Tercera"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T01:38:35.044Z"
+  "completo_actualizado": "2026-12-29T03:26:43.460Z"
 }
