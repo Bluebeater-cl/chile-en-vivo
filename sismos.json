@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-28T23:59:24.798Z",
+ "actualizado": "2026-12-29T01:06:13.280Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-28",
  "sismos": [
   {
    "fecha": "2026-12-28",
+   "hora": "21:52:37",
+   "lugar": "38 km al NE de Calama",
+   "profundidad": "110 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399994.html",
+   "lat": -22.24,
+   "lon": -68.65
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "21:42:37",
+   "lugar": "59 km al E de Mina Collahuasi",
+   "profundidad": "160 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399993.html",
+   "lat": -20.68,
+   "lon": -68.12
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "20:47:58",
    "lugar": "111 km al NE de El Salvador",
    "profundidad": "104 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399987.html",
    "lat": -23.88,
    "lon": -67.22
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "18:59:36",
-   "lugar": "41 km al SO de Mina Collahuasi",
-   "profundidad": "113 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399981.html",
-   "lat": -21.13,
-   "lon": -68.89
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "18:56:25",
-   "lugar": "26 km al O de San Pedro de Atacama",
-   "profundidad": "101 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399980.html",
-   "lat": -23.01,
-   "lon": -68.43
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-28",
+   "hora": "21:52:37",
+   "lugar": "38 km al NE de Calama",
+   "profundidad": "110 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399994.html",
+   "lat": -22.24,
+   "lon": -68.65
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "21:42:37",
+   "lugar": "59 km al E de Mina Collahuasi",
+   "profundidad": "160 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399993.html",
+   "lat": -20.68,
+   "lon": -68.12
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "20:47:58",
    "lugar": "111 km al NE de El Salvador",
    "profundidad": "104 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399987.html",
    "lat": -23.88,
    "lon": -67.22
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "18:59:36",
-   "lugar": "41 km al SO de Mina Collahuasi",
-   "profundidad": "113 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399981.html",
-   "lat": -21.13,
-   "lon": -68.89
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "18:56:25",
-   "lugar": "26 km al O de San Pedro de Atacama",
-   "profundidad": "101 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399980.html",
-   "lat": -23.01,
-   "lon": -68.43
   }
  ]
 }
