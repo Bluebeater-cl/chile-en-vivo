@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T06:47:54.045Z",
+  "actualizado": "2026-12-29T07:59:23.015Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Los Bronces: Anglo American reportó descarga de 86 mil litros de solución ácida al estero San Francisco durante Navidad",
-      "fuente": "La Tercera"
+      "titulo": "Crisis del Mapocho: Anglo American admite que siguen las filtraciones desde Los Bronces",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "EE. UU. ataca Cuba: ¿qué hay detrás de la ofensiva de Trump y qué puede pasar ahora?",
@@ -69,20 +69,16 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
+      "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
-      "fuente": "El Mostrador"
+      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
@@ -93,12 +89,16 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Ministro Mas anunció clausura de Los Bronces por incumplimiento de ultimátum sobre medidas de seguridad",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Lo que se sabe sobre los programas de drones y misiles de Cuba",
-      "fuente": "La Tercera"
+      "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T06:47:54.045Z"
+  "completo_actualizado": "2026-12-29T07:59:23.014Z"
 }
