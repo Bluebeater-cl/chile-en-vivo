@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T14:39:18.367Z",
+  "actualizado": "2026-12-29T15:29:31.747Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,28 +69,28 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Tribunal Constitucional rechaza requerimiento de parlamentarios y alcaldes y da luz verde a ordenanza de construcción",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Escala el conflicto con Ferrero: productores de avellanas denuncian a la firma ante la FNE por presunto abuso de posición dominante",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Gobierno reporta 25 carabineros lesionados, 29 detenidos y un bus quemado tras manifestaciones en Santiago",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Fiscalía se refiere a versión que entregó madre de mujer que recibió perdigón en el cuello",
-      "fuente": "Teletrece"
-    },
-    {
       "titulo": "Corte Suprema revela nómina de 18 magistrados removidos por viajes al extranjero con licencia médica",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "No solo Stgo y Valparaíso: comunas que también celebrarán el Año Nuevo 2027 con fuegos artificiales",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Tras atacar Cuba, EEUU pide a sus ciudadanos en la isla mantener “un perfil bajo”",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T14:39:18.367Z"
+  "completo_actualizado": "2026-12-29T15:29:31.747Z"
 }
