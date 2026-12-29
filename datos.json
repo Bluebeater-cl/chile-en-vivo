@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T07:59:23.015Z",
+  "actualizado": "2026-12-29T08:50:29.038Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "DW.com"
     },
     {
+      "titulo": "Los Bronces: Gobierno enfrenta críticas en comisión investigadora y confirma nuevas filtraciones",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
       "fuente": "Diario Financiero"
     },
@@ -73,19 +77,11 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Municipio de Santiago anuncia querella por vandalismo contra caseta de seguridad y la Fuente Alemana",
+      "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +89,16 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Caricom se ofrece a mediar entre EE.UU. y Cuba para evitar una confrontación militar en el Caribe",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
-      "fuente": "Cooperativa"
+      "titulo": "Trump asegura que EE.UU. tiene \"la oportunidad de liberar Cuba\" y acusa a La Habana de fabricar drones",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T07:59:23.014Z"
+  "completo_actualizado": "2026-12-29T08:50:29.038Z"
 }
