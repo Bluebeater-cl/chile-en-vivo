@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-29T16:29:59.341Z",
+ "actualizado": "2026-12-29T17:15:50.045Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-29",
  "sismos": [
   {
    "fecha": "2026-12-29",
+   "hora": "13:45:10",
+   "lugar": "50 km al NO de Toltén",
+   "profundidad": "19 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400086.html",
+   "lat": -38.96,
+   "lon": -73.67
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "12:42:17",
    "lugar": "36 km al S de Calama",
    "profundidad": "76 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400066.html",
    "lat": -23.23,
    "lon": -67.23
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "09:08:35",
-   "lugar": "62 km al SO de Ollagüe",
-   "profundidad": "133 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400064.html",
-   "lat": -21.68,
-   "lon": -68.59
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-29",
+   "hora": "13:45:10",
+   "lugar": "50 km al NO de Toltén",
+   "profundidad": "19 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400086.html",
+   "lat": -38.96,
+   "lon": -73.67
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "12:42:17",
    "lugar": "36 km al S de Calama",
    "profundidad": "76 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400066.html",
    "lat": -23.23,
    "lon": -67.23
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "09:08:35",
-   "lugar": "62 km al SO de Ollagüe",
-   "profundidad": "133 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400064.html",
-   "lat": -21.68,
-   "lon": -68.59
   }
  ]
 }
