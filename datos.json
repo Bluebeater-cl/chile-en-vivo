@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T00:00:33.360Z",
+  "actualizado": "2026-12-29T01:38:35.044Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,27 +57,27 @@
       "fuente": "La Tercera"
     },
     {
+      "titulo": "Los Bronces amenaza con convertirse en una crisis de confianza y credibilidad para Kast",
+      "fuente": "El Mostrador"
+    },
+    {
       "titulo": "EE. UU. ataca Cuba: ¿qué hay detrás de la ofensiva de Trump y qué puede pasar ahora?",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "VIDEOS | Manifestantes llegan a Plaza Baquedano por crisis del río Mapocho y ataque de EEUU a Cuba",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Kast reconoce que la crisis del Mapocho continúa: “Tenemos que encontrar la solución”",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
+      "titulo": "Los Bronces: análisis advierte pérdidas para unos 3 mil agricultores y \"estigmatización\" de productos",
       "fuente": "BioBioChile"
     },
     {
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ángel Valencia designa a Mario Carrera Guerrero como nuevo fiscal regional de Valparaíso",
+      "titulo": "Ángel Valencia designa a Mario Carrera como nuevo fiscal regional de Valparaíso",
+      "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Gobierno emplaza a \"los que quieren sembrar pánico\" tras reunión de Orrego y oposición por el Mapocho",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Municipio de Temuco ficha a exjefa de Inteligencia de la PDI que fue pasada a retiro en era Steinert",
-      "fuente": "BioBioChile"
+      "titulo": "Lo que se sabe sobre los programas de drones y misiles de Cuba",
+      "fuente": "La Tercera"
     },
     {
-      "titulo": "Trump asegura que EE.UU. tiene \"la oportunidad de liberar Cuba\" y acusa a La Habana de fabricar drones",
-      "fuente": "DW.com"
-    },
-    {
-      "titulo": "Kast se ausenta de cita con Trump y en La Moneda preocupa la lectura política que haga Washington",
-      "fuente": "BioBioChile"
+      "titulo": "Analista: Acción de EE.UU. en Cuba es completamente distinta a la captura de Maduro",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T00:00:33.359Z"
+  "completo_actualizado": "2026-12-29T01:38:35.044Z"
 }
