@@ -1,9 +1,76 @@
 {
- "actualizado": "2026-12-29T03:05:34.383Z",
+ "actualizado": "2026-12-29T04:59:29.835Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-29",
- "sismos": [],
+ "sismos": [
+  {
+   "fecha": "2026-12-29",
+   "hora": "01:05:26",
+   "lugar": "49 km al SO de Mina Collahuasi",
+   "profundidad": "118 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400014.html",
+   "lat": -21.1,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "00:53:06",
+   "lugar": "12 km al S de Salamanca",
+   "profundidad": "85 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400011.html",
+   "lat": -31.88,
+   "lon": -71
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "00:36:55",
+   "lugar": "34 km al S de Calama",
+   "profundidad": "99 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400009.html",
+   "lat": -22.76,
+   "lon": -68.83
+  }
+ ],
  "ultimos": [
+  {
+   "fecha": "2026-12-29",
+   "hora": "01:05:26",
+   "lugar": "49 km al SO de Mina Collahuasi",
+   "profundidad": "118 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400014.html",
+   "lat": -21.1,
+   "lon": -69.03
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "00:53:06",
+   "lugar": "12 km al S de Salamanca",
+   "profundidad": "85 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400011.html",
+   "lat": -31.88,
+   "lon": -71
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "00:36:55",
+   "lugar": "34 km al S de Calama",
+   "profundidad": "99 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400009.html",
+   "lat": -22.76,
+   "lon": -68.83
+  },
   {
    "fecha": "2026-12-28",
    "hora": "23:36:57",
@@ -14,39 +81,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400005.html",
    "lat": -21.47,
    "lon": -68.6
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "23:04:05",
-   "lugar": "85 km al O de San Antonio de los Cobres",
-   "profundidad": "227 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400001.html",
-   "lat": -23.95,
-   "lon": -67.1
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "22:10:00",
-   "lugar": "57 km al NE de Calama",
-   "profundidad": "127 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399996.html",
-   "lat": -22.05,
-   "lon": -68.61
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "21:52:37",
-   "lugar": "38 km al NE de Calama",
-   "profundidad": "110 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399994.html",
-   "lat": -22.24,
-   "lon": -68.65
   }
  ]
 }
