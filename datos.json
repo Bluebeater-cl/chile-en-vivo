@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T03:26:43.461Z",
+  "actualizado": "2026-12-29T05:24:36.973Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: Ministro Mas anuncia que manganeso bajó de los niveles de emergencia, pero se mantiene la alerta sanitaria y agrícola",
-      "fuente": "Meganoticias"
-    },
-    {
       "titulo": "EE. UU. ataca Cuba: ¿qué hay detrás de la ofensiva de Trump y qué puede pasar ahora?",
       "fuente": "DW.com"
     },
@@ -73,6 +69,10 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "Manifestación en el centro de Santiago genera desvíos de tránsito en la Alameda y cierre de accesos en estación Baquedano",
+      "fuente": "CNN Chile"
+    },
+    {
       "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
       "fuente": "La Tercera"
     },
@@ -81,15 +81,15 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Protesta contra Anglo American y ataque de EE.UU. a Cuba deriva en incidentes en Plaza Baquedano",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Emiten alerta por temperaturas extremas desde Coquimbo al Ñuble: máximas de hasta 37 °C",
+      "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Encapuchados queman bus RED del recorrido 102 en Departamental tras amenazar a conductor y pasajeros",
+      "titulo": "Municipio de Santiago anuncia querella por vandalismo contra caseta de seguridad y la Fuente Alemana",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Emiten alerta por temperaturas extremas desde Coquimbo al Ñuble: máximas de hasta 37 °C",
       "fuente": "BioBioChile"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T03:26:43.460Z"
+  "completo_actualizado": "2026-12-29T05:24:36.973Z"
 }
