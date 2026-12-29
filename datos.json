@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T22:13:10.245Z",
+  "actualizado": "2026-12-29T22:50:30.641Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast invita a Bachelet y Boric a viajar juntos a la asunción de Lula: expresidente se excusa",
-      "fuente": "El Mostrador"
+      "titulo": "Kast invita a Bachelet y Boric a la asunción de Lula en el avión presidencial: uno ya se excusó",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
@@ -69,36 +69,36 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Gobierno exige reforzar tuberías en Los Bronces ante deshielos y Anglo American admite infiltraciones",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "La Corte Suprema chilena removió a 18 jueces que viajaron al extranjero estando con licencia médica",
-      "fuente": "Infobae"
+      "titulo": "Los Bronces: persisten filtraciones y manganeso sube 49%, pero Mas dice que aumenta “un poquito”",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "Gobierno exige reforzar tuberías en Los Bronces ante deshielos y Anglo American admite infiltraciones",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Detuvieron a dos venezolanos en Chile por fraude millonario a Fonasa",
+      "fuente": "El Nacional"
+    },
+    {
+      "titulo": "Ministro Schalper afirma que ya entregó al presidente Kast agenda pro empleo",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon",
-      "fuente": "BioBioChile"
+      "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
+      "fuente": "La Cuarta"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T22:13:10.245Z"
+  "completo_actualizado": "2026-12-29T22:50:30.641Z"
 }
