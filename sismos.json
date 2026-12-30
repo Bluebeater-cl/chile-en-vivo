@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-30T22:26:44.825Z",
+ "actualizado": "2026-12-30T22:59:58.345Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "19:43:36",
+   "lugar": "22 km al O de Pichidangui",
+   "profundidad": "25 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400294.html",
+   "lat": -32.14,
+   "lon": -71.77
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "19:08:22",
    "lugar": "59 km al NE de San Pedro de Atacama",
    "profundidad": "178 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400286.html",
    "lat": -23.94,
    "lon": -67.27
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "17:33:06",
-   "lugar": "117 km al NO de Carrizal Bajo",
-   "profundidad": "20 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400280.html",
-   "lat": -27.4,
-   "lon": -72.05
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "19:43:36",
+   "lugar": "22 km al O de Pichidangui",
+   "profundidad": "25 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400294.html",
+   "lat": -32.14,
+   "lon": -71.77
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "19:08:22",
    "lugar": "59 km al NE de San Pedro de Atacama",
    "profundidad": "178 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400286.html",
    "lat": -23.94,
    "lon": -67.27
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "17:33:06",
-   "lugar": "117 km al NO de Carrizal Bajo",
-   "profundidad": "20 km",
-   "magnitud": 3.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400280.html",
-   "lat": -27.4,
-   "lon": -72.05
   }
  ]
 }
