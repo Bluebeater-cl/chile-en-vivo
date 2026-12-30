@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T10:49:01.616Z",
+  "actualizado": "2026-12-30T11:26:54.957Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,16 +57,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
-      "fuente": "CNN Chile"
+      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Falla en sistema para desviar deshielos en Los Bronces provoca nueva alza de manganeso en el río Mapocho",
-      "fuente": "ADN Radio"
     },
     {
       "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
@@ -75,6 +71,10 @@
     {
       "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ministro Schalper afirma que ya entregó al presidente Kast agenda pro empleo",
@@ -89,16 +89,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "EEUU mantiene conversaciones extremadamente buenas con Cuba, según Donald Trump",
-      "fuente": "DW.com"
+      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
+      "fuente": "Interferencia |"
+    },
+    {
+      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
       "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "El Kremlin asegura que Trump no informó a Putin sobre planes de EEUU para atacar Cuba",
-      "fuente": "BioBioChile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T10:49:01.616Z"
+  "completo_actualizado": "2026-12-30T11:26:54.957Z"
 }
