@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T23:58:39.171Z",
+  "actualizado": "2026-12-30T00:43:50.607Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,12 +69,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Los Bronces: persisten filtraciones y manganeso sube 49%, pero Mas dice que aumenta “un poquito”",
+      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
-      "fuente": "ADN Radio"
+      "titulo": "ANEF denunció desvinculaciones \"arbitrarias\" de funcionarios públicos y anunció acciones",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "CGR detecta deficiencias en plan de prevención de desastres en Lampa y baja coordinación con Senapred",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Gobierno exige reforzar tuberías en Los Bronces ante deshielos y Anglo American admite infiltraciones",
@@ -89,12 +93,8 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Raúl Castro pidió que su familia lo mate si EEUU intenta capturarlo vivo, según The Telegraph",
-      "fuente": "BioBioChile"
+      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Lanzó teoría sobre reales intenciones de Trump: la crítica de Iván Moreira al bombardeo de EEUU a Cuba",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-29T23:58:39.171Z"
+  "completo_actualizado": "2026-12-30T00:43:50.607Z"
 }
