@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T23:26:47.165Z",
+  "actualizado": "2026-12-30T23:58:36.384Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
-      "fuente": "Chilevisión"
-    },
-    {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
       "fuente": "Interferencia |"
+    },
+    {
+      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
+      "fuente": "Chilevisión"
     },
     {
       "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\"",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-30T23:26:47.165Z"
+  "completo_actualizado": "2026-12-30T23:58:36.384Z"
 }
