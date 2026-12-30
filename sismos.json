@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-29T22:00:04.362Z",
+ "actualizado": "2026-12-30T00:25:25.114Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-29",
  "sismos": [
   {
    "fecha": "2026-12-29",
+   "hora": "21:18:21",
+   "lugar": "27 km al SO de Pichidangui",
+   "profundidad": "32 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400145.html",
+   "lat": -32.33,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "18:35:41",
    "lugar": "79 km al SE de Socaire",
    "profundidad": "228 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400111.html",
    "lat": -20.5,
    "lon": -70.71
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "15:43:07",
-   "lugar": "63 km al NO de Patache",
-   "profundidad": "16 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400106.html",
-   "lat": -20.53,
-   "lon": -70.73
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-29",
+   "hora": "21:18:21",
+   "lugar": "27 km al SO de Pichidangui",
+   "profundidad": "32 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400145.html",
+   "lat": -32.33,
+   "lon": -71.71
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "18:35:41",
    "lugar": "79 km al SE de Socaire",
    "profundidad": "228 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400111.html",
    "lat": -20.5,
    "lon": -70.71
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "15:43:07",
-   "lugar": "63 km al NO de Patache",
-   "profundidad": "16 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400106.html",
-   "lat": -20.53,
-   "lon": -70.73
   }
  ]
 }
