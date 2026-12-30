@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T22:55:56.038Z",
+  "actualizado": "2026-12-30T23:26:47.165Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
-      "fuente": "ADN Radio"
+      "titulo": "“Crónicamente tomando metales”: la preocupante revelación de la ministra May Chomali sobre las lechugas que consumen los capitalinos",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
@@ -69,8 +69,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
-      "fuente": "BioBioChile"
+      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
+      "fuente": "Chilevisión"
     },
     {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
@@ -81,8 +81,8 @@
       "fuente": "El Desconcierto"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "Los destinos chilenos más buscados en Google para ver shows de fuegos artificiales en Año Nuevo",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-30T22:55:56.038Z"
+  "completo_actualizado": "2026-12-30T23:26:47.165Z"
 }
