@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-30T20:29:37.261Z",
+ "actualizado": "2026-12-30T21:10:34.965Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "17:33:06",
+   "lugar": "117 km al NO de Carrizal Bajo",
+   "profundidad": "20 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400280.html",
+   "lat": -27.4,
+   "lon": -72.05
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "17:16:04",
    "lugar": "45 km al S de Tocopilla",
    "profundidad": "43 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400259.html",
    "lat": -22.52,
    "lon": -67.86
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "13:09:06",
-   "lugar": "67 km al E de Mina Los Pelambres",
-   "profundidad": "133 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400250.html",
-   "lat": -31.81,
-   "lon": -69.88
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "17:33:06",
+   "lugar": "117 km al NO de Carrizal Bajo",
+   "profundidad": "20 km",
+   "magnitud": 3.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400280.html",
+   "lat": -27.4,
+   "lon": -72.05
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "17:16:04",
    "lugar": "45 km al S de Tocopilla",
    "profundidad": "43 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400259.html",
    "lat": -22.52,
    "lon": -67.86
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "13:09:06",
-   "lugar": "67 km al E de Mina Los Pelambres",
-   "profundidad": "133 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400250.html",
-   "lat": -31.81,
-   "lon": -69.88
   }
  ]
 }
