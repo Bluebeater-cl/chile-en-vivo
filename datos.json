@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T22:18:07.145Z",
+  "actualizado": "2026-12-30T22:55:56.038Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\"",
-      "fuente": "BioBioChile"
+      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
@@ -65,12 +65,12 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
+      "titulo": "SMA y falta de fiscalización previa a Los Bronces: \"Sinceramente, a nivel de dotación es imposible\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
-      "fuente": "El Mostrador"
+      "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-30T22:18:07.144Z"
+  "completo_actualizado": "2026-12-30T22:55:56.038Z"
 }
