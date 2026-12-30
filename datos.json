@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T13:50:52.958Z",
+  "actualizado": "2026-12-30T14:41:31.392Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
       "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Agua limpia que se vuelve ácido y tubería que se rompe a diario: las fallas crónicas de Anglo American",
-      "fuente": "BioBioChile"
+      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
+      "fuente": "Interferencia |"
     },
     {
       "titulo": "Ministro Schalper afirma que ya entregó al presidente Kast agenda pro empleo",
@@ -89,8 +89,8 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
-      "fuente": "Interferencia |"
+      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T13:50:52.958Z"
+  "completo_actualizado": "2026-12-30T14:41:31.392Z"
 }
