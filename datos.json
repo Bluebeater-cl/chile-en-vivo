@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T07:29:11.073Z",
+  "actualizado": "2026-12-30T08:27:44.847Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,20 +61,20 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
-      "fuente": "La Tercera"
+      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
       "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "A días del plazo fatal: TGR llama a regularizar deudas y no perder exención del 100% en contribuciones",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T07:29:11.072Z"
+  "completo_actualizado": "2026-12-30T08:27:44.847Z"
 }
