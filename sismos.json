@@ -1,86 +1,97 @@
 {
- "actualizado": "2026-12-30T05:40:04.063Z",
+ "actualizado": "2026-12-30T07:39:44.663Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
-   "hora": "02:10:13",
-   "lugar": "37 km al N de Calama",
-   "profundidad": "104 km",
+   "hora": "04:27:06",
+   "lugar": "72 km al E de Socaire",
+   "profundidad": "238 km",
    "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400176.html",
-   "lat": -22.13,
-   "lon": -68.95
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400195.html",
+   "lat": -23.48,
+   "lon": -67.19
   },
   {
    "fecha": "2026-12-30",
-   "hora": "01:50:36",
-   "lugar": "54 km al SO de Mina Collahuasi",
-   "profundidad": "123 km",
-   "magnitud": 2.5,
+   "hora": "04:20:28",
+   "lugar": "103 km al E de Ollagüe",
+   "profundidad": "280 km",
+   "magnitud": 3.3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400173.html",
-   "lat": -21.22,
-   "lon": -68.96
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400192.html",
+   "lat": -21.31,
+   "lon": -67.26
   },
   {
    "fecha": "2026-12-30",
-   "hora": "01:45:10",
-   "lugar": "82 km al S de Ilo",
-   "profundidad": "25 km",
-   "magnitud": 2.7,
+   "hora": "04:10:55",
+   "lugar": "73 km al SE de Socaire",
+   "profundidad": "228 km",
+   "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400171.html",
-   "lat": -18.37,
-   "lon": -71.21
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400191.html",
+   "lat": -23.94,
+   "lon": -67.28
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "04:01:47",
+   "lugar": "53 km al O de Visviri",
+   "profundidad": "152 km",
+   "magnitud": 3.1,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400189.html",
+   "lat": -17.49,
+   "lon": -69.97
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
-   "hora": "02:10:13",
-   "lugar": "37 km al N de Calama",
-   "profundidad": "104 km",
+   "hora": "04:27:06",
+   "lugar": "72 km al E de Socaire",
+   "profundidad": "238 km",
    "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400176.html",
-   "lat": -22.13,
-   "lon": -68.95
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400195.html",
+   "lat": -23.48,
+   "lon": -67.19
   },
   {
    "fecha": "2026-12-30",
-   "hora": "01:50:36",
-   "lugar": "54 km al SO de Mina Collahuasi",
-   "profundidad": "123 km",
-   "magnitud": 2.5,
+   "hora": "04:20:28",
+   "lugar": "103 km al E de Ollagüe",
+   "profundidad": "280 km",
+   "magnitud": 3.3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400173.html",
-   "lat": -21.22,
-   "lon": -68.96
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400192.html",
+   "lat": -21.31,
+   "lon": -67.26
   },
   {
    "fecha": "2026-12-30",
-   "hora": "01:45:10",
-   "lugar": "82 km al S de Ilo",
-   "profundidad": "25 km",
-   "magnitud": 2.7,
+   "hora": "04:10:55",
+   "lugar": "73 km al SE de Socaire",
+   "profundidad": "228 km",
+   "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400171.html",
-   "lat": -18.37,
-   "lon": -71.21
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400191.html",
+   "lat": -23.94,
+   "lon": -67.28
   },
   {
-   "fecha": "2026-12-29",
-   "hora": "21:34:10",
-   "lugar": "64 km al O de Tocopilla",
-   "profundidad": "48 km",
-   "magnitud": 3.5,
+   "fecha": "2026-12-30",
+   "hora": "04:01:47",
+   "lugar": "53 km al O de Visviri",
+   "profundidad": "152 km",
+   "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400146.html",
-   "lat": -22.29,
-   "lon": -70.79
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400189.html",
+   "lat": -17.49,
+   "lon": -69.97
   }
  ]
 }
