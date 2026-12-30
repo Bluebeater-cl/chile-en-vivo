@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T21:31:02.804Z",
+  "actualizado": "2026-12-30T22:18:07.145Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,28 +61,28 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
-      "fuente": "Cooperativa"
+      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
+      "fuente": "Interferencia |"
     },
     {
       "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\"",
       "fuente": "El Desconcierto"
     },
     {
-      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
-      "fuente": "Interferencia |"
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-30T21:31:02.804Z"
+  "completo_actualizado": "2026-12-30T22:18:07.144Z"
 }
