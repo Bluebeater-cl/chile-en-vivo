@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-30T17:30:42.779Z",
+ "actualizado": "2026-12-30T19:00:43.855Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "15:14:30",
+   "lugar": "86 km al SE de Socaire",
+   "profundidad": "224 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400268.html",
+   "lat": -24.01,
+   "lon": -67.17
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "14:17:57",
    "lugar": "56 km al NE de San Pedro de Atacama",
    "profundidad": "197 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400248.html",
    "lat": -18.03,
    "lon": -69.42
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "12:09:37",
-   "lugar": "52 km al NE de Quillagua",
-   "profundidad": "107 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400245.html",
-   "lat": -21.28,
-   "lon": -69.25
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "15:14:30",
+   "lugar": "86 km al SE de Socaire",
+   "profundidad": "224 km",
+   "magnitud": 3.4,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400268.html",
+   "lat": -24.01,
+   "lon": -67.17
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "14:17:57",
    "lugar": "56 km al NE de San Pedro de Atacama",
    "profundidad": "197 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400248.html",
    "lat": -18.03,
    "lon": -69.42
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "12:09:37",
-   "lugar": "52 km al NE de Quillagua",
-   "profundidad": "107 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400245.html",
-   "lat": -21.28,
-   "lon": -69.25
   }
  ]
 }
