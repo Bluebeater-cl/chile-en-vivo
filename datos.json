@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T19:29:37.081Z",
+  "actualizado": "2026-12-30T20:14:52.719Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,36 +53,36 @@
   ],
   "noticias": [
     {
-      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\"",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
-      "fuente": "Chilevisión"
+      "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
-      "fuente": "Interferencia |"
+      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\"",
       "fuente": "El Desconcierto"
     },
     {
-      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
-      "fuente": "El Mostrador"
+      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
+      "fuente": "Interferencia |"
     },
     {
       "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T19:29:37.080Z"
+  "completo_actualizado": "2026-12-30T20:14:52.718Z"
 }
