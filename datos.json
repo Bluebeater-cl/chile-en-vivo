@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T18:36:20.226Z",
+  "actualizado": "2026-12-30T19:29:37.081Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,36 +57,32 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\"",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
       "fuente": "Chilevisión"
     },
     {
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "fuente": "La Tercera"
+    },
+    {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
       "fuente": "Interferencia |"
     },
     {
-      "titulo": "Ministro Mas anunció clausura de Los Bronces por incumplimiento de ultimátum sobre medidas de seguridad",
-      "fuente": "Cooperativa"
+      "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\"",
+      "fuente": "El Desconcierto"
     },
     {
       "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
       "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
-      "fuente": "La Tercera"
     },
     {
       "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
@@ -99,6 +95,10 @@
     {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
       "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
+      "fuente": "CNN Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T18:36:20.226Z"
+  "completo_actualizado": "2026-12-30T19:29:37.080Z"
 }
