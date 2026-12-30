@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T12:04:59.038Z",
+  "actualizado": "2026-12-30T12:56:34.818Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,16 +61,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
-      "fuente": "BioBioChile"
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
@@ -85,20 +85,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Corte Suprema ordena al fisco indemnizar a víctima de detención ilegal y torturas",
-      "fuente": "w w w . p j u d . c l"
+      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
+      "fuente": "Interferencia |"
     },
     {
-      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
-      "fuente": "La Cuarta"
+      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
+      "fuente": "CNN Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T12:04:59.038Z"
+  "completo_actualizado": "2026-12-30T12:56:34.818Z"
 }
