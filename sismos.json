@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-30T19:00:43.855Z",
+ "actualizado": "2026-12-30T20:29:37.261Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "17:16:04",
+   "lugar": "45 km al S de Tocopilla",
+   "profundidad": "43 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400277.html",
+   "lat": -22.47,
+   "lon": -70.34
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "15:14:30",
    "lugar": "86 km al SE de Socaire",
    "profundidad": "224 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400250.html",
    "lat": -31.81,
    "lon": -69.88
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "13:06:06",
-   "lugar": "24 km al NE de Putre",
-   "profundidad": "138 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400248.html",
-   "lat": -18.03,
-   "lon": -69.42
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "17:16:04",
+   "lugar": "45 km al S de Tocopilla",
+   "profundidad": "43 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400277.html",
+   "lat": -22.47,
+   "lon": -70.34
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "15:14:30",
    "lugar": "86 km al SE de Socaire",
    "profundidad": "224 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400250.html",
    "lat": -31.81,
    "lon": -69.88
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "13:06:06",
-   "lugar": "24 km al NE de Putre",
-   "profundidad": "138 km",
-   "magnitud": 2.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400248.html",
-   "lat": -18.03,
-   "lon": -69.42
   }
  ]
 }
