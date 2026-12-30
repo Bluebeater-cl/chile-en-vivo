@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T14:41:31.392Z",
+  "actualizado": "2026-12-30T15:32:55.389Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -11,8 +11,8 @@
     {
       "id": "desempleo",
       "lab": "Desempleo nacional",
-      "val": "10,0%",
-      "sub": "INE · trimestre móvil a octubre de 2026"
+      "val": "9,7%",
+      "sub": "INE · trimestre móvil a noviembre de 2026"
     },
     {
       "id": "turistas",
@@ -97,8 +97,8 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
-      "fuente": "CNN Chile"
+      "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
+      "fuente": "La Cuarta"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T14:41:31.392Z"
+  "completo_actualizado": "2026-12-30T15:32:55.389Z"
 }
