@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T20:14:52.719Z",
+  "actualizado": "2026-12-30T20:56:36.196Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
@@ -578,13 +578,13 @@
     }
   ],
   "enap": {
-    "url": "https://www.enap.cl/files/get/3388",
-    "jueves": "2026-12-24",
+    "url": "https://www.enap.cl/files/get/3405",
+    "jueves": "2026-12-31",
     "variacion": {
-      "93": 7.1,
-      "97": 33.5,
-      "diesel": -32.9
+      "93": 0,
+      "97": 0,
+      "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-30T20:14:52.718Z"
+  "completo_actualizado": "2026-12-30T20:56:36.196Z"
 }
