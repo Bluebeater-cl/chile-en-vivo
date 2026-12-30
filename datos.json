@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T17:12:21.725Z",
+  "actualizado": "2026-12-30T17:55:59.399Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -77,12 +77,8 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ministro Schalper afirma que ya entregó al presidente Kast agenda pro empleo",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Gobierno anuncia que buscará clausurar Los Bronces tras incumplimiento de Anglo American de cuatro exigencias",
-      "fuente": "ADN Radio"
+      "titulo": "Ministro Mas anunció clausura de Los Bronces por incumplimiento de ultimátum sobre medidas de seguridad",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
@@ -91,6 +87,10 @@
     {
       "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T17:12:21.724Z"
+  "completo_actualizado": "2026-12-30T17:55:59.399Z"
 }
