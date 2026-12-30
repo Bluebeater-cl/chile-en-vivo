@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T11:26:54.957Z",
+  "actualizado": "2026-12-30T12:04:59.038Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
@@ -81,16 +81,12 @@
       "fuente": "BioBioChile"
     },
     {
+      "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Corte Suprema ordena al fisco indemnizar a víctima de detención ilegal y torturas",
       "fuente": "w w w . p j u d . c l"
-    },
-    {
-      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
-      "fuente": "El Mostrador"
-    },
-    {
-      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
-      "fuente": "Interferencia |"
     },
     {
       "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
@@ -99,6 +95,10 @@
     {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
       "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T11:26:54.957Z"
+  "completo_actualizado": "2026-12-30T12:04:59.038Z"
 }
