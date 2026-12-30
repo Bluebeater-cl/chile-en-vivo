@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-30T16:56:50.485Z",
+ "actualizado": "2026-12-30T17:30:42.779Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "14:17:57",
+   "lugar": "56 km al NE de San Pedro de Atacama",
+   "profundidad": "197 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400259.html",
+   "lat": -22.52,
+   "lon": -67.86
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "13:09:06",
    "lugar": "67 km al E de Mina Los Pelambres",
    "profundidad": "133 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400245.html",
    "lat": -21.28,
    "lon": -69.25
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "11:52:25",
-   "lugar": "70 km al SE de Socaire",
-   "profundidad": "237 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400242.html",
-   "lat": -23.86,
-   "lon": -67.27
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "14:17:57",
+   "lugar": "56 km al NE de San Pedro de Atacama",
+   "profundidad": "197 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400259.html",
+   "lat": -22.52,
+   "lon": -67.86
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "13:09:06",
    "lugar": "67 km al E de Mina Los Pelambres",
    "profundidad": "133 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400245.html",
    "lat": -21.28,
    "lon": -69.25
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "11:52:25",
-   "lugar": "70 km al SE de Socaire",
-   "profundidad": "237 km",
-   "magnitud": 3.4,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400242.html",
-   "lat": -23.86,
-   "lon": -67.27
   }
  ]
 }
