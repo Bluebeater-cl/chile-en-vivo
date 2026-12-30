@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T04:24:34.253Z",
+  "actualizado": "2026-12-30T05:23:04.712Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Anglo American Sur aumentó sus ganancias un 379% antes de la crisis ambiental del Mapocho",
-      "fuente": "El Mostrador"
+      "titulo": "Los 10 proyectos inmobiliarios más grandes de Santiago que podrían beneficiarse con los cambios del gobierno a la norma",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El calendario de la banca chilena en 2027: los nuevos CEO que debutan y los hitos que vienen en el sector",
-      "fuente": "Diario Financiero"
+      "titulo": "Anglo American Sur aumentó sus ganancias un 379% antes de la crisis ambiental del Mapocho",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
@@ -73,12 +73,16 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
-      "fuente": "La Tercera"
+      "titulo": "El calendario de la banca chilena en 2027: los nuevos CEO que debutan y los hitos que vienen en el sector",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "Detienen en Santiago a ciudadano dominicano armado y con Alerta Roja de Interpol por homicidio",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "CGR detecta deficiencias en plan de prevención de desastres en Lampa y baja coordinación con Senapred",
@@ -89,16 +93,12 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
-      "fuente": "ADN Radio"
+      "titulo": "Tanto Rusia como China muestran su apoyo a Cuba",
+      "fuente": "DW.com"
     },
     {
-      "titulo": "El Kremlin asegura que Trump no informó a Putin sobre planes de EEUU para atacar Cuba",
+      "titulo": "Trump afirma que se reserva todas las opciones contra Cuba y dice que ha comunicado sus condiciones",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
-      "fuente": "CNN Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T04:24:34.253Z"
+  "completo_actualizado": "2026-12-30T05:23:04.711Z"
 }
