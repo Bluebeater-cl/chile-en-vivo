@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T00:43:50.607Z",
+  "actualizado": "2026-12-30T01:47:38.920Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,16 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Kast invita a Bachelet y Boric a la asunción de Lula en el avión presidencial: uno ya se excusó",
-      "fuente": "BioBioChile"
+      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
-      "fuente": "DW.com"
+      "titulo": "El calendario de la banca chilena en 2027: los nuevos CEO que debutan y los hitos que vienen en el sector",
+      "fuente": "Diario Financiero"
     },
     {
       "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
@@ -73,8 +69,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "ANEF denunció desvinculaciones \"arbitrarias\" de funcionarios públicos y anunció acciones",
+      "titulo": "Mujer fue herida de gravedad por perdigones durante protesta ambiental en Santiago",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro”",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "CGR detecta deficiencias en plan de prevención de desastres en Lampa y baja coordinación con Senapred",
@@ -89,15 +89,15 @@
       "fuente": "El Nacional"
     },
     {
-      "titulo": "Gobierno reporta 25 carabineros lesionados, 29 detenidos y un bus quemado tras manifestaciones en Santiago",
-      "fuente": "CNN Chile"
+      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia",
+      "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Lanzó teoría sobre reales intenciones de Trump: la crítica de Iván Moreira al bombardeo de EEUU a Cuba",
+      "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
       "fuente": "La Cuarta"
     }
   ],
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T00:43:50.607Z"
+  "completo_actualizado": "2026-12-30T01:47:38.920Z"
 }
