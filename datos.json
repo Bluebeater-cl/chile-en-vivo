@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T08:27:44.847Z",
+  "actualizado": "2026-12-30T09:15:19.005Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
+      "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
-      "fuente": "Cooperativa"
+      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
@@ -73,24 +73,24 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "A días del plazo fatal: TGR llama a regularizar deudas y no perder exención del 100% en contribuciones",
-      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ministro Schalper afirma que ya entregó al presidente Kast agenda pro empleo",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
       "fuente": "La Tercera"
     },
     {
       "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
       "fuente": "El Mostrador"
+    },
+    {
+      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
+      "fuente": "Interferencia |"
     },
     {
       "titulo": "EEUU mantiene conversaciones extremadamente buenas con Cuba, según Donald Trump",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T08:27:44.847Z"
+  "completo_actualizado": "2026-12-30T09:15:19.005Z"
 }
