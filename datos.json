@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T03:27:07.675Z",
+  "actualizado": "2026-12-30T04:24:34.253Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "El calendario de la banca chilena en 2027: los nuevos CEO que debutan y los hitos que vienen en el sector",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
@@ -85,7 +85,7 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Gobierno exige reforzar tuberías en Los Bronces ante deshielos y Anglo American admite infiltraciones",
+      "titulo": "A días del plazo fatal: TGR llama a regularizar deudas y no perder exención del 100% en contribuciones",
       "fuente": "BioBioChile"
     },
     {
@@ -93,12 +93,12 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
-      "fuente": "DW.com"
+      "titulo": "El Kremlin asegura que Trump no informó a Putin sobre planes de EEUU para atacar Cuba",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Trump afirma que se reserva todas las opciones contra Cuba y dice que ha comunicado sus condiciones",
-      "fuente": "BioBioChile"
+      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
+      "fuente": "CNN Chile"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T03:27:07.675Z"
+  "completo_actualizado": "2026-12-30T04:24:34.253Z"
 }
