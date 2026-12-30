@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-30T10:46:19.184Z",
+ "actualizado": "2026-12-30T11:25:01.560Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "08:01:05",
+   "lugar": "41 km al O de San Pedro de Atacama",
+   "profundidad": "76 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400219.html",
+   "lat": -22.81,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "07:59:26",
+   "lugar": "24 km al NO de La Serena",
+   "profundidad": "50 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400217.html",
+   "lat": -29.75,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "07:27:47",
    "lugar": "143 km al O de Valparaíso",
    "profundidad": "24 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400211.html",
    "lat": -23.26,
    "lon": -67.18
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "06:51:04",
-   "lugar": "74 km al E de Ollagüe",
-   "profundidad": "221 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400210.html",
-   "lat": -21.35,
-   "lon": -67.55
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "06:43:34",
-   "lugar": "51 km al SO de Mina Collahuasi",
-   "profundidad": "116 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400209.html",
-   "lat": -21.16,
-   "lon": -69
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "08:01:05",
+   "lugar": "41 km al O de San Pedro de Atacama",
+   "profundidad": "76 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400219.html",
+   "lat": -22.81,
+   "lon": -68.58
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "07:59:26",
+   "lugar": "24 km al NO de La Serena",
+   "profundidad": "50 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400217.html",
+   "lat": -29.75,
+   "lon": -71.42
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "07:27:47",
    "lugar": "143 km al O de Valparaíso",
    "profundidad": "24 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400211.html",
    "lat": -23.26,
    "lon": -67.18
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "06:51:04",
-   "lugar": "74 km al E de Ollagüe",
-   "profundidad": "221 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400210.html",
-   "lat": -21.35,
-   "lon": -67.55
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "06:43:34",
-   "lugar": "51 km al SO de Mina Collahuasi",
-   "profundidad": "116 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400209.html",
-   "lat": -21.16,
-   "lon": -69
   }
  ]
 }
