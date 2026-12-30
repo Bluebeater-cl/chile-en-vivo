@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T12:56:34.818Z",
+  "actualizado": "2026-12-30T13:50:52.958Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,16 +69,20 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
-      "fuente": "CNN Chile"
+      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
-      "fuente": "El Mostrador"
+      "titulo": "Agua limpia que se vuelve ácido y tubería que se rompe a diario: las fallas crónicas de Anglo American",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Ministro Schalper afirma que ya entregó al presidente Kast agenda pro empleo",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Gobierno anuncia que buscará clausurar Los Bronces tras incumplimiento de Anglo American de cuatro exigencias",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos",
@@ -87,10 +91,6 @@
     {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
       "fuente": "Interferencia |"
-    },
-    {
-      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
-      "fuente": "El Mostrador"
     },
     {
       "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
@@ -586,5 +586,5 @@
       "diesel": -32.9
     }
   },
-  "completo_actualizado": "2026-12-30T12:56:34.818Z"
+  "completo_actualizado": "2026-12-30T13:50:52.958Z"
 }
