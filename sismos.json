@@ -1,13 +1,35 @@
 {
- "actualizado": "2026-12-30T13:42:54.182Z",
+ "actualizado": "2026-12-30T14:33:10.940Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
-   "hora": "10:08:40",
-   "lugar": "79 km al E de Socaire",
-   "profundidad": "247 km",
+   "hora": "11:12:45",
+   "lugar": "44 km al E de Socaire",
+   "profundidad": "231 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400241.html",
+   "lat": -23.7,
+   "lon": -67.47
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "10:19:46",
+   "lugar": "86 km al SE de Socaire",
+   "profundidad": "228 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400237.html",
+   "lat": -23.92,
+   "lon": -67.12
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "10:08:42",
+   "lugar": "61 km al O de San Antonio de los Cobres",
+   "profundidad": "225 km",
    "magnitud": 6,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400235.html",
@@ -24,36 +46,36 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400230.html",
    "lat": -21.21,
    "lon": -68.8
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "09:02:32",
-   "lugar": "108 km al S de Mina La Escondida",
-   "profundidad": "112 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400226.html",
-   "lat": -25.21,
-   "lon": -68.82
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "08:41:25",
-   "lugar": "27 km al N de Calama",
-   "profundidad": "86 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400224.html",
-   "lat": -22.23,
-   "lon": -68.91
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
-   "hora": "10:08:40",
-   "lugar": "79 km al E de Socaire",
-   "profundidad": "247 km",
+   "hora": "11:12:45",
+   "lugar": "44 km al E de Socaire",
+   "profundidad": "231 km",
+   "magnitud": 3.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400241.html",
+   "lat": -23.7,
+   "lon": -67.47
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "10:19:46",
+   "lugar": "86 km al SE de Socaire",
+   "profundidad": "228 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400237.html",
+   "lat": -23.92,
+   "lon": -67.12
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "10:08:42",
+   "lugar": "61 km al O de San Antonio de los Cobres",
+   "profundidad": "225 km",
    "magnitud": 6,
    "percibido": false,
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400235.html",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400230.html",
    "lat": -21.21,
    "lon": -68.8
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "09:02:32",
-   "lugar": "108 km al S de Mina La Escondida",
-   "profundidad": "112 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400226.html",
-   "lat": -25.21,
-   "lon": -68.82
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "08:41:25",
-   "lugar": "27 km al N de Calama",
-   "profundidad": "86 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400224.html",
-   "lat": -22.23,
-   "lon": -68.91
   }
  ]
 }
