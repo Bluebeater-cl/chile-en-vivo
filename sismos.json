@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-30T07:39:44.663Z",
+ "actualizado": "2026-12-30T08:31:04.121Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "05:10:32",
+   "lugar": "44 km al E de Calama",
+   "profundidad": "99 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400199.html",
+   "lat": -22.51,
+   "lon": -68.51
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "04:42:41",
+   "lugar": "47 km al N de Pica",
+   "profundidad": "110 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400197.html",
+   "lat": -20.07,
+   "lon": -69.27
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "04:27:06",
    "lugar": "72 km al E de Socaire",
    "profundidad": "238 km",
@@ -24,33 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400192.html",
    "lat": -21.31,
    "lon": -67.26
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "04:10:55",
-   "lugar": "73 km al SE de Socaire",
-   "profundidad": "228 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400191.html",
-   "lat": -23.94,
-   "lon": -67.28
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "04:01:47",
-   "lugar": "53 km al O de Visviri",
-   "profundidad": "152 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400189.html",
-   "lat": -17.49,
-   "lon": -69.97
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "05:10:32",
+   "lugar": "44 km al E de Calama",
+   "profundidad": "99 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400199.html",
+   "lat": -22.51,
+   "lon": -68.51
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "04:42:41",
+   "lugar": "47 km al N de Pica",
+   "profundidad": "110 km",
+   "magnitud": 3.2,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400197.html",
+   "lat": -20.07,
+   "lon": -69.27
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "04:27:06",
    "lugar": "72 km al E de Socaire",
    "profundidad": "238 km",
@@ -70,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400192.html",
    "lat": -21.31,
    "lon": -67.26
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "04:10:55",
-   "lugar": "73 km al SE de Socaire",
-   "profundidad": "228 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400191.html",
-   "lat": -23.94,
-   "lon": -67.28
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "04:01:47",
-   "lugar": "53 km al O de Visviri",
-   "profundidad": "152 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400189.html",
-   "lat": -17.49,
-   "lon": -69.97
   }
  ]
 }
