@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T02:32:02.476Z",
+  "actualizado": "2026-12-31T03:27:44.588Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,24 +61,24 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
-      "fuente": "Universidad de Chile"
-    },
-    {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
       "fuente": "Interferencia |"
+    },
+    {
+      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
       "fuente": "Chilevisión"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "Falla en sistema para desviar deshielos en Los Bronces provoca nueva alza de manganeso en el río Mapocho",
+      "fuente": "ADN Radio"
     },
     {
-      "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\"",
-      "fuente": "El Desconcierto"
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
@@ -93,8 +93,8 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
-      "fuente": "CNN Chile"
+      "titulo": "Marco Rubio habló con nieto de Raúl Castro tras el ataque de EEUU contra Cuba, según NYT",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T02:32:02.476Z"
+  "completo_actualizado": "2026-12-31T03:27:44.588Z"
 }
