@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T11:40:54.387Z",
+  "actualizado": "2026-12-31T12:28:28.221Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -81,16 +81,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
-    },
-    {
       "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
       "fuente": "Chilevisión"
     },
     {
       "titulo": "Conoce los cortes y desvíos de tránsito por show pirotécnico en Torre Entel por Año Nuevo 2027",
       "fuente": "Transporte Informa RM"
+    },
+    {
+      "titulo": "Andrés Roccatagliata: el elegido de Kast para liderar Enap tras polémica salida de abogado de Anglo American",
+      "fuente": "Ex-ante"
     },
     {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T11:40:54.387Z"
+  "completo_actualizado": "2026-12-31T12:28:28.220Z"
 }
