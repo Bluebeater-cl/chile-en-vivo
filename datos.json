@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T22:04:48.115Z",
+  "actualizado": "2026-12-31T22:41:18.649Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
-      "fuente": "Ex-ante"
-    },
-    {
       "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
       "fuente": "Yahoo"
     },
@@ -77,10 +73,6 @@
       "fuente": "Transporte Informa RM"
     },
     {
-      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
-      "fuente": "Interferencia |"
-    },
-    {
       "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
       "fuente": "ADN Radio"
     },
@@ -91,6 +83,14 @@
     {
       "titulo": "“Compromete los derechos de un niño”: Corte ratifica sanción de 40 UTM por dichos de Sergio Rojas sobre hijo menor de Rafa Araneda",
       "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "\"En Chile no han matado ningún periodista\": El falso dato de Roberto Cox en debate con periodista cubano",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Kast invitó a Boric y Bachelet a viajar juntos a Brasil para la asunción de Lula",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T22:04:48.115Z"
+  "completo_actualizado": "2026-12-31T22:41:18.649Z"
 }
