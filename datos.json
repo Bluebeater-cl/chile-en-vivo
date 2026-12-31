@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T15:13:58.018Z",
+  "actualizado": "2026-12-31T15:59:49.025Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,10 +69,6 @@
       "fuente": "DW.com"
     },
     {
-      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
-      "fuente": "Universidad de Chile"
-    },
-    {
       "titulo": "Crisis del Mapocho en las calles: Gobierno endurece el tono y manifestante sigue grave",
       "fuente": "El Mostrador"
     },
@@ -81,8 +77,8 @@
       "fuente": "Transporte Informa RM"
     },
     {
-      "titulo": "Andrés Roccatagliata: el elegido de Kast para liderar Enap tras polémica salida de abogado de Anglo American",
-      "fuente": "Ex-ante"
+      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
@@ -90,6 +86,10 @@
     },
     {
       "titulo": "“El único periodista que lo dice” y “¡Aberración ética!”: José María del Pino genera debate con su análisis sobre Cuba",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "“Compromete los derechos de un niño”: Corte ratifica sanción de 40 UTM por dichos de Sergio Rojas sobre hijo menor de Rafa Araneda",
       "fuente": "La Cuarta"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T15:13:58.018Z"
+  "completo_actualizado": "2026-12-31T15:59:49.025Z"
 }
