@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T07:36:26.602Z",
+  "actualizado": "2026-12-31T08:30:29.111Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
-      "fuente": "El Mostrador"
+      "titulo": "SMA y falta de fiscalización previa a Los Bronces: \"Sinceramente, a nivel de dotación es imposible\"",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Tras tensa sesión y sin una resolución, ONU rechazó ataque de EE.UU. a Cuba y pidió levantar embargo",
-      "fuente": "Cooperativa"
+      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
@@ -73,8 +73,8 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
-      "fuente": "BioBioChile"
+      "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
+      "fuente": "CNN Chile"
     },
     {
       "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T07:36:26.601Z"
+  "completo_actualizado": "2026-12-31T08:30:29.111Z"
 }
