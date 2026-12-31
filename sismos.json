@@ -1,53 +1,8 @@
 {
- "actualizado": "2026-12-31T02:24:47.462Z",
+ "actualizado": "2026-12-31T03:13:47.717Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-30",
- "sismos": [
-  {
-   "fecha": "2026-12-30",
-   "hora": "23:01:28",
-   "lugar": "79 km al NE de San Pedro de Atacama",
-   "profundidad": "180 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400315.html",
-   "lat": -22.31,
-   "lon": -67.82
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "21:44:34",
-   "lugar": "10 km al E de Parque Fray Jorge",
-   "profundidad": "45 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400308.html",
-   "lat": -30.66,
-   "lon": -71.58
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "21:22:52",
-   "lugar": "28 km al S de San Fernando",
-   "profundidad": "106 km",
-   "magnitud": 2.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400306.html",
-   "lat": -34.83,
-   "lon": -70.93
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "21:15:36",
-   "lugar": "24 km al O de La Ligua",
-   "profundidad": "44 km",
-   "magnitud": 4.3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400303.html",
-   "lat": -32.37,
-   "lon": -71.48
-  }
- ],
+ "hoy": "2026-12-31",
+ "sismos": [],
  "ultimos": [
   {
    "fecha": "2026-12-30",
