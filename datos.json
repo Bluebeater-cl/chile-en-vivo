@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T15:59:49.025Z",
+  "actualizado": "2026-12-31T16:45:02.524Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -81,24 +81,24 @@
       "fuente": "Cooperativa"
     },
     {
+      "titulo": "Andrés Roccatagliata: el elegido de Kast para liderar Enap tras polémica salida de abogado de Anglo American",
+      "fuente": "Ex-ante"
+    },
+    {
+      "titulo": "Alerta por calor extremo: Hasta 37 °C entre Coquimbo y Los Lagos y piden evitar globos de los deseos",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "“El único periodista que lo dice” y “¡Aberración ética!”: José María del Pino genera debate con su análisis sobre Cuba",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "“Compromete los derechos de un niño”: Corte ratifica sanción de 40 UTM por dichos de Sergio Rojas sobre hijo menor de Rafa Araneda",
-      "fuente": "La Cuarta"
-    },
-    {
-      "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
-      "fuente": "La Cuarta"
-    },
-    {
       "titulo": "Marco Rubio llama al nieto de Raúl Castro y lo amenaza con otro ataque si Cuba no cede en negociaciones",
       "fuente": "Ex-ante"
+    },
+    {
+      "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T15:59:49.025Z"
+  "completo_actualizado": "2026-12-31T16:45:02.524Z"
 }
