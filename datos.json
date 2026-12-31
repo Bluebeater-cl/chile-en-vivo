@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T13:30:55.985Z",
+  "actualizado": "2026-12-31T14:24:40.758Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,20 +57,20 @@
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
-      "fuente": "El Mostrador"
-    },
-    {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
       "fuente": "Interferencia |"
+    },
+    {
+      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
-      "fuente": "El Mostrador"
+      "titulo": "EE. UU. ataca Cuba y Trump amenaza con una ofensiva más contundente si La Habana responde",
+      "fuente": "DW.com"
     },
     {
       "titulo": "Crisis del Mapocho en las calles: Gobierno endurece el tono y manifestante sigue grave",
@@ -85,20 +85,20 @@
       "fuente": "Ex-ante"
     },
     {
-      "titulo": "Alerta por calor extremo: Hasta 37 °C entre Coquimbo y Los Lagos y piden evitar globos de los deseos",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
       "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "“El único periodista que lo dice” y “¡Aberración ética!”: José María del Pino genera debate con su análisis sobre Cuba",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Marco Rubio habló con nieto de Raúl Castro tras el ataque de EEUU contra Cuba, según NYT",
-      "fuente": "BioBioChile"
+      "titulo": "Marco Rubio llama al nieto de Raúl Castro y lo amenaza con otro ataque si Cuba no cede en negociaciones",
+      "fuente": "Ex-ante"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T13:30:55.985Z"
+  "completo_actualizado": "2026-12-31T14:24:40.757Z"
 }
