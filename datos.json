@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T03:27:44.588Z",
+  "actualizado": "2026-12-31T04:25:26.409Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -81,8 +81,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
-      "fuente": "CNN Chile"
+      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "A días del plazo fatal: TGR llama a regularizar deudas y no perder exención del 100% en contribuciones",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T03:27:44.588Z"
+  "completo_actualizado": "2026-12-31T04:25:26.409Z"
 }
