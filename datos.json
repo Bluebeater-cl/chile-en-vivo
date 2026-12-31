@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T09:25:35.220Z",
+  "actualizado": "2026-12-31T10:12:33.903Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,19 +69,19 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Falla en sistema para desviar deshielos en Los Bronces provoca nueva alza de manganeso en el río Mapocho",
-      "fuente": "ADN Radio"
+      "titulo": "Registro inédito en faena Los Bronces confirma que emergencia no ha sido superada",
+      "fuente": "El Mostrador"
     },
     {
-      "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
-      "fuente": "CNN Chile"
-    },
-    {
-      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
-      "fuente": "La Tercera"
+      "titulo": "Crisis del Mapocho en las calles: Gobierno endurece el tono y manifestante sigue grave",
+      "fuente": "El Mostrador"
     },
     {
       "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
+      "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
       "fuente": "La Tercera"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T09:25:35.220Z"
+  "completo_actualizado": "2026-12-31T10:12:33.903Z"
 }
