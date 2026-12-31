@@ -1,10 +1,43 @@
 {
- "actualizado": "2026-12-30T23:58:13.995Z",
+ "actualizado": "2026-12-31T00:33:28.257Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "21:22:52",
+   "lugar": "28 km al S de San Fernando",
+   "profundidad": "106 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400306.html",
+   "lat": -34.83,
+   "lon": -70.93
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "21:15:36",
+   "lugar": "24 km al O de La Ligua",
+   "profundidad": "44 km",
+   "magnitud": 4.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400303.html",
+   "lat": -32.37,
+   "lon": -71.48
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "20:56:06",
+   "lugar": "25 km al N de Alto del Carmen",
+   "profundidad": "28 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400300.html",
+   "lat": -28.53,
+   "lon": -70.49
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "20:27:25",
    "lugar": "103 km al O de Huasco",
    "profundidad": "20 km",
@@ -13,44 +46,44 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400299.html",
    "lat": -28.25,
    "lon": -72.25
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "20:15:51",
-   "lugar": "73 km al SO de Ollagüe",
-   "profundidad": "129 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400298.html",
-   "lat": -21.75,
-   "lon": -68.67
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "20:09:15",
-   "lugar": "105 km al E de Copiapó",
-   "profundidad": "106 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400297.html",
-   "lat": -27.5,
-   "lon": -69.28
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "19:43:36",
-   "lugar": "22 km al O de Pichidangui",
-   "profundidad": "25 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400294.html",
-   "lat": -32.14,
-   "lon": -71.77
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "21:22:52",
+   "lugar": "28 km al S de San Fernando",
+   "profundidad": "106 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400306.html",
+   "lat": -34.83,
+   "lon": -70.93
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "21:15:36",
+   "lugar": "24 km al O de La Ligua",
+   "profundidad": "44 km",
+   "magnitud": 4.3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400303.html",
+   "lat": -32.37,
+   "lon": -71.48
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "20:56:06",
+   "lugar": "25 km al N de Alto del Carmen",
+   "profundidad": "28 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400300.html",
+   "lat": -28.53,
+   "lon": -70.49
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "20:27:25",
    "lugar": "103 km al O de Huasco",
    "profundidad": "20 km",
@@ -59,39 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400299.html",
    "lat": -28.25,
    "lon": -72.25
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "20:15:51",
-   "lugar": "73 km al SO de Ollagüe",
-   "profundidad": "129 km",
-   "magnitud": 2.7,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400298.html",
-   "lat": -21.75,
-   "lon": -68.67
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "20:09:15",
-   "lugar": "105 km al E de Copiapó",
-   "profundidad": "106 km",
-   "magnitud": 3.5,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400297.html",
-   "lat": -27.5,
-   "lon": -69.28
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "19:43:36",
-   "lugar": "22 km al O de Pichidangui",
-   "profundidad": "25 km",
-   "magnitud": 3.2,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400294.html",
-   "lat": -32.14,
-   "lon": -71.77
   }
  ]
 }
