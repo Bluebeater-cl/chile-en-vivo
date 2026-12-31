@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T05:23:28.586Z",
+  "actualizado": "2026-12-31T06:18:17.316Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,12 +53,12 @@
   ],
   "noticias": [
     {
-      "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
+      "titulo": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización",
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "SMA y falta de fiscalización previa a Los Bronces: \"Sinceramente, a nivel de dotación es imposible\"",
-      "fuente": "BioBioChile"
+      "titulo": "Tras tensa sesión y sin una resolución, ONU rechazó ataque de EE.UU. a Cuba y pidió levantar embargo",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T05:23:28.586Z"
+  "completo_actualizado": "2026-12-31T06:18:17.316Z"
 }
