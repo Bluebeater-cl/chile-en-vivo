@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T23:18:43.528Z",
+  "actualizado": "2026-12-31T23:52:20.309Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,6 +61,10 @@
       "fuente": "Yahoo"
     },
     {
+      "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
+      "fuente": "Ex-ante"
+    },
+    {
       "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
       "fuente": "Cooperativa"
     },
@@ -86,10 +90,6 @@
     },
     {
       "titulo": "\"En Chile no han matado ningún periodista\": El falso dato de Roberto Cox en debate con periodista cubano",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Kast invitó a Boric y Bachelet a viajar juntos a Brasil para la asunción de Lula",
       "fuente": "Cooperativa"
     },
     {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T23:18:43.528Z"
+  "completo_actualizado": "2026-12-31T23:52:20.309Z"
 }
