@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T06:18:17.316Z",
+  "actualizado": "2026-12-31T07:36:26.602Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -73,6 +73,10 @@
       "fuente": "ADN Radio"
     },
     {
+      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
       "fuente": "Chilevisión"
     },
@@ -81,8 +85,8 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
-      "fuente": "BioBioChile"
+      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
+      "fuente": "La Tercera"
     },
     {
       "titulo": "A días del plazo fatal: TGR llama a regularizar deudas y no perder exención del 100% en contribuciones",
@@ -95,10 +99,6 @@
     {
       "titulo": "Marco Rubio habló con nieto de Raúl Castro tras el ataque de EEUU contra Cuba, según NYT",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
-      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T06:18:17.316Z"
+  "completo_actualizado": "2026-12-31T07:36:26.601Z"
 }
