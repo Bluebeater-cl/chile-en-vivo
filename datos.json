@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T08:30:29.111Z",
+  "actualizado": "2026-12-31T09:25:35.220Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -77,10 +77,6 @@
       "fuente": "CNN Chile"
     },
     {
-      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
-      "fuente": "Chilevisión"
-    },
-    {
       "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
       "fuente": "La Tercera"
     },
@@ -89,8 +85,12 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "A días del plazo fatal: TGR llama a regularizar deudas y no perder exención del 100% en contribuciones",
-      "fuente": "BioBioChile"
+      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
+      "fuente": "Chilevisión"
+    },
+    {
+      "titulo": "Conoce los cortes y desvíos de tránsito por show pirotécnico en Torre Entel por Año Nuevo 2027",
+      "fuente": "Transporte Informa RM"
     },
     {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T08:30:29.111Z"
+  "completo_actualizado": "2026-12-31T09:25:35.220Z"
 }
