@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T04:25:26.409Z",
+  "actualizado": "2026-12-31T05:23:28.586Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -69,12 +69,12 @@
       "fuente": "Universidad de Chile"
     },
     {
-      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
-      "fuente": "Chilevisión"
-    },
-    {
       "titulo": "Falla en sistema para desviar deshielos en Los Bronces provoca nueva alza de manganeso en el río Mapocho",
       "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
+      "fuente": "Chilevisión"
     },
     {
       "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T04:25:26.409Z"
+  "completo_actualizado": "2026-12-31T05:23:28.586Z"
 }
