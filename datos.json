@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T17:29:35.293Z",
+  "actualizado": "2026-12-31T18:09:26.243Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,6 +53,10 @@
   ],
   "noticias": [
     {
+      "titulo": "Estados Unidos atacó Cuba y Trump advirtió de golpes \"más severos\" si hay respuesta",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
       "fuente": "Ex-ante"
     },
@@ -67,10 +71,6 @@
     {
       "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "EE. UU. ataca Cuba y Trump amenaza con una ofensiva más contundente si La Habana responde",
-      "fuente": "DW.com"
     },
     {
       "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T17:29:35.293Z"
+  "completo_actualizado": "2026-12-31T18:09:26.243Z"
 }
