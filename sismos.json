@@ -1,8 +1,19 @@
 {
- "actualizado": "2026-12-31T04:55:50.870Z",
+ "actualizado": "2026-12-31T06:37:28.235Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-31",
  "sismos": [
+  {
+   "fecha": "2026-12-31",
+   "hora": "03:02:28",
+   "lugar": "63 km al NE de Pozo Almonte",
+   "profundidad": "89 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400340.html",
+   "lat": -19.91,
+   "lon": -69.31
+  },
   {
    "fecha": "2026-12-31",
    "hora": "01:44:13",
@@ -27,6 +38,17 @@
   }
  ],
  "ultimos": [
+  {
+   "fecha": "2026-12-31",
+   "hora": "03:02:28",
+   "lugar": "63 km al NE de Pozo Almonte",
+   "profundidad": "89 km",
+   "magnitud": 2.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400340.html",
+   "lat": -19.91,
+   "lon": -69.31
+  },
   {
    "fecha": "2026-12-31",
    "hora": "01:44:13",
@@ -59,17 +81,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400315.html",
    "lat": -22.31,
    "lon": -67.82
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "21:44:34",
-   "lugar": "10 km al E de Parque Fray Jorge",
-   "profundidad": "45 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400308.html",
-   "lat": -30.66,
-   "lon": -71.58
   }
  ]
 }
