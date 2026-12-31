@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-31T17:10:50.785Z",
+ "actualizado": "2026-12-31T19:14:21.641Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-31",
  "sismos": [
   {
    "fecha": "2026-12-31",
+   "hora": "15:57:43",
+   "lugar": "16 km al SO de Punitaqui",
+   "profundidad": "50 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400413.html",
+   "lat": -30.95,
+   "lon": -71.33
+  },
+  {
+   "fecha": "2026-12-31",
    "hora": "13:22:25",
    "lugar": "70 km al SE de Socaire",
    "profundidad": "218 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400382.html",
    "lat": -30.02,
    "lon": -71.16
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "11:47:07",
-   "lugar": "12 km al S de San José de Maipo",
-   "profundidad": "125 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400381.html",
-   "lat": -33.75,
-   "lon": -70.38
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-31",
+   "hora": "15:57:43",
+   "lugar": "16 km al SO de Punitaqui",
+   "profundidad": "50 km",
+   "magnitud": 3.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400413.html",
+   "lat": -30.95,
+   "lon": -71.33
+  },
+  {
+   "fecha": "2026-12-31",
    "hora": "13:22:25",
    "lugar": "70 km al SE de Socaire",
    "profundidad": "218 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400382.html",
    "lat": -30.02,
    "lon": -71.16
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "11:47:07",
-   "lugar": "12 km al S de San José de Maipo",
-   "profundidad": "125 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400381.html",
-   "lat": -33.75,
-   "lon": -70.38
   }
  ]
 }
