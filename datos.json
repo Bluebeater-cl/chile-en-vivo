@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T23:58:36.384Z",
+  "actualizado": "2026-12-31T00:43:00.931Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,12 +61,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
-      "fuente": "Universidad de Chile"
-    },
-    {
       "titulo": "SMA y falta de fiscalización previa a Los Bronces: \"Sinceramente, a nivel de dotación es imposible\"",
       "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-30T23:58:36.384Z"
+  "completo_actualizado": "2026-12-31T00:43:00.931Z"
 }
