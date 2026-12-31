@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T12:28:28.221Z",
+  "actualizado": "2026-12-31T13:30:55.985Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -77,20 +77,20 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
-      "fuente": "La Tercera"
-    },
-    {
-      "titulo": "Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública",
-      "fuente": "Chilevisión"
-    },
-    {
       "titulo": "Conoce los cortes y desvíos de tránsito por show pirotécnico en Torre Entel por Año Nuevo 2027",
       "fuente": "Transporte Informa RM"
     },
     {
       "titulo": "Andrés Roccatagliata: el elegido de Kast para liderar Enap tras polémica salida de abogado de Anglo American",
       "fuente": "Ex-ante"
+    },
+    {
+      "titulo": "Alerta por calor extremo: Hasta 37 °C entre Coquimbo y Los Lagos y piden evitar globos de los deseos",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
+      "fuente": "ADN Radio"
     },
     {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T12:28:28.220Z"
+  "completo_actualizado": "2026-12-31T13:30:55.985Z"
 }
