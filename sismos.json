@@ -1,10 +1,32 @@
 {
- "actualizado": "2026-12-31T06:37:28.235Z",
+ "actualizado": "2026-12-31T07:49:14.603Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-31",
  "sismos": [
   {
    "fecha": "2026-12-31",
+   "hora": "03:45:51",
+   "lugar": "59 km al NO de Quillagua",
+   "profundidad": "40 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400343.html",
+   "lat": -21.37,
+   "lon": -70.01
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "03:30:25",
+   "lugar": "10 km al NO de Punitaqui",
+   "profundidad": "51 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400342.html",
+   "lat": -30.78,
+   "lon": -71.35
+  },
+  {
+   "fecha": "2026-12-31",
    "hora": "03:02:28",
    "lugar": "63 km al NE de Pozo Almonte",
    "profundidad": "89 km",
@@ -24,22 +46,33 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400332.html",
    "lat": -25.14,
    "lon": -70.84
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "01:33:58",
-   "lugar": "40 km al E de Ollagüe",
-   "profundidad": "215 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400327.html",
-   "lat": -21.15,
-   "lon": -67.88
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-31",
+   "hora": "03:45:51",
+   "lugar": "59 km al NO de Quillagua",
+   "profundidad": "40 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400343.html",
+   "lat": -21.37,
+   "lon": -70.01
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "03:30:25",
+   "lugar": "10 km al NO de Punitaqui",
+   "profundidad": "51 km",
+   "magnitud": 2.7,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400342.html",
+   "lat": -30.78,
+   "lon": -71.35
+  },
+  {
+   "fecha": "2026-12-31",
    "hora": "03:02:28",
    "lugar": "63 km al NE de Pozo Almonte",
    "profundidad": "89 km",
@@ -59,28 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400332.html",
    "lat": -25.14,
    "lon": -70.84
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "01:33:58",
-   "lugar": "40 km al E de Ollagüe",
-   "profundidad": "215 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400327.html",
-   "lat": -21.15,
-   "lon": -67.88
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "23:01:28",
-   "lugar": "79 km al NE de San Pedro de Atacama",
-   "profundidad": "180 km",
-   "magnitud": 3.6,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400315.html",
-   "lat": -22.31,
-   "lon": -67.82
   }
  ]
 }
