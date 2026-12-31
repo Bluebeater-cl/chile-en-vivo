@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T19:35:08.770Z",
+  "actualizado": "2026-12-31T20:15:09.735Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,12 +57,12 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
-      "fuente": "Ex-ante"
-    },
-    {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
       "fuente": "Interferencia |"
+    },
+    {
+      "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
+      "fuente": "Ex-ante"
     },
     {
       "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T19:35:08.770Z"
+  "completo_actualizado": "2026-12-31T20:15:09.735Z"
 }
