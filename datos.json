@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T01:44:50.960Z",
+  "actualizado": "2026-12-31T02:32:02.476Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,10 +53,6 @@
   ],
   "noticias": [
     {
-      "titulo": "“Crónicamente tomando metales”: la preocupante revelación de la ministra May Chomali sobre las lechugas que consumen los capitalinos",
-      "fuente": "La Cuarta"
-    },
-    {
       "titulo": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba",
       "fuente": "El Mostrador"
     },
@@ -77,28 +73,32 @@
       "fuente": "Chilevisión"
     },
     {
-      "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\"",
-      "fuente": "El Desconcierto"
-    },
-    {
       "titulo": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo",
       "fuente": "La Tercera"
+    },
+    {
+      "titulo": "Claudio Orrego: \"Si no confío en una institución, probablemente la única manera de resolver la crisis es intervenirla\"",
+      "fuente": "El Desconcierto"
     },
     {
       "titulo": "Diputados ofician a Seguridad y Carabineros por manifestante gravemente herida en protesta por el río Mapocho",
       "fuente": "CNN Chile"
     },
     {
+      "titulo": "A días del plazo fatal: TGR llama a regularizar deudas y no perder exención del 100% en contribuciones",
+      "fuente": "BioBioChile"
+    },
+    {
       "titulo": "Lo anunció en TV la primera semana del año y sucedió en la última: la nueva “predicción cumplida” de Latife Soto",
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Tanto Rusia como China muestran su apoyo al gobierno de Cuba",
-      "fuente": "DW.com"
-    },
-    {
       "titulo": "Marco Rubio habría contactado al nieto de Raúl Castro tras el ataque a Cuba",
       "fuente": "CNN Chile"
+    },
+    {
+      "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
+      "fuente": "Cooperativa"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T01:44:50.960Z"
+  "completo_actualizado": "2026-12-31T02:32:02.476Z"
 }
