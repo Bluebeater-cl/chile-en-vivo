@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T16:45:02.524Z",
+  "actualizado": "2026-12-31T17:29:35.293Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -65,32 +65,32 @@
       "fuente": "El Mostrador"
     },
     {
+      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "EE. UU. ataca Cuba y Trump amenaza con una ofensiva más contundente si La Habana responde",
       "fuente": "DW.com"
     },
     {
-      "titulo": "Crisis del Mapocho en las calles: Gobierno endurece el tono y manifestante sigue grave",
-      "fuente": "El Mostrador"
+      "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Conoce los cortes y desvíos de tránsito por show pirotécnico en Torre Entel por Año Nuevo 2027",
       "fuente": "Transporte Informa RM"
     },
     {
-      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Andrés Roccatagliata: el elegido de Kast para liderar Enap tras polémica salida de abogado de Anglo American",
-      "fuente": "Ex-ante"
-    },
-    {
-      "titulo": "Alerta por calor extremo: Hasta 37 °C entre Coquimbo y Los Lagos y piden evitar globos de los deseos",
-      "fuente": "BioBioChile"
-    },
-    {
       "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
       "fuente": "ADN Radio"
+    },
+    {
+      "titulo": "“El único periodista que lo dice” y “¡Aberración ética!”: José María del Pino genera debate con su análisis sobre Cuba",
+      "fuente": "La Cuarta"
+    },
+    {
+      "titulo": "“Compromete los derechos de un niño”: Corte ratifica sanción de 40 UTM por dichos de Sergio Rojas sobre hijo menor de Rafa Araneda",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "Marco Rubio llama al nieto de Raúl Castro y lo amenaza con otro ataque si Cuba no cede en negociaciones",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T16:45:02.524Z"
+  "completo_actualizado": "2026-12-31T17:29:35.293Z"
 }
