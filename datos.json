@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T21:28:13.564Z",
+  "actualizado": "2026-12-31T22:04:48.115Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
-      "fuente": "Interferencia |"
-    },
-    {
       "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
       "fuente": "Ex-ante"
     },
@@ -81,6 +77,10 @@
       "fuente": "Transporte Informa RM"
     },
     {
+      "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
+      "fuente": "Interferencia |"
+    },
+    {
       "titulo": "Tras evacuación preventiva en torre Titanium: revelan el contenido de los sobres dirigidos a Anglo American",
       "fuente": "ADN Radio"
     },
@@ -93,12 +93,12 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "Marco Rubio llama al nieto de Raúl Castro y lo amenaza con otro ataque si Cuba no cede en negociaciones",
-      "fuente": "Ex-ante"
-    },
-    {
       "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\"",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T21:28:13.564Z"
+  "completo_actualizado": "2026-12-31T22:04:48.115Z"
 }
