@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T14:24:40.758Z",
+  "actualizado": "2026-12-31T15:13:58.018Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "SMA y falta de fiscalización previa a Los Bronces: \"Sinceramente, a nivel de dotación es imposible\"",
-      "fuente": "BioBioChile"
+      "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
+      "fuente": "Ex-ante"
     },
     {
       "titulo": "Con el Mapocho cerrado, Santiago depende del Maipo: la cuenca donde está el agua de la familia del presidente Kast",
@@ -65,12 +65,12 @@
       "fuente": "El Mostrador"
     },
     {
-      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
-      "fuente": "Universidad de Chile"
-    },
-    {
       "titulo": "EE. UU. ataca Cuba y Trump amenaza con una ofensiva más contundente si La Habana responde",
       "fuente": "DW.com"
+    },
+    {
+      "titulo": "Orrego y manejo de la emergencia del Mapocho: \"El Gobierno aparentemente se demora un poco en tomar las decisiones\"",
+      "fuente": "Universidad de Chile"
     },
     {
       "titulo": "Crisis del Mapocho en las calles: Gobierno endurece el tono y manifestante sigue grave",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T14:24:40.757Z"
+  "completo_actualizado": "2026-12-31T15:13:58.018Z"
 }
