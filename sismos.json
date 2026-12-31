@@ -1,10 +1,21 @@
 {
- "actualizado": "2026-12-31T00:33:28.257Z",
+ "actualizado": "2026-12-31T01:37:55.581Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2026-12-30",
  "sismos": [
   {
    "fecha": "2026-12-30",
+   "hora": "21:44:34",
+   "lugar": "10 km al E de Parque Fray Jorge",
+   "profundidad": "45 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400308.html",
+   "lat": -30.66,
+   "lon": -71.58
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "21:22:52",
    "lugar": "28 km al S de San Fernando",
    "profundidad": "106 km",
@@ -35,22 +46,22 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400300.html",
    "lat": -28.53,
    "lon": -70.49
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "20:27:25",
-   "lugar": "103 km al O de Huasco",
-   "profundidad": "20 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400299.html",
-   "lat": -28.25,
-   "lon": -72.25
   }
  ],
  "ultimos": [
   {
    "fecha": "2026-12-30",
+   "hora": "21:44:34",
+   "lugar": "10 km al E de Parque Fray Jorge",
+   "profundidad": "45 km",
+   "magnitud": 3,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400308.html",
+   "lat": -30.66,
+   "lon": -71.58
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "21:22:52",
    "lugar": "28 km al S de San Fernando",
    "profundidad": "106 km",
@@ -81,17 +92,6 @@
    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400300.html",
    "lat": -28.53,
    "lon": -70.49
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "20:27:25",
-   "lugar": "103 km al O de Huasco",
-   "profundidad": "20 km",
-   "magnitud": 3,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400299.html",
-   "lat": -28.25,
-   "lon": -72.25
   }
  ]
 }
