@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T23:52:20.309Z",
+  "actualizado": "2027-01-01T00:34:57.888Z",
   "semanal_actualizado": "2026-12-26T03:13:45.383Z",
   "cifras": [
     {
@@ -61,14 +61,6 @@
       "fuente": "Yahoo"
     },
     {
-      "titulo": "Los Bronces: quién es el superintendente que refutó a Toledo",
-      "fuente": "Ex-ante"
-    },
-    {
-      "titulo": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces",
-      "fuente": "Cooperativa"
-    },
-    {
       "titulo": "Trombonista herida en marcha en Santiago tiene esquirla metálica cerca de pulmón compleja de extraer",
       "fuente": "BioBioChile"
     },
@@ -81,6 +73,10 @@
       "fuente": "ADN Radio"
     },
     {
+      "titulo": "Los Bronces: Boric entregó a Kast una serie de propuestas para enfrentar la emergencia ambiental",
+      "fuente": "Cooperativa"
+    },
+    {
       "titulo": "“El único periodista que lo dice” y “¡Aberración ética!”: José María del Pino genera debate con su análisis sobre Cuba",
       "fuente": "La Cuarta"
     },
@@ -91,6 +87,10 @@
     {
       "titulo": "\"En Chile no han matado ningún periodista\": El falso dato de Roberto Cox en debate con periodista cubano",
       "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Más de $13 millones líquidos al mes: el sueldo de Luis Gnecco como agregado cultural de Chile en el Reino Unido",
+      "fuente": "The Clinic"
     },
     {
       "titulo": "Presidente Kast no participará de cena del Escudo de las Américas",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2026-12-31T23:52:20.309Z"
+  "completo_actualizado": "2027-01-01T00:34:57.888Z"
 }
