@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T01:47:44.232Z",
-  "semanal_actualizado": "2026-12-26T03:13:45.383Z",
+  "actualizado": "2027-01-01T08:56:29.346Z",
+  "semanal_actualizado": "2027-01-01T08:56:30.884Z",
   "cifras": [
     {
       "id": "poblacion",
@@ -53,8 +53,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Estados Unidos atacó Cuba y Trump advirtió de golpes \"más severos\" si hay respuesta",
-      "fuente": "Cooperativa"
+      "titulo": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el \"meticuloso\" ataque de EEUU contra Cuba",
+      "fuente": "BioBioChile"
     },
     {
       "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
@@ -73,8 +73,8 @@
       "fuente": "ADN Radio"
     },
     {
-      "titulo": "Viajes al Amazona y a la Fórmula 1: los casos más polémicos de los jueces expulsados y el enredo de Urrutia",
-      "fuente": "Ex-ante"
+      "titulo": "Los Bronces: Boric entregó a Kast una serie de propuestas para enfrentar la emergencia ambiental",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "“El único periodista que lo dice” y “¡Aberración ética!”: José María del Pino genera debate con su análisis sobre Cuba",
@@ -85,11 +85,11 @@
       "fuente": "La Cuarta"
     },
     {
-      "titulo": "\"En Chile no han matado ningún periodista\": El falso dato de Roberto Cox en debate con periodista cubano",
-      "fuente": "Cooperativa"
+      "titulo": "Más de $13 millones líquidos al mes: el sueldo de Luis Gnecco como agregado cultural de Chile en el Reino Unido",
+      "fuente": "The Clinic"
     },
     {
-      "titulo": "Más de $13 millones líquidos al mes: el sueldo de Luis Gnecco como agregado cultural de Chile en el Reino Unido",
+      "titulo": "“Te vamos a cuidar como a Bachelet y a Boric”: oposición se alinea tras Claudio Orrego en medio de protagónico rol en emergencia ambiental contra Kast",
       "fuente": "The Clinic"
     },
     {
@@ -105,16 +105,16 @@
     "1": {
       "comida": [
         {
-          "nombre": "Rosé",
-          "detalle": "cocina local · Paseo Baquedano"
+          "nombre": "Club Croata",
+          "detalle": "croatian · Paseo Baquedano"
         },
         {
-          "nombre": "Amazona Sushi",
-          "detalle": "sushi"
+          "nombre": "El Tercer Ojito",
+          "detalle": "cocina regional · Patricio Lynch"
         },
         {
-          "nombre": "Angaroa",
-          "detalle": "cocina regional, internacional · Sargento Ald"
+          "nombre": "El Viejo Clipper",
+          "detalle": "pizzas, internacional · Baquedano"
         }
       ],
       "bencina": {
@@ -133,16 +133,16 @@
     "2": {
       "comida": [
         {
-          "nombre": "Huari",
-          "detalle": "cocina peruana · Avenida Bernardo O'Higgins"
+          "nombre": "Kongo Milongo",
+          "detalle": "hamburguesas, sándwiches · Avenida Grecia"
         },
         {
-          "nombre": "Italian Steakhouse",
-          "detalle": "parrilla, italiana · Avenida Grecia"
+          "nombre": "La Cocina De Clo",
+          "detalle": "sándwiches, cocina regional · Cochrane"
         },
         {
-          "nombre": "Kay",
-          "detalle": "cocina regional, café · Antonino Toro"
+          "nombre": "Larco Mar",
+          "detalle": "cocina peruana · 14 de Febrero"
         }
       ],
       "bencina": {
@@ -161,16 +161,16 @@
     "3": {
       "comida": [
         {
-          "nombre": "Sujay",
+          "nombre": "Liberata Emporio",
+          "detalle": "cocina regional · Atacama"
+        },
+        {
+          "nombre": "Luz",
           "detalle": "internacional · Los Carrera"
         },
         {
-          "nombre": "Donde Camilo y la Pichina",
-          "detalle": "cocina regional · O´Higgins"
-        },
-        {
-          "nombre": "Il Giardino",
-          "detalle": "italiana · Rancagua"
+          "nombre": "Okasama",
+          "detalle": "japonesa · Bernardo O'Higgins"
         }
       ],
       "bencina": {
@@ -189,16 +189,16 @@
     "4": {
       "comida": [
         {
-          "nombre": "Bocá Comida Al Paso",
-          "detalle": "sushi, pizzas · Avenida Francisco de Aguirre"
+          "nombre": "El Bandito",
+          "detalle": "cocina local"
         },
         {
-          "nombre": "Casona del 900",
-          "detalle": "parrilla, cocina local"
+          "nombre": "Hug Cocina y Color",
+          "detalle": "japonesa, pescados y mariscos"
         },
         {
-          "nombre": "Donde El Guatón",
-          "detalle": "cocina local · Brasil"
+          "nombre": "Kcomo Express",
+          "detalle": "cocina local"
         }
       ],
       "bencina": {
@@ -217,16 +217,16 @@
     "5": {
       "comida": [
         {
-          "nombre": "Cocina Puerto",
-          "detalle": "pescados y mariscos · Almirante Montt"
+          "nombre": "Fauna",
+          "detalle": "cocina regional · Dimalow"
         },
         {
-          "nombre": "El Parque",
-          "detalle": "parrilla · Avenida Pedro Montt"
+          "nombre": "Gente Feliz",
+          "detalle": "cocina local, sándwiches · Montealegre"
         },
         {
-          "nombre": "El Sureño",
-          "detalle": "cocina local"
+          "nombre": "J. Cruz",
+          "detalle": "parrilla, parrilla · J. Cruz M."
         }
       ],
       "bencina": {
@@ -245,16 +245,16 @@
     "6": {
       "comida": [
         {
-          "nombre": "Café Campos",
-          "detalle": "breakfast, café · Teniente José y Manuel Camp"
+          "nombre": "El Viejo Rancagua",
+          "detalle": "cocina local · Paseo Peatonal del Estado"
         },
         {
-          "nombre": "Casino del MOP",
-          "detalle": "cocina local"
+          "nombre": "Feroz",
+          "detalle": "parrilla, salad · Calle del Estado"
         },
         {
-          "nombre": "Comedor popular",
-          "detalle": "noodles, cocina regional · Oficiales Gamero"
+          "nombre": "La Mesa Del Inca",
+          "detalle": "cocina peruana"
         }
       ],
       "bencina": {
@@ -273,16 +273,16 @@
     "7": {
       "comida": [
         {
-          "nombre": "Estrella Oriental",
-          "detalle": "china · Calle 2 Norte"
+          "nombre": "Juan y Medio",
+          "detalle": "cocina regional · Calle 3 Oriente"
         },
         {
-          "nombre": "Goloso",
-          "detalle": "helados · Calle 9 Oriente"
+          "nombre": "LaMetroPizza",
+          "detalle": "pizzas · Calle 5 Oriente"
         },
         {
-          "nombre": "Holy Cafe",
-          "detalle": "café · Avenida Colín"
+          "nombre": "Los Olivares",
+          "detalle": "pollo"
         }
       ],
       "bencina": {
@@ -301,16 +301,16 @@
     "8": {
       "comida": [
         {
-          "nombre": "Fina Estampa",
-          "detalle": "cocina peruana · Tucapel"
+          "nombre": "La picá de Pedro",
+          "detalle": "cocina regional, parrilla · Rengo"
         },
         {
-          "nombre": "Fina Estampa",
-          "detalle": "cocina peruana"
+          "nombre": "Pizzería Gass",
+          "detalle": "pizzas, breakfast · Orompello"
         },
         {
-          "nombre": "La Parrilla.com",
-          "detalle": "cocina regional · Bandera"
+          "nombre": "Rincón Marino",
+          "detalle": "pescados y mariscos · Colo Colo"
         }
       ],
       "bencina": {
@@ -329,16 +329,16 @@
     "9": {
       "comida": [
         {
-          "nombre": "Mistura Limeña",
-          "detalle": "cocina peruana"
+          "nombre": "Sabor Criollo",
+          "detalle": "cocina chilena · Avenida Balmaceda"
         },
         {
-          "nombre": "Nigiry",
-          "detalle": "china, sushi · Enrique Mac Iver"
+          "nombre": "Sabores del Che",
+          "detalle": "parrilla · Tiburcio Saavedra"
         },
         {
-          "nombre": "Sabor a Perú",
-          "detalle": "cocina peruana"
+          "nombre": "Treng Treng Kay Kay",
+          "detalle": "cocina regional, café"
         }
       ],
       "bencina": {
@@ -357,16 +357,16 @@
     "10": {
       "comida": [
         {
-          "nombre": "Cocinería Celestita",
-          "detalle": "cocina regional"
+          "nombre": "La Picá del Capitán",
+          "detalle": "cocina local · Constitución"
         },
         {
-          "nombre": "Cocinería Rossy",
-          "detalle": "pescados, cocina regional"
+          "nombre": "Recomiendo Cortes",
+          "detalle": "parrilla · Guillermo Gallardo"
         },
         {
-          "nombre": "El Fogón de Pepe",
-          "detalle": "parrilla · Rengifo"
+          "nombre": "Sabor Peruano",
+          "detalle": "cocina peruana, pescados · Baquedano"
         }
       ],
       "bencina": {
@@ -385,16 +385,16 @@
     "11": {
       "comida": [
         {
-          "nombre": "Restaurante ViveSabor",
-          "detalle": "picada, hamburguesas · Avenida Ogana"
+          "nombre": "Chelenko Patagonia Steakhouse",
+          "detalle": "parrilla · Paseo Horn"
         },
         {
-          "nombre": "Trattoria",
-          "detalle": "italiana, cocina regional · Francisco Bilbao"
+          "nombre": "El bajón",
+          "detalle": "cocina local · Balmaceda"
         },
         {
-          "nombre": "Casa Ciprés",
-          "detalle": "cocina regional"
+          "nombre": "Fogón Patagón",
+          "detalle": "cocina local · 21 de Mayo"
         }
       ],
       "bencina": {
@@ -413,16 +413,16 @@
     "12": {
       "comida": [
         {
-          "nombre": "La Luna",
-          "detalle": "cocina regional"
+          "nombre": "Restaurant Sabores",
+          "detalle": "pescados, cocina local · Mejicana"
         },
         {
-          "nombre": "Qapak",
-          "detalle": "cocina peruana"
+          "nombre": "Restaurant Sabores de Mamá",
+          "detalle": "cocina local"
         },
         {
-          "nombre": "Restaurant Los Cisnes",
-          "detalle": "cocina local, cocina regional · Presidente Jo"
+          "nombre": "Speechless Patagonia",
+          "detalle": "cocina regional · Libertador Bernardo O'Higgi"
         }
       ],
       "bencina": {
@@ -441,8 +441,8 @@
     "13": {
       "comida": [
         {
-          "nombre": "Círculo de los periodistas",
-          "detalle": "cocina local · Amunátegui"
+          "nombre": "Con sabor",
+          "detalle": "cocina regional"
         },
         {
           "nombre": "Con sabor",
@@ -469,16 +469,16 @@
     "14": {
       "comida": [
         {
-          "nombre": "La Bomba",
-          "detalle": "cocina regional · Caupolicán"
+          "nombre": "Mar y Copas",
+          "detalle": "cocina regional · Chacabuco"
         },
         {
-          "nombre": "La Parrilla de Thor",
-          "detalle": "parrilla · Avenida Arturo Prat"
+          "nombre": "Murtao Restaurant",
+          "detalle": "parilla, pescados · Germán Saelzer"
         },
         {
-          "nombre": "La Valdiviana",
-          "detalle": "cocina regional · Errázuriz"
+          "nombre": "Puerto Canelos",
+          "detalle": "cocina regional · Carampangue"
         }
       ],
       "bencina": {
@@ -497,16 +497,16 @@
     "15": {
       "comida": [
         {
-          "nombre": "Restaurante",
-          "detalle": "cocina peruana · Cristóbal Colón"
+          "nombre": "Don Floro",
+          "detalle": "cocina local"
         },
         {
-          "nombre": "Restaurante Perú",
-          "detalle": "cocina peruana · Thompson"
-        },
-        {
-          "nombre": "AMAZ",
+          "nombre": "Doña Lurdes",
           "detalle": "cocina peruana"
+        },
+        {
+          "nombre": "El Ganguita",
+          "detalle": "cocina regional"
         }
       ],
       "bencina": {
@@ -525,16 +525,16 @@
     "16": {
       "comida": [
         {
-          "nombre": "La Abuelita",
-          "detalle": "café, helados · Alcalde Flores Millán"
+          "nombre": "Otto's",
+          "detalle": "hamburguesas"
         },
         {
-          "nombre": "La Taquería",
-          "detalle": "mexicana · Avenida Argentina"
+          "nombre": "Palacio Los Leones",
+          "detalle": "china, cocina local · Avenida Libertador Bern"
         },
         {
-          "nombre": "Mozzafiato Pizza",
-          "detalle": "pizzas"
+          "nombre": "Paraíso Oriental",
+          "detalle": "china"
         }
       ],
       "bencina": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2027-01-01T01:47:44.232Z"
+  "completo_actualizado": "2027-01-01T08:56:29.346Z"
 }
