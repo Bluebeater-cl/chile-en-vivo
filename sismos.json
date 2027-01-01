@@ -1,97 +1,97 @@
 {
- "actualizado": "2027-01-01T17:48:05.403Z",
+ "actualizado": "2027-01-01T22:55:12.255Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2027-01-01",
  "sismos": [
   {
    "fecha": "2027-01-01",
-   "hora": "13:46:06",
-   "lugar": "39 km al NO de San Pedro de Atacama",
-   "profundidad": "102 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400559.html",
-   "lat": -22.69,
-   "lon": -68.48
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "13:29:07",
-   "lugar": "83 km al O de San Antonio de los Cobres",
-   "profundidad": "178 km",
-   "magnitud": 4.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400557.html",
-   "lat": -24.03,
-   "lon": -67.11
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "13:01:44",
-   "lugar": "57 km al NO de Tirúa",
-   "profundidad": "39 km",
+   "hora": "19:44:09",
+   "lugar": "36 km al SO de Punta de Choros",
+   "profundidad": "41 km",
    "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400554.html",
-   "lat": -38.06,
-   "lon": -74.03
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400606.html",
+   "lat": -29.44,
+   "lon": -71.77
   },
   {
    "fecha": "2027-01-01",
-   "hora": "12:30:09",
-   "lugar": "15 km al N de Ollagüe",
-   "profundidad": "169 km",
+   "hora": "18:54:37",
+   "lugar": "59 km al SO de Ollagüe",
+   "profundidad": "133 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400548.html",
-   "lat": -21.09,
-   "lon": -68.25
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html",
+   "lat": -21.64,
+   "lon": -68.61
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "18:50:38",
+   "lugar": "68 km al NE de Los Andes",
+   "profundidad": "120 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400598.html",
+   "lat": -32.52,
+   "lon": -69.98
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "18:06:56",
+   "lugar": "57 km al NE de Calama",
+   "profundidad": "114 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400593.html",
+   "lat": -22,
+   "lon": -68.7
   }
  ],
  "ultimos": [
   {
    "fecha": "2027-01-01",
-   "hora": "13:46:06",
-   "lugar": "39 km al NO de San Pedro de Atacama",
-   "profundidad": "102 km",
-   "magnitud": 2.8,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400559.html",
-   "lat": -22.69,
-   "lon": -68.48
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "13:29:07",
-   "lugar": "83 km al O de San Antonio de los Cobres",
-   "profundidad": "178 km",
-   "magnitud": 4.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400557.html",
-   "lat": -24.03,
-   "lon": -67.11
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "13:01:44",
-   "lugar": "57 km al NO de Tirúa",
-   "profundidad": "39 km",
+   "hora": "19:44:09",
+   "lugar": "36 km al SO de Punta de Choros",
+   "profundidad": "41 km",
    "magnitud": 3.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400554.html",
-   "lat": -38.06,
-   "lon": -74.03
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400606.html",
+   "lat": -29.44,
+   "lon": -71.77
   },
   {
    "fecha": "2027-01-01",
-   "hora": "12:30:09",
-   "lugar": "15 km al N de Ollagüe",
-   "profundidad": "169 km",
+   "hora": "18:54:37",
+   "lugar": "59 km al SO de Ollagüe",
+   "profundidad": "133 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400548.html",
-   "lat": -21.09,
-   "lon": -68.25
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html",
+   "lat": -21.64,
+   "lon": -68.61
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "18:50:38",
+   "lugar": "68 km al NE de Los Andes",
+   "profundidad": "120 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400598.html",
+   "lat": -32.52,
+   "lon": -69.98
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "18:06:56",
+   "lugar": "57 km al NE de Calama",
+   "profundidad": "114 km",
+   "magnitud": 2.6,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400593.html",
+   "lat": -22,
+   "lon": -68.7
   }
  ]
 }
