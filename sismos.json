@@ -1,97 +1,97 @@
 {
- "actualizado": "2027-01-01T02:19:01.779Z",
+ "actualizado": "2027-01-01T09:53:41.093Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2026-12-31",
+ "hoy": "2027-01-01",
  "sismos": [
   {
-   "fecha": "2026-12-31",
-   "hora": "22:50:26",
+   "fecha": "2027-01-01",
+   "hora": "06:27:01",
    "lugar": "68 km al SE de Socaire",
-   "profundidad": "211 km",
-   "magnitud": 3.7,
+   "profundidad": "236 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400453.html",
-   "lat": -24.04,
-   "lon": -67.44
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400499.html",
+   "lat": -23.84,
+   "lon": -67.29
   },
   {
-   "fecha": "2026-12-31",
-   "hora": "22:26:59",
-   "lugar": "25 km al E de Pica",
-   "profundidad": "113 km",
+   "fecha": "2027-01-01",
+   "hora": "06:00:05",
+   "lugar": "46 km al N de Tacna",
+   "profundidad": "10 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400498.html",
+   "lat": -17.62,
+   "lon": -70.37
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "04:33:47",
+   "lugar": "35 km al NE de Iquique",
+   "profundidad": "65 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400452.html",
-   "lat": -20.54,
-   "lon": -69.09
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400491.html",
+   "lat": -19.94,
+   "lon": -69.98
   },
   {
-   "fecha": "2026-12-31",
-   "hora": "22:18:46",
-   "lugar": "55 km al N de Calama",
-   "profundidad": "110 km",
-   "magnitud": 2.9,
+   "fecha": "2027-01-01",
+   "hora": "03:57:16",
+   "lugar": "29 km al SE de Linares",
+   "profundidad": "84 km",
+   "magnitud": 3.3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400450.html",
-   "lat": -22,
-   "lon": -68.77
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "22:05:27",
-   "lugar": "23 km al S de Huasco",
-   "profundidad": "32 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400447.html",
-   "lat": -28.68,
-   "lon": -71.25
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400488.html",
+   "lat": -36.09,
+   "lon": -71.47
   }
  ],
  "ultimos": [
   {
-   "fecha": "2026-12-31",
-   "hora": "22:50:26",
+   "fecha": "2027-01-01",
+   "hora": "06:27:01",
    "lugar": "68 km al SE de Socaire",
-   "profundidad": "211 km",
-   "magnitud": 3.7,
+   "profundidad": "236 km",
+   "magnitud": 3.5,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400453.html",
-   "lat": -24.04,
-   "lon": -67.44
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400499.html",
+   "lat": -23.84,
+   "lon": -67.29
   },
   {
-   "fecha": "2026-12-31",
-   "hora": "22:26:59",
-   "lugar": "25 km al E de Pica",
-   "profundidad": "113 km",
+   "fecha": "2027-01-01",
+   "hora": "06:00:05",
+   "lugar": "46 km al N de Tacna",
+   "profundidad": "10 km",
+   "magnitud": 3.5,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400498.html",
+   "lat": -17.62,
+   "lon": -70.37
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "04:33:47",
+   "lugar": "35 km al NE de Iquique",
+   "profundidad": "65 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400452.html",
-   "lat": -20.54,
-   "lon": -69.09
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400491.html",
+   "lat": -19.94,
+   "lon": -69.98
   },
   {
-   "fecha": "2026-12-31",
-   "hora": "22:18:46",
-   "lugar": "55 km al N de Calama",
-   "profundidad": "110 km",
-   "magnitud": 2.9,
+   "fecha": "2027-01-01",
+   "hora": "03:57:16",
+   "lugar": "29 km al SE de Linares",
+   "profundidad": "84 km",
+   "magnitud": 3.3,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400450.html",
-   "lat": -22,
-   "lon": -68.77
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "22:05:27",
-   "lugar": "23 km al S de Huasco",
-   "profundidad": "32 km",
-   "magnitud": 2.9,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400447.html",
-   "lat": -28.68,
-   "lon": -71.25
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400488.html",
+   "lat": -36.09,
+   "lon": -71.47
   }
  ]
 }
