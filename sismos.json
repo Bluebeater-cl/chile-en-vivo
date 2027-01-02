@@ -1,97 +1,97 @@
 {
- "actualizado": "2027-01-01T22:55:12.255Z",
+ "actualizado": "2027-01-02T02:58:04.810Z",
  "fuente": "Centro Sismológico Nacional",
  "hoy": "2027-01-01",
  "sismos": [
   {
    "fecha": "2027-01-01",
-   "hora": "19:44:09",
-   "lugar": "36 km al SO de Punta de Choros",
-   "profundidad": "41 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400606.html",
-   "lat": -29.44,
-   "lon": -71.77
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "18:54:37",
-   "lugar": "59 km al SO de Ollagüe",
-   "profundidad": "133 km",
+   "hora": "23:27:43",
+   "lugar": "36 km al N de Pica",
+   "profundidad": "83 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html",
-   "lat": -21.64,
-   "lon": -68.61
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400630.html",
+   "lat": -20.17,
+   "lon": -69.41
   },
   {
    "fecha": "2027-01-01",
-   "hora": "18:50:38",
-   "lugar": "68 km al NE de Los Andes",
-   "profundidad": "120 km",
-   "magnitud": 3.5,
+   "hora": "23:04:43",
+   "lugar": "33 km al O de María Elena",
+   "profundidad": "60 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400598.html",
-   "lat": -32.52,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400629.html",
+   "lat": -22.38,
    "lon": -69.98
   },
   {
    "fecha": "2027-01-01",
-   "hora": "18:06:56",
-   "lugar": "57 km al NE de Calama",
-   "profundidad": "114 km",
+   "hora": "23:02:18",
+   "lugar": "40 km al O de Mina Collahuasi",
+   "profundidad": "86 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400593.html",
-   "lat": -22,
-   "lon": -68.7
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400628.html",
+   "lat": -20.82,
+   "lon": -69.04
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "21:38:29",
+   "lugar": "28 km al O de La Serena",
+   "profundidad": "31 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400621.html",
+   "lat": -29.87,
+   "lon": -71.54
   }
  ],
  "ultimos": [
   {
    "fecha": "2027-01-01",
-   "hora": "19:44:09",
-   "lugar": "36 km al SO de Punta de Choros",
-   "profundidad": "41 km",
-   "magnitud": 3.1,
-   "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400606.html",
-   "lat": -29.44,
-   "lon": -71.77
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "18:54:37",
-   "lugar": "59 km al SO de Ollagüe",
-   "profundidad": "133 km",
+   "hora": "23:27:43",
+   "lugar": "36 km al N de Pica",
+   "profundidad": "83 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html",
-   "lat": -21.64,
-   "lon": -68.61
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400630.html",
+   "lat": -20.17,
+   "lon": -69.41
   },
   {
    "fecha": "2027-01-01",
-   "hora": "18:50:38",
-   "lugar": "68 km al NE de Los Andes",
-   "profundidad": "120 km",
-   "magnitud": 3.5,
+   "hora": "23:04:43",
+   "lugar": "33 km al O de María Elena",
+   "profundidad": "60 km",
+   "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400598.html",
-   "lat": -32.52,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400629.html",
+   "lat": -22.38,
    "lon": -69.98
   },
   {
    "fecha": "2027-01-01",
-   "hora": "18:06:56",
-   "lugar": "57 km al NE de Calama",
-   "profundidad": "114 km",
+   "hora": "23:02:18",
+   "lugar": "40 km al O de Mina Collahuasi",
+   "profundidad": "86 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400593.html",
-   "lat": -22,
-   "lon": -68.7
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400628.html",
+   "lat": -20.82,
+   "lon": -69.04
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "21:38:29",
+   "lugar": "28 km al O de La Serena",
+   "profundidad": "31 km",
+   "magnitud": 2.9,
+   "percibido": false,
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400621.html",
+   "lat": -29.87,
+   "lon": -71.54
   }
  ]
 }
