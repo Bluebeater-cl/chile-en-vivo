@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T02:57:14.253Z",
+  "actualizado": "2027-01-02T09:54:04.944Z",
   "semanal_actualizado": "2027-01-01T08:56:30.884Z",
   "cifras": [
     {
@@ -61,10 +61,6 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Estos son los números ganadores del Loto, sorteo 5523 del martes 29 de diciembre de 2026",
-      "fuente": "Prensa Digital"
-    },
-    {
       "titulo": "“Compromete los derechos de un niño”: Corte ratifica sanción de 40 UTM por dichos de Sergio Rojas sobre hijo menor de Rafa Araneda",
       "fuente": "La Cuarta"
     },
@@ -77,8 +73,8 @@
       "fuente": "RedGol"
     },
     {
-      "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
-      "fuente": "Yahoo"
+      "titulo": "Abogada del ex esposo de Daniela Nicolás: “El niega categóricamente las acusaciones”",
+      "fuente": "La Cuarta"
     },
     {
       "titulo": "INE cambia metodología para medir la informalidad laboral en Chile y economistas anticipan que provocará una caída en la cifra",
@@ -93,12 +89,16 @@
       "fuente": "La Tercera"
     },
     {
-      "titulo": "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\"",
-      "fuente": "DW.com"
+      "titulo": "TGR: llaman a deudores del CAE a suscribir convenios y a adultos mayores a solicitar exención de contribuciones",
+      "fuente": "Diario Concepción"
     },
     {
-      "titulo": "12 rituales para recibir el Año Nuevo 2027 y atraer amor, dinero y buena suerte",
-      "fuente": "El Sol de México"
+      "titulo": "Cómo una niña judía burló a los nazis y sobrevivió escondida en la misma casa con 2 policías alemanes",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\"",
+      "fuente": "DW.com"
     }
   ],
   "regiones": {
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2027-01-02T02:57:14.253Z"
+  "completo_actualizado": "2027-01-02T09:54:04.944Z"
 }
