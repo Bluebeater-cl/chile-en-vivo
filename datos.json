@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T22:41:02.900Z",
+  "actualizado": "2027-01-02T02:57:14.253Z",
   "semanal_actualizado": "2027-01-01T08:56:30.884Z",
   "cifras": [
     {
@@ -57,10 +57,6 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
-      "fuente": "Yahoo"
-    },
-    {
       "titulo": "Los Bronces: Boric entregó a Kast una serie de propuestas para enfrentar la emergencia ambiental",
       "fuente": "Cooperativa"
     },
@@ -77,6 +73,14 @@
       "fuente": "The Clinic"
     },
     {
+      "titulo": "Tranquilizan al hincha de la U por llegada de Alexis Sánchez: “Hay conversaciones”",
+      "fuente": "RedGol"
+    },
+    {
+      "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
+      "fuente": "Yahoo"
+    },
+    {
       "titulo": "INE cambia metodología para medir la informalidad laboral en Chile y economistas anticipan que provocará una caída en la cifra",
       "fuente": "The Clinic"
     },
@@ -87,10 +91,6 @@
     {
       "titulo": "Las redes y rivalidades de Guillermo Ramírez y Diego Schalper",
       "fuente": "La Tercera"
-    },
-    {
-      "titulo": "52 contribuyentes presentan declaraciones ante el SII para rebajar el 50% del impuesto a las donaciones",
-      "fuente": "The Clinic"
     },
     {
       "titulo": "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\"",
@@ -586,5 +586,5 @@
       "diesel": 0
     }
   },
-  "completo_actualizado": "2027-01-01T22:41:02.900Z"
+  "completo_actualizado": "2027-01-02T02:57:14.253Z"
 }
