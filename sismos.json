@@ -1,97 +1,97 @@
 {
- "actualizado": "2027-01-02T02:58:04.810Z",
+ "actualizado": "2027-01-02T09:50:27.118Z",
  "fuente": "Centro Sismológico Nacional",
- "hoy": "2027-01-01",
+ "hoy": "2027-01-02",
  "sismos": [
   {
-   "fecha": "2027-01-01",
-   "hora": "23:27:43",
-   "lugar": "36 km al N de Pica",
-   "profundidad": "83 km",
+   "fecha": "2027-01-02",
+   "hora": "04:18:11",
+   "lugar": "66 km al SE de Socaire",
+   "profundidad": "210 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400630.html",
-   "lat": -20.17,
-   "lon": -69.41
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400664.html",
+   "lat": -24.06,
+   "lon": -67.5
   },
   {
-   "fecha": "2027-01-01",
-   "hora": "23:04:43",
-   "lugar": "33 km al O de María Elena",
-   "profundidad": "60 km",
+   "fecha": "2027-01-02",
+   "hora": "04:15:00",
+   "lugar": "61 km al SO de Ollagüe",
+   "profundidad": "129 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400629.html",
-   "lat": -22.38,
-   "lon": -69.98
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400663.html",
+   "lat": -21.67,
+   "lon": -68.6
   },
   {
-   "fecha": "2027-01-01",
-   "hora": "23:02:18",
-   "lugar": "40 km al O de Mina Collahuasi",
-   "profundidad": "86 km",
-   "magnitud": 2.6,
+   "fecha": "2027-01-02",
+   "hora": "03:57:23",
+   "lugar": "70 km al E de Socaire",
+   "profundidad": "238 km",
+   "magnitud": 4.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400628.html",
-   "lat": -20.82,
-   "lon": -69.04
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400659.html",
+   "lat": -23.78,
+   "lon": -67.23
   },
   {
-   "fecha": "2027-01-01",
-   "hora": "21:38:29",
-   "lugar": "28 km al O de La Serena",
-   "profundidad": "31 km",
-   "magnitud": 2.9,
+   "fecha": "2027-01-02",
+   "hora": "03:10:08",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "213 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400621.html",
-   "lat": -29.87,
-   "lon": -71.54
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400655.html",
+   "lat": -24.1,
+   "lon": -67.39
   }
  ],
  "ultimos": [
   {
-   "fecha": "2027-01-01",
-   "hora": "23:27:43",
-   "lugar": "36 km al N de Pica",
-   "profundidad": "83 km",
+   "fecha": "2027-01-02",
+   "hora": "04:18:11",
+   "lugar": "66 km al SE de Socaire",
+   "profundidad": "210 km",
    "magnitud": 2.6,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400630.html",
-   "lat": -20.17,
-   "lon": -69.41
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400664.html",
+   "lat": -24.06,
+   "lon": -67.5
   },
   {
-   "fecha": "2027-01-01",
-   "hora": "23:04:43",
-   "lugar": "33 km al O de María Elena",
-   "profundidad": "60 km",
+   "fecha": "2027-01-02",
+   "hora": "04:15:00",
+   "lugar": "61 km al SO de Ollagüe",
+   "profundidad": "129 km",
    "magnitud": 2.7,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400629.html",
-   "lat": -22.38,
-   "lon": -69.98
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400663.html",
+   "lat": -21.67,
+   "lon": -68.6
   },
   {
-   "fecha": "2027-01-01",
-   "hora": "23:02:18",
-   "lugar": "40 km al O de Mina Collahuasi",
-   "profundidad": "86 km",
-   "magnitud": 2.6,
+   "fecha": "2027-01-02",
+   "hora": "03:57:23",
+   "lugar": "70 km al E de Socaire",
+   "profundidad": "238 km",
+   "magnitud": 4.1,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400628.html",
-   "lat": -20.82,
-   "lon": -69.04
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400659.html",
+   "lat": -23.78,
+   "lon": -67.23
   },
   {
-   "fecha": "2027-01-01",
-   "hora": "21:38:29",
-   "lugar": "28 km al O de La Serena",
-   "profundidad": "31 km",
-   "magnitud": 2.9,
+   "fecha": "2027-01-02",
+   "hora": "03:10:08",
+   "lugar": "76 km al SE de Socaire",
+   "profundidad": "213 km",
+   "magnitud": 3.4,
    "percibido": false,
-   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400621.html",
-   "lat": -29.87,
-   "lon": -71.54
+   "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400655.html",
+   "lat": -24.1,
+   "lon": -67.39
   }
  ]
 }
